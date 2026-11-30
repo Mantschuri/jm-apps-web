@@ -1,0 +1,180 @@
+{
+  "available": 10,
+  "editions": 1,
+  "items": [
+    {
+      "answers": [
+        "DPP",
+        "KMT",
+        "TPP",
+        "NPP"
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-11-30",
+      "event": "Kommunalwahlen in Taiwan",
+      "eventDate": "2026-11-28",
+      "explanation": "Die DPP ist die Partei von Präsident Lai Ching-te. Das kommunale Ergebnis gilt auch als Stimmungstest vor der Präsidentschaftswahl 2028.",
+      "id": "news_599e9946-59b6-48ec-b23b-b80e9197a210",
+      "published": "2026-11-30T13:13:37.433000+01:00",
+      "question": "Welche Partei gewann bei Taiwans Kommunalwahlen im November 2026 deutlich hinzu?",
+      "sourceTitle": "Rückenwind für Präsident Lai, Dämpfer für Peking?",
+      "topic": "Politik",
+      "url": "https://www.tagesschau.de/ausland/asien/taiwan-kommunalwahlen-verhaeltnis-peking-100.html"
+    },
+    {
+      "answers": [
+        "Landschaftsmalerei",
+        "Glaskunst",
+        "Holzschnitt",
+        "Performancekunst"
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-11-30",
+      "event": "80. Geburtstag von Marina Abramović",
+      "eventDate": "2026-11-30",
+      "explanation": "Zum 80. Geburtstag blickt der BR auf Arbeiten zurück, in denen Abramović oft ihren eigenen Körper einsetzt und das Publikum direkt einbezieht.",
+      "id": "news_dd103a05-8eb6-4e6b-ab41-81012801926b",
+      "published": "2026-11-30T11:47:15.673000+01:00",
+      "question": "Für welche Kunstform ist die 1946 geborene Marina Abramović besonders bekannt?",
+      "sourceTitle": "Marina Abramović - Ikone der Performancekunst",
+      "topic": "Kultur",
+      "url": "https://www.tagesschau.de/kultur/marina-abramovic-110.html"
+    },
+    {
+      "answers": [
+        "Sicherer Straßenverkehr",
+        "Lesen von Stadtplänen",
+        "Erste Hilfe im Sport",
+        "Kritischer Umgang mit KI"
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-11-30",
+      "event": "Medienpreis für Grundschule Wanderup",
+      "eventDate": "",
+      "explanation": "Ihr Projekt zeigt Grundschulkindern, wie sie KI hinterfragen können. Dafür erhielten die beiden beim Deutschen Lehrkräftepreis den Sonderpreis „Medien & Demokratie“.",
+      "id": "news_b80269fb-b0f5-4e67-b049-d01b9299d21a",
+      "published": "2026-11-30T13:25:20.647000+01:00",
+      "question": "Welches Thema brachte zwei Lehrerinnen aus Wanderup 2026 einen Sonderpreis ein?",
+      "sourceTitle": "KI in der Grundschule: Deutscher Lehrkräftepreis geht nach Wanderup",
+      "topic": "Bildung",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/ki-in-der-grundschule-deutscher-lehrkraeftepreis-geht-nach-wanderup,lehrkraeftepreis-120.html"
+    },
+    {
+      "answers": [
+        "Brüssel",
+        "Paris",
+        "Wien",
+        "Amsterdam"
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-11-30",
+      "event": "ICE Berlin–Paris",
+      "eventDate": "2026-12-13",
+      "explanation": "Ab dem 13. Dezember ist die Fahrt wieder ohne Umstieg geplant. Technische Probleme hatten die Direktverbindung im Sommer unterbrochen.",
+      "id": "news_578d42ae-25a1-4270-a095-15f9ba734874",
+      "published": "2026-11-30T08:26:15.346000+01:00",
+      "question": "Welche Hauptstadt soll ab Dezember 2026 wieder täglich per ICE direkt von Berlin erreichbar sein?",
+      "sourceTitle": "ICE von Berlin nach Paris fährt wieder",
+      "topic": "Verkehr",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html"
+    },
+    {
+      "answers": [
+        "PSOE",
+        "Vox",
+        "Partido Popular",
+        "Sumar"
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-11-30",
+      "event": "Parlamentswahl in Spanien",
+      "eventDate": "2026-11-29",
+      "explanation": "Nach Auszählung fast aller Stimmen führte die konservative Volkspartei PP. Ministerpräsident Pedro Sánchez räumte die Niederlage seiner sozialistischen Partei ein.",
+      "id": "news_01887966-7c2f-4964-af83-d87dc0d6b819",
+      "published": "2026-11-30T10:06:09.009000+01:00",
+      "question": "Welche Partei lag bei Spaniens Parlamentswahl im November 2026 vorn?",
+      "sourceTitle": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
+      "topic": "Politik",
+      "url": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html"
+    },
+    {
+      "answers": [
+        "Als fliegenden Prüfstand",
+        "Als Rettungsflugzeug",
+        "Für Passagierflüge",
+        "Für Löschflüge"
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-11-30",
+      "event": "Forschungsflugzeug UpLift",
+      "eventDate": "2026-11-30",
+      "explanation": "Die umgebaute Dornier 328 soll ab 2027 neue Technik im Flug erproben. Vorgestellt wurde sie in Braunschweig.",
+      "id": "news_432f2151-df91-42bf-870c-ebc712a2a0a0",
+      "published": "2026-11-30T13:49:23.343000+01:00",
+      "question": "Wozu stellte das DLR im November 2026 das Flugzeug „UpLift“ vor?",
+      "sourceTitle": "Fliegende Testplattform: Neues Forschungsflugzeug in Braunschweig",
+      "topic": "Forschung",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/fliegende-testplattform-neues-forschungsflugzeug-in-braunschweig,flugzeug-384.html"
+    },
+    {
+      "answers": [
+        "Straßburg",
+        "Genf",
+        "Brüssel",
+        "Den Haag"
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-11-30",
+      "event": "Prozessbeginn gegen Rodrigo Duterte",
+      "eventDate": "",
+      "explanation": "Der frühere philippinische Präsident muss sich wegen Vorwürfen im Zusammenhang mit seinem „Krieg gegen Drogen“ verantworten. Er plädierte auf nicht schuldig.",
+      "id": "news_83284cd9-b4e9-45ed-ac43-5f4a3ae2352f",
+      "published": "2026-11-30T13:51:07.452000+01:00",
+      "question": "In welcher Stadt begann 2026 der Prozess vor dem Internationalen Strafgerichtshof gegen Rodrigo Duterte?",
+      "sourceTitle": "Duterte plädiert auf nicht schuldig",
+      "topic": "Justiz",
+      "url": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html"
+    },
+    {
+      "answers": [
+        "Nur Profisportlern",
+        "Nur Reisenden",
+        "Menschen ohne Versicherung",
+        "Nur Klinikpersonal"
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-11-30",
+      "event": "Innovationspreis Praxis ohne Grenzen",
+      "eventDate": "",
+      "explanation": "Die Praxis behandelt Menschen ohne Krankenversicherung kostenlos. Spenden und ehrenamtliche Mitarbeit ermöglichen das Angebot.",
+      "id": "news_241023e5-1873-4c1c-b452-b88617c4588a",
+      "published": "2026-11-30T13:42:54.106000+01:00",
+      "question": "Wem hilft die 2026 ausgezeichnete „Praxis ohne Grenzen“ in Norderstedt?",
+      "sourceTitle": "Bundesweiter Innovationspreis für \"Praxis ohne Grenzen\" Norderstedt",
+      "topic": "Gesellschaft",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/pinneberg_segeberg_stormarn/bundesweiter-innovationspreis-fuer-praxis-ohne-grenzen-norderstedt,regionnorderstedtnews-4316.html"
+    },
+    {
+      "answers": [
+        "Torf",
+        "Kies",
+        "Granit",
+        "Bausand"
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-11-30",
+      "event": "Torf beim Bau der A26 West",
+      "eventDate": "",
+      "explanation": "Beim Autobahnbau wurde Torf ausgebaggert. Er soll feucht bleiben, weil trocknender Torf CO₂ freisetzt. Ob die Lagerung ausreicht, ist umstritten.",
+      "id": "news_e09cbbfb-c18b-4e0d-90d1-bbcfcf60adaa",
+      "published": "2026-11-30T12:50:11.272000+01:00",
+      "question": "Welches Material steht beim Bau der A26 West in Hamburg wegen seiner Kohlenstoffspeicherung im Mittelpunkt?",
+      "sourceTitle": "A26 West bei Hamburg: BUND zweifelt an Klimaschutz bei Torf",
+      "topic": "Umwelt",
+      "url": "https://www.ndr.de/nachrichten/hamburg/a26-west-bei-hamburg-bund-zweifelt-an-klimaschutz-bei-torf,a26west-100.html"
+    }
+  ],
+  "period": "year",
+  "start": "2026-01-01",
+  "through": "2026-11-30"
+}

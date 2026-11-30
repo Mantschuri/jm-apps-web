@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "approvedPool": {
+        "news_241023e5-1873-4c1c-b452-b88617c4588a": "knowi_news_241023e5_1873_4c1c_b452_b88617c4588a",
+        "news_432f2151-df91-42bf-870c-ebc712a2a0a0": "knowi_news_432f2151_df91_42bf_870c_ebc712a2a0a0",
+        "news_578d42ae-25a1-4270-a095-15f9ba734874": "knowi_news_578d42ae_25a1_4270_a095_15f9ba734874",
+        "news_599e9946-59b6-48ec-b23b-b80e9197a210": "knowi_news_599e9946_59b6_48ec_b23b_b80e9197a210",
+        "news_83284cd9-b4e9-45ed-ac43-5f4a3ae2352f": "knowi_news_83284cd9_b4e9_45ed_ac43_5f4a3ae2352f",
+        "news_b80269fb-b0f5-4e67-b049-d01b9299d21a": "knowi_news_b80269fb_b0f5_4e67_b049_d01b9299d21a",
+        "news_dd103a05-8eb6-4e6b-ab41-81012801926b": "knowi_news_dd103a05_8eb6_4e6b_ab41_81012801926b"
+      },
       "count": 10,
       "date": "2026-11-30",
       "validFrom": "2026-11-30T00:00:00+01:00",
@@ -15,16 +24,11 @@
     },
     {
       "category": "geography",
-      "count": 2,
+      "count": 1,
       "month": "2026-11"
     },
     {
       "category": "history",
-      "count": 2,
-      "month": "2026-11"
-    },
-    {
-      "category": "mixed",
       "count": 2,
       "month": "2026-11"
     },
@@ -34,5 +38,23 @@
       "month": "2026-11"
     }
   ],
-  "schemaVersion": 1
+  "recaps": {
+    "recaps/month/2026-11-01": {
+      "count": 9,
+      "editions": 1,
+      "through": "2026-11-30"
+    },
+    "recaps/week/2026-11-30": {
+      "count": 9,
+      "editions": 1,
+      "through": "2026-11-30"
+    },
+    "recaps/year/2026-01-01": {
+      "count": 9,
+      "editions": 1,
+      "through": "2026-11-30"
+    }
+  },
+  "schemaVersion": 1,
+  "selectionVersion": 2
 }
