@@ -1,27 +1,3 @@
 {
-  "items": [
-    {
-      "answers": [
-        "Brüssel",
-        "Paris",
-        "Wien",
-        "Amsterdam"
-      ],
-      "canonicalId": "knowi_news_578d42ae_25a1_4270_a095_15f9ba734874",
-      "category": "geography",
-      "correctIndex": 1,
-      "difficulty": "easy",
-      "editionDate": "2026-11-30",
-      "event": "ICE Berlin–Paris",
-      "eventDate": "2026-12-13",
-      "explanation": "Ab dem 13. Dezember 2026 soll wieder täglich ein ICE ohne Umstieg von Berlin nach Paris fahren.",
-      "id": "news_578d42ae-25a1-4270-a095-15f9ba734874",
-      "newsOrigin": "news_578d42ae-25a1-4270-a095-15f9ba734874",
-      "published": "2026-11-30T08:26:15.346000+01:00",
-      "question": "Welche Hauptstadt soll ab 13. Dezember 2026 wieder täglich direkt per ICE von Berlin erreichbar sein?",
-      "sourceTitle": "ICE von Berlin nach Paris fährt wieder",
-      "topic": "Verkehr",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html"
-    }
-  ]
+  "items": []
 }
