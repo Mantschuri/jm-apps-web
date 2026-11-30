@@ -2,7 +2,6 @@
   "editions": [
     {
       "approvedPool": {
-        "news_241023e5-1873-4c1c-b452-b88617c4588a": "knowi_news_241023e5_1873_4c1c_b452_b88617c4588a",
         "news_dd103a05-8eb6-4e6b-ab41-81012801926b": "knowi_news_dd103a05_8eb6_4e6b_ab41_81012801926b"
       },
       "count": 10,
@@ -14,11 +13,6 @@
   "pool": [
     {
       "category": "culture",
-      "count": 1,
-      "month": "2026-11"
-    },
-    {
-      "category": "science",
       "count": 1,
       "month": "2026-11"
     }

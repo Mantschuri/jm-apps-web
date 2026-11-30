@@ -1,31 +1,3 @@
 {
-  "items": [
-    {
-      "answers": [
-        "Nur Profisportlern",
-        "Nur Reisenden",
-        "Menschen ohne Versicherung",
-        "Nur Klinikpersonal"
-      ],
-      "aspect": "charitable_healthcare",
-      "canonicalId": "knowi_news_241023e5_1873_4c1c_b452_b88617c4588a",
-      "category": "science",
-      "correctIndex": 2,
-      "difficulty": "easy",
-      "editionDate": "2026-11-30",
-      "event": "Innovationspreis Praxis ohne Grenzen",
-      "eventDate": "",
-      "explanation": "Die Praxis behandelt Menschen ohne Krankenversicherung kostenlos.",
-      "family": "science_in_context",
-      "id": "news_241023e5-1873-4c1c-b452-b88617c4588a",
-      "newsOrigin": "news_241023e5-1873-4c1c-b452-b88617c4588a",
-      "published": "2026-11-30T13:42:54.106000+01:00",
-      "question": "Wem hilft die preisgekrönte „Praxis ohne Grenzen“ in Norderstedt?",
-      "sourceTitle": "Bundesweiter Innovationspreis für \"Praxis ohne Grenzen\" Norderstedt",
-      "subject": "medicine",
-      "subtopic": "medicine",
-      "topic": "Gesellschaft",
-      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/pinneberg_segeberg_stormarn/bundesweiter-innovationspreis-fuer-praxis-ohne-grenzen-norderstedt,regionnorderstedtnews-4316.html"
-    }
-  ]
+  "items": []
 }
