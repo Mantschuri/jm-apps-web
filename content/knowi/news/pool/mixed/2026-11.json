@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "answers": [
+        "Nur Profisportlern",
+        "Nur Reisenden",
+        "Menschen ohne Versicherung",
+        "Nur Klinikpersonal"
+      ],
+      "canonicalId": "knowi_news_241023e5_1873_4c1c_b452_b88617c4588a",
+      "category": "mixed",
+      "correctIndex": 2,
+      "event": "Innovationspreis Praxis ohne Grenzen",
+      "eventDate": "",
+      "explanation": "Die Praxis behandelt Menschen ohne Krankenversicherung kostenlos. Spenden und ehrenamtliche Mitarbeit ermöglichen das Angebot.",
+      "id": "news_241023e5-1873-4c1c-b452-b88617c4588a",
+      "published": "2026-11-30T13:42:54.106000+01:00",
+      "question": "Wem hilft die 2026 ausgezeichnete „Praxis ohne Grenzen“ in Norderstedt?",
+      "sourceTitle": "Bundesweiter Innovationspreis für \"Praxis ohne Grenzen\" Norderstedt",
+      "topic": "Gesellschaft",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/pinneberg_segeberg_stormarn/bundesweiter-innovationspreis-fuer-praxis-ohne-grenzen-norderstedt,regionnorderstedtnews-4316.html"
+    },
+    {
+      "answers": [
+        "Sicherer Straßenverkehr",
+        "Lesen von Stadtplänen",
+        "Erste Hilfe im Sport",
+        "Kritischer Umgang mit KI"
+      ],
+      "canonicalId": "knowi_news_b80269fb_b0f5_4e67_b049_d01b9299d21a",
+      "category": "mixed",
+      "correctIndex": 3,
+      "event": "Medienpreis für Grundschule Wanderup",
+      "eventDate": "",
+      "explanation": "Ihr Projekt zeigt Grundschulkindern, wie sie KI hinterfragen können. Dafür erhielten die beiden beim Deutschen Lehrkräftepreis den Sonderpreis „Medien & Demokratie“.",
+      "id": "news_b80269fb-b0f5-4e67-b049-d01b9299d21a",
+      "published": "2026-11-30T13:25:20.647000+01:00",
+      "question": "Welches Thema brachte zwei Lehrerinnen aus Wanderup 2026 einen Sonderpreis ein?",
+      "sourceTitle": "KI in der Grundschule: Deutscher Lehrkräftepreis geht nach Wanderup",
+      "topic": "Bildung",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/ki-in-der-grundschule-deutscher-lehrkraeftepreis-geht-nach-wanderup,lehrkraeftepreis-120.html"
+    }
+  ]
+}

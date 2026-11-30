@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "answers": [
+        "Als fliegenden Prüfstand",
+        "Als Rettungsflugzeug",
+        "Für Passagierflüge",
+        "Für Löschflüge"
+      ],
+      "canonicalId": "knowi_news_432f2151_df91_42bf_870c_ebc712a2a0a0",
+      "category": "science",
+      "correctIndex": 0,
+      "event": "Forschungsflugzeug UpLift",
+      "eventDate": "2026-11-30",
+      "explanation": "Die umgebaute Dornier 328 soll ab 2027 neue Technik im Flug erproben. Vorgestellt wurde sie in Braunschweig.",
+      "id": "news_432f2151-df91-42bf-870c-ebc712a2a0a0",
+      "published": "2026-11-30T13:49:23.343000+01:00",
+      "question": "Wozu stellte das DLR im November 2026 das Flugzeug „UpLift“ vor?",
+      "sourceTitle": "Fliegende Testplattform: Neues Forschungsflugzeug in Braunschweig",
+      "topic": "Forschung",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/fliegende-testplattform-neues-forschungsflugzeug-in-braunschweig,flugzeug-384.html"
+    },
+    {
+      "answers": [
+        "Korallenriffe",
+        "Zellmembranen",
+        "Gletscherseen",
+        "Sonnenstürme"
+      ],
+      "canonicalId": "knowi_news_6dfaeab0_3270_49ce_85d1_d904a8ad0696",
+      "category": "science",
+      "correctIndex": 1,
+      "event": "DFG-Projekt zur Zellmembran",
+      "eventDate": "",
+      "explanation": "Die Forschenden untersuchen, wie sich Zellmembranen bei Stress oder Nährstoffmangel anpassen. Die DFG finanziert die Forschung mit 12,1 Millionen Euro über vier Jahre.",
+      "id": "news_6dfaeab0-3270-49ce-85d1-d904a8ad0696",
+      "published": "2026-11-30T11:07:18.252000+01:00",
+      "question": "Was untersucht das 2026 geförderte Team aus Osnabrück und Münster?",
+      "sourceTitle": "Zellmembran-Forschung: Uni Osnabrück erhält zwölf Millionen Euro",
+      "topic": "Wissenschaft",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/zellmembran-forschung-uni-osnabrueck-erhaelt-zwoelf-millionen-euro,aktuellosnabrueck-3254.html"
+    },
+    {
+      "answers": [
+        "Torf",
+        "Kies",
+        "Granit",
+        "Bausand"
+      ],
+      "canonicalId": "knowi_news_e09cbbfb_c18b_4e0d_90d1_bbcfcf60adaa",
+      "category": "science",
+      "correctIndex": 0,
+      "event": "Torf beim Bau der A26 West",
+      "eventDate": "",
+      "explanation": "Beim Autobahnbau wurde Torf ausgebaggert. Er soll feucht bleiben, weil trocknender Torf CO₂ freisetzt. Ob die Lagerung ausreicht, ist umstritten.",
+      "id": "news_e09cbbfb-c18b-4e0d-90d1-bbcfcf60adaa",
+      "published": "2026-11-30T12:50:11.272000+01:00",
+      "question": "Welches Material steht beim Bau der A26 West in Hamburg wegen seiner Kohlenstoffspeicherung im Mittelpunkt?",
+      "sourceTitle": "A26 West bei Hamburg: BUND zweifelt an Klimaschutz bei Torf",
+      "topic": "Umwelt",
+      "url": "https://www.ndr.de/nachrichten/hamburg/a26-west-bei-hamburg-bund-zweifelt-an-klimaschutz-bei-torf,a26west-100.html"
+    }
+  ]
+}

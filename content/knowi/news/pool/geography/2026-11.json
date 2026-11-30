@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "answers": [
+        "Brüssel",
+        "Paris",
+        "Wien",
+        "Amsterdam"
+      ],
+      "canonicalId": "knowi_news_578d42ae_25a1_4270_a095_15f9ba734874",
+      "category": "geography",
+      "correctIndex": 1,
+      "event": "ICE Berlin–Paris",
+      "eventDate": "2026-12-13",
+      "explanation": "Ab dem 13. Dezember ist die Fahrt wieder ohne Umstieg geplant. Technische Probleme hatten die Direktverbindung im Sommer unterbrochen.",
+      "id": "news_578d42ae-25a1-4270-a095-15f9ba734874",
+      "published": "2026-11-30T08:26:15.346000+01:00",
+      "question": "Welche Hauptstadt soll ab Dezember 2026 wieder täglich per ICE direkt von Berlin erreichbar sein?",
+      "sourceTitle": "ICE von Berlin nach Paris fährt wieder",
+      "topic": "Verkehr",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html"
+    },
+    {
+      "answers": [
+        "Straßburg",
+        "Genf",
+        "Brüssel",
+        "Den Haag"
+      ],
+      "canonicalId": "knowi_news_83284cd9_b4e9_45ed_ac43_5f4a3ae2352f",
+      "category": "geography",
+      "correctIndex": 3,
+      "event": "Prozessbeginn gegen Rodrigo Duterte",
+      "eventDate": "",
+      "explanation": "Der frühere philippinische Präsident muss sich wegen Vorwürfen im Zusammenhang mit seinem „Krieg gegen Drogen“ verantworten. Er plädierte auf nicht schuldig.",
+      "id": "news_83284cd9-b4e9-45ed-ac43-5f4a3ae2352f",
+      "published": "2026-11-30T13:51:07.452000+01:00",
+      "question": "In welcher Stadt begann 2026 der Prozess vor dem Internationalen Strafgerichtshof gegen Rodrigo Duterte?",
+      "sourceTitle": "Duterte plädiert auf nicht schuldig",
+      "topic": "Justiz",
+      "url": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html"
+    }
+  ]
+}

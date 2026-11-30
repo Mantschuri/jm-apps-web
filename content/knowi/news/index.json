@@ -1,0 +1,38 @@
+{
+  "editions": [
+    {
+      "count": 10,
+      "date": "2026-11-30",
+      "validFrom": "2026-11-30T00:00:00+01:00",
+      "validUntil": "2026-12-01T00:00:00+01:00"
+    }
+  ],
+  "pool": [
+    {
+      "category": "culture",
+      "count": 1,
+      "month": "2026-11"
+    },
+    {
+      "category": "geography",
+      "count": 2,
+      "month": "2026-11"
+    },
+    {
+      "category": "history",
+      "count": 2,
+      "month": "2026-11"
+    },
+    {
+      "category": "mixed",
+      "count": 2,
+      "month": "2026-11"
+    },
+    {
+      "category": "science",
+      "count": 3,
+      "month": "2026-11"
+    }
+  ],
+  "schemaVersion": 1
+}

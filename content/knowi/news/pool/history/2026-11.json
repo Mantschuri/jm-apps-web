@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "answers": [
+        "PSOE",
+        "Vox",
+        "Partido Popular",
+        "Sumar"
+      ],
+      "canonicalId": "knowi_news_01887966_7c2f_4964_af83_d87dc0d6b819",
+      "category": "history",
+      "correctIndex": 2,
+      "event": "Parlamentswahl in Spanien",
+      "eventDate": "2026-11-29",
+      "explanation": "Nach Auszählung fast aller Stimmen führte die konservative Volkspartei PP. Ministerpräsident Pedro Sánchez räumte die Niederlage seiner sozialistischen Partei ein.",
+      "id": "news_01887966-7c2f-4964-af83-d87dc0d6b819",
+      "published": "2026-11-30T10:06:09.009000+01:00",
+      "question": "Welche Partei lag bei Spaniens Parlamentswahl im November 2026 vorn?",
+      "sourceTitle": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
+      "topic": "Politik",
+      "url": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html"
+    },
+    {
+      "answers": [
+        "DPP",
+        "KMT",
+        "TPP",
+        "NPP"
+      ],
+      "canonicalId": "knowi_news_599e9946_59b6_48ec_b23b_b80e9197a210",
+      "category": "history",
+      "correctIndex": 0,
+      "event": "Kommunalwahlen in Taiwan",
+      "eventDate": "2026-11-28",
+      "explanation": "Die DPP ist die Partei von Präsident Lai Ching-te. Das kommunale Ergebnis gilt auch als Stimmungstest vor der Präsidentschaftswahl 2028.",
+      "id": "news_599e9946-59b6-48ec-b23b-b80e9197a210",
+      "published": "2026-11-30T13:13:37.433000+01:00",
+      "question": "Welche Partei gewann bei Taiwans Kommunalwahlen im November 2026 deutlich hinzu?",
+      "sourceTitle": "Rückenwind für Präsident Lai, Dämpfer für Peking?",
+      "topic": "Politik",
+      "url": "https://www.tagesschau.de/ausland/asien/taiwan-kommunalwahlen-verhaeltnis-peking-100.html"
+    }
+  ]
+}
