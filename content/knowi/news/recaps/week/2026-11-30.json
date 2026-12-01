@@ -1,7 +1,26 @@
 {
-  "available": 10,
-  "editions": 1,
+  "available": 20,
+  "editions": 2,
   "items": [
+    {
+      "answers": [
+        "Vor lebensbedrohlichen Überschwemmungen und möglichen Erdrutschen.",
+        "Vor einer langanhaltenden Dürre ohne jeglichen Niederschlag.",
+        "Vor einer Schneelawine in den Vororten der Stadt.",
+        "Vor einem Erdbeben mit unmittelbarer Küstenabsenkung."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-01",
+      "event": "Sturmwarnung für Los Angeles",
+      "eventDate": "",
+      "explanation": "Der Artikel beschreibt außergewöhnlich starke Regenfälle mit Gefahr für Überschwemmungen, Stromausfälle und Schlammlawinen. Das ist relevant, weil Extremwetter in Brandgebieten besonders gefährlich werden kann.",
+      "id": "news_85232a7e-f7ed-4fcd-a6b6-3562f42854bb",
+      "published": "2026-12-01T08:44:17.205000+01:00",
+      "question": "Wovor warnen die Behörden in Los Angeles Anfang Dezember 2026 im Zusammenhang mit dem Sturm?",
+      "sourceTitle": "Behörden warnen vor lebensbedrohlichen Überschwemmungen",
+      "topic": "Extremwetter",
+      "url": "https://www.tagesschau.de/ausland/amerika/sturmwarnung-los-angeles-100.html"
+    },
     {
       "answers": [
         "DPP",
@@ -42,41 +61,22 @@
     },
     {
       "answers": [
-        "Sicherer Straßenverkehr",
-        "Lesen von Stadtplänen",
-        "Erste Hilfe im Sport",
-        "Kritischer Umgang mit KI"
+        "Für den Bau einer neuen Autobahnbrücke über die Elbe.",
+        "Für ein Programm zum Ausbau des Fernverkehrs in Norddeutschland.",
+        "Für eine archäologische Ausgrabung an der Küste.",
+        "Für eine digitale Modellfabrik, in der 3D-Druck, Robotik und Automatisierung erprobt werden."
       ],
       "correctIndex": 3,
-      "editionDate": "2026-11-30",
-      "event": "Medienpreis für Grundschule Wanderup",
+      "editionDate": "2026-12-01",
+      "event": "Süderelbe.Digital Förderbescheid",
       "eventDate": "",
-      "explanation": "Ihr Projekt zeigt Grundschulkindern, wie sie KI hinterfragen können. Dafür erhielten die beiden beim Deutschen Lehrkräftepreis den Sonderpreis „Medien & Demokratie“.",
-      "id": "news_b80269fb-b0f5-4e67-b049-d01b9299d21a",
-      "published": "2026-11-30T13:25:20.647000+01:00",
-      "question": "Welches Thema brachte zwei Lehrerinnen aus Wanderup 2026 einen Sonderpreis ein?",
-      "sourceTitle": "KI in der Grundschule: Deutscher Lehrkräftepreis geht nach Wanderup",
-      "topic": "Bildung",
-      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/ki-in-der-grundschule-deutscher-lehrkraeftepreis-geht-nach-wanderup,lehrkraeftepreis-120.html"
-    },
-    {
-      "answers": [
-        "Brüssel",
-        "Paris",
-        "Wien",
-        "Amsterdam"
-      ],
-      "correctIndex": 1,
-      "editionDate": "2026-11-30",
-      "event": "ICE Berlin–Paris",
-      "eventDate": "2026-12-13",
-      "explanation": "Ab dem 13. Dezember ist die Fahrt wieder ohne Umstieg geplant. Technische Probleme hatten die Direktverbindung im Sommer unterbrochen.",
-      "id": "news_578d42ae-25a1-4270-a095-15f9ba734874",
-      "published": "2026-11-30T08:26:15.346000+01:00",
-      "question": "Welche Hauptstadt soll ab Dezember 2026 wieder täglich per ICE direkt von Berlin erreichbar sein?",
-      "sourceTitle": "ICE von Berlin nach Paris fährt wieder",
-      "topic": "Verkehr",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html"
+      "explanation": "Das Projekt soll zeigen, wie Unternehmen neue Produktionsverfahren praktisch testen können. Gerade für mittelständische Betriebe ist das wichtig, weil sie so Digitalisierung und neue Fertigungsmethoden ausprobieren können, ohne alles selbst entwickeln zu müssen.",
+      "id": "news_d539a315-8077-401f-9170-86b1249a1d93",
+      "published": "2026-12-01T07:37:44.124000+01:00",
+      "question": "Wofür wird das Projekt Süderelbe.Digital in Lüneburg im Dezember 2026 gefördert?",
+      "sourceTitle": "Forschung in Lüneburg: 3D-Druck und Robotik für den Mittelstand",
+      "topic": "Digitalisierung in der Forschung",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/lueneburg_heide_unterelbe/forschung-in-lueneburg-3d-druck-und-robotik-fuer-mittelstand,modellfabrik-100.html"
     },
     {
       "answers": [
@@ -99,22 +99,79 @@
     },
     {
       "answers": [
-        "Als fliegenden Prüfstand",
-        "Als Rettungsflugzeug",
-        "Für Passagierflüge",
-        "Für Löschflüge"
+        "Dass das Boot nur kontrolliert angehalten und überprüft wurde.",
+        "Dass dabei sechs Menschen getötet und das Boot zerstört worden seien.",
+        "Dass keine Person an Bord gewesen sei.",
+        "Dass das Schiff vor allem humanitäre Hilfsgüter transportiert habe."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
+      "editionDate": "2026-12-01",
+      "event": "US-Angriff auf Boot in der Karibik",
+      "eventDate": "",
+      "explanation": "Laut US-Angaben wurde ein angeblich von Drogenschmugglern genutztes Schnellboot zerstört; dabei sollen sechs Menschen gestorben sein. Der Fall ist politisch brisant, weil solche Einsätze im Kampf gegen Drogenhandel und ihre rechtliche Grundlage umstritten sind.",
+      "id": "news_0303dc0c-b977-468e-9337-064a630f50f0",
+      "published": "2026-12-01T06:06:01.771000+01:00",
+      "question": "Was meldete das US-Militär Anfang Dezember 2026 über den Angriff auf ein Boot in der Karibik?",
+      "sourceTitle": "Sechs Tote bei US-Angriff auf Boot in der Karibik",
+      "topic": "US-Militäraktion",
+      "url": "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html"
+    },
+    {
+      "answers": [
+        "Auf etwa 12.000 Fälle, vor allem in Großstädten.",
+        "Auf etwa 24.000 Fälle, mit starkem Rückgang bei Männern.",
+        "Auf etwa 240 Fälle, nahezu ohne Veränderung.",
+        "Auf etwa 2.400 Fälle, leicht mehr als im Vorjahr."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-01",
+      "event": "Welt-Aids-Tag-Bericht zu HIV-Neuinfektionen in Deutschland",
+      "eventDate": "",
+      "explanation": "Das RKI sieht für 2025 einen leichten Anstieg der HIV-Neuinfektionen in Deutschland. Solche Schätzungen helfen, Präventionsangebote gezielter auszurichten und Entwicklungen nach Risikogruppen zu erkennen.",
+      "id": "news_b5b98328-14de-4d14-9509-e10c76a8e4fa",
+      "published": "2026-12-01T07:40:43.437000+01:00",
+      "question": "Laut dem Bericht vom 1. Dezember 2026: Wie schätzt das Robert Koch-Institut die Zahl der HIV-Neuinfektionen in Deutschland für 2025 ein?",
+      "sourceTitle": "Mehr HIV-Neuinfektionen in Deutschland",
+      "topic": "HIV",
+      "url": "https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html"
+    },
+    {
+      "answers": [
+        "Brüssel",
+        "Paris",
+        "Wien",
+        "Amsterdam"
+      ],
+      "correctIndex": 1,
       "editionDate": "2026-11-30",
-      "event": "Forschungsflugzeug UpLift",
-      "eventDate": "2026-11-30",
-      "explanation": "Die umgebaute Dornier 328 soll ab 2027 neue Technik im Flug erproben. Vorgestellt wurde sie in Braunschweig.",
-      "id": "news_432f2151-df91-42bf-870c-ebc712a2a0a0",
-      "published": "2026-11-30T13:49:23.343000+01:00",
-      "question": "Wozu stellte das DLR im November 2026 das Flugzeug „UpLift“ vor?",
-      "sourceTitle": "Fliegende Testplattform: Neues Forschungsflugzeug in Braunschweig",
-      "topic": "Forschung",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/fliegende-testplattform-neues-forschungsflugzeug-in-braunschweig,flugzeug-384.html"
+      "event": "ICE Berlin–Paris",
+      "eventDate": "2026-12-13",
+      "explanation": "Ab dem 13. Dezember ist die Fahrt wieder ohne Umstieg geplant. Technische Probleme hatten die Direktverbindung im Sommer unterbrochen.",
+      "id": "news_578d42ae-25a1-4270-a095-15f9ba734874",
+      "published": "2026-11-30T08:26:15.346000+01:00",
+      "question": "Welche Hauptstadt soll ab Dezember 2026 wieder täglich per ICE direkt von Berlin erreichbar sein?",
+      "sourceTitle": "ICE von Berlin nach Paris fährt wieder",
+      "topic": "Verkehr",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html"
+    },
+    {
+      "answers": [
+        "Ein Beschluss der Bundesregierung, Feuerwerk komplett zu liberalisieren.",
+        "Neue Vorschriften der EU, die Böller ausdrücklich verpflichtend machen.",
+        "Ein Gerichtsurteil, das privates Feuerwerk bundesweit fördert.",
+        "Eine Schweizer Volksabstimmung mit deutlicher Mehrheit für ein weitreichendes Verbot."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-01",
+      "event": "Debatte über ein Böllerverbot in Deutschland",
+      "eventDate": "",
+      "explanation": "Die Schweizer haben per Volksabstimmung ein weitreichendes Böllerverbot beschlossen, was den Druck auf die Debatte in Deutschland erhöht. Der Streit zeigt, wie unterschiedliche Länder zwischen Tradition, Tierschutz und Schutz von Einsatzkräften abwägen.",
+      "id": "news_755445bc-b822-47ec-b59c-68a510eee22e",
+      "published": "2026-12-01T09:15:28.459000+01:00",
+      "question": "Was ist der aktuelle Anlass für die erneute Debatte über ein Böllerverbot in Deutschland im Dezember 2026?",
+      "sourceTitle": "Vorbild Schweiz - Böllerverbot auch in Deutschland?",
+      "topic": "Silvesterfeuerwerk",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/boellerverbot-erneut-diskutiert-100.html"
     },
     {
       "answers": [
@@ -134,47 +191,9 @@
       "sourceTitle": "Duterte plädiert auf nicht schuldig",
       "topic": "Justiz",
       "url": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html"
-    },
-    {
-      "answers": [
-        "Nur Profisportlern",
-        "Nur Reisenden",
-        "Menschen ohne Versicherung",
-        "Nur Klinikpersonal"
-      ],
-      "correctIndex": 2,
-      "editionDate": "2026-11-30",
-      "event": "Innovationspreis Praxis ohne Grenzen",
-      "eventDate": "",
-      "explanation": "Die Praxis behandelt Menschen ohne Krankenversicherung kostenlos. Spenden und ehrenamtliche Mitarbeit ermöglichen das Angebot.",
-      "id": "news_241023e5-1873-4c1c-b452-b88617c4588a",
-      "published": "2026-11-30T13:42:54.106000+01:00",
-      "question": "Wem hilft die 2026 ausgezeichnete „Praxis ohne Grenzen“ in Norderstedt?",
-      "sourceTitle": "Bundesweiter Innovationspreis für \"Praxis ohne Grenzen\" Norderstedt",
-      "topic": "Gesellschaft",
-      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/pinneberg_segeberg_stormarn/bundesweiter-innovationspreis-fuer-praxis-ohne-grenzen-norderstedt,regionnorderstedtnews-4316.html"
-    },
-    {
-      "answers": [
-        "Torf",
-        "Kies",
-        "Granit",
-        "Bausand"
-      ],
-      "correctIndex": 0,
-      "editionDate": "2026-11-30",
-      "event": "Torf beim Bau der A26 West",
-      "eventDate": "",
-      "explanation": "Beim Autobahnbau wurde Torf ausgebaggert. Er soll feucht bleiben, weil trocknender Torf CO₂ freisetzt. Ob die Lagerung ausreicht, ist umstritten.",
-      "id": "news_e09cbbfb-c18b-4e0d-90d1-bbcfcf60adaa",
-      "published": "2026-11-30T12:50:11.272000+01:00",
-      "question": "Welches Material steht beim Bau der A26 West in Hamburg wegen seiner Kohlenstoffspeicherung im Mittelpunkt?",
-      "sourceTitle": "A26 West bei Hamburg: BUND zweifelt an Klimaschutz bei Torf",
-      "topic": "Umwelt",
-      "url": "https://www.ndr.de/nachrichten/hamburg/a26-west-bei-hamburg-bund-zweifelt-an-klimaschutz-bei-torf,a26west-100.html"
     }
   ],
   "period": "week",
   "start": "2026-11-30",
-  "through": "2026-11-30"
+  "through": "2026-12-01"
 }

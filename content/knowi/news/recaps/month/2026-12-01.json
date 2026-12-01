@@ -1,0 +1,142 @@
+{
+  "available": 10,
+  "editions": 1,
+  "items": [
+    {
+      "answers": [
+        "Vor lebensbedrohlichen Überschwemmungen und möglichen Erdrutschen.",
+        "Vor einer langanhaltenden Dürre ohne jeglichen Niederschlag.",
+        "Vor einer Schneelawine in den Vororten der Stadt.",
+        "Vor einem Erdbeben mit unmittelbarer Küstenabsenkung."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-01",
+      "event": "Sturmwarnung für Los Angeles",
+      "eventDate": "",
+      "explanation": "Der Artikel beschreibt außergewöhnlich starke Regenfälle mit Gefahr für Überschwemmungen, Stromausfälle und Schlammlawinen. Das ist relevant, weil Extremwetter in Brandgebieten besonders gefährlich werden kann.",
+      "id": "news_85232a7e-f7ed-4fcd-a6b6-3562f42854bb",
+      "published": "2026-12-01T08:44:17.205000+01:00",
+      "question": "Wovor warnen die Behörden in Los Angeles Anfang Dezember 2026 im Zusammenhang mit dem Sturm?",
+      "sourceTitle": "Behörden warnen vor lebensbedrohlichen Überschwemmungen",
+      "topic": "Extremwetter",
+      "url": "https://www.tagesschau.de/ausland/amerika/sturmwarnung-los-angeles-100.html"
+    },
+    {
+      "answers": [
+        "Nach Litauen, wo die deutsche Panzerbrigade aufgebaut wird.",
+        "Nach Estland, wo er eine neue Grenzstation eröffnet.",
+        "Nach Spanien, um über die Parlamentswahl zu sprechen.",
+        "Nach Taiwan, um mit Kommunalpolitikerinnen und -politikern zu beraten."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-01",
+      "event": "Pistorius-Besuch in Litauen",
+      "eventDate": "",
+      "explanation": "Der Besuch steht im Zusammenhang mit dem Aufbau der Bundeswehrbrigade in Litauen. Das zeigt, wie Deutschland militärisch auf die Sicherheitslage an der NATO-Ostflanke reagiert.",
+      "id": "news_e0503661-1cc3-4295-84a1-8b5f03833244",
+      "published": "2026-12-01T08:00:18.127000+01:00",
+      "question": "Wohin reist Verteidigungsminister Boris Pistorius Anfang Dezember 2026 für Gespräche und einen Soldatenbesuch?",
+      "sourceTitle": "Pistorius besucht Soldaten in Litauen",
+      "topic": "NATO-Ostflanke",
+      "url": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html"
+    },
+    {
+      "answers": [
+        "Für den Bau einer neuen Autobahnbrücke über die Elbe.",
+        "Für ein Programm zum Ausbau des Fernverkehrs in Norddeutschland.",
+        "Für eine archäologische Ausgrabung an der Küste.",
+        "Für eine digitale Modellfabrik, in der 3D-Druck, Robotik und Automatisierung erprobt werden."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-01",
+      "event": "Süderelbe.Digital Förderbescheid",
+      "eventDate": "",
+      "explanation": "Das Projekt soll zeigen, wie Unternehmen neue Produktionsverfahren praktisch testen können. Gerade für mittelständische Betriebe ist das wichtig, weil sie so Digitalisierung und neue Fertigungsmethoden ausprobieren können, ohne alles selbst entwickeln zu müssen.",
+      "id": "news_d539a315-8077-401f-9170-86b1249a1d93",
+      "published": "2026-12-01T07:37:44.124000+01:00",
+      "question": "Wofür wird das Projekt Süderelbe.Digital in Lüneburg im Dezember 2026 gefördert?",
+      "sourceTitle": "Forschung in Lüneburg: 3D-Druck und Robotik für den Mittelstand",
+      "topic": "Digitalisierung in der Forschung",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/lueneburg_heide_unterelbe/forschung-in-lueneburg-3d-druck-und-robotik-fuer-mittelstand,modellfabrik-100.html"
+    },
+    {
+      "answers": [
+        "Ein Beschluss der Bundesregierung, Feuerwerk komplett zu liberalisieren.",
+        "Neue Vorschriften der EU, die Böller ausdrücklich verpflichtend machen.",
+        "Ein Gerichtsurteil, das privates Feuerwerk bundesweit fördert.",
+        "Eine Schweizer Volksabstimmung mit deutlicher Mehrheit für ein weitreichendes Verbot."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-01",
+      "event": "Debatte über ein Böllerverbot in Deutschland",
+      "eventDate": "",
+      "explanation": "Die Schweizer haben per Volksabstimmung ein weitreichendes Böllerverbot beschlossen, was den Druck auf die Debatte in Deutschland erhöht. Der Streit zeigt, wie unterschiedliche Länder zwischen Tradition, Tierschutz und Schutz von Einsatzkräften abwägen.",
+      "id": "news_755445bc-b822-47ec-b59c-68a510eee22e",
+      "published": "2026-12-01T09:15:28.459000+01:00",
+      "question": "Was ist der aktuelle Anlass für die erneute Debatte über ein Böllerverbot in Deutschland im Dezember 2026?",
+      "sourceTitle": "Vorbild Schweiz - Böllerverbot auch in Deutschland?",
+      "topic": "Silvesterfeuerwerk",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/boellerverbot-erneut-diskutiert-100.html"
+    },
+    {
+      "answers": [
+        "Dass das Boot nur kontrolliert angehalten und überprüft wurde.",
+        "Dass dabei sechs Menschen getötet und das Boot zerstört worden seien.",
+        "Dass keine Person an Bord gewesen sei.",
+        "Dass das Schiff vor allem humanitäre Hilfsgüter transportiert habe."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-01",
+      "event": "US-Angriff auf Boot in der Karibik",
+      "eventDate": "",
+      "explanation": "Laut US-Angaben wurde ein angeblich von Drogenschmugglern genutztes Schnellboot zerstört; dabei sollen sechs Menschen gestorben sein. Der Fall ist politisch brisant, weil solche Einsätze im Kampf gegen Drogenhandel und ihre rechtliche Grundlage umstritten sind.",
+      "id": "news_0303dc0c-b977-468e-9337-064a630f50f0",
+      "published": "2026-12-01T06:06:01.771000+01:00",
+      "question": "Was meldete das US-Militär Anfang Dezember 2026 über den Angriff auf ein Boot in der Karibik?",
+      "sourceTitle": "Sechs Tote bei US-Angriff auf Boot in der Karibik",
+      "topic": "US-Militäraktion",
+      "url": "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html"
+    },
+    {
+      "answers": [
+        "Auf etwa 12.000 Fälle, vor allem in Großstädten.",
+        "Auf etwa 24.000 Fälle, mit starkem Rückgang bei Männern.",
+        "Auf etwa 240 Fälle, nahezu ohne Veränderung.",
+        "Auf etwa 2.400 Fälle, leicht mehr als im Vorjahr."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-01",
+      "event": "Welt-Aids-Tag-Bericht zu HIV-Neuinfektionen in Deutschland",
+      "eventDate": "",
+      "explanation": "Das RKI sieht für 2025 einen leichten Anstieg der HIV-Neuinfektionen in Deutschland. Solche Schätzungen helfen, Präventionsangebote gezielter auszurichten und Entwicklungen nach Risikogruppen zu erkennen.",
+      "id": "news_b5b98328-14de-4d14-9509-e10c76a8e4fa",
+      "published": "2026-12-01T07:40:43.437000+01:00",
+      "question": "Laut dem Bericht vom 1. Dezember 2026: Wie schätzt das Robert Koch-Institut die Zahl der HIV-Neuinfektionen in Deutschland für 2025 ein?",
+      "sourceTitle": "Mehr HIV-Neuinfektionen in Deutschland",
+      "topic": "HIV",
+      "url": "https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html"
+    },
+    {
+      "answers": [
+        "Es hob das Todesurteil endgültig auf.",
+        "Es verurteilte Hasan zu einer Geldstrafe statt Freiheitsentzug.",
+        "Es stoppte die geplante Militärhinrichtung vorerst.",
+        "Es ordnete eine sofortige Begnadigung durch den Präsidenten an."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-01",
+      "event": "Gestoppte Militärhinrichtung von Nadal Hasan",
+      "eventDate": "",
+      "explanation": "Das Gericht setzte den Vollzug aus, weil der Vorwurf möglicher unrechtmäßiger Regierungseinfluss noch nicht ausreichend geprüft sei. Der Fall zeigt, wie stark auch bei militärischen Urteilen rechtsstaatliche Kontrolle eine Rolle spielt.",
+      "id": "news_299cc9b4-4a16-4101-9bf7-c1eaa93da8a4",
+      "published": "2026-12-01T04:54:28.177000+01:00",
+      "question": "Was hat ein Gericht in Kansas Anfang Dezember 2026 im Fall des verurteilten Attentäters Nadal Hasan vorerst entschieden?",
+      "sourceTitle": "US-Gericht stoppt Militärhinrichtung vorerst",
+      "topic": "US-Militärjustiz",
+      "url": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html"
+    }
+  ],
+  "period": "month",
+  "start": "2026-12-01",
+  "through": "2026-12-01"
+}

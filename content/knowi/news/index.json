@@ -1,6 +1,13 @@
 {
   "editions": [
     {
+      "approvedPool": {},
+      "count": 10,
+      "date": "2026-12-01",
+      "validFrom": "2026-12-01T00:00:00+01:00",
+      "validUntil": "2026-12-02T00:00:00+01:00"
+    },
+    {
       "approvedPool": {
         "news_dd103a05-8eb6-4e6b-ab41-81012801926b": "knowi_news_dd103a05_8eb6_4e6b_ab41_81012801926b"
       },
@@ -23,15 +30,20 @@
       "editions": 1,
       "through": "2026-11-30"
     },
-    "recaps/week/2026-11-30": {
-      "count": 9,
+    "recaps/month/2026-12-01": {
+      "count": 7,
       "editions": 1,
-      "through": "2026-11-30"
+      "through": "2026-12-01"
+    },
+    "recaps/week/2026-11-30": {
+      "count": 10,
+      "editions": 2,
+      "through": "2026-12-01"
     },
     "recaps/year/2026-01-01": {
-      "count": 9,
-      "editions": 1,
-      "through": "2026-11-30"
+      "count": 10,
+      "editions": 2,
+      "through": "2026-12-01"
     }
   },
   "schemaVersion": 1,
