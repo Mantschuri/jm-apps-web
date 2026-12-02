@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "answers": [
+        "Weil der bisherige Namensgeber mit rassistischen und homophoben Aussagen in Verbindung steht.",
+        "Weil der Flughafen wegen eines neuen Sicherheitskonzepts einen moderneren Namen erhalten soll.",
+        "Weil der Flughafen in eine andere Stadt verlegt wird und deshalb seinen alten Namen verliert.",
+        "Weil der Name nach einer Fusion mit einem benachbarten Regionalflughafen doppelt vergeben war."
+      ],
+      "correctIndex": 0,
+      "event": "Umbenennung des John-Wayne-Flughafens",
+      "eventDate": "",
+      "explanation": "Der Flughafen trug jahrzehntelang den Namen John Wayne, doch seine rassistischen und homophoben Aussagen lösten die Umbenennungsdebatte aus. Die Nachricht zeigt, wie öffentliche Namen heute stärker an gesellschaftlichen Werten gemessen werden.",
+      "id": "news_558b6e9a-f0b8-40cd-b654-8aa09cfa2319",
+      "published": "2026-12-02T09:17:07.308000+01:00",
+      "question": "Warum soll der Flughafen im kalifornischen Orange County nach der Debatte im Dezember 2026 umbenannt werden?",
+      "sourceTitle": "John-Wayne-Flughafen wird umbenannt",
+      "topic": "Kritische Erinnerungskultur und Namensgebung im öffentlichen Raum",
+      "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-flughafen-umbennung-100.html"
+    },
+    {
+      "answers": [
+        "Nur Diesel soll gedeckelt werden, Benzin aber nicht.",
+        "Autobahntankstellen werden nun ausdrücklich mit einbezogen.",
+        "Der Staat hebt die Preise werktags automatisch an, um Engpässe zu vermeiden.",
+        "Die Regel gilt nur für elektrische Ladepunkte an Tankstellen."
+      ],
+      "correctIndex": 1,
+      "event": "Spritpreisdeckel beschlossen",
+      "eventDate": "",
+      "explanation": "Die Regierung hat die Regeln nachgeschärft und Autobahntankstellen in den Entwurf aufgenommen. Der Fall erklärt, wie Preisregulierung über eine gesetzliche Obergrenze funktionieren soll und warum die Regelung politisch umkämpft ist.",
+      "id": "news_5b5fc3a5-acde-45e5-9985-b1ba1ae29fbe",
+      "published": "2026-12-02T12:42:11.777000+01:00",
+      "question": "Was ist an dem im Dezember 2026 beschlossenen Spritpreisdeckel der Bundesregierung neu gegenüber den ersten Plänen?",
+      "sourceTitle": "Kabinett bringt verschärften Spritpreisdeckel auf den Weg",
+      "topic": "Wie staatliche Preisdeckel an Tankstellen funktionieren",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/beschluss-spritpreisdeckel-100.html"
+    },
+    {
+      "answers": [
+        "An einem Tag wurden bundesweit mehr als 30 Millionen Pakete zugestellt.",
+        "Der Paketverkehr brach ein, weil die Sortieranlagen wegen Überlastung stillstanden.",
+        "Binnen 24 Stunden wurden in Deutschland rund 13 Millionen Pakete sortiert.",
+        "Zum ersten Mal wurden alle Sendungen ausschließlich per Drohne transportiert."
+      ],
+      "correctIndex": 2,
+      "event": "DHL-Paketrekord nach Black Friday",
+      "eventDate": "",
+      "explanation": "DHL verzeichnete einen neuen Tageshöchstwert beim Sortieren von Paketen. Der Bericht macht deutlich, wie stark Rabattaktionen und das Weihnachtsgeschäft die Logistik belasten können.",
+      "id": "news_52c1065e-1264-4055-85d4-9f4cbb46a19c",
+      "published": "2026-12-02T15:30:26.275000+01:00",
+      "question": "Welchen Rekord meldete DHL nach den Rabattaktionen rund um den Black Friday im November 2026?",
+      "sourceTitle": "Neuer Paket-Rekord nach dem Black Friday",
+      "topic": "Logistikspitzen im Weihnachtsgeschäft",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/dhl-pakete-rekord-100.html"
+    },
+    {
+      "answers": [
+        "Ein neues Verfahren, mit dem man jede Gleichung ohne Rechenregeln lösen kann.",
+        "Den Nachweis, dass klassische Mathematikprogramme künftig verboten werden sollten.",
+        "Eine vollständige Liste aller bislang unbekannten Primzahlen.",
+        "Einen Beweis für die Riemannsche Vermutung, also für ein seit langem offenes Problem."
+      ],
+      "correctIndex": 3,
+      "event": "KI-Beweis zur Riemannschen Vermutung",
+      "eventDate": "",
+      "explanation": "Laut Bericht wurde mit KI ein Beweis für die Riemannsche Vermutung vorgelegt, ein berühmtes offenes Problem. Das ist wichtig, weil es zeigt, wie KI wissenschaftliche Forschung in Grundlagenfächern verändern könnte.",
+      "id": "news_458f2dc3-7329-4f29-a733-1c9b4d338cc2",
+      "published": "2026-12-02T08:45:44.233000+01:00",
+      "question": "Was hat das KI-Unternehmen Anthropic nach dem Bericht vom Dezember 2026 mit einem neuen Modell in der Mathematik vorgelegt?",
+      "sourceTitle": "Bedroht Künstliche Intelligenz die Mathematik?",
+      "topic": "Künstliche Intelligenz und mathematische Forschung",
+      "url": "https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html"
+    },
+    {
+      "answers": [
+        "20.000 Euro",
+        "7.000 Euro",
+        "40.000 Euro",
+        "60.000 Euro"
+      ],
+      "correctIndex": 0,
+      "event": "Mehr Förderung für Butcher Jam",
+      "eventDate": "",
+      "explanation": "Die Stadt erhöht die Förderung auf 20.000 Euro. Die Nachricht zeigt, wie Kommunen Kultur- und Sportveranstaltungen unterstützen, wenn sie als Treffpunkt für verschiedene Gruppen gelten.",
+      "id": "news_14641926-c955-43f6-aee0-41dbba2adcc6",
+      "published": "2026-12-02T09:37:57.234000+01:00",
+      "question": "Wie viel Förderung erhält das Sport- und Kulturfestival Butcher Jam im Jahr 2027 von der Stadt Flensburg?",
+      "sourceTitle": "Butcher Jam: Flensburg gibt mehr Geld für das Festival",
+      "topic": "Kommunale Kulturförderung in Flensburg",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/flensburg_nordfriesland_schleswig-flensburg/butcher-jam-flensburg-gibt-mehr-geld-fuer-festival,regionflensburgnews-3960.html"
+    },
+    {
+      "answers": [
+        "Weil die OPEC eine neue Steuer auf alle Tankstellenimporte beschlossen hatte.",
+        "Weil Angriffe auf Öltanker im Persischen Golf die Versorgungslage verunsicherten.",
+        "Weil der Winter in Europa überraschend ausgefallen war und niemand mehr heizen musste.",
+        "Weil große Förderländer ihre Produktion freiwillig verdoppelt hatten."
+      ],
+      "correctIndex": 1,
+      "event": "Ölpreise steigen nach Angriffen im Persischen Golf",
+      "eventDate": "",
+      "explanation": "Die Nachricht verknüpft die Preisanstiege mit Angriffen auf Schiffe in der Straße von Hormus. Sie zeigt, wie stark geopolitische Spannungen die Energiemärkte beeinflussen können.",
+      "id": "news_20372c8c-e7af-4327-a1f3-4bc21489887a",
+      "published": "2026-12-02T14:07:03.705000+01:00",
+      "question": "Warum legten die Ölpreise Anfang Dezember 2026 wieder zu?",
+      "sourceTitle": "Ölpreise legen wieder zu",
+      "topic": "Energiepreise und geopolitische Risiken",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-boerse-marktbericht-100.html"
+    },
+    {
+      "answers": [
+        "Ein überraschender Verzicht der US-Notenbank auf jede Zinspolitik.",
+        "Ein weltweiter Stopp des Chip-Handels mit asiatischen Börsen.",
+        "Steigende Ölpreise durch erneute Angriffe auf Öltanker im Persischen Golf.",
+        "Ein staatliches Verbot von Aktienrückkäufen in Deutschland."
+      ],
+      "correctIndex": 2,
+      "event": "DAX-Erholung am Aktienmarkt",
+      "eventDate": "",
+      "explanation": "Der Bericht nennt die Ölpreise als zurückkehrenden Kursfaktor, ausgelöst durch Angriffe auf Tanker. Das ist ein Beispiel dafür, wie geopolitische Nachrichten schnell auf Finanzmärkte durchschlagen.",
+      "id": "news_6b58bd78-88ef-4be7-8dd6-9b3829bec8e5",
+      "published": "2026-12-02T10:48:26.199000+01:00",
+      "question": "Welcher Faktor rückte laut Marktbericht vom Dezember 2026 wieder stärker in den Blick der Anleger und belastete den DAX?",
+      "sourceTitle": "DAX setzt Erholung fort",
+      "topic": "Börsenentwicklung und Marktstimmung",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html"
+    },
+    {
+      "answers": [
+        "Etwa zehn Cent pro Liter",
+        "Etwa ein Euro pro Liter",
+        "Es wird überhaupt keine Preisänderung geben, weil der Deckel nie greift.",
+        "Etwa ein Cent pro Liter"
+      ],
+      "correctIndex": 3,
+      "event": "RWI erwartet kaum Entlastung durch Spritpreisdeckel",
+      "eventDate": "",
+      "explanation": "Das RWI erwartet nur eine sehr geringe Wirkung, weil der Deckel nur selten greifen dürfte. Die Meldung erklärt damit den Unterschied zwischen politischer Ankündigung und tatsächlicher Wirkung an der Tankstelle.",
+      "id": "news_1811a45c-9788-485e-ad20-6adc532d44db",
+      "published": "2026-12-02T15:36:18.708000+01:00",
+      "question": "Wie groß fällt die vom RWI erwartete Entlastung durch den Spritpreisdeckel im Schnitt aus?",
+      "sourceTitle": "Spritpreisdeckel sorgt kaum für Entlastung",
+      "topic": "Wirkung staatlicher Preisregulierung",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html"
+    },
+    {
+      "answers": [
+        "Charkiw",
+        "Lwiw",
+        "Odessa",
+        "Winnyzja"
+      ],
+      "correctIndex": 0,
+      "event": "Russischer Angriff auf Busbahnhof in Charkiw",
+      "eventDate": "",
+      "explanation": "Der Bericht nennt Charkiw als Ort des Angriffs auf den Busbahnhof. Die Stadt liegt nahe der russischen Grenze und ist seit Beginn des Kriegs immer wieder Ziel schwerer Attacken.",
+      "id": "news_42372502-fd0c-43e3-8545-079d23e22ace",
+      "published": "2026-12-02T15:21:53.211000+01:00",
+      "question": "Welche ukrainische Großstadt war im Dezember 2026 Ziel des russischen Angriffs auf einen Busbahnhof?",
+      "sourceTitle": "Mehrere Tote bei russischem Angriff auf Busbahnhof",
+      "topic": "Kriegslage in der Ukraine",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html"
+    },
+    {
+      "answers": [
+        "Über ein Verbot von Dieselautos in Innenstädten.",
+        "Über einen bundesweiten Höchstpreis für Benzin.",
+        "Über eine neue Maut nur für Lastwagen.",
+        "Über eine Pflicht, Benzin ausschließlich an Autobahntankstellen zu kaufen."
+      ],
+      "correctIndex": 1,
+      "event": "Spritpreisdeckel-Kompromiss",
+      "eventDate": "",
+      "explanation": "Die Bundesregierung arbeitete an einem Spritpreisdeckel, also an einer Obergrenze für Benzinpreise. Solche Eingriffe sollen extreme Preisspitzen begrenzen und Verbraucher entlasten.",
+      "id": "news_84f62335-8730-4487-a8bd-3422fdde5ec8",
+      "published": "2026-12-02T09:07:30.901000+01:00",
+      "question": "Worüber wollte das Bundeskabinett am 2. Dezember 2026 einen Kompromiss beraten, nachdem Union und SPD sich geeinigt hatten?",
+      "sourceTitle": "Kabinett berät über Kompromiss zum Spritpreisdeckel",
+      "topic": "Energiepolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundeskabinett-spritpreisdeckel-102.html"
+    }
+  ],
+  "validFrom": "2026-12-02T00:00:00+01:00",
+  "validUntil": "2026-12-03T00:00:00+01:00"
+}

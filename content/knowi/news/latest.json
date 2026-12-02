@@ -1,187 +1,187 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "items": [
     {
       "answers": [
-        "Auf etwa 12.000 Fälle, vor allem in Großstädten.",
-        "Auf etwa 24.000 Fälle, mit starkem Rückgang bei Männern.",
-        "Auf etwa 240 Fälle, nahezu ohne Veränderung.",
-        "Auf etwa 2.400 Fälle, leicht mehr als im Vorjahr."
-      ],
-      "correctIndex": 3,
-      "event": "Welt-Aids-Tag-Bericht zu HIV-Neuinfektionen in Deutschland",
-      "eventDate": "",
-      "explanation": "Das RKI sieht für 2025 einen leichten Anstieg der HIV-Neuinfektionen in Deutschland. Solche Schätzungen helfen, Präventionsangebote gezielter auszurichten und Entwicklungen nach Risikogruppen zu erkennen.",
-      "id": "news_b5b98328-14de-4d14-9509-e10c76a8e4fa",
-      "published": "2026-12-01T07:40:43.437000+01:00",
-      "question": "Laut dem Bericht vom 1. Dezember 2026: Wie schätzt das Robert Koch-Institut die Zahl der HIV-Neuinfektionen in Deutschland für 2025 ein?",
-      "sourceTitle": "Mehr HIV-Neuinfektionen in Deutschland",
-      "topic": "HIV",
-      "url": "https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html"
-    },
-    {
-      "answers": [
-        "Auf mehr als 1,2 Millionen Menschen mit HIV und auf fehlende Aufklärung.",
-        "Auf eine sinkende Zahl von Infektionen durch konsequente Aufklärung an Schulen.",
-        "Auf ein fast vollständig beseitigtes HIV-Problem durch neue Impfstoffe.",
-        "Auf einen Rückgang der Erkrankungen nur in den Großstädten des Landes."
+        "Weil der bisherige Namensgeber mit rassistischen und homophoben Aussagen in Verbindung steht.",
+        "Weil der Flughafen wegen eines neuen Sicherheitskonzepts einen moderneren Namen erhalten soll.",
+        "Weil der Flughafen in eine andere Stadt verlegt wird und deshalb seinen alten Namen verliert.",
+        "Weil der Name nach einer Fusion mit einem benachbarten Regionalflughafen doppelt vergeben war."
       ],
       "correctIndex": 0,
-      "event": "HIV-Lage in Russland",
+      "event": "Umbenennung des John-Wayne-Flughafens",
       "eventDate": "",
-      "explanation": "Der Beitrag beschreibt Russland als Land mit sehr vielen HIV-Infizierten und kritisiert, dass Aufklärung gerade im Zusammenhang mit dem Krieg gegen die Ukraine zu kurz komme. Das ist relevant, weil Prävention und Information zentrale Mittel gegen die Ausbreitung des Virus sind.",
-      "id": "news_0faf7c7b-3cf6-4509-a7eb-d2f610eadab5",
-      "published": "2026-12-01T07:48:04.324000+01:00",
-      "question": "Worauf macht der Bericht aus Russland vom 1. Dezember 2026 besonders aufmerksam?",
-      "sourceTitle": "Immer mehr Infizierte - keine Aufklärung",
-      "topic": "HIV",
-      "url": "https://www.tagesschau.de/ausland/asien/hiv-russland-100.html"
+      "explanation": "Der Flughafen trug jahrzehntelang den Namen John Wayne, doch seine rassistischen und homophoben Aussagen lösten die Umbenennungsdebatte aus. Die Nachricht zeigt, wie öffentliche Namen heute stärker an gesellschaftlichen Werten gemessen werden.",
+      "id": "news_558b6e9a-f0b8-40cd-b654-8aa09cfa2319",
+      "published": "2026-12-02T09:17:07.308000+01:00",
+      "question": "Warum soll der Flughafen im kalifornischen Orange County nach der Debatte im Dezember 2026 umbenannt werden?",
+      "sourceTitle": "John-Wayne-Flughafen wird umbenannt",
+      "topic": "Kritische Erinnerungskultur und Namensgebung im öffentlichen Raum",
+      "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-flughafen-umbennung-100.html"
     },
     {
       "answers": [
-        "Um die Abschaffung aller Exportkontrollen für Computerchips.",
-        "Um den Verdacht, dass KI-Chips ohne Genehmigung nach China weitergeleitet wurden.",
-        "Um ein Verbot von Videospielen mit KI-Unterstützung.",
-        "Um die Privatisierung des gesamten US-Kongresses."
+        "Nur Diesel soll gedeckelt werden, Benzin aber nicht.",
+        "Autobahntankstellen werden nun ausdrücklich mit einbezogen.",
+        "Der Staat hebt die Preise werktags automatisch an, um Engpässe zu vermeiden.",
+        "Die Regel gilt nur für elektrische Ladepunkte an Tankstellen."
       ],
       "correctIndex": 1,
-      "event": "Kongressanhörungen zu Nvidia-Chef Huang",
+      "event": "Spritpreisdeckel beschlossen",
       "eventDate": "",
-      "explanation": "Die Anhörungen drehen sich um die Frage, ob hochentwickelte KI-Chips über den Kunden Megaspeed ohne Genehmigung nach China gelangt sein könnten. Das ist geopolitisch relevant, weil solche Chips auch militärisch genutzt werden können.",
-      "id": "news_037ee49c-6285-4424-bbc7-d799155d9126",
-      "published": "2026-12-01T05:11:28.058000+01:00",
-      "question": "Worum soll es bei den Anhörungen von Nvidia-Chef Jensen Huang im US-Kongress Anfang Dezember 2026 gehen?",
-      "sourceTitle": "Huang muss sich Fragen des US-Kongresses stellen",
-      "topic": "Halbleiter und KI-Technik",
-      "url": "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-100.html"
+      "explanation": "Die Regierung hat die Regeln nachgeschärft und Autobahntankstellen in den Entwurf aufgenommen. Der Fall erklärt, wie Preisregulierung über eine gesetzliche Obergrenze funktionieren soll und warum die Regelung politisch umkämpft ist.",
+      "id": "news_5b5fc3a5-acde-45e5-9985-b1ba1ae29fbe",
+      "published": "2026-12-02T12:42:11.777000+01:00",
+      "question": "Was ist an dem im Dezember 2026 beschlossenen Spritpreisdeckel der Bundesregierung neu gegenüber den ersten Plänen?",
+      "sourceTitle": "Kabinett bringt verschärften Spritpreisdeckel auf den Weg",
+      "topic": "Wie staatliche Preisdeckel an Tankstellen funktionieren",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/beschluss-spritpreisdeckel-100.html"
     },
     {
       "answers": [
-        "Es hob das Todesurteil endgültig auf.",
-        "Es verurteilte Hasan zu einer Geldstrafe statt Freiheitsentzug.",
-        "Es stoppte die geplante Militärhinrichtung vorerst.",
-        "Es ordnete eine sofortige Begnadigung durch den Präsidenten an."
+        "An einem Tag wurden bundesweit mehr als 30 Millionen Pakete zugestellt.",
+        "Der Paketverkehr brach ein, weil die Sortieranlagen wegen Überlastung stillstanden.",
+        "Binnen 24 Stunden wurden in Deutschland rund 13 Millionen Pakete sortiert.",
+        "Zum ersten Mal wurden alle Sendungen ausschließlich per Drohne transportiert."
       ],
       "correctIndex": 2,
-      "event": "Gestoppte Militärhinrichtung von Nadal Hasan",
+      "event": "DHL-Paketrekord nach Black Friday",
       "eventDate": "",
-      "explanation": "Das Gericht setzte den Vollzug aus, weil der Vorwurf möglicher unrechtmäßiger Regierungseinfluss noch nicht ausreichend geprüft sei. Der Fall zeigt, wie stark auch bei militärischen Urteilen rechtsstaatliche Kontrolle eine Rolle spielt.",
-      "id": "news_299cc9b4-4a16-4101-9bf7-c1eaa93da8a4",
-      "published": "2026-12-01T04:54:28.177000+01:00",
-      "question": "Was hat ein Gericht in Kansas Anfang Dezember 2026 im Fall des verurteilten Attentäters Nadal Hasan vorerst entschieden?",
-      "sourceTitle": "US-Gericht stoppt Militärhinrichtung vorerst",
-      "topic": "US-Militärjustiz",
-      "url": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html"
+      "explanation": "DHL verzeichnete einen neuen Tageshöchstwert beim Sortieren von Paketen. Der Bericht macht deutlich, wie stark Rabattaktionen und das Weihnachtsgeschäft die Logistik belasten können.",
+      "id": "news_52c1065e-1264-4055-85d4-9f4cbb46a19c",
+      "published": "2026-12-02T15:30:26.275000+01:00",
+      "question": "Welchen Rekord meldete DHL nach den Rabattaktionen rund um den Black Friday im November 2026?",
+      "sourceTitle": "Neuer Paket-Rekord nach dem Black Friday",
+      "topic": "Logistikspitzen im Weihnachtsgeschäft",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/dhl-pakete-rekord-100.html"
     },
     {
       "answers": [
-        "Ein Beschluss der Bundesregierung, Feuerwerk komplett zu liberalisieren.",
-        "Neue Vorschriften der EU, die Böller ausdrücklich verpflichtend machen.",
-        "Ein Gerichtsurteil, das privates Feuerwerk bundesweit fördert.",
-        "Eine Schweizer Volksabstimmung mit deutlicher Mehrheit für ein weitreichendes Verbot."
+        "Ein neues Verfahren, mit dem man jede Gleichung ohne Rechenregeln lösen kann.",
+        "Den Nachweis, dass klassische Mathematikprogramme künftig verboten werden sollten.",
+        "Eine vollständige Liste aller bislang unbekannten Primzahlen.",
+        "Einen Beweis für die Riemannsche Vermutung, also für ein seit langem offenes Problem."
       ],
       "correctIndex": 3,
-      "event": "Debatte über ein Böllerverbot in Deutschland",
+      "event": "KI-Beweis zur Riemannschen Vermutung",
       "eventDate": "",
-      "explanation": "Die Schweizer haben per Volksabstimmung ein weitreichendes Böllerverbot beschlossen, was den Druck auf die Debatte in Deutschland erhöht. Der Streit zeigt, wie unterschiedliche Länder zwischen Tradition, Tierschutz und Schutz von Einsatzkräften abwägen.",
-      "id": "news_755445bc-b822-47ec-b59c-68a510eee22e",
-      "published": "2026-12-01T09:15:28.459000+01:00",
-      "question": "Was ist der aktuelle Anlass für die erneute Debatte über ein Böllerverbot in Deutschland im Dezember 2026?",
-      "sourceTitle": "Vorbild Schweiz - Böllerverbot auch in Deutschland?",
-      "topic": "Silvesterfeuerwerk",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/boellerverbot-erneut-diskutiert-100.html"
+      "explanation": "Laut Bericht wurde mit KI ein Beweis für die Riemannsche Vermutung vorgelegt, ein berühmtes offenes Problem. Das ist wichtig, weil es zeigt, wie KI wissenschaftliche Forschung in Grundlagenfächern verändern könnte.",
+      "id": "news_458f2dc3-7329-4f29-a733-1c9b4d338cc2",
+      "published": "2026-12-02T08:45:44.233000+01:00",
+      "question": "Was hat das KI-Unternehmen Anthropic nach dem Bericht vom Dezember 2026 mit einem neuen Modell in der Mathematik vorgelegt?",
+      "sourceTitle": "Bedroht Künstliche Intelligenz die Mathematik?",
+      "topic": "Künstliche Intelligenz und mathematische Forschung",
+      "url": "https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html"
     },
     {
       "answers": [
-        "Vor lebensbedrohlichen Überschwemmungen und möglichen Erdrutschen.",
-        "Vor einer langanhaltenden Dürre ohne jeglichen Niederschlag.",
-        "Vor einer Schneelawine in den Vororten der Stadt.",
-        "Vor einem Erdbeben mit unmittelbarer Küstenabsenkung."
+        "20.000 Euro",
+        "7.000 Euro",
+        "40.000 Euro",
+        "60.000 Euro"
       ],
       "correctIndex": 0,
-      "event": "Sturmwarnung für Los Angeles",
+      "event": "Mehr Förderung für Butcher Jam",
       "eventDate": "",
-      "explanation": "Der Artikel beschreibt außergewöhnlich starke Regenfälle mit Gefahr für Überschwemmungen, Stromausfälle und Schlammlawinen. Das ist relevant, weil Extremwetter in Brandgebieten besonders gefährlich werden kann.",
-      "id": "news_85232a7e-f7ed-4fcd-a6b6-3562f42854bb",
-      "published": "2026-12-01T08:44:17.205000+01:00",
-      "question": "Wovor warnen die Behörden in Los Angeles Anfang Dezember 2026 im Zusammenhang mit dem Sturm?",
-      "sourceTitle": "Behörden warnen vor lebensbedrohlichen Überschwemmungen",
-      "topic": "Extremwetter",
-      "url": "https://www.tagesschau.de/ausland/amerika/sturmwarnung-los-angeles-100.html"
+      "explanation": "Die Stadt erhöht die Förderung auf 20.000 Euro. Die Nachricht zeigt, wie Kommunen Kultur- und Sportveranstaltungen unterstützen, wenn sie als Treffpunkt für verschiedene Gruppen gelten.",
+      "id": "news_14641926-c955-43f6-aee0-41dbba2adcc6",
+      "published": "2026-12-02T09:37:57.234000+01:00",
+      "question": "Wie viel Förderung erhält das Sport- und Kulturfestival Butcher Jam im Jahr 2027 von der Stadt Flensburg?",
+      "sourceTitle": "Butcher Jam: Flensburg gibt mehr Geld für das Festival",
+      "topic": "Kommunale Kulturförderung in Flensburg",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/flensburg_nordfriesland_schleswig-flensburg/butcher-jam-flensburg-gibt-mehr-geld-fuer-festival,regionflensburgnews-3960.html"
     },
     {
       "answers": [
-        "Dass das Boot nur kontrolliert angehalten und überprüft wurde.",
-        "Dass dabei sechs Menschen getötet und das Boot zerstört worden seien.",
-        "Dass keine Person an Bord gewesen sei.",
-        "Dass das Schiff vor allem humanitäre Hilfsgüter transportiert habe."
+        "Weil die OPEC eine neue Steuer auf alle Tankstellenimporte beschlossen hatte.",
+        "Weil Angriffe auf Öltanker im Persischen Golf die Versorgungslage verunsicherten.",
+        "Weil der Winter in Europa überraschend ausgefallen war und niemand mehr heizen musste.",
+        "Weil große Förderländer ihre Produktion freiwillig verdoppelt hatten."
       ],
       "correctIndex": 1,
-      "event": "US-Angriff auf Boot in der Karibik",
+      "event": "Ölpreise steigen nach Angriffen im Persischen Golf",
       "eventDate": "",
-      "explanation": "Laut US-Angaben wurde ein angeblich von Drogenschmugglern genutztes Schnellboot zerstört; dabei sollen sechs Menschen gestorben sein. Der Fall ist politisch brisant, weil solche Einsätze im Kampf gegen Drogenhandel und ihre rechtliche Grundlage umstritten sind.",
-      "id": "news_0303dc0c-b977-468e-9337-064a630f50f0",
-      "published": "2026-12-01T06:06:01.771000+01:00",
-      "question": "Was meldete das US-Militär Anfang Dezember 2026 über den Angriff auf ein Boot in der Karibik?",
-      "sourceTitle": "Sechs Tote bei US-Angriff auf Boot in der Karibik",
-      "topic": "US-Militäraktion",
-      "url": "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html"
+      "explanation": "Die Nachricht verknüpft die Preisanstiege mit Angriffen auf Schiffe in der Straße von Hormus. Sie zeigt, wie stark geopolitische Spannungen die Energiemärkte beeinflussen können.",
+      "id": "news_20372c8c-e7af-4327-a1f3-4bc21489887a",
+      "published": "2026-12-02T14:07:03.705000+01:00",
+      "question": "Warum legten die Ölpreise Anfang Dezember 2026 wieder zu?",
+      "sourceTitle": "Ölpreise legen wieder zu",
+      "topic": "Energiepreise und geopolitische Risiken",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-boerse-marktbericht-100.html"
     },
     {
       "answers": [
-        "Dass nur staatliche Kliniken solche Anzeigen schalten dürfen.",
-        "Dass Gesundheitswerbung in sozialen Netzwerken inzwischen verboten ist.",
-        "Dass dafür massenhaft KI-generierte Fake-Profile als Ärzte und Wissenschaftler auftreten.",
-        "Dass alle beworbenen Produkte zuvor amtlich zugelassen wurden."
+        "Ein überraschender Verzicht der US-Notenbank auf jede Zinspolitik.",
+        "Ein weltweiter Stopp des Chip-Handels mit asiatischen Börsen.",
+        "Steigende Ölpreise durch erneute Angriffe auf Öltanker im Persischen Golf.",
+        "Ein staatliches Verbot von Aktienrückkäufen in Deutschland."
       ],
       "correctIndex": 2,
-      "event": "Recherche zu Fake-Ärzten im Gesundheitsmarketing",
+      "event": "DAX-Erholung am Aktienmarkt",
       "eventDate": "",
-      "explanation": "Die Recherche beschreibt ein Netzwerk aus Fake-Identitäten, das mit erfundenen Fachpersonen Vertrauen erzeugen soll. Das ist wichtig, weil irreführende Gesundheitswerbung Menschen zu fragwürdigen Produkten verleiten kann.",
-      "id": "news_0d1d05c8-4f01-4322-8450-9c5ff5c1d3bc",
-      "published": "2026-12-01T07:00:28.802000+01:00",
-      "question": "Was zeigt die NDR-Recherche vom Dezember 2026 über die Werbung für Gesundheitsprodukte in sozialen Medien?",
-      "sourceTitle": "Dubioses Geschäft mit Fake-Ärzten auf Social Media",
-      "topic": "Desinformation im Gesundheitsbereich",
-      "url": "https://www.tagesschau.de/investigativ/ndr/fake-aerzte-100.html"
+      "explanation": "Der Bericht nennt die Ölpreise als zurückkehrenden Kursfaktor, ausgelöst durch Angriffe auf Tanker. Das ist ein Beispiel dafür, wie geopolitische Nachrichten schnell auf Finanzmärkte durchschlagen.",
+      "id": "news_6b58bd78-88ef-4be7-8dd6-9b3829bec8e5",
+      "published": "2026-12-02T10:48:26.199000+01:00",
+      "question": "Welcher Faktor rückte laut Marktbericht vom Dezember 2026 wieder stärker in den Blick der Anleger und belastete den DAX?",
+      "sourceTitle": "DAX setzt Erholung fort",
+      "topic": "Börsenentwicklung und Marktstimmung",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html"
     },
     {
       "answers": [
-        "Für den Bau einer neuen Autobahnbrücke über die Elbe.",
-        "Für ein Programm zum Ausbau des Fernverkehrs in Norddeutschland.",
-        "Für eine archäologische Ausgrabung an der Küste.",
-        "Für eine digitale Modellfabrik, in der 3D-Druck, Robotik und Automatisierung erprobt werden."
+        "Etwa zehn Cent pro Liter",
+        "Etwa ein Euro pro Liter",
+        "Es wird überhaupt keine Preisänderung geben, weil der Deckel nie greift.",
+        "Etwa ein Cent pro Liter"
       ],
       "correctIndex": 3,
-      "event": "Süderelbe.Digital Förderbescheid",
+      "event": "RWI erwartet kaum Entlastung durch Spritpreisdeckel",
       "eventDate": "",
-      "explanation": "Das Projekt soll zeigen, wie Unternehmen neue Produktionsverfahren praktisch testen können. Gerade für mittelständische Betriebe ist das wichtig, weil sie so Digitalisierung und neue Fertigungsmethoden ausprobieren können, ohne alles selbst entwickeln zu müssen.",
-      "id": "news_d539a315-8077-401f-9170-86b1249a1d93",
-      "published": "2026-12-01T07:37:44.124000+01:00",
-      "question": "Wofür wird das Projekt Süderelbe.Digital in Lüneburg im Dezember 2026 gefördert?",
-      "sourceTitle": "Forschung in Lüneburg: 3D-Druck und Robotik für den Mittelstand",
-      "topic": "Digitalisierung in der Forschung",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/lueneburg_heide_unterelbe/forschung-in-lueneburg-3d-druck-und-robotik-fuer-mittelstand,modellfabrik-100.html"
+      "explanation": "Das RWI erwartet nur eine sehr geringe Wirkung, weil der Deckel nur selten greifen dürfte. Die Meldung erklärt damit den Unterschied zwischen politischer Ankündigung und tatsächlicher Wirkung an der Tankstelle.",
+      "id": "news_1811a45c-9788-485e-ad20-6adc532d44db",
+      "published": "2026-12-02T15:36:18.708000+01:00",
+      "question": "Wie groß fällt die vom RWI erwartete Entlastung durch den Spritpreisdeckel im Schnitt aus?",
+      "sourceTitle": "Spritpreisdeckel sorgt kaum für Entlastung",
+      "topic": "Wirkung staatlicher Preisregulierung",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html"
     },
     {
       "answers": [
-        "Nach Litauen, wo die deutsche Panzerbrigade aufgebaut wird.",
-        "Nach Estland, wo er eine neue Grenzstation eröffnet.",
-        "Nach Spanien, um über die Parlamentswahl zu sprechen.",
-        "Nach Taiwan, um mit Kommunalpolitikerinnen und -politikern zu beraten."
+        "Charkiw",
+        "Lwiw",
+        "Odessa",
+        "Winnyzja"
       ],
       "correctIndex": 0,
-      "event": "Pistorius-Besuch in Litauen",
+      "event": "Russischer Angriff auf Busbahnhof in Charkiw",
       "eventDate": "",
-      "explanation": "Der Besuch steht im Zusammenhang mit dem Aufbau der Bundeswehrbrigade in Litauen. Das zeigt, wie Deutschland militärisch auf die Sicherheitslage an der NATO-Ostflanke reagiert.",
-      "id": "news_e0503661-1cc3-4295-84a1-8b5f03833244",
-      "published": "2026-12-01T08:00:18.127000+01:00",
-      "question": "Wohin reist Verteidigungsminister Boris Pistorius Anfang Dezember 2026 für Gespräche und einen Soldatenbesuch?",
-      "sourceTitle": "Pistorius besucht Soldaten in Litauen",
-      "topic": "NATO-Ostflanke",
-      "url": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html"
+      "explanation": "Der Bericht nennt Charkiw als Ort des Angriffs auf den Busbahnhof. Die Stadt liegt nahe der russischen Grenze und ist seit Beginn des Kriegs immer wieder Ziel schwerer Attacken.",
+      "id": "news_42372502-fd0c-43e3-8545-079d23e22ace",
+      "published": "2026-12-02T15:21:53.211000+01:00",
+      "question": "Welche ukrainische Großstadt war im Dezember 2026 Ziel des russischen Angriffs auf einen Busbahnhof?",
+      "sourceTitle": "Mehrere Tote bei russischem Angriff auf Busbahnhof",
+      "topic": "Kriegslage in der Ukraine",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html"
+    },
+    {
+      "answers": [
+        "Über ein Verbot von Dieselautos in Innenstädten.",
+        "Über einen bundesweiten Höchstpreis für Benzin.",
+        "Über eine neue Maut nur für Lastwagen.",
+        "Über eine Pflicht, Benzin ausschließlich an Autobahntankstellen zu kaufen."
+      ],
+      "correctIndex": 1,
+      "event": "Spritpreisdeckel-Kompromiss",
+      "eventDate": "",
+      "explanation": "Die Bundesregierung arbeitete an einem Spritpreisdeckel, also an einer Obergrenze für Benzinpreise. Solche Eingriffe sollen extreme Preisspitzen begrenzen und Verbraucher entlasten.",
+      "id": "news_84f62335-8730-4487-a8bd-3422fdde5ec8",
+      "published": "2026-12-02T09:07:30.901000+01:00",
+      "question": "Worüber wollte das Bundeskabinett am 2. Dezember 2026 einen Kompromiss beraten, nachdem Union und SPD sich geeinigt hatten?",
+      "sourceTitle": "Kabinett berät über Kompromiss zum Spritpreisdeckel",
+      "topic": "Energiepolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundeskabinett-spritpreisdeckel-102.html"
     }
   ],
-  "validFrom": "2026-12-01T00:00:00+01:00",
-  "validUntil": "2026-12-02T00:00:00+01:00"
+  "validFrom": "2026-12-02T00:00:00+01:00",
+  "validUntil": "2026-12-03T00:00:00+01:00"
 }

@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "approvedPool": {
+        "news_558b6e9a-f0b8-40cd-b654-8aa09cfa2319": "knowi_news_3a246b13_d19a_50a8_a19f_61c599d69d35"
+      },
+      "count": 10,
+      "date": "2026-12-02",
+      "validFrom": "2026-12-02T00:00:00+01:00",
+      "validUntil": "2026-12-03T00:00:00+01:00"
+    },
+    {
       "approvedPool": {},
       "count": 10,
       "date": "2026-12-01",
@@ -22,6 +31,11 @@
       "category": "culture",
       "count": 1,
       "month": "2026-11"
+    },
+    {
+      "category": "culture",
+      "count": 1,
+      "month": "2026-12"
     }
   ],
   "recaps": {
@@ -31,19 +45,19 @@
       "through": "2026-11-30"
     },
     "recaps/month/2026-12-01": {
-      "count": 7,
-      "editions": 1,
-      "through": "2026-12-01"
+      "count": 10,
+      "editions": 2,
+      "through": "2026-12-02"
     },
     "recaps/week/2026-11-30": {
       "count": 10,
-      "editions": 2,
-      "through": "2026-12-01"
+      "editions": 3,
+      "through": "2026-12-02"
     },
     "recaps/year/2026-01-01": {
       "count": 10,
-      "editions": 2,
-      "through": "2026-12-01"
+      "editions": 3,
+      "through": "2026-12-02"
     }
   },
   "schemaVersion": 1,

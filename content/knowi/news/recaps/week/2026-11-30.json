@@ -1,7 +1,26 @@
 {
-  "available": 20,
-  "editions": 2,
+  "available": 30,
+  "editions": 3,
   "items": [
+    {
+      "answers": [
+        "Ein neues Verfahren, mit dem man jede Gleichung ohne Rechenregeln lösen kann.",
+        "Den Nachweis, dass klassische Mathematikprogramme künftig verboten werden sollten.",
+        "Eine vollständige Liste aller bislang unbekannten Primzahlen.",
+        "Einen Beweis für die Riemannsche Vermutung, also für ein seit langem offenes Problem."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-02",
+      "event": "KI-Beweis zur Riemannschen Vermutung",
+      "eventDate": "",
+      "explanation": "Laut Bericht wurde mit KI ein Beweis für die Riemannsche Vermutung vorgelegt, ein berühmtes offenes Problem. Das ist wichtig, weil es zeigt, wie KI wissenschaftliche Forschung in Grundlagenfächern verändern könnte.",
+      "id": "news_458f2dc3-7329-4f29-a733-1c9b4d338cc2",
+      "published": "2026-12-02T08:45:44.233000+01:00",
+      "question": "Was hat das KI-Unternehmen Anthropic nach dem Bericht vom Dezember 2026 mit einem neuen Modell in der Mathematik vorgelegt?",
+      "sourceTitle": "Bedroht Künstliche Intelligenz die Mathematik?",
+      "topic": "Künstliche Intelligenz und mathematische Forschung",
+      "url": "https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html"
+    },
     {
       "answers": [
         "Vor lebensbedrohlichen Überschwemmungen und möglichen Erdrutschen.",
@@ -61,6 +80,63 @@
     },
     {
       "answers": [
+        "Ein überraschender Verzicht der US-Notenbank auf jede Zinspolitik.",
+        "Ein weltweiter Stopp des Chip-Handels mit asiatischen Börsen.",
+        "Steigende Ölpreise durch erneute Angriffe auf Öltanker im Persischen Golf.",
+        "Ein staatliches Verbot von Aktienrückkäufen in Deutschland."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-02",
+      "event": "DAX-Erholung am Aktienmarkt",
+      "eventDate": "",
+      "explanation": "Der Bericht nennt die Ölpreise als zurückkehrenden Kursfaktor, ausgelöst durch Angriffe auf Tanker. Das ist ein Beispiel dafür, wie geopolitische Nachrichten schnell auf Finanzmärkte durchschlagen.",
+      "id": "news_6b58bd78-88ef-4be7-8dd6-9b3829bec8e5",
+      "published": "2026-12-02T10:48:26.199000+01:00",
+      "question": "Welcher Faktor rückte laut Marktbericht vom Dezember 2026 wieder stärker in den Blick der Anleger und belastete den DAX?",
+      "sourceTitle": "DAX setzt Erholung fort",
+      "topic": "Börsenentwicklung und Marktstimmung",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html"
+    },
+    {
+      "answers": [
+        "Nach Litauen, wo die deutsche Panzerbrigade aufgebaut wird.",
+        "Nach Estland, wo er eine neue Grenzstation eröffnet.",
+        "Nach Spanien, um über die Parlamentswahl zu sprechen.",
+        "Nach Taiwan, um mit Kommunalpolitikerinnen und -politikern zu beraten."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-01",
+      "event": "Pistorius-Besuch in Litauen",
+      "eventDate": "",
+      "explanation": "Der Besuch steht im Zusammenhang mit dem Aufbau der Bundeswehrbrigade in Litauen. Das zeigt, wie Deutschland militärisch auf die Sicherheitslage an der NATO-Ostflanke reagiert.",
+      "id": "news_e0503661-1cc3-4295-84a1-8b5f03833244",
+      "published": "2026-12-01T08:00:18.127000+01:00",
+      "question": "Wohin reist Verteidigungsminister Boris Pistorius Anfang Dezember 2026 für Gespräche und einen Soldatenbesuch?",
+      "sourceTitle": "Pistorius besucht Soldaten in Litauen",
+      "topic": "NATO-Ostflanke",
+      "url": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html"
+    },
+    {
+      "answers": [
+        "Charkiw",
+        "Lwiw",
+        "Odessa",
+        "Winnyzja"
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-02",
+      "event": "Russischer Angriff auf Busbahnhof in Charkiw",
+      "eventDate": "",
+      "explanation": "Der Bericht nennt Charkiw als Ort des Angriffs auf den Busbahnhof. Die Stadt liegt nahe der russischen Grenze und ist seit Beginn des Kriegs immer wieder Ziel schwerer Attacken.",
+      "id": "news_42372502-fd0c-43e3-8545-079d23e22ace",
+      "published": "2026-12-02T15:21:53.211000+01:00",
+      "question": "Welche ukrainische Großstadt war im Dezember 2026 Ziel des russischen Angriffs auf einen Busbahnhof?",
+      "sourceTitle": "Mehrere Tote bei russischem Angriff auf Busbahnhof",
+      "topic": "Kriegslage in der Ukraine",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html"
+    },
+    {
+      "answers": [
         "Für den Bau einer neuen Autobahnbrücke über die Elbe.",
         "Für ein Programm zum Ausbau des Fernverkehrs in Norddeutschland.",
         "Für eine archäologische Ausgrabung an der Küste.",
@@ -99,101 +175,25 @@
     },
     {
       "answers": [
-        "Dass das Boot nur kontrolliert angehalten und überprüft wurde.",
-        "Dass dabei sechs Menschen getötet und das Boot zerstört worden seien.",
-        "Dass keine Person an Bord gewesen sei.",
-        "Dass das Schiff vor allem humanitäre Hilfsgüter transportiert habe."
+        "Weil der bisherige Namensgeber mit rassistischen und homophoben Aussagen in Verbindung steht.",
+        "Weil der Flughafen wegen eines neuen Sicherheitskonzepts einen moderneren Namen erhalten soll.",
+        "Weil der Flughafen in eine andere Stadt verlegt wird und deshalb seinen alten Namen verliert.",
+        "Weil der Name nach einer Fusion mit einem benachbarten Regionalflughafen doppelt vergeben war."
       ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-01",
-      "event": "US-Angriff auf Boot in der Karibik",
+      "correctIndex": 0,
+      "editionDate": "2026-12-02",
+      "event": "Umbenennung des John-Wayne-Flughafens",
       "eventDate": "",
-      "explanation": "Laut US-Angaben wurde ein angeblich von Drogenschmugglern genutztes Schnellboot zerstört; dabei sollen sechs Menschen gestorben sein. Der Fall ist politisch brisant, weil solche Einsätze im Kampf gegen Drogenhandel und ihre rechtliche Grundlage umstritten sind.",
-      "id": "news_0303dc0c-b977-468e-9337-064a630f50f0",
-      "published": "2026-12-01T06:06:01.771000+01:00",
-      "question": "Was meldete das US-Militär Anfang Dezember 2026 über den Angriff auf ein Boot in der Karibik?",
-      "sourceTitle": "Sechs Tote bei US-Angriff auf Boot in der Karibik",
-      "topic": "US-Militäraktion",
-      "url": "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html"
-    },
-    {
-      "answers": [
-        "Auf etwa 12.000 Fälle, vor allem in Großstädten.",
-        "Auf etwa 24.000 Fälle, mit starkem Rückgang bei Männern.",
-        "Auf etwa 240 Fälle, nahezu ohne Veränderung.",
-        "Auf etwa 2.400 Fälle, leicht mehr als im Vorjahr."
-      ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-01",
-      "event": "Welt-Aids-Tag-Bericht zu HIV-Neuinfektionen in Deutschland",
-      "eventDate": "",
-      "explanation": "Das RKI sieht für 2025 einen leichten Anstieg der HIV-Neuinfektionen in Deutschland. Solche Schätzungen helfen, Präventionsangebote gezielter auszurichten und Entwicklungen nach Risikogruppen zu erkennen.",
-      "id": "news_b5b98328-14de-4d14-9509-e10c76a8e4fa",
-      "published": "2026-12-01T07:40:43.437000+01:00",
-      "question": "Laut dem Bericht vom 1. Dezember 2026: Wie schätzt das Robert Koch-Institut die Zahl der HIV-Neuinfektionen in Deutschland für 2025 ein?",
-      "sourceTitle": "Mehr HIV-Neuinfektionen in Deutschland",
-      "topic": "HIV",
-      "url": "https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html"
-    },
-    {
-      "answers": [
-        "Brüssel",
-        "Paris",
-        "Wien",
-        "Amsterdam"
-      ],
-      "correctIndex": 1,
-      "editionDate": "2026-11-30",
-      "event": "ICE Berlin–Paris",
-      "eventDate": "2026-12-13",
-      "explanation": "Ab dem 13. Dezember ist die Fahrt wieder ohne Umstieg geplant. Technische Probleme hatten die Direktverbindung im Sommer unterbrochen.",
-      "id": "news_578d42ae-25a1-4270-a095-15f9ba734874",
-      "published": "2026-11-30T08:26:15.346000+01:00",
-      "question": "Welche Hauptstadt soll ab Dezember 2026 wieder täglich per ICE direkt von Berlin erreichbar sein?",
-      "sourceTitle": "ICE von Berlin nach Paris fährt wieder",
-      "topic": "Verkehr",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html"
-    },
-    {
-      "answers": [
-        "Ein Beschluss der Bundesregierung, Feuerwerk komplett zu liberalisieren.",
-        "Neue Vorschriften der EU, die Böller ausdrücklich verpflichtend machen.",
-        "Ein Gerichtsurteil, das privates Feuerwerk bundesweit fördert.",
-        "Eine Schweizer Volksabstimmung mit deutlicher Mehrheit für ein weitreichendes Verbot."
-      ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-01",
-      "event": "Debatte über ein Böllerverbot in Deutschland",
-      "eventDate": "",
-      "explanation": "Die Schweizer haben per Volksabstimmung ein weitreichendes Böllerverbot beschlossen, was den Druck auf die Debatte in Deutschland erhöht. Der Streit zeigt, wie unterschiedliche Länder zwischen Tradition, Tierschutz und Schutz von Einsatzkräften abwägen.",
-      "id": "news_755445bc-b822-47ec-b59c-68a510eee22e",
-      "published": "2026-12-01T09:15:28.459000+01:00",
-      "question": "Was ist der aktuelle Anlass für die erneute Debatte über ein Böllerverbot in Deutschland im Dezember 2026?",
-      "sourceTitle": "Vorbild Schweiz - Böllerverbot auch in Deutschland?",
-      "topic": "Silvesterfeuerwerk",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/boellerverbot-erneut-diskutiert-100.html"
-    },
-    {
-      "answers": [
-        "Straßburg",
-        "Genf",
-        "Brüssel",
-        "Den Haag"
-      ],
-      "correctIndex": 3,
-      "editionDate": "2026-11-30",
-      "event": "Prozessbeginn gegen Rodrigo Duterte",
-      "eventDate": "",
-      "explanation": "Der frühere philippinische Präsident muss sich wegen Vorwürfen im Zusammenhang mit seinem „Krieg gegen Drogen“ verantworten. Er plädierte auf nicht schuldig.",
-      "id": "news_83284cd9-b4e9-45ed-ac43-5f4a3ae2352f",
-      "published": "2026-11-30T13:51:07.452000+01:00",
-      "question": "In welcher Stadt begann 2026 der Prozess vor dem Internationalen Strafgerichtshof gegen Rodrigo Duterte?",
-      "sourceTitle": "Duterte plädiert auf nicht schuldig",
-      "topic": "Justiz",
-      "url": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html"
+      "explanation": "Der Flughafen trug jahrzehntelang den Namen John Wayne, doch seine rassistischen und homophoben Aussagen lösten die Umbenennungsdebatte aus. Die Nachricht zeigt, wie öffentliche Namen heute stärker an gesellschaftlichen Werten gemessen werden.",
+      "id": "news_558b6e9a-f0b8-40cd-b654-8aa09cfa2319",
+      "published": "2026-12-02T09:17:07.308000+01:00",
+      "question": "Warum soll der Flughafen im kalifornischen Orange County nach der Debatte im Dezember 2026 umbenannt werden?",
+      "sourceTitle": "John-Wayne-Flughafen wird umbenannt",
+      "topic": "Kritische Erinnerungskultur und Namensgebung im öffentlichen Raum",
+      "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-flughafen-umbennung-100.html"
     }
   ],
   "period": "week",
   "start": "2026-11-30",
-  "through": "2026-12-01"
+  "through": "2026-12-02"
 }

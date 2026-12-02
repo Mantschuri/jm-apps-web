@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "answers": [
+        "Wegen rassistischer und homophober Aussagen John Waynes",
+        "Weil der Flughafen in eine andere Stadt verlegt wird",
+        "Weil der alte Name doppelt vergeben war",
+        "Wegen eines neuen Sicherheitskonzepts"
+      ],
+      "aspect": "reason_for_renaming",
+      "canonicalId": "knowi_news_3a246b13_d19a_50a8_a19f_61c599d69d35",
+      "category": "culture",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-02",
+      "event": "Umbenennung des John-Wayne-Flughafens",
+      "eventDate": "",
+      "explanation": "Laut Bericht soll der Flughafen umbenannt werden, weil John Wayne rassistische und homophobe Aussagen gemacht hat.",
+      "family": "cultural_customs",
+      "id": "news_3a246b13-d19a-50a8-a19f-61c599d69d35",
+      "newsOrigin": "news_558b6e9a-f0b8-40cd-b654-8aa09cfa2319",
+      "published": "2026-12-02T09:17:07.308000+01:00",
+      "question": "Warum soll der John-Wayne-Flughafen umbenannt werden?",
+      "sourceTitle": "John-Wayne-Flughafen wird umbenannt",
+      "subject": "john_wayne_airport",
+      "subtopic": "everyday_culture",
+      "topic": "Kritische Erinnerungskultur und Namensgebung im öffentlichen Raum",
+      "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-flughafen-umbennung-100.html"
+    }
+  ]
+}

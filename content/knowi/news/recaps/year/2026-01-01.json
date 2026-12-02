@@ -1,25 +1,25 @@
 {
-  "available": 20,
-  "editions": 2,
+  "available": 30,
+  "editions": 3,
   "items": [
     {
       "answers": [
-        "Vor lebensbedrohlichen Überschwemmungen und möglichen Erdrutschen.",
-        "Vor einer langanhaltenden Dürre ohne jeglichen Niederschlag.",
-        "Vor einer Schneelawine in den Vororten der Stadt.",
-        "Vor einem Erdbeben mit unmittelbarer Küstenabsenkung."
+        "Ein neues Verfahren, mit dem man jede Gleichung ohne Rechenregeln lösen kann.",
+        "Den Nachweis, dass klassische Mathematikprogramme künftig verboten werden sollten.",
+        "Eine vollständige Liste aller bislang unbekannten Primzahlen.",
+        "Einen Beweis für die Riemannsche Vermutung, also für ein seit langem offenes Problem."
       ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-01",
-      "event": "Sturmwarnung für Los Angeles",
+      "correctIndex": 3,
+      "editionDate": "2026-12-02",
+      "event": "KI-Beweis zur Riemannschen Vermutung",
       "eventDate": "",
-      "explanation": "Der Artikel beschreibt außergewöhnlich starke Regenfälle mit Gefahr für Überschwemmungen, Stromausfälle und Schlammlawinen. Das ist relevant, weil Extremwetter in Brandgebieten besonders gefährlich werden kann.",
-      "id": "news_85232a7e-f7ed-4fcd-a6b6-3562f42854bb",
-      "published": "2026-12-01T08:44:17.205000+01:00",
-      "question": "Wovor warnen die Behörden in Los Angeles Anfang Dezember 2026 im Zusammenhang mit dem Sturm?",
-      "sourceTitle": "Behörden warnen vor lebensbedrohlichen Überschwemmungen",
-      "topic": "Extremwetter",
-      "url": "https://www.tagesschau.de/ausland/amerika/sturmwarnung-los-angeles-100.html"
+      "explanation": "Laut Bericht wurde mit KI ein Beweis für die Riemannsche Vermutung vorgelegt, ein berühmtes offenes Problem. Das ist wichtig, weil es zeigt, wie KI wissenschaftliche Forschung in Grundlagenfächern verändern könnte.",
+      "id": "news_458f2dc3-7329-4f29-a733-1c9b4d338cc2",
+      "published": "2026-12-02T08:45:44.233000+01:00",
+      "question": "Was hat das KI-Unternehmen Anthropic nach dem Bericht vom Dezember 2026 mit einem neuen Modell in der Mathematik vorgelegt?",
+      "sourceTitle": "Bedroht Künstliche Intelligenz die Mathematik?",
+      "topic": "Künstliche Intelligenz und mathematische Forschung",
+      "url": "https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html"
     },
     {
       "answers": [
@@ -42,6 +42,25 @@
     },
     {
       "answers": [
+        "Vor lebensbedrohlichen Überschwemmungen und möglichen Erdrutschen.",
+        "Vor einer langanhaltenden Dürre ohne jeglichen Niederschlag.",
+        "Vor einer Schneelawine in den Vororten der Stadt.",
+        "Vor einem Erdbeben mit unmittelbarer Küstenabsenkung."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-01",
+      "event": "Sturmwarnung für Los Angeles",
+      "eventDate": "",
+      "explanation": "Der Artikel beschreibt außergewöhnlich starke Regenfälle mit Gefahr für Überschwemmungen, Stromausfälle und Schlammlawinen. Das ist relevant, weil Extremwetter in Brandgebieten besonders gefährlich werden kann.",
+      "id": "news_85232a7e-f7ed-4fcd-a6b6-3562f42854bb",
+      "published": "2026-12-01T08:44:17.205000+01:00",
+      "question": "Wovor warnen die Behörden in Los Angeles Anfang Dezember 2026 im Zusammenhang mit dem Sturm?",
+      "sourceTitle": "Behörden warnen vor lebensbedrohlichen Überschwemmungen",
+      "topic": "Extremwetter",
+      "url": "https://www.tagesschau.de/ausland/amerika/sturmwarnung-los-angeles-100.html"
+    },
+    {
+      "answers": [
         "Landschaftsmalerei",
         "Glaskunst",
         "Holzschnitt",
@@ -61,22 +80,22 @@
     },
     {
       "answers": [
-        "Für den Bau einer neuen Autobahnbrücke über die Elbe.",
-        "Für ein Programm zum Ausbau des Fernverkehrs in Norddeutschland.",
-        "Für eine archäologische Ausgrabung an der Küste.",
-        "Für eine digitale Modellfabrik, in der 3D-Druck, Robotik und Automatisierung erprobt werden."
+        "Ein überraschender Verzicht der US-Notenbank auf jede Zinspolitik.",
+        "Ein weltweiter Stopp des Chip-Handels mit asiatischen Börsen.",
+        "Steigende Ölpreise durch erneute Angriffe auf Öltanker im Persischen Golf.",
+        "Ein staatliches Verbot von Aktienrückkäufen in Deutschland."
       ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-01",
-      "event": "Süderelbe.Digital Förderbescheid",
+      "correctIndex": 2,
+      "editionDate": "2026-12-02",
+      "event": "DAX-Erholung am Aktienmarkt",
       "eventDate": "",
-      "explanation": "Das Projekt soll zeigen, wie Unternehmen neue Produktionsverfahren praktisch testen können. Gerade für mittelständische Betriebe ist das wichtig, weil sie so Digitalisierung und neue Fertigungsmethoden ausprobieren können, ohne alles selbst entwickeln zu müssen.",
-      "id": "news_d539a315-8077-401f-9170-86b1249a1d93",
-      "published": "2026-12-01T07:37:44.124000+01:00",
-      "question": "Wofür wird das Projekt Süderelbe.Digital in Lüneburg im Dezember 2026 gefördert?",
-      "sourceTitle": "Forschung in Lüneburg: 3D-Druck und Robotik für den Mittelstand",
-      "topic": "Digitalisierung in der Forschung",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/lueneburg_heide_unterelbe/forschung-in-lueneburg-3d-druck-und-robotik-fuer-mittelstand,modellfabrik-100.html"
+      "explanation": "Der Bericht nennt die Ölpreise als zurückkehrenden Kursfaktor, ausgelöst durch Angriffe auf Tanker. Das ist ein Beispiel dafür, wie geopolitische Nachrichten schnell auf Finanzmärkte durchschlagen.",
+      "id": "news_6b58bd78-88ef-4be7-8dd6-9b3829bec8e5",
+      "published": "2026-12-02T10:48:26.199000+01:00",
+      "question": "Welcher Faktor rückte laut Marktbericht vom Dezember 2026 wieder stärker in den Blick der Anleger und belastete den DAX?",
+      "sourceTitle": "DAX setzt Erholung fort",
+      "topic": "Börsenentwicklung und Marktstimmung",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html"
     },
     {
       "answers": [
@@ -99,79 +118,60 @@
     },
     {
       "answers": [
-        "Dass das Boot nur kontrolliert angehalten und überprüft wurde.",
-        "Dass dabei sechs Menschen getötet und das Boot zerstört worden seien.",
-        "Dass keine Person an Bord gewesen sei.",
-        "Dass das Schiff vor allem humanitäre Hilfsgüter transportiert habe."
+        "Charkiw",
+        "Lwiw",
+        "Odessa",
+        "Winnyzja"
       ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-01",
-      "event": "US-Angriff auf Boot in der Karibik",
+      "correctIndex": 0,
+      "editionDate": "2026-12-02",
+      "event": "Russischer Angriff auf Busbahnhof in Charkiw",
       "eventDate": "",
-      "explanation": "Laut US-Angaben wurde ein angeblich von Drogenschmugglern genutztes Schnellboot zerstört; dabei sollen sechs Menschen gestorben sein. Der Fall ist politisch brisant, weil solche Einsätze im Kampf gegen Drogenhandel und ihre rechtliche Grundlage umstritten sind.",
-      "id": "news_0303dc0c-b977-468e-9337-064a630f50f0",
-      "published": "2026-12-01T06:06:01.771000+01:00",
-      "question": "Was meldete das US-Militär Anfang Dezember 2026 über den Angriff auf ein Boot in der Karibik?",
-      "sourceTitle": "Sechs Tote bei US-Angriff auf Boot in der Karibik",
-      "topic": "US-Militäraktion",
-      "url": "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html"
+      "explanation": "Der Bericht nennt Charkiw als Ort des Angriffs auf den Busbahnhof. Die Stadt liegt nahe der russischen Grenze und ist seit Beginn des Kriegs immer wieder Ziel schwerer Attacken.",
+      "id": "news_42372502-fd0c-43e3-8545-079d23e22ace",
+      "published": "2026-12-02T15:21:53.211000+01:00",
+      "question": "Welche ukrainische Großstadt war im Dezember 2026 Ziel des russischen Angriffs auf einen Busbahnhof?",
+      "sourceTitle": "Mehrere Tote bei russischem Angriff auf Busbahnhof",
+      "topic": "Kriegslage in der Ukraine",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html"
     },
     {
       "answers": [
-        "Auf etwa 12.000 Fälle, vor allem in Großstädten.",
-        "Auf etwa 24.000 Fälle, mit starkem Rückgang bei Männern.",
-        "Auf etwa 240 Fälle, nahezu ohne Veränderung.",
-        "Auf etwa 2.400 Fälle, leicht mehr als im Vorjahr."
+        "Sicherer Straßenverkehr",
+        "Lesen von Stadtplänen",
+        "Erste Hilfe im Sport",
+        "Kritischer Umgang mit KI"
       ],
       "correctIndex": 3,
-      "editionDate": "2026-12-01",
-      "event": "Welt-Aids-Tag-Bericht zu HIV-Neuinfektionen in Deutschland",
-      "eventDate": "",
-      "explanation": "Das RKI sieht für 2025 einen leichten Anstieg der HIV-Neuinfektionen in Deutschland. Solche Schätzungen helfen, Präventionsangebote gezielter auszurichten und Entwicklungen nach Risikogruppen zu erkennen.",
-      "id": "news_b5b98328-14de-4d14-9509-e10c76a8e4fa",
-      "published": "2026-12-01T07:40:43.437000+01:00",
-      "question": "Laut dem Bericht vom 1. Dezember 2026: Wie schätzt das Robert Koch-Institut die Zahl der HIV-Neuinfektionen in Deutschland für 2025 ein?",
-      "sourceTitle": "Mehr HIV-Neuinfektionen in Deutschland",
-      "topic": "HIV",
-      "url": "https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html"
-    },
-    {
-      "answers": [
-        "Brüssel",
-        "Paris",
-        "Wien",
-        "Amsterdam"
-      ],
-      "correctIndex": 1,
       "editionDate": "2026-11-30",
-      "event": "ICE Berlin–Paris",
-      "eventDate": "2026-12-13",
-      "explanation": "Ab dem 13. Dezember ist die Fahrt wieder ohne Umstieg geplant. Technische Probleme hatten die Direktverbindung im Sommer unterbrochen.",
-      "id": "news_578d42ae-25a1-4270-a095-15f9ba734874",
-      "published": "2026-11-30T08:26:15.346000+01:00",
-      "question": "Welche Hauptstadt soll ab Dezember 2026 wieder täglich per ICE direkt von Berlin erreichbar sein?",
-      "sourceTitle": "ICE von Berlin nach Paris fährt wieder",
-      "topic": "Verkehr",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html"
+      "event": "Medienpreis für Grundschule Wanderup",
+      "eventDate": "",
+      "explanation": "Ihr Projekt zeigt Grundschulkindern, wie sie KI hinterfragen können. Dafür erhielten die beiden beim Deutschen Lehrkräftepreis den Sonderpreis „Medien & Demokratie“.",
+      "id": "news_b80269fb-b0f5-4e67-b049-d01b9299d21a",
+      "published": "2026-11-30T13:25:20.647000+01:00",
+      "question": "Welches Thema brachte zwei Lehrerinnen aus Wanderup 2026 einen Sonderpreis ein?",
+      "sourceTitle": "KI in der Grundschule: Deutscher Lehrkräftepreis geht nach Wanderup",
+      "topic": "Bildung",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/ki-in-der-grundschule-deutscher-lehrkraeftepreis-geht-nach-wanderup,lehrkraeftepreis-120.html"
     },
     {
       "answers": [
-        "Ein Beschluss der Bundesregierung, Feuerwerk komplett zu liberalisieren.",
-        "Neue Vorschriften der EU, die Böller ausdrücklich verpflichtend machen.",
-        "Ein Gerichtsurteil, das privates Feuerwerk bundesweit fördert.",
-        "Eine Schweizer Volksabstimmung mit deutlicher Mehrheit für ein weitreichendes Verbot."
+        "Weil der bisherige Namensgeber mit rassistischen und homophoben Aussagen in Verbindung steht.",
+        "Weil der Flughafen wegen eines neuen Sicherheitskonzepts einen moderneren Namen erhalten soll.",
+        "Weil der Flughafen in eine andere Stadt verlegt wird und deshalb seinen alten Namen verliert.",
+        "Weil der Name nach einer Fusion mit einem benachbarten Regionalflughafen doppelt vergeben war."
       ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-01",
-      "event": "Debatte über ein Böllerverbot in Deutschland",
+      "correctIndex": 0,
+      "editionDate": "2026-12-02",
+      "event": "Umbenennung des John-Wayne-Flughafens",
       "eventDate": "",
-      "explanation": "Die Schweizer haben per Volksabstimmung ein weitreichendes Böllerverbot beschlossen, was den Druck auf die Debatte in Deutschland erhöht. Der Streit zeigt, wie unterschiedliche Länder zwischen Tradition, Tierschutz und Schutz von Einsatzkräften abwägen.",
-      "id": "news_755445bc-b822-47ec-b59c-68a510eee22e",
-      "published": "2026-12-01T09:15:28.459000+01:00",
-      "question": "Was ist der aktuelle Anlass für die erneute Debatte über ein Böllerverbot in Deutschland im Dezember 2026?",
-      "sourceTitle": "Vorbild Schweiz - Böllerverbot auch in Deutschland?",
-      "topic": "Silvesterfeuerwerk",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/boellerverbot-erneut-diskutiert-100.html"
+      "explanation": "Der Flughafen trug jahrzehntelang den Namen John Wayne, doch seine rassistischen und homophoben Aussagen lösten die Umbenennungsdebatte aus. Die Nachricht zeigt, wie öffentliche Namen heute stärker an gesellschaftlichen Werten gemessen werden.",
+      "id": "news_558b6e9a-f0b8-40cd-b654-8aa09cfa2319",
+      "published": "2026-12-02T09:17:07.308000+01:00",
+      "question": "Warum soll der Flughafen im kalifornischen Orange County nach der Debatte im Dezember 2026 umbenannt werden?",
+      "sourceTitle": "John-Wayne-Flughafen wird umbenannt",
+      "topic": "Kritische Erinnerungskultur und Namensgebung im öffentlichen Raum",
+      "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-flughafen-umbennung-100.html"
     },
     {
       "answers": [
@@ -195,5 +195,5 @@
   ],
   "period": "year",
   "start": "2026-01-01",
-  "through": "2026-12-01"
+  "through": "2026-12-02"
 }
