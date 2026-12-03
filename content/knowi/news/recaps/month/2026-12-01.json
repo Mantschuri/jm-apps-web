@@ -1,7 +1,26 @@
 {
-  "available": 20,
-  "editions": 2,
+  "available": 30,
+  "editions": 3,
   "items": [
+    {
+      "answers": [
+        "Die ukrainische Regierung meldete ausschließlich Sachschäden, aber keine weiteren Opfer in den betroffenen Regionen.",
+        "Die Zahl der Todesopfer stieg landesweit auf mindestens 24, weil auch Kiew, Umgebung und Charkiw betroffen waren.",
+        "Die Angriffe führten vor allem zu einem großflächigen Stromausfall in ganz Europa, ohne Verletzte in der Ukraine.",
+        "Die Kämpfe verlagerten sich nur an die Frontlinie, während Städte und Botschaften unbeschädigt blieben."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-03",
+      "event": "Russische Angriffe auf die Ukraine",
+      "eventDate": "",
+      "explanation": "Der Bericht ordnet die Angriffe als neue Eskalation ein und nennt ausdrücklich die gestiegene Opferzahl. Für das Verständnis wichtig ist, dass nicht nur Frontgebiete, sondern auch zivile Ziele in mehreren Städten betroffen waren.",
+      "id": "news_94edc1aa-24b2-46d6-94b5-a73a81be1333",
+      "published": "2026-12-03T08:46:07.857000+01:00",
+      "question": "Welche Folge der russischen Angriffe vom 2. Dezember 2026 wird in dem Bericht besonders hervorgehoben, nachdem mehrere ukrainische Städte getroffen wurden?",
+      "sourceTitle": "Zahl der Toten nach russischen Angriffen gestiegen",
+      "topic": "Folgen der Angriffe",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html"
+    },
     {
       "answers": [
         "Ein neues Verfahren, mit dem man jede Gleichung ohne Rechenregeln lösen kann.",
@@ -20,6 +39,25 @@
       "sourceTitle": "Bedroht Künstliche Intelligenz die Mathematik?",
       "topic": "Künstliche Intelligenz und mathematische Forschung",
       "url": "https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html"
+    },
+    {
+      "answers": [
+        "Es handelt sich um die erste zivile Hinrichtung in den USA seit 65 Jahren, die von einem Bundesstaat vollstreckt wird.",
+        "Die Strafe wäre die erste US-Exekution überhaupt, die nicht per Giftspritze, sondern per Erschießungskommando erfolgt.",
+        "Es wäre die erste Militärverurteilung in den USA seit 65 Jahren, bei der keine Berufung möglich ist.",
+        "Es wäre die erste Militärhinrichtung in den USA seit 65 Jahren und zugleich die erste Exekution durch ein US-Militär-Erschießungskommando seit dem Zweiten Weltkrieg."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-03",
+      "event": "Hinrichtung von Nidal Hasan",
+      "eventDate": "",
+      "explanation": "Der Bericht erklärt den historischen Ausnahmecharakter dieser angekündigten Militärhinrichtung. Entscheidend ist die Kombination aus langer Pause und der besonderen Form der Vollstreckung.",
+      "id": "news_98232f9d-514a-49bd-9722-1ca50ea9edba",
+      "published": "2026-12-03T06:35:43.375000+01:00",
+      "question": "Was macht die vom US-Militär für den 5. Dezember 2026 angekündigte Strafe gegen Nidal Hasan historisch besonders?",
+      "sourceTitle": "US-Berufungsgericht erlaubt Militärhinrichtung",
+      "topic": "US-Militärjustiz",
+      "url": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html"
     },
     {
       "answers": [
@@ -42,60 +80,22 @@
     },
     {
       "answers": [
-        "Nach Litauen, wo die deutsche Panzerbrigade aufgebaut wird.",
-        "Nach Estland, wo er eine neue Grenzstation eröffnet.",
-        "Nach Spanien, um über die Parlamentswahl zu sprechen.",
-        "Nach Taiwan, um mit Kommunalpolitikerinnen und -politikern zu beraten."
+        "Sie erlaubt Forschung nur mit direktem Bezug zur Landesverteidigung.",
+        "Sie verpflichtet zu Forschung, Lehre und Studium ausschließlich für friedliche Zwecke.",
+        "Sie schreibt vor, dass alle Hochschulen nur noch online lehren dürfen.",
+        "Sie verbietet die Zusammenarbeit mit ausländischen Universitäten grundsätzlich."
       ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-01",
-      "event": "Pistorius-Besuch in Litauen",
-      "eventDate": "",
-      "explanation": "Der Besuch steht im Zusammenhang mit dem Aufbau der Bundeswehrbrigade in Litauen. Das zeigt, wie Deutschland militärisch auf die Sicherheitslage an der NATO-Ostflanke reagiert.",
-      "id": "news_e0503661-1cc3-4295-84a1-8b5f03833244",
-      "published": "2026-12-01T08:00:18.127000+01:00",
-      "question": "Wohin reist Verteidigungsminister Boris Pistorius Anfang Dezember 2026 für Gespräche und einen Soldatenbesuch?",
-      "sourceTitle": "Pistorius besucht Soldaten in Litauen",
-      "topic": "NATO-Ostflanke",
-      "url": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html"
-    },
-    {
-      "answers": [
-        "Ein überraschender Verzicht der US-Notenbank auf jede Zinspolitik.",
-        "Ein weltweiter Stopp des Chip-Handels mit asiatischen Börsen.",
-        "Steigende Ölpreise durch erneute Angriffe auf Öltanker im Persischen Golf.",
-        "Ein staatliches Verbot von Aktienrückkäufen in Deutschland."
-      ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-02",
-      "event": "DAX-Erholung am Aktienmarkt",
-      "eventDate": "",
-      "explanation": "Der Bericht nennt die Ölpreise als zurückkehrenden Kursfaktor, ausgelöst durch Angriffe auf Tanker. Das ist ein Beispiel dafür, wie geopolitische Nachrichten schnell auf Finanzmärkte durchschlagen.",
-      "id": "news_6b58bd78-88ef-4be7-8dd6-9b3829bec8e5",
-      "published": "2026-12-02T10:48:26.199000+01:00",
-      "question": "Welcher Faktor rückte laut Marktbericht vom Dezember 2026 wieder stärker in den Blick der Anleger und belastete den DAX?",
-      "sourceTitle": "DAX setzt Erholung fort",
-      "topic": "Börsenentwicklung und Marktstimmung",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html"
-    },
-    {
-      "answers": [
-        "Weil der bisherige Namensgeber mit rassistischen und homophoben Aussagen in Verbindung steht.",
-        "Weil der Flughafen wegen eines neuen Sicherheitskonzepts einen moderneren Namen erhalten soll.",
-        "Weil der Flughafen in eine andere Stadt verlegt wird und deshalb seinen alten Namen verliert.",
-        "Weil der Name nach einer Fusion mit einem benachbarten Regionalflughafen doppelt vergeben war."
-      ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-02",
-      "event": "Umbenennung des John-Wayne-Flughafens",
-      "eventDate": "",
-      "explanation": "Der Flughafen trug jahrzehntelang den Namen John Wayne, doch seine rassistischen und homophoben Aussagen lösten die Umbenennungsdebatte aus. Die Nachricht zeigt, wie öffentliche Namen heute stärker an gesellschaftlichen Werten gemessen werden.",
-      "id": "news_558b6e9a-f0b8-40cd-b654-8aa09cfa2319",
-      "published": "2026-12-02T09:17:07.308000+01:00",
-      "question": "Warum soll der Flughafen im kalifornischen Orange County nach der Debatte im Dezember 2026 umbenannt werden?",
-      "sourceTitle": "John-Wayne-Flughafen wird umbenannt",
-      "topic": "Kritische Erinnerungskultur und Namensgebung im öffentlichen Raum",
-      "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-flughafen-umbennung-100.html"
+      "correctIndex": 1,
+      "editionDate": "2026-12-03",
+      "event": "Streit um Bremer Zivilklausel",
+      "eventDate": "2026-12-03",
+      "explanation": "Die Zivilklausel ist eine Regelung im Bremer Hochschulgesetz, die Forschung und Lehre auf friedliche Zwecke festlegt. Der Streit zeigt, wie stark Wissenschaftsfreiheit und politische Vorgaben bei Militärforschung aufeinandertreffen.",
+      "id": "news_tagesschau_fm-story-id-3abefb80-e337-4500-b4f0-ff9da9da3855-nimex",
+      "published": "2026-12-03T07:47:00+01:00",
+      "question": "Im Dezember 2026 wollen CDU und FDP in Bremen gegen die sogenannte Zivilklausel klagen. Was regelt diese Klausel an den Hochschulen bisher?",
+      "sourceTitle": "Streit um Militärforschung: Opposition klagt gegen Bremer Zivilklausel",
+      "topic": "Hochschulpolitik",
+      "url": "https://www.tagesschau.de/inland/regional/bremen/rb-cdu-und-fdp-klagen-gegen-militaer-foschungsverbot-an-bremer-hochschulen-100.html"
     },
     {
       "answers": [
@@ -137,63 +137,63 @@
     },
     {
       "answers": [
-        "Es hob das Todesurteil endgültig auf.",
-        "Es verurteilte Hasan zu einer Geldstrafe statt Freiheitsentzug.",
-        "Es stoppte die geplante Militärhinrichtung vorerst.",
-        "Es ordnete eine sofortige Begnadigung durch den Präsidenten an."
+        "Nach Litauen, wo die deutsche Panzerbrigade aufgebaut wird.",
+        "Nach Estland, wo er eine neue Grenzstation eröffnet.",
+        "Nach Spanien, um über die Parlamentswahl zu sprechen.",
+        "Nach Taiwan, um mit Kommunalpolitikerinnen und -politikern zu beraten."
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "editionDate": "2026-12-01",
-      "event": "Gestoppte Militärhinrichtung von Nadal Hasan",
+      "event": "Pistorius-Besuch in Litauen",
       "eventDate": "",
-      "explanation": "Das Gericht setzte den Vollzug aus, weil der Vorwurf möglicher unrechtmäßiger Regierungseinfluss noch nicht ausreichend geprüft sei. Der Fall zeigt, wie stark auch bei militärischen Urteilen rechtsstaatliche Kontrolle eine Rolle spielt.",
-      "id": "news_299cc9b4-4a16-4101-9bf7-c1eaa93da8a4",
-      "published": "2026-12-01T04:54:28.177000+01:00",
-      "question": "Was hat ein Gericht in Kansas Anfang Dezember 2026 im Fall des verurteilten Attentäters Nadal Hasan vorerst entschieden?",
-      "sourceTitle": "US-Gericht stoppt Militärhinrichtung vorerst",
-      "topic": "US-Militärjustiz",
-      "url": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html"
+      "explanation": "Der Besuch steht im Zusammenhang mit dem Aufbau der Bundeswehrbrigade in Litauen. Das zeigt, wie Deutschland militärisch auf die Sicherheitslage an der NATO-Ostflanke reagiert.",
+      "id": "news_e0503661-1cc3-4295-84a1-8b5f03833244",
+      "published": "2026-12-01T08:00:18.127000+01:00",
+      "question": "Wohin reist Verteidigungsminister Boris Pistorius Anfang Dezember 2026 für Gespräche und einen Soldatenbesuch?",
+      "sourceTitle": "Pistorius besucht Soldaten in Litauen",
+      "topic": "NATO-Ostflanke",
+      "url": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html"
     },
     {
       "answers": [
-        "Ein Beschluss der Bundesregierung, Feuerwerk komplett zu liberalisieren.",
-        "Neue Vorschriften der EU, die Böller ausdrücklich verpflichtend machen.",
-        "Ein Gerichtsurteil, das privates Feuerwerk bundesweit fördert.",
-        "Eine Schweizer Volksabstimmung mit deutlicher Mehrheit für ein weitreichendes Verbot."
-      ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-01",
-      "event": "Debatte über ein Böllerverbot in Deutschland",
-      "eventDate": "",
-      "explanation": "Die Schweizer haben per Volksabstimmung ein weitreichendes Böllerverbot beschlossen, was den Druck auf die Debatte in Deutschland erhöht. Der Streit zeigt, wie unterschiedliche Länder zwischen Tradition, Tierschutz und Schutz von Einsatzkräften abwägen.",
-      "id": "news_755445bc-b822-47ec-b59c-68a510eee22e",
-      "published": "2026-12-01T09:15:28.459000+01:00",
-      "question": "Was ist der aktuelle Anlass für die erneute Debatte über ein Böllerverbot in Deutschland im Dezember 2026?",
-      "sourceTitle": "Vorbild Schweiz - Böllerverbot auch in Deutschland?",
-      "topic": "Silvesterfeuerwerk",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/boellerverbot-erneut-diskutiert-100.html"
-    },
-    {
-      "answers": [
-        "Dass das Boot nur kontrolliert angehalten und überprüft wurde.",
-        "Dass dabei sechs Menschen getötet und das Boot zerstört worden seien.",
-        "Dass keine Person an Bord gewesen sei.",
-        "Dass das Schiff vor allem humanitäre Hilfsgüter transportiert habe."
+        "Es erlaubt ausschließlich Medienhäusern, alle Akten ohne gerichtliche Prüfung zu veröffentlichen.",
+        "Sie sollen die Herausgabe bisher zurückgehaltener oder stark geschwärzter Akten juristisch erzwingen und Unterlagen vollständig nutzen können.",
+        "Es hebt alle laufenden Verfahren automatisch auf und ersetzt sie durch einen Untersuchungsausschuss.",
+        "Es verpflichtet nur private Stiftungen, neue Unterlagen anzulegen, ohne Zugang zu bestehenden Akten."
       ],
       "correctIndex": 1,
-      "editionDate": "2026-12-01",
-      "event": "US-Angriff auf Boot in der Karibik",
+      "editionDate": "2026-12-03",
+      "event": "Epstein-Gesetz im US-Kongress",
       "eventDate": "",
-      "explanation": "Laut US-Angaben wurde ein angeblich von Drogenschmugglern genutztes Schnellboot zerstört; dabei sollen sechs Menschen gestorben sein. Der Fall ist politisch brisant, weil solche Einsätze im Kampf gegen Drogenhandel und ihre rechtliche Grundlage umstritten sind.",
-      "id": "news_0303dc0c-b977-468e-9337-064a630f50f0",
-      "published": "2026-12-01T06:06:01.771000+01:00",
-      "question": "Was meldete das US-Militär Anfang Dezember 2026 über den Angriff auf ein Boot in der Karibik?",
-      "sourceTitle": "Sechs Tote bei US-Angriff auf Boot in der Karibik",
-      "topic": "US-Militäraktion",
-      "url": "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html"
+      "explanation": "Das Gesetz soll Transparenz schaffen und den Zugang zu Unterlagen im Epstein-Komplex verbessern. Wichtig ist, dass es nicht um sofortige Veröffentlichung geht, sondern um ein rechtliches Instrument zur Aktenherausgabe.",
+      "id": "news_29418958-1edd-4ec7-87d7-e31d9ec55cbb",
+      "published": "2026-12-03T04:54:50.681000+01:00",
+      "question": "Was soll das vom US-Kongress im Dezember 2026 beschlossene Epstein-Gesetz Betroffenen und Ermittlern erleichtern?",
+      "sourceTitle": "Kongress treibt Epstein-Aufarbeitung mit Gesetz voran",
+      "topic": "Aufarbeitung des Epstein-Falls",
+      "url": "https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html"
+    },
+    {
+      "answers": [
+        "Weil der bisherige Namensgeber mit rassistischen und homophoben Aussagen in Verbindung steht.",
+        "Weil der Flughafen wegen eines neuen Sicherheitskonzepts einen moderneren Namen erhalten soll.",
+        "Weil der Flughafen in eine andere Stadt verlegt wird und deshalb seinen alten Namen verliert.",
+        "Weil der Name nach einer Fusion mit einem benachbarten Regionalflughafen doppelt vergeben war."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-02",
+      "event": "Umbenennung des John-Wayne-Flughafens",
+      "eventDate": "",
+      "explanation": "Der Flughafen trug jahrzehntelang den Namen John Wayne, doch seine rassistischen und homophoben Aussagen lösten die Umbenennungsdebatte aus. Die Nachricht zeigt, wie öffentliche Namen heute stärker an gesellschaftlichen Werten gemessen werden.",
+      "id": "news_558b6e9a-f0b8-40cd-b654-8aa09cfa2319",
+      "published": "2026-12-02T09:17:07.308000+01:00",
+      "question": "Warum soll der Flughafen im kalifornischen Orange County nach der Debatte im Dezember 2026 umbenannt werden?",
+      "sourceTitle": "John-Wayne-Flughafen wird umbenannt",
+      "topic": "Kritische Erinnerungskultur und Namensgebung im öffentlichen Raum",
+      "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-flughafen-umbennung-100.html"
     }
   ],
   "period": "month",
   "start": "2026-12-01",
-  "through": "2026-12-02"
+  "through": "2026-12-03"
 }

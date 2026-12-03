@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "answers": [
+        "Die ukrainische Regierung meldete ausschließlich Sachschäden, aber keine weiteren Opfer in den betroffenen Regionen.",
+        "Die Zahl der Todesopfer stieg landesweit auf mindestens 24, weil auch Kiew, Umgebung und Charkiw betroffen waren.",
+        "Die Angriffe führten vor allem zu einem großflächigen Stromausfall in ganz Europa, ohne Verletzte in der Ukraine.",
+        "Die Kämpfe verlagerten sich nur an die Frontlinie, während Städte und Botschaften unbeschädigt blieben."
+      ],
+      "correctIndex": 1,
+      "event": "Russische Angriffe auf die Ukraine",
+      "eventDate": "",
+      "explanation": "Der Bericht ordnet die Angriffe als neue Eskalation ein und nennt ausdrücklich die gestiegene Opferzahl. Für das Verständnis wichtig ist, dass nicht nur Frontgebiete, sondern auch zivile Ziele in mehreren Städten betroffen waren.",
+      "id": "news_94edc1aa-24b2-46d6-94b5-a73a81be1333",
+      "published": "2026-12-03T08:46:07.857000+01:00",
+      "question": "Welche Folge der russischen Angriffe vom 2. Dezember 2026 wird in dem Bericht besonders hervorgehoben, nachdem mehrere ukrainische Städte getroffen wurden?",
+      "sourceTitle": "Zahl der Toten nach russischen Angriffen gestiegen",
+      "topic": "Folgen der Angriffe",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html"
+    },
+    {
+      "answers": [
+        "Jeder Autofahrer muss künftig zusätzlich einen internationalen Führerschein in Papierform mitführen.",
+        "Die Mitgliedstaaten schaffen alle Fahrzeugpapiere ab, sodass Kontrollen ganz ohne Zulassungsnachweis auskommen.",
+        "Der Fahrzeugschein soll künftig auch digital auf dem Smartphone anerkannt werden, statt nur in Papierform.",
+        "Digitale Fahrzeugscheine gelten nur für Mietwagen, nicht für private Autos."
+      ],
+      "correctIndex": 2,
+      "event": "Digitale Fahrzeugscheine in der EU",
+      "eventDate": "",
+      "explanation": "Die Einigung soll grenzüberschreitende Kontrollen vereinfachen und zugleich Betrug mit Fahrzeugen erschweren. Relevant ist dabei, dass die digitale Form EU-weit anerkannt werden muss, allerdings erst nach einer Übergangsfrist.",
+      "id": "news_a30f5575-cf0e-4ac8-a239-47b12e948b60",
+      "published": "2026-12-03T07:26:18.286000+01:00",
+      "question": "Worauf haben sich EU-Unterhändler im Dezember 2026 bei der Anerkennung von Fahrzeugscheinen geeinigt, damit Reisen in andere Mitgliedstaaten einfacher werden?",
+      "sourceTitle": "Digitale Fahrzeugscheine sollen EU-weit gelten",
+      "topic": "EU-Verkehrsregeln",
+      "url": "https://www.tagesschau.de/ausland/europa/digitaler-fahrzeugschein-102.html"
+    },
+    {
+      "answers": [
+        "Es handelt sich um die erste zivile Hinrichtung in den USA seit 65 Jahren, die von einem Bundesstaat vollstreckt wird.",
+        "Die Strafe wäre die erste US-Exekution überhaupt, die nicht per Giftspritze, sondern per Erschießungskommando erfolgt.",
+        "Es wäre die erste Militärverurteilung in den USA seit 65 Jahren, bei der keine Berufung möglich ist.",
+        "Es wäre die erste Militärhinrichtung in den USA seit 65 Jahren und zugleich die erste Exekution durch ein US-Militär-Erschießungskommando seit dem Zweiten Weltkrieg."
+      ],
+      "correctIndex": 3,
+      "event": "Hinrichtung von Nidal Hasan",
+      "eventDate": "",
+      "explanation": "Der Bericht erklärt den historischen Ausnahmecharakter dieser angekündigten Militärhinrichtung. Entscheidend ist die Kombination aus langer Pause und der besonderen Form der Vollstreckung.",
+      "id": "news_98232f9d-514a-49bd-9722-1ca50ea9edba",
+      "published": "2026-12-03T06:35:43.375000+01:00",
+      "question": "Was macht die vom US-Militär für den 5. Dezember 2026 angekündigte Strafe gegen Nidal Hasan historisch besonders?",
+      "sourceTitle": "US-Berufungsgericht erlaubt Militärhinrichtung",
+      "topic": "US-Militärjustiz",
+      "url": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html"
+    },
+    {
+      "answers": [
+        "Sie knüpft Rückführungen daran, dass sich die Lage im Land zuerst deutlich verbessert.",
+        "Sie akzeptiert nur Abschiebungen aus EU-Staaten, nicht aber aus Deutschland.",
+        "Sie verlangt, dass Deutschland vorher alle Visabeschränkungen für syrische Studierende aufhebt.",
+        "Sie lehnt Abschiebungen ab, weil Syrien bereits ein bilaterales Freizügigkeitsabkommen mit Deutschland hat."
+      ],
+      "correctIndex": 0,
+      "event": "Debatte über Syrien-Abschiebungen",
+      "eventDate": "",
+      "explanation": "Der Beitrag zeigt den Unterschied zwischen deutscher Rückführungsabsicht und syrischer Zustimmungspflicht. Damit wird verständlich, warum politische Ziele nicht automatisch in tatsächliche Abschiebungen münden.",
+      "id": "news_d351150c-7338-4469-9e50-d9a13f17e4f0",
+      "published": "2026-12-03T07:30:39.055000+01:00",
+      "question": "Warum bremst die syrische Regierung laut Bericht die von Deutschland gewünschten Abschiebungen nach Syrien im Dezember 2026?",
+      "sourceTitle": "Berlin will Syrer abschieben - Damaskus bremst",
+      "topic": "Migrationspolitik",
+      "url": "https://www.tagesschau.de/ausland/asien/syrien-abschiebungen-104.html"
+    },
+    {
+      "answers": [
+        "Es erlaubt ausschließlich Medienhäusern, alle Akten ohne gerichtliche Prüfung zu veröffentlichen.",
+        "Sie sollen die Herausgabe bisher zurückgehaltener oder stark geschwärzter Akten juristisch erzwingen und Unterlagen vollständig nutzen können.",
+        "Es hebt alle laufenden Verfahren automatisch auf und ersetzt sie durch einen Untersuchungsausschuss.",
+        "Es verpflichtet nur private Stiftungen, neue Unterlagen anzulegen, ohne Zugang zu bestehenden Akten."
+      ],
+      "correctIndex": 1,
+      "event": "Epstein-Gesetz im US-Kongress",
+      "eventDate": "",
+      "explanation": "Das Gesetz soll Transparenz schaffen und den Zugang zu Unterlagen im Epstein-Komplex verbessern. Wichtig ist, dass es nicht um sofortige Veröffentlichung geht, sondern um ein rechtliches Instrument zur Aktenherausgabe.",
+      "id": "news_29418958-1edd-4ec7-87d7-e31d9ec55cbb",
+      "published": "2026-12-03T04:54:50.681000+01:00",
+      "question": "Was soll das vom US-Kongress im Dezember 2026 beschlossene Epstein-Gesetz Betroffenen und Ermittlern erleichtern?",
+      "sourceTitle": "Kongress treibt Epstein-Aufarbeitung mit Gesetz voran",
+      "topic": "Aufarbeitung des Epstein-Falls",
+      "url": "https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html"
+    },
+    {
+      "answers": [
+        "Durch ein Freispruchsurteil, das sämtliche Vorwürfe gegen die beiden Männer verwirft.",
+        "Durch ein neues Strafverfahren, das die beiden Männer vor ein Geschworenengericht bringt.",
+        "Durch einen 35-Millionen-Dollar-Vergleich, dem ein US-Richter endgültig zugestimmt hat.",
+        "Durch eine außergerichtliche Entschuldigung ohne finanzielle Regelung."
+      ],
+      "correctIndex": 2,
+      "event": "Vergleich im Epstein-Verfahren",
+      "eventDate": "",
+      "explanation": "Der Bericht beschreibt, dass die Klage mit einem Vergleich abgeschlossen wurde und kein Schuldanerkenntnis vorliegt. Das ist relevant, weil solche Vergleiche oft zivilrechtliche Ansprüche beenden, ohne den Sachverhalt strafrechtlich vollständig zu klären.",
+      "id": "news_26e8cbc6-28ac-4440-bc88-9b0923125a6f",
+      "published": "2026-12-03T05:01:56.236000+01:00",
+      "question": "Wodurch endet die Sammelklage gegen zwei frühere Helfer von Jeffrey Epstein laut Bericht vom Dezember 2026?",
+      "sourceTitle": "35 Millionen Dollar für Epstein-Opfer",
+      "topic": "Zivilrechtliche Aufarbeitung",
+      "url": "https://www.tagesschau.de/ausland/amerika/epstein-opfer-104.html"
+    },
+    {
+      "answers": [
+        "Für Forschungen zur europäischen Raumfahrtgeschichte und zur Mondlandung.",
+        "Für seine Rolle als israelischer Außenminister und Unterhändler in Berlin.",
+        "Für Romane über die deutsche Nachkriegszeit, die mehrfach verfilmt wurden.",
+        "Für seine Arbeiten zur Geschichte der Juden in Deutschland und für seine Lehre an der Hebräischen Universität."
+      ],
+      "correctIndex": 3,
+      "event": "Tod von Moshe Zimmermann",
+      "eventDate": "",
+      "explanation": "Zimmermann prägte die Forschung zur deutsch-jüdischen Geschichte und lehrte viele Jahre in Jerusalem. Der Bericht macht damit deutlich, warum sein Tod auch für die Geschichtswissenschaft bedeutsam ist.",
+      "id": "news_2c9d23dc-96c8-4eee-ac75-75b991e78d3f",
+      "published": "2026-12-03T04:13:58.083000+01:00",
+      "question": "Wofür war der im Dezember 2026 gestorbene Historiker Moshe Zimmermann vor allem bekannt?",
+      "sourceTitle": "Israelischer Historiker Moshe Zimmermann ist tot",
+      "topic": "Historiker und Erinnerungskultur",
+      "url": "https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html"
+    },
+    {
+      "answers": [
+        "Ein Fahrzeug wurde nicht wie vorgesehen gestoppt, obwohl die Schleusenanlage genau dafür gedacht war.",
+        "Ein Feuerwerk löste versehentlich eine Massenpanik aus, weil die Lautsprecheranlage ausfiel.",
+        "Eine Brücke wurde gesperrt, sodass Besucher mehrere Stunden nicht mehr das Gelände verlassen konnten.",
+        "Die gesamte Anlage blieb monatelang außer Betrieb, weil sie erst gebaut werden musste."
+      ],
+      "correctIndex": 0,
+      "event": "Panne am Halleschen Weihnachtsmarkt",
+      "eventDate": "",
+      "explanation": "Der Vorfall zeigt, wie anfällig technische Schutzsysteme sein können, auch wenn niemand verletzt wurde. Er ist besonders relevant, weil Sicherheitskonzepte bei Weihnachtsmärkten seit früheren Anschlägen stark im Fokus stehen.",
+      "id": "news_4b7ba01b-920b-45c3-821d-adaa86bf7125",
+      "published": "2026-12-03T08:35:14.720000+01:00",
+      "question": "Was ist bei der Sicherheitsanlage am Halleschen Weihnachtsmarkt Ende November 2026 passiert?",
+      "sourceTitle": "Panne auf Halles Weihnachtsmarkt: Sicherheitsanlage hält Transporter nicht auf",
+      "topic": "Sicherheitskonzept",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/halle/halle/auto-polizei-schleuse,sicherheitspanne-weihnachtsmarkt-100.html"
+    },
+    {
+      "answers": [
+        "Sie erlaubt Forschung nur mit direktem Bezug zur Landesverteidigung.",
+        "Sie verpflichtet zu Forschung, Lehre und Studium ausschließlich für friedliche Zwecke.",
+        "Sie schreibt vor, dass alle Hochschulen nur noch online lehren dürfen.",
+        "Sie verbietet die Zusammenarbeit mit ausländischen Universitäten grundsätzlich."
+      ],
+      "correctIndex": 1,
+      "event": "Streit um Bremer Zivilklausel",
+      "eventDate": "2026-12-03",
+      "explanation": "Die Zivilklausel ist eine Regelung im Bremer Hochschulgesetz, die Forschung und Lehre auf friedliche Zwecke festlegt. Der Streit zeigt, wie stark Wissenschaftsfreiheit und politische Vorgaben bei Militärforschung aufeinandertreffen.",
+      "id": "news_tagesschau_fm-story-id-3abefb80-e337-4500-b4f0-ff9da9da3855-nimex",
+      "published": "2026-12-03T07:47:00+01:00",
+      "question": "Im Dezember 2026 wollen CDU und FDP in Bremen gegen die sogenannte Zivilklausel klagen. Was regelt diese Klausel an den Hochschulen bisher?",
+      "sourceTitle": "Streit um Militärforschung: Opposition klagt gegen Bremer Zivilklausel",
+      "topic": "Hochschulpolitik",
+      "url": "https://www.tagesschau.de/inland/regional/bremen/rb-cdu-und-fdp-klagen-gegen-militaer-foschungsverbot-an-bremer-hochschulen-100.html"
+    },
+    {
+      "answers": [
+        "Ob Baden-Württemberg seine Wälder künftig an private Investoren verkauft.",
+        "Ob im Land alle Kohlekraftwerke sofort auf Erdgas umgestellt werden müssen.",
+        "Ob das Land zusätzliche Maßnahmen für mehr Klimaschutz beschließen muss.",
+        "Ob die Landesregierung ihre Klimaziele freiwillig ohne weitere Kontrolle veröffentlichen darf."
+      ],
+      "correctIndex": 2,
+      "event": "Klimaklage in Baden-Württemberg",
+      "eventDate": "",
+      "explanation": "Im Kern prüft das Gericht, ob die Landesregierung mehr für den Klimaschutz tun muss, weil die eigenen Ziele verfehlt werden könnten. Solche Verfahren machen sichtbar, wie Klimapolitik rechtlich eingefordert werden kann.",
+      "id": "news_tagesschau_fm-story-swr-4da2fa77-fc25-3150-899b-4b706d2fad85",
+      "published": "2026-12-03T05:48:25+01:00",
+      "question": "Am 3. Dezember 2026 beschäftigt sich der Verwaltungsgerichtshof in Mannheim mit Baden-Württembergs Klimazielen. Worum geht es in dem Verfahren vor allem?",
+      "sourceTitle": "Wegen verfehlter Klimaziele vor Gericht: Wie viel Verantwortung trägt die Landesregierung in BW?",
+      "topic": "Klimaschutz",
+      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-wegen-verfehlter-klimaziele-vor-gericht-wie-viel-verantwortung-traegt-die-landesregierung-in-bw-100.html"
+    }
+  ],
+  "validFrom": "2026-12-03T00:00:00+01:00",
+  "validUntil": "2026-12-04T00:00:00+01:00"
+}

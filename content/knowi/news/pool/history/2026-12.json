@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "answers": [
+        "Die erste zivile Hinrichtung in den USA seit 65 Jahren",
+        "Die erste US-Exekution per Giftspritze seit Jahrzehnten",
+        "Die erste Militärhinrichtung in den USA seit 65 Jahren und die erste durch ein US-Militär-Erschießungskommando seit dem Zweiten Weltkrieg",
+        "Die erste Hinrichtung ohne Berufungsmöglichkeit"
+      ],
+      "aspect": "historical_firsts",
+      "canonicalId": "knowi_news_92176b66_df90_5fce_a19e_c6ced65223de",
+      "category": "history",
+      "correctIndex": 2,
+      "difficulty": "medium",
+      "editionDate": "2026-12-03",
+      "event": "Hinrichtung von Nidal Hasan",
+      "eventDate": "",
+      "explanation": "Der Bericht sagt, dass es laut Death Penalty Information Center die erste Militärhinrichtung in den USA seit 65 Jahren und zugleich die erste Exekution durch ein Erschießungskommando des US-Militärs seit dem Zweiten Weltkrieg wäre.",
+      "family": "historical_dates",
+      "id": "news_92176b66-df90-5fce-a19e-c6ced65223de",
+      "newsOrigin": "news_98232f9d-514a-49bd-9722-1ca50ea9edba",
+      "published": "2026-12-03T06:35:43.375000+01:00",
+      "question": "Was wäre an der für Nidal Hasan angekündigten Hinrichtung historisch besonders?",
+      "sourceTitle": "US-Berufungsgericht erlaubt Militärhinrichtung",
+      "subject": "military_executions",
+      "subtopic": "twentieth_century",
+      "topic": "US-Militärjustiz",
+      "url": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html"
+    }
+  ]
+}

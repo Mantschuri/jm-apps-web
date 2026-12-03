@@ -1,187 +1,187 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "items": [
     {
       "answers": [
-        "Weil der bisherige Namensgeber mit rassistischen und homophoben Aussagen in Verbindung steht.",
-        "Weil der Flughafen wegen eines neuen Sicherheitskonzepts einen moderneren Namen erhalten soll.",
-        "Weil der Flughafen in eine andere Stadt verlegt wird und deshalb seinen alten Namen verliert.",
-        "Weil der Name nach einer Fusion mit einem benachbarten Regionalflughafen doppelt vergeben war."
-      ],
-      "correctIndex": 0,
-      "event": "Umbenennung des John-Wayne-Flughafens",
-      "eventDate": "",
-      "explanation": "Der Flughafen trug jahrzehntelang den Namen John Wayne, doch seine rassistischen und homophoben Aussagen lösten die Umbenennungsdebatte aus. Die Nachricht zeigt, wie öffentliche Namen heute stärker an gesellschaftlichen Werten gemessen werden.",
-      "id": "news_558b6e9a-f0b8-40cd-b654-8aa09cfa2319",
-      "published": "2026-12-02T09:17:07.308000+01:00",
-      "question": "Warum soll der Flughafen im kalifornischen Orange County nach der Debatte im Dezember 2026 umbenannt werden?",
-      "sourceTitle": "John-Wayne-Flughafen wird umbenannt",
-      "topic": "Kritische Erinnerungskultur und Namensgebung im öffentlichen Raum",
-      "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-flughafen-umbennung-100.html"
-    },
-    {
-      "answers": [
-        "Nur Diesel soll gedeckelt werden, Benzin aber nicht.",
-        "Autobahntankstellen werden nun ausdrücklich mit einbezogen.",
-        "Der Staat hebt die Preise werktags automatisch an, um Engpässe zu vermeiden.",
-        "Die Regel gilt nur für elektrische Ladepunkte an Tankstellen."
+        "Die ukrainische Regierung meldete ausschließlich Sachschäden, aber keine weiteren Opfer in den betroffenen Regionen.",
+        "Die Zahl der Todesopfer stieg landesweit auf mindestens 24, weil auch Kiew, Umgebung und Charkiw betroffen waren.",
+        "Die Angriffe führten vor allem zu einem großflächigen Stromausfall in ganz Europa, ohne Verletzte in der Ukraine.",
+        "Die Kämpfe verlagerten sich nur an die Frontlinie, während Städte und Botschaften unbeschädigt blieben."
       ],
       "correctIndex": 1,
-      "event": "Spritpreisdeckel beschlossen",
+      "event": "Russische Angriffe auf die Ukraine",
       "eventDate": "",
-      "explanation": "Die Regierung hat die Regeln nachgeschärft und Autobahntankstellen in den Entwurf aufgenommen. Der Fall erklärt, wie Preisregulierung über eine gesetzliche Obergrenze funktionieren soll und warum die Regelung politisch umkämpft ist.",
-      "id": "news_5b5fc3a5-acde-45e5-9985-b1ba1ae29fbe",
-      "published": "2026-12-02T12:42:11.777000+01:00",
-      "question": "Was ist an dem im Dezember 2026 beschlossenen Spritpreisdeckel der Bundesregierung neu gegenüber den ersten Plänen?",
-      "sourceTitle": "Kabinett bringt verschärften Spritpreisdeckel auf den Weg",
-      "topic": "Wie staatliche Preisdeckel an Tankstellen funktionieren",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/beschluss-spritpreisdeckel-100.html"
+      "explanation": "Der Bericht ordnet die Angriffe als neue Eskalation ein und nennt ausdrücklich die gestiegene Opferzahl. Für das Verständnis wichtig ist, dass nicht nur Frontgebiete, sondern auch zivile Ziele in mehreren Städten betroffen waren.",
+      "id": "news_94edc1aa-24b2-46d6-94b5-a73a81be1333",
+      "published": "2026-12-03T08:46:07.857000+01:00",
+      "question": "Welche Folge der russischen Angriffe vom 2. Dezember 2026 wird in dem Bericht besonders hervorgehoben, nachdem mehrere ukrainische Städte getroffen wurden?",
+      "sourceTitle": "Zahl der Toten nach russischen Angriffen gestiegen",
+      "topic": "Folgen der Angriffe",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html"
     },
     {
       "answers": [
-        "An einem Tag wurden bundesweit mehr als 30 Millionen Pakete zugestellt.",
-        "Der Paketverkehr brach ein, weil die Sortieranlagen wegen Überlastung stillstanden.",
-        "Binnen 24 Stunden wurden in Deutschland rund 13 Millionen Pakete sortiert.",
-        "Zum ersten Mal wurden alle Sendungen ausschließlich per Drohne transportiert."
+        "Jeder Autofahrer muss künftig zusätzlich einen internationalen Führerschein in Papierform mitführen.",
+        "Die Mitgliedstaaten schaffen alle Fahrzeugpapiere ab, sodass Kontrollen ganz ohne Zulassungsnachweis auskommen.",
+        "Der Fahrzeugschein soll künftig auch digital auf dem Smartphone anerkannt werden, statt nur in Papierform.",
+        "Digitale Fahrzeugscheine gelten nur für Mietwagen, nicht für private Autos."
       ],
       "correctIndex": 2,
-      "event": "DHL-Paketrekord nach Black Friday",
+      "event": "Digitale Fahrzeugscheine in der EU",
       "eventDate": "",
-      "explanation": "DHL verzeichnete einen neuen Tageshöchstwert beim Sortieren von Paketen. Der Bericht macht deutlich, wie stark Rabattaktionen und das Weihnachtsgeschäft die Logistik belasten können.",
-      "id": "news_52c1065e-1264-4055-85d4-9f4cbb46a19c",
-      "published": "2026-12-02T15:30:26.275000+01:00",
-      "question": "Welchen Rekord meldete DHL nach den Rabattaktionen rund um den Black Friday im November 2026?",
-      "sourceTitle": "Neuer Paket-Rekord nach dem Black Friday",
-      "topic": "Logistikspitzen im Weihnachtsgeschäft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/dhl-pakete-rekord-100.html"
+      "explanation": "Die Einigung soll grenzüberschreitende Kontrollen vereinfachen und zugleich Betrug mit Fahrzeugen erschweren. Relevant ist dabei, dass die digitale Form EU-weit anerkannt werden muss, allerdings erst nach einer Übergangsfrist.",
+      "id": "news_a30f5575-cf0e-4ac8-a239-47b12e948b60",
+      "published": "2026-12-03T07:26:18.286000+01:00",
+      "question": "Worauf haben sich EU-Unterhändler im Dezember 2026 bei der Anerkennung von Fahrzeugscheinen geeinigt, damit Reisen in andere Mitgliedstaaten einfacher werden?",
+      "sourceTitle": "Digitale Fahrzeugscheine sollen EU-weit gelten",
+      "topic": "EU-Verkehrsregeln",
+      "url": "https://www.tagesschau.de/ausland/europa/digitaler-fahrzeugschein-102.html"
     },
     {
       "answers": [
-        "Ein neues Verfahren, mit dem man jede Gleichung ohne Rechenregeln lösen kann.",
-        "Den Nachweis, dass klassische Mathematikprogramme künftig verboten werden sollten.",
-        "Eine vollständige Liste aller bislang unbekannten Primzahlen.",
-        "Einen Beweis für die Riemannsche Vermutung, also für ein seit langem offenes Problem."
+        "Es handelt sich um die erste zivile Hinrichtung in den USA seit 65 Jahren, die von einem Bundesstaat vollstreckt wird.",
+        "Die Strafe wäre die erste US-Exekution überhaupt, die nicht per Giftspritze, sondern per Erschießungskommando erfolgt.",
+        "Es wäre die erste Militärverurteilung in den USA seit 65 Jahren, bei der keine Berufung möglich ist.",
+        "Es wäre die erste Militärhinrichtung in den USA seit 65 Jahren und zugleich die erste Exekution durch ein US-Militär-Erschießungskommando seit dem Zweiten Weltkrieg."
       ],
       "correctIndex": 3,
-      "event": "KI-Beweis zur Riemannschen Vermutung",
+      "event": "Hinrichtung von Nidal Hasan",
       "eventDate": "",
-      "explanation": "Laut Bericht wurde mit KI ein Beweis für die Riemannsche Vermutung vorgelegt, ein berühmtes offenes Problem. Das ist wichtig, weil es zeigt, wie KI wissenschaftliche Forschung in Grundlagenfächern verändern könnte.",
-      "id": "news_458f2dc3-7329-4f29-a733-1c9b4d338cc2",
-      "published": "2026-12-02T08:45:44.233000+01:00",
-      "question": "Was hat das KI-Unternehmen Anthropic nach dem Bericht vom Dezember 2026 mit einem neuen Modell in der Mathematik vorgelegt?",
-      "sourceTitle": "Bedroht Künstliche Intelligenz die Mathematik?",
-      "topic": "Künstliche Intelligenz und mathematische Forschung",
-      "url": "https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html"
+      "explanation": "Der Bericht erklärt den historischen Ausnahmecharakter dieser angekündigten Militärhinrichtung. Entscheidend ist die Kombination aus langer Pause und der besonderen Form der Vollstreckung.",
+      "id": "news_98232f9d-514a-49bd-9722-1ca50ea9edba",
+      "published": "2026-12-03T06:35:43.375000+01:00",
+      "question": "Was macht die vom US-Militär für den 5. Dezember 2026 angekündigte Strafe gegen Nidal Hasan historisch besonders?",
+      "sourceTitle": "US-Berufungsgericht erlaubt Militärhinrichtung",
+      "topic": "US-Militärjustiz",
+      "url": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html"
     },
     {
       "answers": [
-        "20.000 Euro",
-        "7.000 Euro",
-        "40.000 Euro",
-        "60.000 Euro"
+        "Sie knüpft Rückführungen daran, dass sich die Lage im Land zuerst deutlich verbessert.",
+        "Sie akzeptiert nur Abschiebungen aus EU-Staaten, nicht aber aus Deutschland.",
+        "Sie verlangt, dass Deutschland vorher alle Visabeschränkungen für syrische Studierende aufhebt.",
+        "Sie lehnt Abschiebungen ab, weil Syrien bereits ein bilaterales Freizügigkeitsabkommen mit Deutschland hat."
       ],
       "correctIndex": 0,
-      "event": "Mehr Förderung für Butcher Jam",
+      "event": "Debatte über Syrien-Abschiebungen",
       "eventDate": "",
-      "explanation": "Die Stadt erhöht die Förderung auf 20.000 Euro. Die Nachricht zeigt, wie Kommunen Kultur- und Sportveranstaltungen unterstützen, wenn sie als Treffpunkt für verschiedene Gruppen gelten.",
-      "id": "news_14641926-c955-43f6-aee0-41dbba2adcc6",
-      "published": "2026-12-02T09:37:57.234000+01:00",
-      "question": "Wie viel Förderung erhält das Sport- und Kulturfestival Butcher Jam im Jahr 2027 von der Stadt Flensburg?",
-      "sourceTitle": "Butcher Jam: Flensburg gibt mehr Geld für das Festival",
-      "topic": "Kommunale Kulturförderung in Flensburg",
-      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/flensburg_nordfriesland_schleswig-flensburg/butcher-jam-flensburg-gibt-mehr-geld-fuer-festival,regionflensburgnews-3960.html"
+      "explanation": "Der Beitrag zeigt den Unterschied zwischen deutscher Rückführungsabsicht und syrischer Zustimmungspflicht. Damit wird verständlich, warum politische Ziele nicht automatisch in tatsächliche Abschiebungen münden.",
+      "id": "news_d351150c-7338-4469-9e50-d9a13f17e4f0",
+      "published": "2026-12-03T07:30:39.055000+01:00",
+      "question": "Warum bremst die syrische Regierung laut Bericht die von Deutschland gewünschten Abschiebungen nach Syrien im Dezember 2026?",
+      "sourceTitle": "Berlin will Syrer abschieben - Damaskus bremst",
+      "topic": "Migrationspolitik",
+      "url": "https://www.tagesschau.de/ausland/asien/syrien-abschiebungen-104.html"
     },
     {
       "answers": [
-        "Weil die OPEC eine neue Steuer auf alle Tankstellenimporte beschlossen hatte.",
-        "Weil Angriffe auf Öltanker im Persischen Golf die Versorgungslage verunsicherten.",
-        "Weil der Winter in Europa überraschend ausgefallen war und niemand mehr heizen musste.",
-        "Weil große Förderländer ihre Produktion freiwillig verdoppelt hatten."
+        "Es erlaubt ausschließlich Medienhäusern, alle Akten ohne gerichtliche Prüfung zu veröffentlichen.",
+        "Sie sollen die Herausgabe bisher zurückgehaltener oder stark geschwärzter Akten juristisch erzwingen und Unterlagen vollständig nutzen können.",
+        "Es hebt alle laufenden Verfahren automatisch auf und ersetzt sie durch einen Untersuchungsausschuss.",
+        "Es verpflichtet nur private Stiftungen, neue Unterlagen anzulegen, ohne Zugang zu bestehenden Akten."
       ],
       "correctIndex": 1,
-      "event": "Ölpreise steigen nach Angriffen im Persischen Golf",
+      "event": "Epstein-Gesetz im US-Kongress",
       "eventDate": "",
-      "explanation": "Die Nachricht verknüpft die Preisanstiege mit Angriffen auf Schiffe in der Straße von Hormus. Sie zeigt, wie stark geopolitische Spannungen die Energiemärkte beeinflussen können.",
-      "id": "news_20372c8c-e7af-4327-a1f3-4bc21489887a",
-      "published": "2026-12-02T14:07:03.705000+01:00",
-      "question": "Warum legten die Ölpreise Anfang Dezember 2026 wieder zu?",
-      "sourceTitle": "Ölpreise legen wieder zu",
-      "topic": "Energiepreise und geopolitische Risiken",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-boerse-marktbericht-100.html"
+      "explanation": "Das Gesetz soll Transparenz schaffen und den Zugang zu Unterlagen im Epstein-Komplex verbessern. Wichtig ist, dass es nicht um sofortige Veröffentlichung geht, sondern um ein rechtliches Instrument zur Aktenherausgabe.",
+      "id": "news_29418958-1edd-4ec7-87d7-e31d9ec55cbb",
+      "published": "2026-12-03T04:54:50.681000+01:00",
+      "question": "Was soll das vom US-Kongress im Dezember 2026 beschlossene Epstein-Gesetz Betroffenen und Ermittlern erleichtern?",
+      "sourceTitle": "Kongress treibt Epstein-Aufarbeitung mit Gesetz voran",
+      "topic": "Aufarbeitung des Epstein-Falls",
+      "url": "https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html"
     },
     {
       "answers": [
-        "Ein überraschender Verzicht der US-Notenbank auf jede Zinspolitik.",
-        "Ein weltweiter Stopp des Chip-Handels mit asiatischen Börsen.",
-        "Steigende Ölpreise durch erneute Angriffe auf Öltanker im Persischen Golf.",
-        "Ein staatliches Verbot von Aktienrückkäufen in Deutschland."
+        "Durch ein Freispruchsurteil, das sämtliche Vorwürfe gegen die beiden Männer verwirft.",
+        "Durch ein neues Strafverfahren, das die beiden Männer vor ein Geschworenengericht bringt.",
+        "Durch einen 35-Millionen-Dollar-Vergleich, dem ein US-Richter endgültig zugestimmt hat.",
+        "Durch eine außergerichtliche Entschuldigung ohne finanzielle Regelung."
       ],
       "correctIndex": 2,
-      "event": "DAX-Erholung am Aktienmarkt",
+      "event": "Vergleich im Epstein-Verfahren",
       "eventDate": "",
-      "explanation": "Der Bericht nennt die Ölpreise als zurückkehrenden Kursfaktor, ausgelöst durch Angriffe auf Tanker. Das ist ein Beispiel dafür, wie geopolitische Nachrichten schnell auf Finanzmärkte durchschlagen.",
-      "id": "news_6b58bd78-88ef-4be7-8dd6-9b3829bec8e5",
-      "published": "2026-12-02T10:48:26.199000+01:00",
-      "question": "Welcher Faktor rückte laut Marktbericht vom Dezember 2026 wieder stärker in den Blick der Anleger und belastete den DAX?",
-      "sourceTitle": "DAX setzt Erholung fort",
-      "topic": "Börsenentwicklung und Marktstimmung",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html"
+      "explanation": "Der Bericht beschreibt, dass die Klage mit einem Vergleich abgeschlossen wurde und kein Schuldanerkenntnis vorliegt. Das ist relevant, weil solche Vergleiche oft zivilrechtliche Ansprüche beenden, ohne den Sachverhalt strafrechtlich vollständig zu klären.",
+      "id": "news_26e8cbc6-28ac-4440-bc88-9b0923125a6f",
+      "published": "2026-12-03T05:01:56.236000+01:00",
+      "question": "Wodurch endet die Sammelklage gegen zwei frühere Helfer von Jeffrey Epstein laut Bericht vom Dezember 2026?",
+      "sourceTitle": "35 Millionen Dollar für Epstein-Opfer",
+      "topic": "Zivilrechtliche Aufarbeitung",
+      "url": "https://www.tagesschau.de/ausland/amerika/epstein-opfer-104.html"
     },
     {
       "answers": [
-        "Etwa zehn Cent pro Liter",
-        "Etwa ein Euro pro Liter",
-        "Es wird überhaupt keine Preisänderung geben, weil der Deckel nie greift.",
-        "Etwa ein Cent pro Liter"
+        "Für Forschungen zur europäischen Raumfahrtgeschichte und zur Mondlandung.",
+        "Für seine Rolle als israelischer Außenminister und Unterhändler in Berlin.",
+        "Für Romane über die deutsche Nachkriegszeit, die mehrfach verfilmt wurden.",
+        "Für seine Arbeiten zur Geschichte der Juden in Deutschland und für seine Lehre an der Hebräischen Universität."
       ],
       "correctIndex": 3,
-      "event": "RWI erwartet kaum Entlastung durch Spritpreisdeckel",
+      "event": "Tod von Moshe Zimmermann",
       "eventDate": "",
-      "explanation": "Das RWI erwartet nur eine sehr geringe Wirkung, weil der Deckel nur selten greifen dürfte. Die Meldung erklärt damit den Unterschied zwischen politischer Ankündigung und tatsächlicher Wirkung an der Tankstelle.",
-      "id": "news_1811a45c-9788-485e-ad20-6adc532d44db",
-      "published": "2026-12-02T15:36:18.708000+01:00",
-      "question": "Wie groß fällt die vom RWI erwartete Entlastung durch den Spritpreisdeckel im Schnitt aus?",
-      "sourceTitle": "Spritpreisdeckel sorgt kaum für Entlastung",
-      "topic": "Wirkung staatlicher Preisregulierung",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html"
+      "explanation": "Zimmermann prägte die Forschung zur deutsch-jüdischen Geschichte und lehrte viele Jahre in Jerusalem. Der Bericht macht damit deutlich, warum sein Tod auch für die Geschichtswissenschaft bedeutsam ist.",
+      "id": "news_2c9d23dc-96c8-4eee-ac75-75b991e78d3f",
+      "published": "2026-12-03T04:13:58.083000+01:00",
+      "question": "Wofür war der im Dezember 2026 gestorbene Historiker Moshe Zimmermann vor allem bekannt?",
+      "sourceTitle": "Israelischer Historiker Moshe Zimmermann ist tot",
+      "topic": "Historiker und Erinnerungskultur",
+      "url": "https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html"
     },
     {
       "answers": [
-        "Charkiw",
-        "Lwiw",
-        "Odessa",
-        "Winnyzja"
+        "Ein Fahrzeug wurde nicht wie vorgesehen gestoppt, obwohl die Schleusenanlage genau dafür gedacht war.",
+        "Ein Feuerwerk löste versehentlich eine Massenpanik aus, weil die Lautsprecheranlage ausfiel.",
+        "Eine Brücke wurde gesperrt, sodass Besucher mehrere Stunden nicht mehr das Gelände verlassen konnten.",
+        "Die gesamte Anlage blieb monatelang außer Betrieb, weil sie erst gebaut werden musste."
       ],
       "correctIndex": 0,
-      "event": "Russischer Angriff auf Busbahnhof in Charkiw",
+      "event": "Panne am Halleschen Weihnachtsmarkt",
       "eventDate": "",
-      "explanation": "Der Bericht nennt Charkiw als Ort des Angriffs auf den Busbahnhof. Die Stadt liegt nahe der russischen Grenze und ist seit Beginn des Kriegs immer wieder Ziel schwerer Attacken.",
-      "id": "news_42372502-fd0c-43e3-8545-079d23e22ace",
-      "published": "2026-12-02T15:21:53.211000+01:00",
-      "question": "Welche ukrainische Großstadt war im Dezember 2026 Ziel des russischen Angriffs auf einen Busbahnhof?",
-      "sourceTitle": "Mehrere Tote bei russischem Angriff auf Busbahnhof",
-      "topic": "Kriegslage in der Ukraine",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html"
+      "explanation": "Der Vorfall zeigt, wie anfällig technische Schutzsysteme sein können, auch wenn niemand verletzt wurde. Er ist besonders relevant, weil Sicherheitskonzepte bei Weihnachtsmärkten seit früheren Anschlägen stark im Fokus stehen.",
+      "id": "news_4b7ba01b-920b-45c3-821d-adaa86bf7125",
+      "published": "2026-12-03T08:35:14.720000+01:00",
+      "question": "Was ist bei der Sicherheitsanlage am Halleschen Weihnachtsmarkt Ende November 2026 passiert?",
+      "sourceTitle": "Panne auf Halles Weihnachtsmarkt: Sicherheitsanlage hält Transporter nicht auf",
+      "topic": "Sicherheitskonzept",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/halle/halle/auto-polizei-schleuse,sicherheitspanne-weihnachtsmarkt-100.html"
     },
     {
       "answers": [
-        "Über ein Verbot von Dieselautos in Innenstädten.",
-        "Über einen bundesweiten Höchstpreis für Benzin.",
-        "Über eine neue Maut nur für Lastwagen.",
-        "Über eine Pflicht, Benzin ausschließlich an Autobahntankstellen zu kaufen."
+        "Sie erlaubt Forschung nur mit direktem Bezug zur Landesverteidigung.",
+        "Sie verpflichtet zu Forschung, Lehre und Studium ausschließlich für friedliche Zwecke.",
+        "Sie schreibt vor, dass alle Hochschulen nur noch online lehren dürfen.",
+        "Sie verbietet die Zusammenarbeit mit ausländischen Universitäten grundsätzlich."
       ],
       "correctIndex": 1,
-      "event": "Spritpreisdeckel-Kompromiss",
+      "event": "Streit um Bremer Zivilklausel",
+      "eventDate": "2026-12-03",
+      "explanation": "Die Zivilklausel ist eine Regelung im Bremer Hochschulgesetz, die Forschung und Lehre auf friedliche Zwecke festlegt. Der Streit zeigt, wie stark Wissenschaftsfreiheit und politische Vorgaben bei Militärforschung aufeinandertreffen.",
+      "id": "news_tagesschau_fm-story-id-3abefb80-e337-4500-b4f0-ff9da9da3855-nimex",
+      "published": "2026-12-03T07:47:00+01:00",
+      "question": "Im Dezember 2026 wollen CDU und FDP in Bremen gegen die sogenannte Zivilklausel klagen. Was regelt diese Klausel an den Hochschulen bisher?",
+      "sourceTitle": "Streit um Militärforschung: Opposition klagt gegen Bremer Zivilklausel",
+      "topic": "Hochschulpolitik",
+      "url": "https://www.tagesschau.de/inland/regional/bremen/rb-cdu-und-fdp-klagen-gegen-militaer-foschungsverbot-an-bremer-hochschulen-100.html"
+    },
+    {
+      "answers": [
+        "Ob Baden-Württemberg seine Wälder künftig an private Investoren verkauft.",
+        "Ob im Land alle Kohlekraftwerke sofort auf Erdgas umgestellt werden müssen.",
+        "Ob das Land zusätzliche Maßnahmen für mehr Klimaschutz beschließen muss.",
+        "Ob die Landesregierung ihre Klimaziele freiwillig ohne weitere Kontrolle veröffentlichen darf."
+      ],
+      "correctIndex": 2,
+      "event": "Klimaklage in Baden-Württemberg",
       "eventDate": "",
-      "explanation": "Die Bundesregierung arbeitete an einem Spritpreisdeckel, also an einer Obergrenze für Benzinpreise. Solche Eingriffe sollen extreme Preisspitzen begrenzen und Verbraucher entlasten.",
-      "id": "news_84f62335-8730-4487-a8bd-3422fdde5ec8",
-      "published": "2026-12-02T09:07:30.901000+01:00",
-      "question": "Worüber wollte das Bundeskabinett am 2. Dezember 2026 einen Kompromiss beraten, nachdem Union und SPD sich geeinigt hatten?",
-      "sourceTitle": "Kabinett berät über Kompromiss zum Spritpreisdeckel",
-      "topic": "Energiepolitik",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bundeskabinett-spritpreisdeckel-102.html"
+      "explanation": "Im Kern prüft das Gericht, ob die Landesregierung mehr für den Klimaschutz tun muss, weil die eigenen Ziele verfehlt werden könnten. Solche Verfahren machen sichtbar, wie Klimapolitik rechtlich eingefordert werden kann.",
+      "id": "news_tagesschau_fm-story-swr-4da2fa77-fc25-3150-899b-4b706d2fad85",
+      "published": "2026-12-03T05:48:25+01:00",
+      "question": "Am 3. Dezember 2026 beschäftigt sich der Verwaltungsgerichtshof in Mannheim mit Baden-Württembergs Klimazielen. Worum geht es in dem Verfahren vor allem?",
+      "sourceTitle": "Wegen verfehlter Klimaziele vor Gericht: Wie viel Verantwortung trägt die Landesregierung in BW?",
+      "topic": "Klimaschutz",
+      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-wegen-verfehlter-klimaziele-vor-gericht-wie-viel-verantwortung-traegt-die-landesregierung-in-bw-100.html"
     }
   ],
-  "validFrom": "2026-12-02T00:00:00+01:00",
-  "validUntil": "2026-12-03T00:00:00+01:00"
+  "validFrom": "2026-12-03T00:00:00+01:00",
+  "validUntil": "2026-12-04T00:00:00+01:00"
 }

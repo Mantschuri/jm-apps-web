@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "answers": [
+        "Nur Papierdokumente",
+        "Nur Mietwagen-Papiere",
+        "Auch digitale Fahrzeugscheine",
+        "Gar keine Zulassungsnachweise"
+      ],
+      "aspect": "digital_recognition",
+      "canonicalId": "knowi_news_c61b6f0d_757e_5989_9aaf_6438db2742c6",
+      "category": "geography",
+      "correctIndex": 2,
+      "difficulty": "easy",
+      "editionDate": "2026-12-03",
+      "event": "Digitale Fahrzeugscheine in der EU",
+      "eventDate": "",
+      "explanation": "Laut Bericht sollen alle EU-Staaten künftig auch digitale Fahrzeugscheine anerkennen; auf dem Smartphone vorzuzeigen soll dann nach einer Übergangsfrist ausreichen.",
+      "family": "intermodal_multiple_transport_modes",
+      "id": "news_c61b6f0d-757e-5989-9aaf-6438db2742c6",
+      "newsOrigin": "news_a30f5575-cf0e-4ac8-a239-47b12e948b60",
+      "published": "2026-12-03T07:26:18.286000+01:00",
+      "question": "Was sollen EU-Staaten künftig beim Fahrzeugschein anerkennen?",
+      "sourceTitle": "Digitale Fahrzeugscheine sollen EU-weit gelten",
+      "subject": "vehicle_documents",
+      "subtopic": "practical_water_land_city_transport",
+      "topic": "EU-Verkehrsregeln",
+      "url": "https://www.tagesschau.de/ausland/europa/digitaler-fahrzeugschein-102.html"
+    }
+  ]
+}

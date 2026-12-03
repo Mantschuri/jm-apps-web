@@ -1,25 +1,25 @@
 {
-  "available": 30,
-  "editions": 3,
+  "available": 40,
+  "editions": 4,
   "items": [
     {
       "answers": [
-        "Ein neues Verfahren, mit dem man jede Gleichung ohne Rechenregeln lösen kann.",
-        "Den Nachweis, dass klassische Mathematikprogramme künftig verboten werden sollten.",
-        "Eine vollständige Liste aller bislang unbekannten Primzahlen.",
-        "Einen Beweis für die Riemannsche Vermutung, also für ein seit langem offenes Problem."
+        "Die ukrainische Regierung meldete ausschließlich Sachschäden, aber keine weiteren Opfer in den betroffenen Regionen.",
+        "Die Zahl der Todesopfer stieg landesweit auf mindestens 24, weil auch Kiew, Umgebung und Charkiw betroffen waren.",
+        "Die Angriffe führten vor allem zu einem großflächigen Stromausfall in ganz Europa, ohne Verletzte in der Ukraine.",
+        "Die Kämpfe verlagerten sich nur an die Frontlinie, während Städte und Botschaften unbeschädigt blieben."
       ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-02",
-      "event": "KI-Beweis zur Riemannschen Vermutung",
+      "correctIndex": 1,
+      "editionDate": "2026-12-03",
+      "event": "Russische Angriffe auf die Ukraine",
       "eventDate": "",
-      "explanation": "Laut Bericht wurde mit KI ein Beweis für die Riemannsche Vermutung vorgelegt, ein berühmtes offenes Problem. Das ist wichtig, weil es zeigt, wie KI wissenschaftliche Forschung in Grundlagenfächern verändern könnte.",
-      "id": "news_458f2dc3-7329-4f29-a733-1c9b4d338cc2",
-      "published": "2026-12-02T08:45:44.233000+01:00",
-      "question": "Was hat das KI-Unternehmen Anthropic nach dem Bericht vom Dezember 2026 mit einem neuen Modell in der Mathematik vorgelegt?",
-      "sourceTitle": "Bedroht Künstliche Intelligenz die Mathematik?",
-      "topic": "Künstliche Intelligenz und mathematische Forschung",
-      "url": "https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html"
+      "explanation": "Der Bericht ordnet die Angriffe als neue Eskalation ein und nennt ausdrücklich die gestiegene Opferzahl. Für das Verständnis wichtig ist, dass nicht nur Frontgebiete, sondern auch zivile Ziele in mehreren Städten betroffen waren.",
+      "id": "news_94edc1aa-24b2-46d6-94b5-a73a81be1333",
+      "published": "2026-12-03T08:46:07.857000+01:00",
+      "question": "Welche Folge der russischen Angriffe vom 2. Dezember 2026 wird in dem Bericht besonders hervorgehoben, nachdem mehrere ukrainische Städte getroffen wurden?",
+      "sourceTitle": "Zahl der Toten nach russischen Angriffen gestiegen",
+      "topic": "Folgen der Angriffe",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html"
     },
     {
       "answers": [
@@ -42,22 +42,22 @@
     },
     {
       "answers": [
-        "Vor lebensbedrohlichen Überschwemmungen und möglichen Erdrutschen.",
-        "Vor einer langanhaltenden Dürre ohne jeglichen Niederschlag.",
-        "Vor einer Schneelawine in den Vororten der Stadt.",
-        "Vor einem Erdbeben mit unmittelbarer Küstenabsenkung."
+        "Ein neues Verfahren, mit dem man jede Gleichung ohne Rechenregeln lösen kann.",
+        "Den Nachweis, dass klassische Mathematikprogramme künftig verboten werden sollten.",
+        "Eine vollständige Liste aller bislang unbekannten Primzahlen.",
+        "Einen Beweis für die Riemannsche Vermutung, also für ein seit langem offenes Problem."
       ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-01",
-      "event": "Sturmwarnung für Los Angeles",
+      "correctIndex": 3,
+      "editionDate": "2026-12-02",
+      "event": "KI-Beweis zur Riemannschen Vermutung",
       "eventDate": "",
-      "explanation": "Der Artikel beschreibt außergewöhnlich starke Regenfälle mit Gefahr für Überschwemmungen, Stromausfälle und Schlammlawinen. Das ist relevant, weil Extremwetter in Brandgebieten besonders gefährlich werden kann.",
-      "id": "news_85232a7e-f7ed-4fcd-a6b6-3562f42854bb",
-      "published": "2026-12-01T08:44:17.205000+01:00",
-      "question": "Wovor warnen die Behörden in Los Angeles Anfang Dezember 2026 im Zusammenhang mit dem Sturm?",
-      "sourceTitle": "Behörden warnen vor lebensbedrohlichen Überschwemmungen",
-      "topic": "Extremwetter",
-      "url": "https://www.tagesschau.de/ausland/amerika/sturmwarnung-los-angeles-100.html"
+      "explanation": "Laut Bericht wurde mit KI ein Beweis für die Riemannsche Vermutung vorgelegt, ein berühmtes offenes Problem. Das ist wichtig, weil es zeigt, wie KI wissenschaftliche Forschung in Grundlagenfächern verändern könnte.",
+      "id": "news_458f2dc3-7329-4f29-a733-1c9b4d338cc2",
+      "published": "2026-12-02T08:45:44.233000+01:00",
+      "question": "Was hat das KI-Unternehmen Anthropic nach dem Bericht vom Dezember 2026 mit einem neuen Modell in der Mathematik vorgelegt?",
+      "sourceTitle": "Bedroht Künstliche Intelligenz die Mathematik?",
+      "topic": "Künstliche Intelligenz und mathematische Forschung",
+      "url": "https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html"
     },
     {
       "answers": [
@@ -80,22 +80,22 @@
     },
     {
       "answers": [
-        "Ein überraschender Verzicht der US-Notenbank auf jede Zinspolitik.",
-        "Ein weltweiter Stopp des Chip-Handels mit asiatischen Börsen.",
-        "Steigende Ölpreise durch erneute Angriffe auf Öltanker im Persischen Golf.",
-        "Ein staatliches Verbot von Aktienrückkäufen in Deutschland."
+        "Vor lebensbedrohlichen Überschwemmungen und möglichen Erdrutschen.",
+        "Vor einer langanhaltenden Dürre ohne jeglichen Niederschlag.",
+        "Vor einer Schneelawine in den Vororten der Stadt.",
+        "Vor einem Erdbeben mit unmittelbarer Küstenabsenkung."
       ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-02",
-      "event": "DAX-Erholung am Aktienmarkt",
+      "correctIndex": 0,
+      "editionDate": "2026-12-01",
+      "event": "Sturmwarnung für Los Angeles",
       "eventDate": "",
-      "explanation": "Der Bericht nennt die Ölpreise als zurückkehrenden Kursfaktor, ausgelöst durch Angriffe auf Tanker. Das ist ein Beispiel dafür, wie geopolitische Nachrichten schnell auf Finanzmärkte durchschlagen.",
-      "id": "news_6b58bd78-88ef-4be7-8dd6-9b3829bec8e5",
-      "published": "2026-12-02T10:48:26.199000+01:00",
-      "question": "Welcher Faktor rückte laut Marktbericht vom Dezember 2026 wieder stärker in den Blick der Anleger und belastete den DAX?",
-      "sourceTitle": "DAX setzt Erholung fort",
-      "topic": "Börsenentwicklung und Marktstimmung",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html"
+      "explanation": "Der Artikel beschreibt außergewöhnlich starke Regenfälle mit Gefahr für Überschwemmungen, Stromausfälle und Schlammlawinen. Das ist relevant, weil Extremwetter in Brandgebieten besonders gefährlich werden kann.",
+      "id": "news_85232a7e-f7ed-4fcd-a6b6-3562f42854bb",
+      "published": "2026-12-01T08:44:17.205000+01:00",
+      "question": "Wovor warnen die Behörden in Los Angeles Anfang Dezember 2026 im Zusammenhang mit dem Sturm?",
+      "sourceTitle": "Behörden warnen vor lebensbedrohlichen Überschwemmungen",
+      "topic": "Extremwetter",
+      "url": "https://www.tagesschau.de/ausland/amerika/sturmwarnung-los-angeles-100.html"
     },
     {
       "answers": [
@@ -156,22 +156,22 @@
     },
     {
       "answers": [
-        "Weil der bisherige Namensgeber mit rassistischen und homophoben Aussagen in Verbindung steht.",
-        "Weil der Flughafen wegen eines neuen Sicherheitskonzepts einen moderneren Namen erhalten soll.",
-        "Weil der Flughafen in eine andere Stadt verlegt wird und deshalb seinen alten Namen verliert.",
-        "Weil der Name nach einer Fusion mit einem benachbarten Regionalflughafen doppelt vergeben war."
+        "Sie erlaubt Forschung nur mit direktem Bezug zur Landesverteidigung.",
+        "Sie verpflichtet zu Forschung, Lehre und Studium ausschließlich für friedliche Zwecke.",
+        "Sie schreibt vor, dass alle Hochschulen nur noch online lehren dürfen.",
+        "Sie verbietet die Zusammenarbeit mit ausländischen Universitäten grundsätzlich."
       ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-02",
-      "event": "Umbenennung des John-Wayne-Flughafens",
-      "eventDate": "",
-      "explanation": "Der Flughafen trug jahrzehntelang den Namen John Wayne, doch seine rassistischen und homophoben Aussagen lösten die Umbenennungsdebatte aus. Die Nachricht zeigt, wie öffentliche Namen heute stärker an gesellschaftlichen Werten gemessen werden.",
-      "id": "news_558b6e9a-f0b8-40cd-b654-8aa09cfa2319",
-      "published": "2026-12-02T09:17:07.308000+01:00",
-      "question": "Warum soll der Flughafen im kalifornischen Orange County nach der Debatte im Dezember 2026 umbenannt werden?",
-      "sourceTitle": "John-Wayne-Flughafen wird umbenannt",
-      "topic": "Kritische Erinnerungskultur und Namensgebung im öffentlichen Raum",
-      "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-flughafen-umbennung-100.html"
+      "correctIndex": 1,
+      "editionDate": "2026-12-03",
+      "event": "Streit um Bremer Zivilklausel",
+      "eventDate": "2026-12-03",
+      "explanation": "Die Zivilklausel ist eine Regelung im Bremer Hochschulgesetz, die Forschung und Lehre auf friedliche Zwecke festlegt. Der Streit zeigt, wie stark Wissenschaftsfreiheit und politische Vorgaben bei Militärforschung aufeinandertreffen.",
+      "id": "news_tagesschau_fm-story-id-3abefb80-e337-4500-b4f0-ff9da9da3855-nimex",
+      "published": "2026-12-03T07:47:00+01:00",
+      "question": "Im Dezember 2026 wollen CDU und FDP in Bremen gegen die sogenannte Zivilklausel klagen. Was regelt diese Klausel an den Hochschulen bisher?",
+      "sourceTitle": "Streit um Militärforschung: Opposition klagt gegen Bremer Zivilklausel",
+      "topic": "Hochschulpolitik",
+      "url": "https://www.tagesschau.de/inland/regional/bremen/rb-cdu-und-fdp-klagen-gegen-militaer-foschungsverbot-an-bremer-hochschulen-100.html"
     },
     {
       "answers": [
@@ -195,5 +195,5 @@
   ],
   "period": "year",
   "start": "2026-01-01",
-  "through": "2026-12-02"
+  "through": "2026-12-03"
 }
