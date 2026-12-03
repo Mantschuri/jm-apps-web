@@ -1,187 +1,187 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
     {
       "answers": [
-        "Die ukrainische Regierung meldete ausschließlich Sachschäden, aber keine weiteren Opfer in den betroffenen Regionen.",
-        "Die Zahl der Todesopfer stieg landesweit auf mindestens 24, weil auch Kiew, Umgebung und Charkiw betroffen waren.",
-        "Die Angriffe führten vor allem zu einem großflächigen Stromausfall in ganz Europa, ohne Verletzte in der Ukraine.",
-        "Die Kämpfe verlagerten sich nur an die Frontlinie, während Städte und Botschaften unbeschädigt blieben."
-      ],
-      "correctIndex": 1,
-      "event": "Russische Angriffe auf die Ukraine",
-      "eventDate": "",
-      "explanation": "Der Bericht ordnet die Angriffe als neue Eskalation ein und nennt ausdrücklich die gestiegene Opferzahl. Für das Verständnis wichtig ist, dass nicht nur Frontgebiete, sondern auch zivile Ziele in mehreren Städten betroffen waren.",
-      "id": "news_94edc1aa-24b2-46d6-94b5-a73a81be1333",
-      "published": "2026-12-03T08:46:07.857000+01:00",
-      "question": "Welche Folge der russischen Angriffe vom 2. Dezember 2026 wird in dem Bericht besonders hervorgehoben, nachdem mehrere ukrainische Städte getroffen wurden?",
-      "sourceTitle": "Zahl der Toten nach russischen Angriffen gestiegen",
-      "topic": "Folgen der Angriffe",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html"
-    },
-    {
-      "answers": [
-        "Jeder Autofahrer muss künftig zusätzlich einen internationalen Führerschein in Papierform mitführen.",
-        "Die Mitgliedstaaten schaffen alle Fahrzeugpapiere ab, sodass Kontrollen ganz ohne Zulassungsnachweis auskommen.",
-        "Der Fahrzeugschein soll künftig auch digital auf dem Smartphone anerkannt werden, statt nur in Papierform.",
-        "Digitale Fahrzeugscheine gelten nur für Mietwagen, nicht für private Autos."
+        "Es wurden mehr Dieselautos als Benziner neu zugelassen.",
+        "Es wurden mehr Wasserstoffautos als Plug-in-Hybride neu zugelassen.",
+        "Es wurden mehr reine Elektroautos als Hybridfahrzeuge neu zugelassen.",
+        "Es wurden mehr Fahrzeuge mit reinem Verbrennungsmotor als Autos mit E-Antrieb neu zugelassen."
       ],
       "correctIndex": 2,
-      "event": "Digitale Fahrzeugscheine in der EU",
+      "event": "Mehr reine E-Autos als Hybride im November",
       "eventDate": "",
-      "explanation": "Die Einigung soll grenzüberschreitende Kontrollen vereinfachen und zugleich Betrug mit Fahrzeugen erschweren. Relevant ist dabei, dass die digitale Form EU-weit anerkannt werden muss, allerdings erst nach einer Übergangsfrist.",
-      "id": "news_a30f5575-cf0e-4ac8-a239-47b12e948b60",
-      "published": "2026-12-03T07:26:18.286000+01:00",
-      "question": "Worauf haben sich EU-Unterhändler im Dezember 2026 bei der Anerkennung von Fahrzeugscheinen geeinigt, damit Reisen in andere Mitgliedstaaten einfacher werden?",
-      "sourceTitle": "Digitale Fahrzeugscheine sollen EU-weit gelten",
-      "topic": "EU-Verkehrsregeln",
-      "url": "https://www.tagesschau.de/ausland/europa/digitaler-fahrzeugschein-102.html"
+      "explanation": "Der Bericht zeigt den laufenden Strukturwandel auf dem deutschen Automarkt: Reine E-Autos haben im November sowohl Hybrid- als auch Plug-in-Hybrid-Modelle überholt. Das ist relevant, weil sich daran Kaufverhalten, Förderpolitik und die Antriebswende ablesen lassen.",
+      "id": "news_50d35462-d4b5-4202-8882-f23d6dadc226",
+      "published": "2026-12-03T14:35:26.365000+01:00",
+      "question": "Was war im November 2026 in Deutschland bei den Neuzulassungen erstmals der Fall, wie das Kraftfahrt-Bundesamt meldete?",
+      "sourceTitle": "Im November mehr reine E-Autos als Hybride verkauft",
+      "topic": "Kfz-Neuzulassungen",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html"
     },
     {
       "answers": [
-        "Es handelt sich um die erste zivile Hinrichtung in den USA seit 65 Jahren, die von einem Bundesstaat vollstreckt wird.",
-        "Die Strafe wäre die erste US-Exekution überhaupt, die nicht per Giftspritze, sondern per Erschießungskommando erfolgt.",
-        "Es wäre die erste Militärverurteilung in den USA seit 65 Jahren, bei der keine Berufung möglich ist.",
-        "Es wäre die erste Militärhinrichtung in den USA seit 65 Jahren und zugleich die erste Exekution durch ein US-Militär-Erschießungskommando seit dem Zweiten Weltkrieg."
+        "Die meisten hätten einen nachgewiesenen medizinischen Nutzen und seien unproblematisch.",
+        "Die meisten seien gesetzlich vorgeschrieben und würden vollständig von den Kassen bezahlt.",
+        "Die meisten seien nur für Privatversicherte geeignet und spielten für gesetzlich Versicherte keine Rolle.",
+        "Die meisten seien eher fragwürdig, und es gebe auch Risiken."
       ],
       "correctIndex": 3,
-      "event": "Hinrichtung von Nidal Hasan",
+      "event": "Medizinischer Dienst kritisiert IGeL-Angebote",
       "eventDate": "",
-      "explanation": "Der Bericht erklärt den historischen Ausnahmecharakter dieser angekündigten Militärhinrichtung. Entscheidend ist die Kombination aus langer Pause und der besonderen Form der Vollstreckung.",
-      "id": "news_98232f9d-514a-49bd-9722-1ca50ea9edba",
-      "published": "2026-12-03T06:35:43.375000+01:00",
-      "question": "Was macht die vom US-Militär für den 5. Dezember 2026 angekündigte Strafe gegen Nidal Hasan historisch besonders?",
-      "sourceTitle": "US-Berufungsgericht erlaubt Militärhinrichtung",
-      "topic": "US-Militärjustiz",
-      "url": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html"
+      "explanation": "IGeL sind Zusatzleistungen, die Patientinnen und Patienten selbst bezahlen. Der Medizinische Dienst will damit aufklären, dass viele dieser Angebote wissenschaftlich nicht gut belegt sind und dass Versicherte Risiken und Nutzen besser kennen sollten.",
+      "id": "news_5365f666-89dd-4d11-b9c2-3a6d8cc720ba",
+      "published": "2026-12-03T16:53:13.289000+01:00",
+      "question": "Wie bewertete der Medizinische Dienst Anfang Dezember 2026 die meisten sogenannten IGeL-Leistungen in Arztpraxen?",
+      "sourceTitle": "\"Mehr Schaden als Nutzen\" bei IGeL-Leistungen",
+      "topic": "Individuelle Gesundheitsleistungen",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/umstrittene-igel-leistungen-gesundheit-100.html"
     },
     {
       "answers": [
-        "Sie knüpft Rückführungen daran, dass sich die Lage im Land zuerst deutlich verbessert.",
-        "Sie akzeptiert nur Abschiebungen aus EU-Staaten, nicht aber aus Deutschland.",
-        "Sie verlangt, dass Deutschland vorher alle Visabeschränkungen für syrische Studierende aufhebt.",
-        "Sie lehnt Abschiebungen ab, weil Syrien bereits ein bilaterales Freizügigkeitsabkommen mit Deutschland hat."
+        "Um eine Regelung, die Export und Wartung europäischer Chipprodukte in den USA kontrollieren soll.",
+        "Um ein Abkommen, das europäische Chipfirmen von allen US-Regeln ausnimmt.",
+        "Um ein Förderprogramm, mit dem die USA europäische Halbleiterhersteller bezuschussen.",
+        "Um ein Verbot, das den Handel mit klassischen Computerchips weltweit beendet."
       ],
       "correctIndex": 0,
-      "event": "Debatte über Syrien-Abschiebungen",
+      "event": "EU-Streit um US-Gesetz zu Chip-Exporten",
       "eventDate": "",
-      "explanation": "Der Beitrag zeigt den Unterschied zwischen deutscher Rückführungsabsicht und syrischer Zustimmungspflicht. Damit wird verständlich, warum politische Ziele nicht automatisch in tatsächliche Abschiebungen münden.",
-      "id": "news_d351150c-7338-4469-9e50-d9a13f17e4f0",
-      "published": "2026-12-03T07:30:39.055000+01:00",
-      "question": "Warum bremst die syrische Regierung laut Bericht die von Deutschland gewünschten Abschiebungen nach Syrien im Dezember 2026?",
-      "sourceTitle": "Berlin will Syrer abschieben - Damaskus bremst",
-      "topic": "Migrationspolitik",
-      "url": "https://www.tagesschau.de/ausland/asien/syrien-abschiebungen-104.html"
+      "explanation": "Der Text beschreibt, dass Washington mit dem Gesetz Einfluss auf den Export und die Wartung europäischer Technologiegüter nehmen könnte. Für Europa ist das heikel, weil damit die wirtschaftliche und technologische Souveränität der Branche berührt wird.",
+      "id": "news_3c13899a-017f-4e6e-885c-5e321f0f6b85",
+      "published": "2026-12-03T20:26:00.428000+01:00",
+      "question": "Worum geht es bei dem im Dezember 2026 im US-Kongress beratenen „Match Act“, der die EU alarmiert?",
+      "sourceTitle": "EU gegen US-\"Zwang\" bei Exporten von Chip-Technologie",
+      "topic": "Halbleiterpolitik",
+      "url": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html"
     },
     {
       "answers": [
-        "Es erlaubt ausschließlich Medienhäusern, alle Akten ohne gerichtliche Prüfung zu veröffentlichen.",
-        "Sie sollen die Herausgabe bisher zurückgehaltener oder stark geschwärzter Akten juristisch erzwingen und Unterlagen vollständig nutzen können.",
-        "Es hebt alle laufenden Verfahren automatisch auf und ersetzt sie durch einen Untersuchungsausschuss.",
-        "Es verpflichtet nur private Stiftungen, neue Unterlagen anzulegen, ohne Zugang zu bestehenden Akten."
+        "Ihre Zahl sank auf den niedrigsten Stand seit Jahren.",
+        "Ihre Zahl stieg auf ein neues Rekordhoch von mehr als 3.000.",
+        "Ihre Zahl blieb exakt unverändert gegenüber dem Vorjahr.",
+        "Ihre Zahl war nur in Europa, nicht aber weltweit, gestiegen."
       ],
       "correctIndex": 1,
-      "event": "Epstein-Gesetz im US-Kongress",
+      "event": "UBS meldet Rekordzahl von Milliardären",
       "eventDate": "",
-      "explanation": "Das Gesetz soll Transparenz schaffen und den Zugang zu Unterlagen im Epstein-Komplex verbessern. Wichtig ist, dass es nicht um sofortige Veröffentlichung geht, sondern um ein rechtliches Instrument zur Aktenherausgabe.",
-      "id": "news_29418958-1edd-4ec7-87d7-e31d9ec55cbb",
-      "published": "2026-12-03T04:54:50.681000+01:00",
-      "question": "Was soll das vom US-Kongress im Dezember 2026 beschlossene Epstein-Gesetz Betroffenen und Ermittlern erleichtern?",
-      "sourceTitle": "Kongress treibt Epstein-Aufarbeitung mit Gesetz voran",
-      "topic": "Aufarbeitung des Epstein-Falls",
-      "url": "https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html"
+      "explanation": "Die Studie zeigt eine starke Konzentration von Vermögen: Erstmals liegt die Zahl der Milliardäre laut UBS über 3.000. Solche Daten sind wichtig, weil sie Entwicklungen bei Vermögensverteilung und wirtschaftlicher Ungleichheit sichtbar machen.",
+      "id": "news_069b2c0b-a005-4f4c-b117-afd3bcf846d2",
+      "published": "2026-12-03T17:41:49.985000+01:00",
+      "question": "Was stellte die UBS-Studie Anfang Dezember 2026 zur weltweiten Zahl der Milliardärinnen und Milliardäre fest?",
+      "sourceTitle": "Zahl der Milliardäre weltweit auf Rekordhoch",
+      "topic": "Vermögensverteilung",
+      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html"
     },
     {
       "answers": [
-        "Durch ein Freispruchsurteil, das sämtliche Vorwürfe gegen die beiden Männer verwirft.",
-        "Durch ein neues Strafverfahren, das die beiden Männer vor ein Geschworenengericht bringt.",
-        "Durch einen 35-Millionen-Dollar-Vergleich, dem ein US-Richter endgültig zugestimmt hat.",
-        "Durch eine außergerichtliche Entschuldigung ohne finanzielle Regelung."
+        "Dass sie zu strenge, moderne Kontrollregeln eingeführt hätten.",
+        "Dass sie alle Präventionsregeln bereits vollständig erfüllt hätten.",
+        "Dass es an Kontrolle und zeitgemäßen Richtlinien beim Missbrauchsschutz fehle.",
+        "Dass sie keine Rolle bei der Aufarbeitung kirchlicher Geschichte spielten."
       ],
       "correctIndex": 2,
-      "event": "Vergleich im Epstein-Verfahren",
+      "event": "Vatikan rügt Orden in Deutschland",
       "eventDate": "",
-      "explanation": "Der Bericht beschreibt, dass die Klage mit einem Vergleich abgeschlossen wurde und kein Schuldanerkenntnis vorliegt. Das ist relevant, weil solche Vergleiche oft zivilrechtliche Ansprüche beenden, ohne den Sachverhalt strafrechtlich vollständig zu klären.",
-      "id": "news_26e8cbc6-28ac-4440-bc88-9b0923125a6f",
-      "published": "2026-12-03T05:01:56.236000+01:00",
-      "question": "Wodurch endet die Sammelklage gegen zwei frühere Helfer von Jeffrey Epstein laut Bericht vom Dezember 2026?",
-      "sourceTitle": "35 Millionen Dollar für Epstein-Opfer",
-      "topic": "Zivilrechtliche Aufarbeitung",
-      "url": "https://www.tagesschau.de/ausland/amerika/epstein-opfer-104.html"
+      "explanation": "Der Bericht rügt vor allem Lücken bei Prävention, Kontrolle und Aktualisierung von Richtlinien. Das ist bedeutsam, weil Schutzkonzepte nur dann wirksam sind, wenn sie überprüfbar sind und mit dem aktuellen Kirchenrecht Schritt halten.",
+      "id": "news_00b754c5-8a06-4da9-aa09-1a4e2168fa0c",
+      "published": "2026-12-03T14:11:14.168000+01:00",
+      "question": "Was kritisierte die Päpstliche Kinderschutzkommission in ihrem Jahresbericht Anfang Dezember 2026 an deutschen Ordensgemeinschaften?",
+      "sourceTitle": "Vatikan mahnt deutsche Orden zu besserer Prävention",
+      "topic": "Missbrauchsprävention in der Kirche",
+      "url": "https://www.tagesschau.de/ausland/europa/vatikan-missbrauch-jahresbericht-kritik-orden-deutschland-100.html"
     },
     {
       "answers": [
-        "Für Forschungen zur europäischen Raumfahrtgeschichte und zur Mondlandung.",
-        "Für seine Rolle als israelischer Außenminister und Unterhändler in Berlin.",
-        "Für Romane über die deutsche Nachkriegszeit, die mehrfach verfilmt wurden.",
-        "Für seine Arbeiten zur Geschichte der Juden in Deutschland und für seine Lehre an der Hebräischen Universität."
+        "Alle Haushalte sollten automatisch weniger für Strom zahlen.",
+        "Die Strompreise sollten in allen Städten exakt gleich werden.",
+        "Nur Gewerbekunden sollten von den Preisänderungen betroffen sein.",
+        "Einige Anbieter wollten ihre Stromtarife erhöhen, andere stabil halten."
       ],
       "correctIndex": 3,
-      "event": "Tod von Moshe Zimmermann",
+      "event": "Höhere Strompreise in Mecklenburg-Vorpommern",
       "eventDate": "",
-      "explanation": "Zimmermann prägte die Forschung zur deutsch-jüdischen Geschichte und lehrte viele Jahre in Jerusalem. Der Bericht macht damit deutlich, warum sein Tod auch für die Geschichtswissenschaft bedeutsam ist.",
-      "id": "news_2c9d23dc-96c8-4eee-ac75-75b991e78d3f",
-      "published": "2026-12-03T04:13:58.083000+01:00",
-      "question": "Wofür war der im Dezember 2026 gestorbene Historiker Moshe Zimmermann vor allem bekannt?",
-      "sourceTitle": "Israelischer Historiker Moshe Zimmermann ist tot",
-      "topic": "Historiker und Erinnerungskultur",
-      "url": "https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html"
+      "explanation": "Die Meldung zeigt, dass eine geplante Entlastung nicht überall sofort bei den Verbrauchern ankommt, weil Beschaffungskosten und Umlagen weiterwirken. Für Haushalte ist das relevant, weil sich Stromkosten trotz politischer Senkungen regional unterschiedlich entwickeln können.",
+      "id": "news_8334e99a-ce2d-42be-8289-3fdc46744ada",
+      "published": "2026-12-03T17:47:31.061000+01:00",
+      "question": "Was kündigten einige Stadtwerke in Mecklenburg-Vorpommern für den Jahreswechsel 2026/2027 an?",
+      "sourceTitle": "Strompreise 2027 in MV: Wer künftig mehr zahlt und wer spart",
+      "topic": "Energiepreise",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/strompreise-2027-in-mv-wer-kuenftig-mehr-zahlt-und-wer-spart,stromkosten-118.html"
     },
     {
       "answers": [
-        "Ein Fahrzeug wurde nicht wie vorgesehen gestoppt, obwohl die Schleusenanlage genau dafür gedacht war.",
-        "Ein Feuerwerk löste versehentlich eine Massenpanik aus, weil die Lautsprecheranlage ausfiel.",
-        "Eine Brücke wurde gesperrt, sodass Besucher mehrere Stunden nicht mehr das Gelände verlassen konnten.",
-        "Die gesamte Anlage blieb monatelang außer Betrieb, weil sie erst gebaut werden musste."
+        "Weil Anleger wegen steigender Zinsen und Krypto-Sorgen vorsichtiger wurden.",
+        "Weil der DAX nach einem Börsencrash zwangsweise geschlossen wurde.",
+        "Weil die EZB die Börsen für einen Tag aussetzte.",
+        "Weil der deutsche Leitindex wegen eines Feiertags nicht gehandelt wurde."
       ],
       "correctIndex": 0,
-      "event": "Panne am Halleschen Weihnachtsmarkt",
+      "event": "DAX stoppt Erholung",
       "eventDate": "",
-      "explanation": "Der Vorfall zeigt, wie anfällig technische Schutzsysteme sein können, auch wenn niemand verletzt wurde. Er ist besonders relevant, weil Sicherheitskonzepte bei Weihnachtsmärkten seit früheren Anschlägen stark im Fokus stehen.",
-      "id": "news_4b7ba01b-920b-45c3-821d-adaa86bf7125",
-      "published": "2026-12-03T08:35:14.720000+01:00",
-      "question": "Was ist bei der Sicherheitsanlage am Halleschen Weihnachtsmarkt Ende November 2026 passiert?",
-      "sourceTitle": "Panne auf Halles Weihnachtsmarkt: Sicherheitsanlage hält Transporter nicht auf",
-      "topic": "Sicherheitskonzept",
-      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/halle/halle/auto-polizei-schleuse,sicherheitspanne-weihnachtsmarkt-100.html"
+      "explanation": "Der Bericht verbindet mehrere Einflussfaktoren: Zinsängste, Unsicherheit an den Kryptomärkten und Erwartungen an US-Arbeitsmarktdaten. So lässt sich nachvollziehen, wie Finanzmärkte oft auf neue makroökonomische Signale reagieren.",
+      "id": "news_035662d6-cac9-4c23-9e7b-c1465e1aa5b1",
+      "published": "2026-12-03T18:19:18.360000+01:00",
+      "question": "Warum geriet die jüngste Erholung des DAX am 3. Dezember 2026 wieder ins Stocken?",
+      "sourceTitle": "DAX-Erholung gerät ins Stocken",
+      "topic": "Aktienmarkt",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html"
     },
     {
       "answers": [
-        "Sie erlaubt Forschung nur mit direktem Bezug zur Landesverteidigung.",
-        "Sie verpflichtet zu Forschung, Lehre und Studium ausschließlich für friedliche Zwecke.",
-        "Sie schreibt vor, dass alle Hochschulen nur noch online lehren dürfen.",
-        "Sie verbietet die Zusammenarbeit mit ausländischen Universitäten grundsätzlich."
+        "Die Pflicht zum Masernschutz wurde für Schulkinder vollständig aufgehoben.",
+        "Eltern müssen für schulpflichtige Kinder einen Nachweis über Masernschutz oder eine medizinische Ausnahme vorlegen.",
+        "Schulen dürfen den Impfschutz nur noch freiwillig abfragen, ohne rechtliche Folgen.",
+        "Masern-Nachweise sind nur noch für Kinder in Internaten vorgesehen."
       ],
       "correctIndex": 1,
-      "event": "Streit um Bremer Zivilklausel",
-      "eventDate": "2026-12-03",
-      "explanation": "Die Zivilklausel ist eine Regelung im Bremer Hochschulgesetz, die Forschung und Lehre auf friedliche Zwecke festlegt. Der Streit zeigt, wie stark Wissenschaftsfreiheit und politische Vorgaben bei Militärforschung aufeinandertreffen.",
-      "id": "news_tagesschau_fm-story-id-3abefb80-e337-4500-b4f0-ff9da9da3855-nimex",
-      "published": "2026-12-03T07:47:00+01:00",
-      "question": "Im Dezember 2026 wollen CDU und FDP in Bremen gegen die sogenannte Zivilklausel klagen. Was regelt diese Klausel an den Hochschulen bisher?",
-      "sourceTitle": "Streit um Militärforschung: Opposition klagt gegen Bremer Zivilklausel",
-      "topic": "Hochschulpolitik",
-      "url": "https://www.tagesschau.de/inland/regional/bremen/rb-cdu-und-fdp-klagen-gegen-militaer-foschungsverbot-an-bremer-hochschulen-100.html"
+      "event": "Masernschutzpflicht für Schulkinder bestätigt",
+      "eventDate": "",
+      "explanation": "Das Gericht bestätigte, dass der Nachweis über Impfschutz oder Immunität für Schulkinder rechtmäßig ist. Für nicht impfbare Kinder bleibt eine medizinisch begründete Ausnahme möglich; so soll der Schutz vor ansteckenden Krankheiten im Schulalltag abgesichert werden.",
+      "id": "news_d22b2a5f-41ae-46e9-ac97-f1244519b05b",
+      "published": "2026-12-03T18:14:48.453000+01:00",
+      "question": "Was hat das Bundesverwaltungsgericht im Dezember 2026 zur Masernschutzpflicht für Schulkinder entschieden?",
+      "sourceTitle": "Eltern müssen Masernschutz für Schulkinder nachweisen",
+      "topic": "Gesundheitsrecht",
+      "url": "https://www.tagesschau.de/wissen/gesundheit/masern-impfnachweis-pflicht-100.html"
     },
     {
       "answers": [
-        "Ob Baden-Württemberg seine Wälder künftig an private Investoren verkauft.",
-        "Ob im Land alle Kohlekraftwerke sofort auf Erdgas umgestellt werden müssen.",
-        "Ob das Land zusätzliche Maßnahmen für mehr Klimaschutz beschließen muss.",
-        "Ob die Landesregierung ihre Klimaziele freiwillig ohne weitere Kontrolle veröffentlichen darf."
+        "Die sofortige Aufspaltung der Commerzbank in zwei eigenständige Banken.",
+        "Einen staatlichen Rettungsschirm für den Frankfurter Konzern.",
+        "Ein Misstrauensvotum gegen den gesamten Vorstand der Commerzbank.",
+        "Die Verlegung der Hauptversammlung nach Italien."
       ],
       "correctIndex": 2,
-      "event": "Klimaklage in Baden-Württemberg",
+      "event": "UniCredit drängt auf Misstrauensvotum gegen Commerzbank-Vorstand",
       "eventDate": "",
-      "explanation": "Im Kern prüft das Gericht, ob die Landesregierung mehr für den Klimaschutz tun muss, weil die eigenen Ziele verfehlt werden könnten. Solche Verfahren machen sichtbar, wie Klimapolitik rechtlich eingefordert werden kann.",
-      "id": "news_tagesschau_fm-story-swr-4da2fa77-fc25-3150-899b-4b706d2fad85",
-      "published": "2026-12-03T05:48:25+01:00",
-      "question": "Am 3. Dezember 2026 beschäftigt sich der Verwaltungsgerichtshof in Mannheim mit Baden-Württembergs Klimazielen. Worum geht es in dem Verfahren vor allem?",
-      "sourceTitle": "Wegen verfehlter Klimaziele vor Gericht: Wie viel Verantwortung trägt die Landesregierung in BW?",
-      "topic": "Klimaschutz",
-      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-wegen-verfehlter-klimaziele-vor-gericht-wie-viel-verantwortung-traegt-die-landesregierung-in-bw-100.html"
+      "explanation": "Im Übernahmekampf will die UniCredit den Druck auf die Commerzbank-Spitze erhöhen. Ein solcher Vertrauensentzug ist ein scharfes Aktionärsinstrument, weil er die Legitimation des Vorstands öffentlich infrage stellt.",
+      "id": "news_b736328e-8ac9-459e-9add-a0ffb95b0e46",
+      "published": "2026-12-03T17:04:18.150000+01:00",
+      "question": "Was hat die UniCredit vor der außerordentlichen Hauptversammlung der Commerzbank Anfang 2027 zusätzlich beantragt?",
+      "sourceTitle": "UniCredit will Misstrauensvotum gegen Vorstand",
+      "topic": "Banken-Übernahmekampf",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-hauptversammlung-100.html"
+    },
+    {
+      "answers": [
+        "Die Rechenzentren produzieren laut Studie fast ausschließlich Strom aus Kohle.",
+        "Es fehlen in Deutschland grundsätzlich alle Flächen für solche Anlagen.",
+        "Nur kleinere Rechenzentren werden von Greenpeace als problematisch eingestuft.",
+        "Viele Projekte schneiden bei Umwelt-, Sozial- und Transparenzkriterien deutlich schlecht ab."
+      ],
+      "correctIndex": 3,
+      "event": "Greenpeace-Ranking zu KI-Rechenzentren",
+      "eventDate": "",
+      "explanation": "Greenpeace bewertet die Projekte nicht nur nach Energieverbrauch, sondern auch nach sozialen und politischen Kriterien. Das ist relevant, weil der Ausbau von KI-Infrastruktur große Folgen für Strom, Wasser und lokale Umweltbelastungen haben kann.",
+      "id": "news_ae6f60ac-3c6d-4d43-843e-11bb9abba60a",
+      "published": "2026-12-03T16:09:54.993000+01:00",
+      "question": "Woran kritisiert Greenpeace im Dezember 2026 vor allem die geplanten und im Bau befindlichen KI-Rechenzentren in Deutschland?",
+      "sourceTitle": "Verheerendes Umweltzeugnis für KI-Rechenzentren",
+      "topic": "Digitale Infrastruktur",
+      "url": "https://www.tagesschau.de/wirtschaft/greenpeace-kritik-rechenzentren-100.html"
     }
   ],
-  "validFrom": "2026-12-03T00:00:00+01:00",
-  "validUntil": "2026-12-04T00:00:00+01:00"
+  "validFrom": "2026-12-04T00:00:00+01:00",
+  "validUntil": "2026-12-05T00:00:00+01:00"
 }

@@ -1,6 +1,6 @@
 {
-  "available": 40,
-  "editions": 4,
+  "available": 50,
+  "editions": 5,
   "items": [
     {
       "answers": [
@@ -118,41 +118,60 @@
     },
     {
       "answers": [
-        "Charkiw",
-        "Lwiw",
-        "Odessa",
-        "Winnyzja"
+        "Es wurden mehr Dieselautos als Benziner neu zugelassen.",
+        "Es wurden mehr Wasserstoffautos als Plug-in-Hybride neu zugelassen.",
+        "Es wurden mehr reine Elektroautos als Hybridfahrzeuge neu zugelassen.",
+        "Es wurden mehr Fahrzeuge mit reinem Verbrennungsmotor als Autos mit E-Antrieb neu zugelassen."
       ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-02",
-      "event": "Russischer Angriff auf Busbahnhof in Charkiw",
+      "correctIndex": 2,
+      "editionDate": "2026-12-04",
+      "event": "Mehr reine E-Autos als Hybride im November",
       "eventDate": "",
-      "explanation": "Der Bericht nennt Charkiw als Ort des Angriffs auf den Busbahnhof. Die Stadt liegt nahe der russischen Grenze und ist seit Beginn des Kriegs immer wieder Ziel schwerer Attacken.",
-      "id": "news_42372502-fd0c-43e3-8545-079d23e22ace",
-      "published": "2026-12-02T15:21:53.211000+01:00",
-      "question": "Welche ukrainische Großstadt war im Dezember 2026 Ziel des russischen Angriffs auf einen Busbahnhof?",
-      "sourceTitle": "Mehrere Tote bei russischem Angriff auf Busbahnhof",
-      "topic": "Kriegslage in der Ukraine",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html"
+      "explanation": "Der Bericht zeigt den laufenden Strukturwandel auf dem deutschen Automarkt: Reine E-Autos haben im November sowohl Hybrid- als auch Plug-in-Hybrid-Modelle überholt. Das ist relevant, weil sich daran Kaufverhalten, Förderpolitik und die Antriebswende ablesen lassen.",
+      "id": "news_50d35462-d4b5-4202-8882-f23d6dadc226",
+      "published": "2026-12-03T14:35:26.365000+01:00",
+      "question": "Was war im November 2026 in Deutschland bei den Neuzulassungen erstmals der Fall, wie das Kraftfahrt-Bundesamt meldete?",
+      "sourceTitle": "Im November mehr reine E-Autos als Hybride verkauft",
+      "topic": "Kfz-Neuzulassungen",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html"
     },
     {
       "answers": [
-        "Sicherer Straßenverkehr",
-        "Lesen von Stadtplänen",
-        "Erste Hilfe im Sport",
-        "Kritischer Umgang mit KI"
+        "Brüssel",
+        "Paris",
+        "Wien",
+        "Amsterdam"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "editionDate": "2026-11-30",
-      "event": "Medienpreis für Grundschule Wanderup",
+      "event": "ICE Berlin–Paris",
+      "eventDate": "2026-12-13",
+      "explanation": "Ab dem 13. Dezember ist die Fahrt wieder ohne Umstieg geplant. Technische Probleme hatten die Direktverbindung im Sommer unterbrochen.",
+      "id": "news_578d42ae-25a1-4270-a095-15f9ba734874",
+      "published": "2026-11-30T08:26:15.346000+01:00",
+      "question": "Welche Hauptstadt soll ab Dezember 2026 wieder täglich per ICE direkt von Berlin erreichbar sein?",
+      "sourceTitle": "ICE von Berlin nach Paris fährt wieder",
+      "topic": "Verkehr",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html"
+    },
+    {
+      "answers": [
+        "Ihre Zahl sank auf den niedrigsten Stand seit Jahren.",
+        "Ihre Zahl stieg auf ein neues Rekordhoch von mehr als 3.000.",
+        "Ihre Zahl blieb exakt unverändert gegenüber dem Vorjahr.",
+        "Ihre Zahl war nur in Europa, nicht aber weltweit, gestiegen."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-04",
+      "event": "UBS meldet Rekordzahl von Milliardären",
       "eventDate": "",
-      "explanation": "Ihr Projekt zeigt Grundschulkindern, wie sie KI hinterfragen können. Dafür erhielten die beiden beim Deutschen Lehrkräftepreis den Sonderpreis „Medien & Demokratie“.",
-      "id": "news_b80269fb-b0f5-4e67-b049-d01b9299d21a",
-      "published": "2026-11-30T13:25:20.647000+01:00",
-      "question": "Welches Thema brachte zwei Lehrerinnen aus Wanderup 2026 einen Sonderpreis ein?",
-      "sourceTitle": "KI in der Grundschule: Deutscher Lehrkräftepreis geht nach Wanderup",
-      "topic": "Bildung",
-      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/ki-in-der-grundschule-deutscher-lehrkraeftepreis-geht-nach-wanderup,lehrkraeftepreis-120.html"
+      "explanation": "Die Studie zeigt eine starke Konzentration von Vermögen: Erstmals liegt die Zahl der Milliardäre laut UBS über 3.000. Solche Daten sind wichtig, weil sie Entwicklungen bei Vermögensverteilung und wirtschaftlicher Ungleichheit sichtbar machen.",
+      "id": "news_069b2c0b-a005-4f4c-b117-afd3bcf846d2",
+      "published": "2026-12-03T17:41:49.985000+01:00",
+      "question": "Was stellte die UBS-Studie Anfang Dezember 2026 zur weltweiten Zahl der Milliardärinnen und Milliardäre fest?",
+      "sourceTitle": "Zahl der Milliardäre weltweit auf Rekordhoch",
+      "topic": "Vermögensverteilung",
+      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html"
     },
     {
       "answers": [
@@ -172,28 +191,9 @@
       "sourceTitle": "Streit um Militärforschung: Opposition klagt gegen Bremer Zivilklausel",
       "topic": "Hochschulpolitik",
       "url": "https://www.tagesschau.de/inland/regional/bremen/rb-cdu-und-fdp-klagen-gegen-militaer-foschungsverbot-an-bremer-hochschulen-100.html"
-    },
-    {
-      "answers": [
-        "Straßburg",
-        "Genf",
-        "Brüssel",
-        "Den Haag"
-      ],
-      "correctIndex": 3,
-      "editionDate": "2026-11-30",
-      "event": "Prozessbeginn gegen Rodrigo Duterte",
-      "eventDate": "",
-      "explanation": "Der frühere philippinische Präsident muss sich wegen Vorwürfen im Zusammenhang mit seinem „Krieg gegen Drogen“ verantworten. Er plädierte auf nicht schuldig.",
-      "id": "news_83284cd9-b4e9-45ed-ac43-5f4a3ae2352f",
-      "published": "2026-11-30T13:51:07.452000+01:00",
-      "question": "In welcher Stadt begann 2026 der Prozess vor dem Internationalen Strafgerichtshof gegen Rodrigo Duterte?",
-      "sourceTitle": "Duterte plädiert auf nicht schuldig",
-      "topic": "Justiz",
-      "url": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html"
     }
   ],
   "period": "year",
   "start": "2026-01-01",
-  "through": "2026-12-03"
+  "through": "2026-12-04"
 }

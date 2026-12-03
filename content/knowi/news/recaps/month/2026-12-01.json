@@ -1,6 +1,6 @@
 {
-  "available": 30,
-  "editions": 3,
+  "available": 40,
+  "editions": 4,
   "items": [
     {
       "answers": [
@@ -99,6 +99,25 @@
     },
     {
       "answers": [
+        "Es wurden mehr Dieselautos als Benziner neu zugelassen.",
+        "Es wurden mehr Wasserstoffautos als Plug-in-Hybride neu zugelassen.",
+        "Es wurden mehr reine Elektroautos als Hybridfahrzeuge neu zugelassen.",
+        "Es wurden mehr Fahrzeuge mit reinem Verbrennungsmotor als Autos mit E-Antrieb neu zugelassen."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-04",
+      "event": "Mehr reine E-Autos als Hybride im November",
+      "eventDate": "",
+      "explanation": "Der Bericht zeigt den laufenden Strukturwandel auf dem deutschen Automarkt: Reine E-Autos haben im November sowohl Hybrid- als auch Plug-in-Hybrid-Modelle überholt. Das ist relevant, weil sich daran Kaufverhalten, Förderpolitik und die Antriebswende ablesen lassen.",
+      "id": "news_50d35462-d4b5-4202-8882-f23d6dadc226",
+      "published": "2026-12-03T14:35:26.365000+01:00",
+      "question": "Was war im November 2026 in Deutschland bei den Neuzulassungen erstmals der Fall, wie das Kraftfahrt-Bundesamt meldete?",
+      "sourceTitle": "Im November mehr reine E-Autos als Hybride verkauft",
+      "topic": "Kfz-Neuzulassungen",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html"
+    },
+    {
+      "answers": [
         "Charkiw",
         "Lwiw",
         "Odessa",
@@ -118,22 +137,22 @@
     },
     {
       "answers": [
-        "Weil die OPEC eine neue Steuer auf alle Tankstellenimporte beschlossen hatte.",
-        "Weil Angriffe auf Öltanker im Persischen Golf die Versorgungslage verunsicherten.",
-        "Weil der Winter in Europa überraschend ausgefallen war und niemand mehr heizen musste.",
-        "Weil große Förderländer ihre Produktion freiwillig verdoppelt hatten."
+        "Ihre Zahl sank auf den niedrigsten Stand seit Jahren.",
+        "Ihre Zahl stieg auf ein neues Rekordhoch von mehr als 3.000.",
+        "Ihre Zahl blieb exakt unverändert gegenüber dem Vorjahr.",
+        "Ihre Zahl war nur in Europa, nicht aber weltweit, gestiegen."
       ],
       "correctIndex": 1,
-      "editionDate": "2026-12-02",
-      "event": "Ölpreise steigen nach Angriffen im Persischen Golf",
+      "editionDate": "2026-12-04",
+      "event": "UBS meldet Rekordzahl von Milliardären",
       "eventDate": "",
-      "explanation": "Die Nachricht verknüpft die Preisanstiege mit Angriffen auf Schiffe in der Straße von Hormus. Sie zeigt, wie stark geopolitische Spannungen die Energiemärkte beeinflussen können.",
-      "id": "news_20372c8c-e7af-4327-a1f3-4bc21489887a",
-      "published": "2026-12-02T14:07:03.705000+01:00",
-      "question": "Warum legten die Ölpreise Anfang Dezember 2026 wieder zu?",
-      "sourceTitle": "Ölpreise legen wieder zu",
-      "topic": "Energiepreise und geopolitische Risiken",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-boerse-marktbericht-100.html"
+      "explanation": "Die Studie zeigt eine starke Konzentration von Vermögen: Erstmals liegt die Zahl der Milliardäre laut UBS über 3.000. Solche Daten sind wichtig, weil sie Entwicklungen bei Vermögensverteilung und wirtschaftlicher Ungleichheit sichtbar machen.",
+      "id": "news_069b2c0b-a005-4f4c-b117-afd3bcf846d2",
+      "published": "2026-12-03T17:41:49.985000+01:00",
+      "question": "Was stellte die UBS-Studie Anfang Dezember 2026 zur weltweiten Zahl der Milliardärinnen und Milliardäre fest?",
+      "sourceTitle": "Zahl der Milliardäre weltweit auf Rekordhoch",
+      "topic": "Vermögensverteilung",
+      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html"
     },
     {
       "answers": [
@@ -153,25 +172,6 @@
       "sourceTitle": "Pistorius besucht Soldaten in Litauen",
       "topic": "NATO-Ostflanke",
       "url": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html"
-    },
-    {
-      "answers": [
-        "Es erlaubt ausschließlich Medienhäusern, alle Akten ohne gerichtliche Prüfung zu veröffentlichen.",
-        "Sie sollen die Herausgabe bisher zurückgehaltener oder stark geschwärzter Akten juristisch erzwingen und Unterlagen vollständig nutzen können.",
-        "Es hebt alle laufenden Verfahren automatisch auf und ersetzt sie durch einen Untersuchungsausschuss.",
-        "Es verpflichtet nur private Stiftungen, neue Unterlagen anzulegen, ohne Zugang zu bestehenden Akten."
-      ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-03",
-      "event": "Epstein-Gesetz im US-Kongress",
-      "eventDate": "",
-      "explanation": "Das Gesetz soll Transparenz schaffen und den Zugang zu Unterlagen im Epstein-Komplex verbessern. Wichtig ist, dass es nicht um sofortige Veröffentlichung geht, sondern um ein rechtliches Instrument zur Aktenherausgabe.",
-      "id": "news_29418958-1edd-4ec7-87d7-e31d9ec55cbb",
-      "published": "2026-12-03T04:54:50.681000+01:00",
-      "question": "Was soll das vom US-Kongress im Dezember 2026 beschlossene Epstein-Gesetz Betroffenen und Ermittlern erleichtern?",
-      "sourceTitle": "Kongress treibt Epstein-Aufarbeitung mit Gesetz voran",
-      "topic": "Aufarbeitung des Epstein-Falls",
-      "url": "https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html"
     },
     {
       "answers": [
@@ -195,5 +195,5 @@
   ],
   "period": "month",
   "start": "2026-12-01",
-  "through": "2026-12-03"
+  "through": "2026-12-04"
 }

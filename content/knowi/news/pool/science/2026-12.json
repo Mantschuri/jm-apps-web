@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "answers": [
+        "Als meist eher fragwürdig und mit Risiken",
+        "Als gesetzlich vorgeschrieben und voll bezahlt",
+        "Als nur für Privatversicherte relevant",
+        "Als meist wissenschaftlich klar belegt und unproblematisch"
+      ],
+      "aspect": "medical_assessment",
+      "canonicalId": "knowi_news_f4c7716e_1743_57be_b1d8_e48ec3a11052",
+      "category": "science",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-04",
+      "event": "Medizinischer Dienst kritisiert IGeL-Angebote",
+      "eventDate": "",
+      "explanation": "Im Text heißt es, die meisten IGeL seien „mehr als fragwürdig“ und es gebe Risiken. Das macht die richtige Antwort eindeutig und aus der Meldung direkt belegbar.",
+      "family": "medical_discoveries",
+      "id": "news_f4c7716e-1743-57be-b1d8-e48ec3a11052",
+      "newsOrigin": "news_5365f666-89dd-4d11-b9c2-3a6d8cc720ba",
+      "published": "2026-12-03T16:53:13.289000+01:00",
+      "question": "Wie bewertete der Medizinische Dienst die meisten IGeL-Leistungen?",
+      "sourceTitle": "\"Mehr Schaden als Nutzen\" bei IGeL-Leistungen",
+      "subject": "igel_leistungen",
+      "subtopic": "medicine",
+      "topic": "Individuelle Gesundheitsleistungen",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/umstrittene-igel-leistungen-gesundheit-100.html"
+    }
+  ]
+}
