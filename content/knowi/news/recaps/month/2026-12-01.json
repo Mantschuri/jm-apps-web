@@ -1,6 +1,6 @@
 {
-  "available": 40,
-  "editions": 4,
+  "available": 50,
+  "editions": 5,
   "items": [
     {
       "answers": [
@@ -80,6 +80,25 @@
     },
     {
       "answers": [
+        "Für die Entwicklung der deutschen Fernsehkrimis in den 1980er-Jahren.",
+        "Für prägende Schlagerproduktionen und Kompositionen wie „Ein bisschen Frieden“.",
+        "Für seine Arbeit als Bundestagsabgeordneter und Kulturminister.",
+        "Für internationale Fußballhymnen und Stadionmusik."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-05",
+      "event": "Tod von Ralph Siegel",
+      "eventDate": "",
+      "explanation": "Ralph Siegel prägte über Jahrzehnte die deutsche Schlagermusik und arbeitete mit zahlreichen bekannten Künstlerinnen und Künstlern. Sein größter Erfolg war „Ein bisschen Frieden“, mit dem Nicole 1982 den Grand Prix Eurovision gewann.",
+      "id": "news_2ebd0904-ebb2-4834-980d-bef4a18684b4",
+      "published": "2026-12-04T21:31:11.676000+01:00",
+      "question": "Wofür war Ralph Siegel, der im Dezember 2026 mit 81 Jahren starb, besonders bekannt?",
+      "sourceTitle": "Ralph Siegel ist tot",
+      "topic": "Ralph Siegels Bedeutung für den deutschen Schlager",
+      "url": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html"
+    },
+    {
+      "answers": [
         "Sie erlaubt Forschung nur mit direktem Bezug zur Landesverteidigung.",
         "Sie verpflichtet zu Forschung, Lehre und Studium ausschließlich für friedliche Zwecke.",
         "Sie schreibt vor, dass alle Hochschulen nur noch online lehren dürfen.",
@@ -96,6 +115,44 @@
       "sourceTitle": "Streit um Militärforschung: Opposition klagt gegen Bremer Zivilklausel",
       "topic": "Hochschulpolitik",
       "url": "https://www.tagesschau.de/inland/regional/bremen/rb-cdu-und-fdp-klagen-gegen-militaer-foschungsverbot-an-bremer-hochschulen-100.html"
+    },
+    {
+      "answers": [
+        "Dass die NATO künftig keine Rolle mehr in Europa spielen werde.",
+        "Dass die Ukraine keine strategischen Ziele gegen Russland verfolgen dürfe.",
+        "Dass der Krieg bereits diplomatisch beendet worden sei.",
+        "Dass die aktuelle Lage eine besonders gefährliche Phase für die NATO und ihre Partnerländer sei."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-05",
+      "event": "Warnung vor Eskalation im Ukraine-Krieg",
+      "eventDate": "",
+      "explanation": "Breuer betonte, die Lage sei hochgefährlich und könne auch Partnerländer betreffen, wenn Angriffe auf Schiffe oder andere Ziele weiter eskalieren. Er forderte deshalb, dass die NATO schneller handeln müsse.",
+      "id": "news_6a87ff7f-58aa-417d-a73c-5b23745a70d8",
+      "published": "2026-12-04T17:07:03.256000+01:00",
+      "question": "Wovor warnte General Carsten Breuer Anfang Dezember 2026 im Zusammenhang mit dem Krieg Russlands gegen die Ukraine?",
+      "sourceTitle": "\"Gefährlichste Phase in meinen 42 Jahren als Soldat\"",
+      "topic": "NATO-Sicht auf die Sicherheitslage",
+      "url": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html"
+    },
+    {
+      "answers": [
+        "Sie wird neue Präsidentin der Europäischen Zentralbank bleiben.",
+        "Sie wird Generalsekretärin der Vereinten Nationen werden.",
+        "Sie wird den Direktorposten der Europäischen Investitionsbank übernehmen.",
+        "Sie wird den Vorsitz des Weltwirtschaftsforums in Davos übernehmen."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-05",
+      "event": "Lagarde wechselt zum WEF",
+      "eventDate": "",
+      "explanation": "Die Meldung beschreibt Lagardes geplanten Wechsel vom EZB-Präsidentenamt an die Spitze des Weltwirtschaftsforums. Das ist relevant, weil das WEF als einflussreiche Plattform für internationale Wirtschafts- und Politikdebatten gilt.",
+      "id": "news_8106ace7-4f91-41d9-9359-0b6372435edd",
+      "published": "2026-12-04T19:15:13.192000+01:00",
+      "question": "Im März 2027 soll Christine Lagarde nach ihrem Abschied von der EZB eine neue Spitzenrolle übernehmen. Welche Position wird sie dort laut Meldung übernehmen?",
+      "sourceTitle": "EZB-Präsidentin Lagarde geht zum Weltwirtschaftsforum",
+      "topic": "Weltwirtschaftsforum",
+      "url": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html"
     },
     {
       "answers": [
@@ -134,66 +191,9 @@
       "sourceTitle": "Mehrere Tote bei russischem Angriff auf Busbahnhof",
       "topic": "Kriegslage in der Ukraine",
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html"
-    },
-    {
-      "answers": [
-        "Ihre Zahl sank auf den niedrigsten Stand seit Jahren.",
-        "Ihre Zahl stieg auf ein neues Rekordhoch von mehr als 3.000.",
-        "Ihre Zahl blieb exakt unverändert gegenüber dem Vorjahr.",
-        "Ihre Zahl war nur in Europa, nicht aber weltweit, gestiegen."
-      ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-04",
-      "event": "UBS meldet Rekordzahl von Milliardären",
-      "eventDate": "",
-      "explanation": "Die Studie zeigt eine starke Konzentration von Vermögen: Erstmals liegt die Zahl der Milliardäre laut UBS über 3.000. Solche Daten sind wichtig, weil sie Entwicklungen bei Vermögensverteilung und wirtschaftlicher Ungleichheit sichtbar machen.",
-      "id": "news_069b2c0b-a005-4f4c-b117-afd3bcf846d2",
-      "published": "2026-12-03T17:41:49.985000+01:00",
-      "question": "Was stellte die UBS-Studie Anfang Dezember 2026 zur weltweiten Zahl der Milliardärinnen und Milliardäre fest?",
-      "sourceTitle": "Zahl der Milliardäre weltweit auf Rekordhoch",
-      "topic": "Vermögensverteilung",
-      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html"
-    },
-    {
-      "answers": [
-        "Nach Litauen, wo die deutsche Panzerbrigade aufgebaut wird.",
-        "Nach Estland, wo er eine neue Grenzstation eröffnet.",
-        "Nach Spanien, um über die Parlamentswahl zu sprechen.",
-        "Nach Taiwan, um mit Kommunalpolitikerinnen und -politikern zu beraten."
-      ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-01",
-      "event": "Pistorius-Besuch in Litauen",
-      "eventDate": "",
-      "explanation": "Der Besuch steht im Zusammenhang mit dem Aufbau der Bundeswehrbrigade in Litauen. Das zeigt, wie Deutschland militärisch auf die Sicherheitslage an der NATO-Ostflanke reagiert.",
-      "id": "news_e0503661-1cc3-4295-84a1-8b5f03833244",
-      "published": "2026-12-01T08:00:18.127000+01:00",
-      "question": "Wohin reist Verteidigungsminister Boris Pistorius Anfang Dezember 2026 für Gespräche und einen Soldatenbesuch?",
-      "sourceTitle": "Pistorius besucht Soldaten in Litauen",
-      "topic": "NATO-Ostflanke",
-      "url": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html"
-    },
-    {
-      "answers": [
-        "Weil der bisherige Namensgeber mit rassistischen und homophoben Aussagen in Verbindung steht.",
-        "Weil der Flughafen wegen eines neuen Sicherheitskonzepts einen moderneren Namen erhalten soll.",
-        "Weil der Flughafen in eine andere Stadt verlegt wird und deshalb seinen alten Namen verliert.",
-        "Weil der Name nach einer Fusion mit einem benachbarten Regionalflughafen doppelt vergeben war."
-      ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-02",
-      "event": "Umbenennung des John-Wayne-Flughafens",
-      "eventDate": "",
-      "explanation": "Der Flughafen trug jahrzehntelang den Namen John Wayne, doch seine rassistischen und homophoben Aussagen lösten die Umbenennungsdebatte aus. Die Nachricht zeigt, wie öffentliche Namen heute stärker an gesellschaftlichen Werten gemessen werden.",
-      "id": "news_558b6e9a-f0b8-40cd-b654-8aa09cfa2319",
-      "published": "2026-12-02T09:17:07.308000+01:00",
-      "question": "Warum soll der Flughafen im kalifornischen Orange County nach der Debatte im Dezember 2026 umbenannt werden?",
-      "sourceTitle": "John-Wayne-Flughafen wird umbenannt",
-      "topic": "Kritische Erinnerungskultur und Namensgebung im öffentlichen Raum",
-      "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-flughafen-umbennung-100.html"
     }
   ],
   "period": "month",
   "start": "2026-12-01",
-  "through": "2026-12-04"
+  "through": "2026-12-05"
 }

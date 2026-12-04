@@ -26,6 +26,33 @@
       "subtopic": "twentieth_century",
       "topic": "US-Militärjustiz",
       "url": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html"
+    },
+    {
+      "answers": [
+        "Nach anfänglichen Reformen verschlechterten sich die Leistungen wieder.",
+        "Die Leistungen blieben seit 2001 unverändert auf hohem Niveau.",
+        "Deutschland zog sich vollständig aus Bildungsstudien zurück.",
+        "Bund und Länder schafften alle Bildungsstandards wieder ab."
+      ],
+      "aspect": "long_term_trend",
+      "canonicalId": "knowi_news_25a8398b_05e5_528d_a60e_cc0325098a50",
+      "category": "history",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-05",
+      "event": "PISA-Entwicklung in Deutschland",
+      "eventDate": "",
+      "explanation": "Im Text steht, dass sich das deutsche Bildungssystem nach dem PISA-Schock zunächst deutlich verbesserte, die Leistungen seit einigen Jahren aber wieder schlechter werden. Genau diese Entwicklung fragt die Antwort ab.",
+      "family": "social_reforms",
+      "id": "news_25a8398b-05e5-528d-a60e-cc0325098a50",
+      "newsOrigin": "news_89d17362-66c5-4c6d-bc56-05b0cec66fec",
+      "published": "2026-12-04T18:27:28.690000+01:00",
+      "question": "Was wird im Rückblick auf den PISA-Schock für Deutschland beschrieben?",
+      "sourceTitle": "Das Auf und Ab bei Deutschlands Bildung",
+      "subject": "education_policy",
+      "subtopic": "twentieth_century",
+      "topic": "Bildungssystem",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/pisa-studie-schule-100.html"
     }
   ]
 }

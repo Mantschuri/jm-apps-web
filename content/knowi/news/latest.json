@@ -1,187 +1,187 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "items": [
     {
       "answers": [
-        "Es wurden mehr Dieselautos als Benziner neu zugelassen.",
-        "Es wurden mehr Wasserstoffautos als Plug-in-Hybride neu zugelassen.",
-        "Es wurden mehr reine Elektroautos als Hybridfahrzeuge neu zugelassen.",
-        "Es wurden mehr Fahrzeuge mit reinem Verbrennungsmotor als Autos mit E-Antrieb neu zugelassen."
-      ],
-      "correctIndex": 2,
-      "event": "Mehr reine E-Autos als Hybride im November",
-      "eventDate": "",
-      "explanation": "Der Bericht zeigt den laufenden Strukturwandel auf dem deutschen Automarkt: Reine E-Autos haben im November sowohl Hybrid- als auch Plug-in-Hybrid-Modelle überholt. Das ist relevant, weil sich daran Kaufverhalten, Förderpolitik und die Antriebswende ablesen lassen.",
-      "id": "news_50d35462-d4b5-4202-8882-f23d6dadc226",
-      "published": "2026-12-03T14:35:26.365000+01:00",
-      "question": "Was war im November 2026 in Deutschland bei den Neuzulassungen erstmals der Fall, wie das Kraftfahrt-Bundesamt meldete?",
-      "sourceTitle": "Im November mehr reine E-Autos als Hybride verkauft",
-      "topic": "Kfz-Neuzulassungen",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html"
-    },
-    {
-      "answers": [
-        "Die meisten hätten einen nachgewiesenen medizinischen Nutzen und seien unproblematisch.",
-        "Die meisten seien gesetzlich vorgeschrieben und würden vollständig von den Kassen bezahlt.",
-        "Die meisten seien nur für Privatversicherte geeignet und spielten für gesetzlich Versicherte keine Rolle.",
-        "Die meisten seien eher fragwürdig, und es gebe auch Risiken."
+        "Nur die Kommunen sollen Drohnenabwehr und Feuerwerksregeln künftig allein festlegen.",
+        "Ein sofortiges bundesweites Böllerverbot wurde beschlossen, die Drohnenabwehr blieb offen.",
+        "Die Innenminister verabschiedeten nur neue Regeln für Grenzkontrollen, nicht für Drohnen oder Feuerwerk.",
+        "Bund und Länder sollen bei der Drohnenabwehr enger zusammenarbeiten, aber ein verschärftes Böllerverbot kam nicht zustande."
       ],
       "correctIndex": 3,
-      "event": "Medizinischer Dienst kritisiert IGeL-Angebote",
+      "event": "Innenministerkonferenz in Hamburg",
       "eventDate": "",
-      "explanation": "IGeL sind Zusatzleistungen, die Patientinnen und Patienten selbst bezahlen. Der Medizinische Dienst will damit aufklären, dass viele dieser Angebote wissenschaftlich nicht gut belegt sind und dass Versicherte Risiken und Nutzen besser kennen sollten.",
-      "id": "news_5365f666-89dd-4d11-b9c2-3a6d8cc720ba",
-      "published": "2026-12-03T16:53:13.289000+01:00",
-      "question": "Wie bewertete der Medizinische Dienst Anfang Dezember 2026 die meisten sogenannten IGeL-Leistungen in Arztpraxen?",
-      "sourceTitle": "\"Mehr Schaden als Nutzen\" bei IGeL-Leistungen",
-      "topic": "Individuelle Gesundheitsleistungen",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/umstrittene-igel-leistungen-gesundheit-100.html"
+      "explanation": "Die Ministerinnen und Minister einigten sich auf eine gemeinsame Strategie für die Drohnenabwehr von Bund und Ländern. Beim Böllerverbot blieb es aber bei der bisherigen Rechtslage, weil keine Mehrheit für eine Änderung zustande kam.",
+      "id": "news_4d4b7edd-2745-4d84-bada-a12cea798af3",
+      "published": "2026-12-04T15:41:17.404000+01:00",
+      "question": "Was beschlossen die Innenministerinnen und Innenminister auf ihrer Herbsttagung im Dezember 2026 zur Drohnenabwehr, während sie beim Böllerverbot keine Einigung erzielten?",
+      "sourceTitle": "Drohnenabwehr, Schutzräume - aber kein Böllerverbot",
+      "topic": "Drohnenabwehr und Böllerverbot",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/beschluesse-innenministerkonferenz-hamburg-100.html"
     },
     {
       "answers": [
-        "Um eine Regelung, die Export und Wartung europäischer Chipprodukte in den USA kontrollieren soll.",
-        "Um ein Abkommen, das europäische Chipfirmen von allen US-Regeln ausnimmt.",
-        "Um ein Förderprogramm, mit dem die USA europäische Halbleiterhersteller bezuschussen.",
-        "Um ein Verbot, das den Handel mit klassischen Computerchips weltweit beendet."
+        "Sie wollten die Sanktionen auf Kapitäne und das gesamte Umfeld der Schattenflotte ausweiten.",
+        "Sie wollten den Seehandel mit Russland vollständig liberalisieren.",
+        "Sie wollten nur die Häfen in der Ostsee für zivile Schiffe schließen.",
+        "Sie wollten Russland für kurze Zeit von allen Rohstoffexporten ausnehmen."
       ],
       "correctIndex": 0,
-      "event": "EU-Streit um US-Gesetz zu Chip-Exporten",
+      "event": "Sanktionen gegen Russlands Schattenflotte",
       "eventDate": "",
-      "explanation": "Der Text beschreibt, dass Washington mit dem Gesetz Einfluss auf den Export und die Wartung europäischer Technologiegüter nehmen könnte. Für Europa ist das heikel, weil damit die wirtschaftliche und technologische Souveränität der Branche berührt wird.",
-      "id": "news_3c13899a-017f-4e6e-885c-5e321f0f6b85",
-      "published": "2026-12-03T20:26:00.428000+01:00",
-      "question": "Worum geht es bei dem im Dezember 2026 im US-Kongress beratenen „Match Act“, der die EU alarmiert?",
-      "sourceTitle": "EU gegen US-\"Zwang\" bei Exporten von Chip-Technologie",
-      "topic": "Halbleiterpolitik",
-      "url": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html"
+      "explanation": "Die Sanktionen sollten nicht nur einzelne Schiffe treffen, sondern auch die Kapitäne und weitere wirtschaftliche sowie technische Dienstleistungen. Damit soll das System getroffen werden, mit dem Russland Öl und andere Güter trotz bestehender Beschränkungen exportiert.",
+      "id": "news_29d6a2f6-2d1f-46c7-af00-54c8ecb1809f",
+      "published": "2026-12-04T17:07:03.576000+01:00",
+      "question": "Was wollten die westlichen Verbündeten der Ukraine im Dezember 2026 mit neuen Sanktionen gegen Russlands sogenannte Schattenflotte erreichen?",
+      "sourceTitle": "Härteres Durchgreifen gegen Russlands Schattenflotte",
+      "topic": "Öl- und Schifffahrtssanktionen gegen Russland",
+      "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html"
     },
     {
       "answers": [
-        "Ihre Zahl sank auf den niedrigsten Stand seit Jahren.",
-        "Ihre Zahl stieg auf ein neues Rekordhoch von mehr als 3.000.",
-        "Ihre Zahl blieb exakt unverändert gegenüber dem Vorjahr.",
-        "Ihre Zahl war nur in Europa, nicht aber weltweit, gestiegen."
+        "Für die Entwicklung der deutschen Fernsehkrimis in den 1980er-Jahren.",
+        "Für prägende Schlagerproduktionen und Kompositionen wie „Ein bisschen Frieden“.",
+        "Für seine Arbeit als Bundestagsabgeordneter und Kulturminister.",
+        "Für internationale Fußballhymnen und Stadionmusik."
       ],
       "correctIndex": 1,
-      "event": "UBS meldet Rekordzahl von Milliardären",
+      "event": "Tod von Ralph Siegel",
       "eventDate": "",
-      "explanation": "Die Studie zeigt eine starke Konzentration von Vermögen: Erstmals liegt die Zahl der Milliardäre laut UBS über 3.000. Solche Daten sind wichtig, weil sie Entwicklungen bei Vermögensverteilung und wirtschaftlicher Ungleichheit sichtbar machen.",
-      "id": "news_069b2c0b-a005-4f4c-b117-afd3bcf846d2",
-      "published": "2026-12-03T17:41:49.985000+01:00",
-      "question": "Was stellte die UBS-Studie Anfang Dezember 2026 zur weltweiten Zahl der Milliardärinnen und Milliardäre fest?",
-      "sourceTitle": "Zahl der Milliardäre weltweit auf Rekordhoch",
-      "topic": "Vermögensverteilung",
-      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html"
+      "explanation": "Ralph Siegel prägte über Jahrzehnte die deutsche Schlagermusik und arbeitete mit zahlreichen bekannten Künstlerinnen und Künstlern. Sein größter Erfolg war „Ein bisschen Frieden“, mit dem Nicole 1982 den Grand Prix Eurovision gewann.",
+      "id": "news_2ebd0904-ebb2-4834-980d-bef4a18684b4",
+      "published": "2026-12-04T21:31:11.676000+01:00",
+      "question": "Wofür war Ralph Siegel, der im Dezember 2026 mit 81 Jahren starb, besonders bekannt?",
+      "sourceTitle": "Ralph Siegel ist tot",
+      "topic": "Ralph Siegels Bedeutung für den deutschen Schlager",
+      "url": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html"
     },
     {
       "answers": [
-        "Dass sie zu strenge, moderne Kontrollregeln eingeführt hätten.",
-        "Dass sie alle Präventionsregeln bereits vollständig erfüllt hätten.",
-        "Dass es an Kontrolle und zeitgemäßen Richtlinien beim Missbrauchsschutz fehle.",
-        "Dass sie keine Rolle bei der Aufarbeitung kirchlicher Geschichte spielten."
+        "Weil das Protokoll von einer UNO-Kommission offiziell bestätigt worden war.",
+        "Weil es ausschließlich um Handelszölle in der Ostsee ging.",
+        "Weil Frankreich und Großbritannien es als Fälschung bezeichneten und die EU darin russische Propaganda sah.",
+        "Weil die EU den Inhalt für eine verbindliche Friedensvereinbarung hielt."
       ],
       "correctIndex": 2,
-      "event": "Vatikan rügt Orden in Deutschland",
+      "event": "EU warnt vor russischer Propaganda",
       "eventDate": "",
-      "explanation": "Der Bericht rügt vor allem Lücken bei Prävention, Kontrolle und Aktualisierung von Richtlinien. Das ist bedeutsam, weil Schutzkonzepte nur dann wirksam sind, wenn sie überprüfbar sind und mit dem aktuellen Kirchenrecht Schritt halten.",
-      "id": "news_00b754c5-8a06-4da9-aa09-1a4e2168fa0c",
-      "published": "2026-12-03T14:11:14.168000+01:00",
-      "question": "Was kritisierte die Päpstliche Kinderschutzkommission in ihrem Jahresbericht Anfang Dezember 2026 an deutschen Ordensgemeinschaften?",
-      "sourceTitle": "Vatikan mahnt deutsche Orden zu besserer Prävention",
-      "topic": "Missbrauchsprävention in der Kirche",
-      "url": "https://www.tagesschau.de/ausland/europa/vatikan-missbrauch-jahresbericht-kritik-orden-deutschland-100.html"
+      "explanation": "Die Kommission sprach von einer russischen Ablenkung und einer Propagandamethode, um vom Angriffskrieg gegen die Ukraine abzulenken. Paris und London hatten das Dokument ebenfalls als Fälschung zurückgewiesen.",
+      "id": "news_5e8b6670-857c-4aa8-9de8-5fef7964bdf2",
+      "published": "2026-12-04T16:18:40.682000+01:00",
+      "question": "Warum wies die EU-Kommission im Dezember 2026 ein angebliches Gesprächsprotokoll über den Ukraine-Krieg zwischen Frankreich und Großbritannien zurück?",
+      "sourceTitle": "EU warnt vor russischer Propaganda",
+      "topic": "Falsches Gesprächsprotokoll zum Ukraine-Krieg",
+      "url": "https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html"
     },
     {
       "answers": [
-        "Alle Haushalte sollten automatisch weniger für Strom zahlen.",
-        "Die Strompreise sollten in allen Städten exakt gleich werden.",
-        "Nur Gewerbekunden sollten von den Preisänderungen betroffen sein.",
-        "Einige Anbieter wollten ihre Stromtarife erhöhen, andere stabil halten."
+        "Dass die NATO künftig keine Rolle mehr in Europa spielen werde.",
+        "Dass die Ukraine keine strategischen Ziele gegen Russland verfolgen dürfe.",
+        "Dass der Krieg bereits diplomatisch beendet worden sei.",
+        "Dass die aktuelle Lage eine besonders gefährliche Phase für die NATO und ihre Partnerländer sei."
       ],
       "correctIndex": 3,
-      "event": "Höhere Strompreise in Mecklenburg-Vorpommern",
+      "event": "Warnung vor Eskalation im Ukraine-Krieg",
       "eventDate": "",
-      "explanation": "Die Meldung zeigt, dass eine geplante Entlastung nicht überall sofort bei den Verbrauchern ankommt, weil Beschaffungskosten und Umlagen weiterwirken. Für Haushalte ist das relevant, weil sich Stromkosten trotz politischer Senkungen regional unterschiedlich entwickeln können.",
-      "id": "news_8334e99a-ce2d-42be-8289-3fdc46744ada",
-      "published": "2026-12-03T17:47:31.061000+01:00",
-      "question": "Was kündigten einige Stadtwerke in Mecklenburg-Vorpommern für den Jahreswechsel 2026/2027 an?",
-      "sourceTitle": "Strompreise 2027 in MV: Wer künftig mehr zahlt und wer spart",
-      "topic": "Energiepreise",
-      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/strompreise-2027-in-mv-wer-kuenftig-mehr-zahlt-und-wer-spart,stromkosten-118.html"
+      "explanation": "Breuer betonte, die Lage sei hochgefährlich und könne auch Partnerländer betreffen, wenn Angriffe auf Schiffe oder andere Ziele weiter eskalieren. Er forderte deshalb, dass die NATO schneller handeln müsse.",
+      "id": "news_6a87ff7f-58aa-417d-a73c-5b23745a70d8",
+      "published": "2026-12-04T17:07:03.256000+01:00",
+      "question": "Wovor warnte General Carsten Breuer Anfang Dezember 2026 im Zusammenhang mit dem Krieg Russlands gegen die Ukraine?",
+      "sourceTitle": "\"Gefährlichste Phase in meinen 42 Jahren als Soldat\"",
+      "topic": "NATO-Sicht auf die Sicherheitslage",
+      "url": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html"
     },
     {
       "answers": [
-        "Weil Anleger wegen steigender Zinsen und Krypto-Sorgen vorsichtiger wurden.",
-        "Weil der DAX nach einem Börsencrash zwangsweise geschlossen wurde.",
-        "Weil die EZB die Börsen für einen Tag aussetzte.",
-        "Weil der deutsche Leitindex wegen eines Feiertags nicht gehandelt wurde."
+        "Sie stand im Kader der österreichischen Nationalmannschaft für die Handball-Europameisterschaft.",
+        "Sie wurde zur Bundestrainerin der deutschen Frauen-Nationalmannschaft ernannt.",
+        "Sie wechselte als Profi in die norwegische Fußballliga.",
+        "Sie gewann bereits vor Turnierbeginn die EM-Torschützenkrone."
       ],
       "correctIndex": 0,
-      "event": "DAX stoppt Erholung",
+      "event": "Österreichs Kader bei der Handball-EM",
       "eventDate": "",
-      "explanation": "Der Bericht verbindet mehrere Einflussfaktoren: Zinsängste, Unsicherheit an den Kryptomärkten und Erwartungen an US-Arbeitsmarktdaten. So lässt sich nachvollziehen, wie Finanzmärkte oft auf neue makroökonomische Signale reagieren.",
-      "id": "news_035662d6-cac9-4c23-9e7b-c1465e1aa5b1",
-      "published": "2026-12-03T18:19:18.360000+01:00",
-      "question": "Warum geriet die jüngste Erholung des DAX am 3. Dezember 2026 wieder ins Stocken?",
-      "sourceTitle": "DAX-Erholung gerät ins Stocken",
-      "topic": "Aktienmarkt",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html"
+      "explanation": "Die Kreisläuferin aus Schwerin war für Österreich für die Handball-EM nominiert worden. Das zeigt, wie Spielerinnen aus kleineren Vereinsstrukturen über nationale Kader den Sprung auf die große Turnierbühne schaffen.",
+      "id": "news_6b8f6160-0c26-4f33-953f-daaed4681e53",
+      "published": "2026-12-04T16:31:08.125000+01:00",
+      "question": "Was war im Dezember 2026 an Rebecca Rappitsch aus Schwerin sportlich bemerkenswert?",
+      "sourceTitle": "Schweriner Handballerin bei der Europameisterschaft",
+      "topic": "Eine Schweriner Spielerin im EM-Kader",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/westmecklenburg/schweriner-handballerin-bei-der-europameisterschaft,mvregioschwerin-6802.html"
     },
     {
       "answers": [
-        "Die Pflicht zum Masernschutz wurde für Schulkinder vollständig aufgehoben.",
-        "Eltern müssen für schulpflichtige Kinder einen Nachweis über Masernschutz oder eine medizinische Ausnahme vorlegen.",
-        "Schulen dürfen den Impfschutz nur noch freiwillig abfragen, ohne rechtliche Folgen.",
-        "Masern-Nachweise sind nur noch für Kinder in Internaten vorgesehen."
+        "Die Stadt wurde wegen eines Erdbebens vollständig evakuiert.",
+        "Israelische Siedler bezogen mehrere Häuser am Rand der Stadt im besetzten Westjordanland.",
+        "Palästinensische Familien erhielten neue Wohnrechte in der Altstadt.",
+        "Ein internationaler Friedensgipfel ordnete die Rückgabe des Gebiets an."
       ],
       "correctIndex": 1,
-      "event": "Masernschutzpflicht für Schulkinder bestätigt",
+      "event": "Siedlerkonflikt bei Jericho",
       "eventDate": "",
-      "explanation": "Das Gericht bestätigte, dass der Nachweis über Impfschutz oder Immunität für Schulkinder rechtmäßig ist. Für nicht impfbare Kinder bleibt eine medizinisch begründete Ausnahme möglich; so soll der Schutz vor ansteckenden Krankheiten im Schulalltag abgesichert werden.",
-      "id": "news_d22b2a5f-41ae-46e9-ac97-f1244519b05b",
-      "published": "2026-12-03T18:14:48.453000+01:00",
-      "question": "Was hat das Bundesverwaltungsgericht im Dezember 2026 zur Masernschutzpflicht für Schulkinder entschieden?",
-      "sourceTitle": "Eltern müssen Masernschutz für Schulkinder nachweisen",
-      "topic": "Gesundheitsrecht",
-      "url": "https://www.tagesschau.de/wissen/gesundheit/masern-impfnachweis-pflicht-100.html"
+      "explanation": "Der Bericht schildert, dass Siedler Anfang November mehrere Häuser am Rand von Jericho bezogen. Die Nachricht ordnet ein, wie solche Siedlungsbewegungen das Leben der palästinensischen Bevölkerung vor Ort massiv verändern können.",
+      "id": "news_7d74404e-833a-4a9d-9ad2-306654d98cd1",
+      "published": "2026-12-04T16:42:33.388000+01:00",
+      "question": "Was war der Auslöser für die Spannungen in Jericho Anfang November 2026?",
+      "sourceTitle": "Wenn die Siedler kommen",
+      "topic": "Übernahme von Häusern im Westjordanland",
+      "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html"
     },
     {
       "answers": [
-        "Die sofortige Aufspaltung der Commerzbank in zwei eigenständige Banken.",
-        "Einen staatlichen Rettungsschirm für den Frankfurter Konzern.",
-        "Ein Misstrauensvotum gegen den gesamten Vorstand der Commerzbank.",
-        "Die Verlegung der Hauptversammlung nach Italien."
+        "Weil der Golfsport landesweit als unzulässige Winterdisziplin verboten wurde.",
+        "Weil die Flächen für neue Fußballstadien umgewidmet werden mussten.",
+        "Weil sie als verdächtige Treffpunkte im Rahmen einer Anti-Korruptionskampagne galten.",
+        "Weil die Betreiber freiwillig aufgeben wollten, um Energie zu sparen."
       ],
       "correctIndex": 2,
-      "event": "UniCredit drängt auf Misstrauensvotum gegen Commerzbank-Vorstand",
+      "event": "Schließung von Golfplätzen in China",
       "eventDate": "",
-      "explanation": "Im Übernahmekampf will die UniCredit den Druck auf die Commerzbank-Spitze erhöhen. Ein solcher Vertrauensentzug ist ein scharfes Aktionärsinstrument, weil er die Legitimation des Vorstands öffentlich infrage stellt.",
-      "id": "news_b736328e-8ac9-459e-9add-a0ffb95b0e46",
-      "published": "2026-12-03T17:04:18.150000+01:00",
-      "question": "Was hat die UniCredit vor der außerordentlichen Hauptversammlung der Commerzbank Anfang 2027 zusätzlich beantragt?",
-      "sourceTitle": "UniCredit will Misstrauensvotum gegen Vorstand",
-      "topic": "Banken-Übernahmekampf",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-hauptversammlung-100.html"
+      "explanation": "Der Bericht verbindet die Schließungen mit der laufenden Anti-Korruptionskampagne von Xi Jinping. Golfclubs gelten in diesem Zusammenhang als mögliche Orte für intransparente Absprachen und politische Netzwerke.",
+      "id": "news_12bb5be4-36d8-492b-a988-239256021355",
+      "published": "2026-12-04T16:44:18.061000+01:00",
+      "question": "Warum schlossen die Behörden in China im Dezember 2026 mehrere Golfplätze?",
+      "sourceTitle": "China schließt Golfplätze",
+      "topic": "Anti-Korruptionskampagne und Golfplätze",
+      "url": "https://www.tagesschau.de/ausland/asien/china-golfplaetze-geschlossen-100.html"
     },
     {
       "answers": [
-        "Die Rechenzentren produzieren laut Studie fast ausschließlich Strom aus Kohle.",
-        "Es fehlen in Deutschland grundsätzlich alle Flächen für solche Anlagen.",
-        "Nur kleinere Rechenzentren werden von Greenpeace als problematisch eingestuft.",
-        "Viele Projekte schneiden bei Umwelt-, Sozial- und Transparenzkriterien deutlich schlecht ab."
+        "Sie wird neue Präsidentin der Europäischen Zentralbank bleiben.",
+        "Sie wird Generalsekretärin der Vereinten Nationen werden.",
+        "Sie wird den Direktorposten der Europäischen Investitionsbank übernehmen.",
+        "Sie wird den Vorsitz des Weltwirtschaftsforums in Davos übernehmen."
       ],
       "correctIndex": 3,
-      "event": "Greenpeace-Ranking zu KI-Rechenzentren",
+      "event": "Lagarde wechselt zum WEF",
       "eventDate": "",
-      "explanation": "Greenpeace bewertet die Projekte nicht nur nach Energieverbrauch, sondern auch nach sozialen und politischen Kriterien. Das ist relevant, weil der Ausbau von KI-Infrastruktur große Folgen für Strom, Wasser und lokale Umweltbelastungen haben kann.",
-      "id": "news_ae6f60ac-3c6d-4d43-843e-11bb9abba60a",
-      "published": "2026-12-03T16:09:54.993000+01:00",
-      "question": "Woran kritisiert Greenpeace im Dezember 2026 vor allem die geplanten und im Bau befindlichen KI-Rechenzentren in Deutschland?",
-      "sourceTitle": "Verheerendes Umweltzeugnis für KI-Rechenzentren",
-      "topic": "Digitale Infrastruktur",
-      "url": "https://www.tagesschau.de/wirtschaft/greenpeace-kritik-rechenzentren-100.html"
+      "explanation": "Die Meldung beschreibt Lagardes geplanten Wechsel vom EZB-Präsidentenamt an die Spitze des Weltwirtschaftsforums. Das ist relevant, weil das WEF als einflussreiche Plattform für internationale Wirtschafts- und Politikdebatten gilt.",
+      "id": "news_8106ace7-4f91-41d9-9359-0b6372435edd",
+      "published": "2026-12-04T19:15:13.192000+01:00",
+      "question": "Im März 2027 soll Christine Lagarde nach ihrem Abschied von der EZB eine neue Spitzenrolle übernehmen. Welche Position wird sie dort laut Meldung übernehmen?",
+      "sourceTitle": "EZB-Präsidentin Lagarde geht zum Weltwirtschaftsforum",
+      "topic": "Weltwirtschaftsforum",
+      "url": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html"
+    },
+    {
+      "answers": [
+        "Nach anfänglichen Reformen verschlechterten sich die Leistungen in den letzten Jahren wieder.",
+        "Die Leistungen blieben seit 2001 unverändert auf dem gleichen hohen Niveau.",
+        "Deutschland zog sich vollständig aus internationalen Bildungsstudien zurück.",
+        "Bund und Länder schafften alle Bildungsstandards wieder ab."
+      ],
+      "correctIndex": 0,
+      "event": "PISA-Entwicklung in Deutschland",
+      "eventDate": "",
+      "explanation": "Der Artikel ordnet ein, dass Deutschland nach dem PISA-Schock Reformen anstieß und sich zeitweise verbesserte, die Leistungen aber seit einigen Jahren wieder sinken. Das ist wichtig, weil PISA Entwicklungen im Bildungssystem international vergleichbar macht.",
+      "id": "news_89d17362-66c5-4c6d-bc56-05b0cec66fec",
+      "published": "2026-12-04T18:27:28.690000+01:00",
+      "question": "Welche Entwicklung wird im Rückblick auf den PISA-Schock vor 25 Jahren im Dezember 2026 für das deutsche Bildungssystem beschrieben?",
+      "sourceTitle": "Das Auf und Ab bei Deutschlands Bildung",
+      "topic": "Bildungssystem",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/pisa-studie-schule-100.html"
     }
   ],
-  "validFrom": "2026-12-04T00:00:00+01:00",
-  "validUntil": "2026-12-05T00:00:00+01:00"
+  "validFrom": "2026-12-05T00:00:00+01:00",
+  "validUntil": "2026-12-06T00:00:00+01:00"
 }

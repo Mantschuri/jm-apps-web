@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "answers": [
+        "Für prägende Schlagerproduktionen und Kompositionen.",
+        "Für Fernsehkrimis der 1980er-Jahre.",
+        "Für seine Arbeit als Kulturminister.",
+        "Für internationale Stadionhymnen."
+      ],
+      "aspect": "main_achievement",
+      "canonicalId": "knowi_news_24ed6bf7_2c52_5482_8f42_86354ce7a8d6",
+      "category": "music",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-05",
+      "event": "Tod von Ralph Siegel",
+      "eventDate": "",
+      "explanation": "Im Text wird Ralph Siegel als prägender Komponist und Musikproduzent des deutschen Schlagers beschrieben; als größter Erfolg wird „Ein bisschen Frieden“ genannt.",
+      "family": "pop_rock_artists",
+      "id": "news_24ed6bf7-2c52-5482-8f42-86354ce7a8d6",
+      "newsOrigin": "news_2ebd0904-ebb2-4834-980d-bef4a18684b4",
+      "published": "2026-12-04T21:31:11.676000+01:00",
+      "question": "Wofür war Ralph Siegel besonders bekannt?",
+      "sourceTitle": "Ralph Siegel ist tot",
+      "subject": "ralph_siegel",
+      "subtopic": "pop_rock",
+      "topic": "Ralph Siegels Bedeutung für den deutschen Schlager",
+      "url": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html"
+    }
+  ]
+}

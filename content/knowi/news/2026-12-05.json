@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "answers": [
+        "Nur die Kommunen sollen Drohnenabwehr und Feuerwerksregeln künftig allein festlegen.",
+        "Ein sofortiges bundesweites Böllerverbot wurde beschlossen, die Drohnenabwehr blieb offen.",
+        "Die Innenminister verabschiedeten nur neue Regeln für Grenzkontrollen, nicht für Drohnen oder Feuerwerk.",
+        "Bund und Länder sollen bei der Drohnenabwehr enger zusammenarbeiten, aber ein verschärftes Böllerverbot kam nicht zustande."
+      ],
+      "correctIndex": 3,
+      "event": "Innenministerkonferenz in Hamburg",
+      "eventDate": "",
+      "explanation": "Die Ministerinnen und Minister einigten sich auf eine gemeinsame Strategie für die Drohnenabwehr von Bund und Ländern. Beim Böllerverbot blieb es aber bei der bisherigen Rechtslage, weil keine Mehrheit für eine Änderung zustande kam.",
+      "id": "news_4d4b7edd-2745-4d84-bada-a12cea798af3",
+      "published": "2026-12-04T15:41:17.404000+01:00",
+      "question": "Was beschlossen die Innenministerinnen und Innenminister auf ihrer Herbsttagung im Dezember 2026 zur Drohnenabwehr, während sie beim Böllerverbot keine Einigung erzielten?",
+      "sourceTitle": "Drohnenabwehr, Schutzräume - aber kein Böllerverbot",
+      "topic": "Drohnenabwehr und Böllerverbot",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/beschluesse-innenministerkonferenz-hamburg-100.html"
+    },
+    {
+      "answers": [
+        "Sie wollten die Sanktionen auf Kapitäne und das gesamte Umfeld der Schattenflotte ausweiten.",
+        "Sie wollten den Seehandel mit Russland vollständig liberalisieren.",
+        "Sie wollten nur die Häfen in der Ostsee für zivile Schiffe schließen.",
+        "Sie wollten Russland für kurze Zeit von allen Rohstoffexporten ausnehmen."
+      ],
+      "correctIndex": 0,
+      "event": "Sanktionen gegen Russlands Schattenflotte",
+      "eventDate": "",
+      "explanation": "Die Sanktionen sollten nicht nur einzelne Schiffe treffen, sondern auch die Kapitäne und weitere wirtschaftliche sowie technische Dienstleistungen. Damit soll das System getroffen werden, mit dem Russland Öl und andere Güter trotz bestehender Beschränkungen exportiert.",
+      "id": "news_29d6a2f6-2d1f-46c7-af00-54c8ecb1809f",
+      "published": "2026-12-04T17:07:03.576000+01:00",
+      "question": "Was wollten die westlichen Verbündeten der Ukraine im Dezember 2026 mit neuen Sanktionen gegen Russlands sogenannte Schattenflotte erreichen?",
+      "sourceTitle": "Härteres Durchgreifen gegen Russlands Schattenflotte",
+      "topic": "Öl- und Schifffahrtssanktionen gegen Russland",
+      "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html"
+    },
+    {
+      "answers": [
+        "Für die Entwicklung der deutschen Fernsehkrimis in den 1980er-Jahren.",
+        "Für prägende Schlagerproduktionen und Kompositionen wie „Ein bisschen Frieden“.",
+        "Für seine Arbeit als Bundestagsabgeordneter und Kulturminister.",
+        "Für internationale Fußballhymnen und Stadionmusik."
+      ],
+      "correctIndex": 1,
+      "event": "Tod von Ralph Siegel",
+      "eventDate": "",
+      "explanation": "Ralph Siegel prägte über Jahrzehnte die deutsche Schlagermusik und arbeitete mit zahlreichen bekannten Künstlerinnen und Künstlern. Sein größter Erfolg war „Ein bisschen Frieden“, mit dem Nicole 1982 den Grand Prix Eurovision gewann.",
+      "id": "news_2ebd0904-ebb2-4834-980d-bef4a18684b4",
+      "published": "2026-12-04T21:31:11.676000+01:00",
+      "question": "Wofür war Ralph Siegel, der im Dezember 2026 mit 81 Jahren starb, besonders bekannt?",
+      "sourceTitle": "Ralph Siegel ist tot",
+      "topic": "Ralph Siegels Bedeutung für den deutschen Schlager",
+      "url": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html"
+    },
+    {
+      "answers": [
+        "Weil das Protokoll von einer UNO-Kommission offiziell bestätigt worden war.",
+        "Weil es ausschließlich um Handelszölle in der Ostsee ging.",
+        "Weil Frankreich und Großbritannien es als Fälschung bezeichneten und die EU darin russische Propaganda sah.",
+        "Weil die EU den Inhalt für eine verbindliche Friedensvereinbarung hielt."
+      ],
+      "correctIndex": 2,
+      "event": "EU warnt vor russischer Propaganda",
+      "eventDate": "",
+      "explanation": "Die Kommission sprach von einer russischen Ablenkung und einer Propagandamethode, um vom Angriffskrieg gegen die Ukraine abzulenken. Paris und London hatten das Dokument ebenfalls als Fälschung zurückgewiesen.",
+      "id": "news_5e8b6670-857c-4aa8-9de8-5fef7964bdf2",
+      "published": "2026-12-04T16:18:40.682000+01:00",
+      "question": "Warum wies die EU-Kommission im Dezember 2026 ein angebliches Gesprächsprotokoll über den Ukraine-Krieg zwischen Frankreich und Großbritannien zurück?",
+      "sourceTitle": "EU warnt vor russischer Propaganda",
+      "topic": "Falsches Gesprächsprotokoll zum Ukraine-Krieg",
+      "url": "https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html"
+    },
+    {
+      "answers": [
+        "Dass die NATO künftig keine Rolle mehr in Europa spielen werde.",
+        "Dass die Ukraine keine strategischen Ziele gegen Russland verfolgen dürfe.",
+        "Dass der Krieg bereits diplomatisch beendet worden sei.",
+        "Dass die aktuelle Lage eine besonders gefährliche Phase für die NATO und ihre Partnerländer sei."
+      ],
+      "correctIndex": 3,
+      "event": "Warnung vor Eskalation im Ukraine-Krieg",
+      "eventDate": "",
+      "explanation": "Breuer betonte, die Lage sei hochgefährlich und könne auch Partnerländer betreffen, wenn Angriffe auf Schiffe oder andere Ziele weiter eskalieren. Er forderte deshalb, dass die NATO schneller handeln müsse.",
+      "id": "news_6a87ff7f-58aa-417d-a73c-5b23745a70d8",
+      "published": "2026-12-04T17:07:03.256000+01:00",
+      "question": "Wovor warnte General Carsten Breuer Anfang Dezember 2026 im Zusammenhang mit dem Krieg Russlands gegen die Ukraine?",
+      "sourceTitle": "\"Gefährlichste Phase in meinen 42 Jahren als Soldat\"",
+      "topic": "NATO-Sicht auf die Sicherheitslage",
+      "url": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html"
+    },
+    {
+      "answers": [
+        "Sie stand im Kader der österreichischen Nationalmannschaft für die Handball-Europameisterschaft.",
+        "Sie wurde zur Bundestrainerin der deutschen Frauen-Nationalmannschaft ernannt.",
+        "Sie wechselte als Profi in die norwegische Fußballliga.",
+        "Sie gewann bereits vor Turnierbeginn die EM-Torschützenkrone."
+      ],
+      "correctIndex": 0,
+      "event": "Österreichs Kader bei der Handball-EM",
+      "eventDate": "",
+      "explanation": "Die Kreisläuferin aus Schwerin war für Österreich für die Handball-EM nominiert worden. Das zeigt, wie Spielerinnen aus kleineren Vereinsstrukturen über nationale Kader den Sprung auf die große Turnierbühne schaffen.",
+      "id": "news_6b8f6160-0c26-4f33-953f-daaed4681e53",
+      "published": "2026-12-04T16:31:08.125000+01:00",
+      "question": "Was war im Dezember 2026 an Rebecca Rappitsch aus Schwerin sportlich bemerkenswert?",
+      "sourceTitle": "Schweriner Handballerin bei der Europameisterschaft",
+      "topic": "Eine Schweriner Spielerin im EM-Kader",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/westmecklenburg/schweriner-handballerin-bei-der-europameisterschaft,mvregioschwerin-6802.html"
+    },
+    {
+      "answers": [
+        "Die Stadt wurde wegen eines Erdbebens vollständig evakuiert.",
+        "Israelische Siedler bezogen mehrere Häuser am Rand der Stadt im besetzten Westjordanland.",
+        "Palästinensische Familien erhielten neue Wohnrechte in der Altstadt.",
+        "Ein internationaler Friedensgipfel ordnete die Rückgabe des Gebiets an."
+      ],
+      "correctIndex": 1,
+      "event": "Siedlerkonflikt bei Jericho",
+      "eventDate": "",
+      "explanation": "Der Bericht schildert, dass Siedler Anfang November mehrere Häuser am Rand von Jericho bezogen. Die Nachricht ordnet ein, wie solche Siedlungsbewegungen das Leben der palästinensischen Bevölkerung vor Ort massiv verändern können.",
+      "id": "news_7d74404e-833a-4a9d-9ad2-306654d98cd1",
+      "published": "2026-12-04T16:42:33.388000+01:00",
+      "question": "Was war der Auslöser für die Spannungen in Jericho Anfang November 2026?",
+      "sourceTitle": "Wenn die Siedler kommen",
+      "topic": "Übernahme von Häusern im Westjordanland",
+      "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html"
+    },
+    {
+      "answers": [
+        "Weil der Golfsport landesweit als unzulässige Winterdisziplin verboten wurde.",
+        "Weil die Flächen für neue Fußballstadien umgewidmet werden mussten.",
+        "Weil sie als verdächtige Treffpunkte im Rahmen einer Anti-Korruptionskampagne galten.",
+        "Weil die Betreiber freiwillig aufgeben wollten, um Energie zu sparen."
+      ],
+      "correctIndex": 2,
+      "event": "Schließung von Golfplätzen in China",
+      "eventDate": "",
+      "explanation": "Der Bericht verbindet die Schließungen mit der laufenden Anti-Korruptionskampagne von Xi Jinping. Golfclubs gelten in diesem Zusammenhang als mögliche Orte für intransparente Absprachen und politische Netzwerke.",
+      "id": "news_12bb5be4-36d8-492b-a988-239256021355",
+      "published": "2026-12-04T16:44:18.061000+01:00",
+      "question": "Warum schlossen die Behörden in China im Dezember 2026 mehrere Golfplätze?",
+      "sourceTitle": "China schließt Golfplätze",
+      "topic": "Anti-Korruptionskampagne und Golfplätze",
+      "url": "https://www.tagesschau.de/ausland/asien/china-golfplaetze-geschlossen-100.html"
+    },
+    {
+      "answers": [
+        "Sie wird neue Präsidentin der Europäischen Zentralbank bleiben.",
+        "Sie wird Generalsekretärin der Vereinten Nationen werden.",
+        "Sie wird den Direktorposten der Europäischen Investitionsbank übernehmen.",
+        "Sie wird den Vorsitz des Weltwirtschaftsforums in Davos übernehmen."
+      ],
+      "correctIndex": 3,
+      "event": "Lagarde wechselt zum WEF",
+      "eventDate": "",
+      "explanation": "Die Meldung beschreibt Lagardes geplanten Wechsel vom EZB-Präsidentenamt an die Spitze des Weltwirtschaftsforums. Das ist relevant, weil das WEF als einflussreiche Plattform für internationale Wirtschafts- und Politikdebatten gilt.",
+      "id": "news_8106ace7-4f91-41d9-9359-0b6372435edd",
+      "published": "2026-12-04T19:15:13.192000+01:00",
+      "question": "Im März 2027 soll Christine Lagarde nach ihrem Abschied von der EZB eine neue Spitzenrolle übernehmen. Welche Position wird sie dort laut Meldung übernehmen?",
+      "sourceTitle": "EZB-Präsidentin Lagarde geht zum Weltwirtschaftsforum",
+      "topic": "Weltwirtschaftsforum",
+      "url": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html"
+    },
+    {
+      "answers": [
+        "Nach anfänglichen Reformen verschlechterten sich die Leistungen in den letzten Jahren wieder.",
+        "Die Leistungen blieben seit 2001 unverändert auf dem gleichen hohen Niveau.",
+        "Deutschland zog sich vollständig aus internationalen Bildungsstudien zurück.",
+        "Bund und Länder schafften alle Bildungsstandards wieder ab."
+      ],
+      "correctIndex": 0,
+      "event": "PISA-Entwicklung in Deutschland",
+      "eventDate": "",
+      "explanation": "Der Artikel ordnet ein, dass Deutschland nach dem PISA-Schock Reformen anstieß und sich zeitweise verbesserte, die Leistungen aber seit einigen Jahren wieder sinken. Das ist wichtig, weil PISA Entwicklungen im Bildungssystem international vergleichbar macht.",
+      "id": "news_89d17362-66c5-4c6d-bc56-05b0cec66fec",
+      "published": "2026-12-04T18:27:28.690000+01:00",
+      "question": "Welche Entwicklung wird im Rückblick auf den PISA-Schock vor 25 Jahren im Dezember 2026 für das deutsche Bildungssystem beschrieben?",
+      "sourceTitle": "Das Auf und Ab bei Deutschlands Bildung",
+      "topic": "Bildungssystem",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/pisa-studie-schule-100.html"
+    }
+  ],
+  "validFrom": "2026-12-05T00:00:00+01:00",
+  "validUntil": "2026-12-06T00:00:00+01:00"
+}
