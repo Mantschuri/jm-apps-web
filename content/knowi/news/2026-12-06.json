@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "answers": [
+        "Der Grundfreibetrag soll angehoben werden, damit ein Teil des Einkommens länger steuerfrei bleibt.",
+        "Die Mehrwertsteuer soll für alle Waren und Dienstleistungen dauerhaft auf null gesetzt werden.",
+        "Der Solidaritätszuschlag soll für alle Steuerpflichtigen vollständig neu eingeführt werden.",
+        "Die Kirchensteuer soll automatisch an den Verbraucherpreisindex gekoppelt werden."
+      ],
+      "correctIndex": 0,
+      "event": "Einigung zur Einkommensteuerreform",
+      "eventDate": "",
+      "explanation": "Die Reform zielt darauf, kleinere und mittlere Einkommen zu entlasten. Der Grundfreibetrag ist der Teil des Einkommens, bis zu dem keine Einkommensteuer fällig wird.",
+      "id": "news_361e8ff5-0371-4b58-9017-6551e2d367ff",
+      "published": "2026-12-05T10:57:56.759000+01:00",
+      "question": "Welche zentrale Änderung sieht die in Dezember 2026 diskutierte Einkommensteuerreform vor, über die Finanzminister Lars Klingbeil Druck auf die Union machte?",
+      "sourceTitle": "Klingbeil erhöht bei der Einkommensteuerreform den Druck",
+      "topic": "Steuerpolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/klingbeil-einkommensteuerreform-100.html"
+    },
+    {
+      "answers": [
+        "Sie trat von allen Parteiämtern zurück und kündigte ihren Bundestagsabschied an.",
+        "Sie wurde mit rund 80 Prozent der Stimmen als Co-Vorsitzende der Grünen wiedergewählt.",
+        "Sie wechselte zur Union und übernahm dort ein Spitzengremium.",
+        "Sie wurde zur Spitzenkandidatin für das Bundeskanzleramt nominiert."
+      ],
+      "correctIndex": 1,
+      "event": "Brantner bleibt Grünen-Vorsitzende",
+      "eventDate": "",
+      "explanation": "Brantner wurde mit 80,3 Prozent bestätigt und bleibt damit an der Spitze der Grünen. Das Ergebnis zeigte Rückhalt trotz politischer Debatten über die Ausrichtung der Partei.",
+      "id": "news_4de2b611-846d-4b12-bf61-be50f800c883",
+      "published": "2026-12-05T19:20:29.299000+01:00",
+      "question": "Was geschah auf der Bundesdelegiertenkonferenz in Berlin im Dezember 2026 mit Franziska Brantner?",
+      "sourceTitle": "Brantner als Grünen-Chefin wiedergewählt",
+      "topic": "Parteipolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/gruene-brantner-vorsitzende-100.html"
+    },
+    {
+      "answers": [
+        "Alle Werke werden geschlossen, dafür erhalten die Beschäftigten eine einmalige Sonderprämie.",
+        "Nur die Forschungszentren bleiben offen, die Produktion wird ins Ausland verlagert.",
+        "Alle deutschen Produktionsstandorte bleiben erhalten, dafür wird die Arbeitszeit verlängert.",
+        "Die Wochenarbeitszeit wird verkürzt, ohne dass Investitionen zugesagt werden."
+      ],
+      "correctIndex": 2,
+      "event": "Mercedes-Kompromiss zu deutschen Werken",
+      "eventDate": "",
+      "explanation": "Der Kompromiss verhindert Werksschließungen in Deutschland und sichert Investitionen zu. Im Gegenzug sollen Beschäftigte mehr Arbeitszeit leisten und auf einige tarifliche Leistungen verzichten.",
+      "id": "news_4e73025c-3a63-461a-a6cf-e7162a1039c1",
+      "published": "2026-12-05T18:24:38.186000+01:00",
+      "question": "Worauf einigten sich Mercedes-Benz und die Arbeitnehmerseite im Dezember 2026 nach langen Verhandlungen?",
+      "sourceTitle": "Mercedes-Benz will alle deutschen Werke erhalten",
+      "topic": "Wirtschaft und Arbeit",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html"
+    },
+    {
+      "answers": [
+        "Es gab keine Einschläge, weil alle Waffen vor dem Start zerstört wurden.",
+        "Nur militärische Stellungen wurden getroffen, Zivilisten kamen nach offiziellen Angaben nicht zu Schaden.",
+        "Die Angriffe betrafen ausschließlich die Schwarzmeerflotte, nicht das Festland.",
+        "Mehrere Menschen wurden getötet, obwohl viele Marschflugkörper abgefangen wurden."
+      ],
+      "correctIndex": 3,
+      "event": "Neue russische Angriffe auf die Ukraine",
+      "eventDate": "",
+      "explanation": "Die Meldung zeigt, dass auch erfolgreiche Luftabwehr Angriffe nicht vollständig verhindert. Ballistische Raketen trafen dennoch Ziele, wodurch erneut Zivilisten starben.",
+      "id": "news_26762f84-6d38-4608-ac3d-512006232903",
+      "published": "2026-12-05T15:49:53.309000+01:00",
+      "question": "Was meldeten ukrainische Behörden nach den russischen Angriffen im Dezember 2026 über die Lage in Kiew und Kaniw?",
+      "sourceTitle": "Am Tag der Trauer tötet Russland weitere Zivilisten",
+      "topic": "Ukraine-Krieg",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html"
+    },
+    {
+      "answers": [
+        "Weil sie die Annäherung der Partei an die AfD kritisierten.",
+        "Weil das BSW eine Fusion mit den Grünen beschlossen hatte.",
+        "Weil sie in eine andere Partei als Spitzenkandidaten wechselten.",
+        "Weil sie nach einem Wahlausschluss keine Mitgliedschaft mehr erhielten."
+      ],
+      "correctIndex": 0,
+      "event": "Großspender verlassen das BSW",
+      "eventDate": "",
+      "explanation": "Der Ausstieg zeigt, dass die Debatte über die Abgrenzung zur AfD das BSW auch finanziell und organisatorisch belastet. Großspenden ersetzen keine politische Einigung über den Kurs einer Partei.",
+      "id": "news_14031ff9-eddc-4aac-97e5-01bcce8ca82c",
+      "published": "2026-12-05T10:44:55.542000+01:00",
+      "question": "Warum traten die Großspender Lotte Salingré und Thomas Stanger im Dezember 2026 aus dem BSW aus?",
+      "sourceTitle": "Großspender treten aus dem BSW aus",
+      "topic": "Parteipolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html"
+    },
+    {
+      "answers": [
+        "Es dient ausschließlich als sportliches Winterturnier.",
+        "Es soll das Zusammenleben in Haifa stärken.",
+        "Es wurde zur Vorbereitung nationaler Parlamentswahlen gegründet.",
+        "Es ist ein reines Filmfestival ohne religiösen Bezug."
+      ],
+      "correctIndex": 1,
+      "event": "Fest der Feste in Haifa",
+      "eventDate": "",
+      "explanation": "Das Festival findet in der Zeit von Weihnachten und Chanukka statt und setzt bewusst ein Zeichen des Miteinanders. Gerade in einer vielfältigen Stadt wie Haifa hat das eine wichtige gesellschaftliche Bedeutung.",
+      "id": "news_056f297c-751c-464d-91d0-6005f06d7ed3",
+      "published": "2026-12-05T13:11:39.446000+01:00",
+      "question": "Wofür ist das seit 1993 gefeierte Festival „Fest der Feste“ in Haifa laut Bericht gedacht?",
+      "sourceTitle": "Zwischen Chanukka, Advent und Kriegsnarben",
+      "topic": "Stadt und Zusammenleben",
+      "url": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html"
+    },
+    {
+      "answers": [
+        "Der Tunnel blieb offen, weil der Brand sofort von selbst erlosch.",
+        "Nur ein einzelnes Fahrzeug wurde beschädigt, Verletzte gab es nicht.",
+        "Ein Bus wurde blockiert, dichter Rauch breitete sich aus und mehrere Menschen starben.",
+        "Die Behörden meldeten lediglich Sachschäden, aber keine eingeschlossenen Personen."
+      ],
+      "correctIndex": 2,
+      "event": "Brand in Autobahntunnel in Fujian",
+      "eventDate": "",
+      "explanation": "Der Brand im Tunnel wurde besonders gefährlich, weil der brennende Auflieger die Fluchtwege blockierte. So konnte sich Rauch ausbreiten und viele Insassen wurden eingeschlossen.",
+      "id": "news_15afc388-b4cf-47a3-a96b-de12d4e13b8f",
+      "published": "2026-12-05T17:01:48.151000+01:00",
+      "question": "Was war nach Angaben der chinesischen Behörden die Folge des Brandes in einem Autobahntunnel in Fujian im Dezember 2026?",
+      "sourceTitle": "26 Tote bei Feuer in Autobahntunnel",
+      "topic": "Verkehr und Katastrophen",
+      "url": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html"
+    },
+    {
+      "answers": [
+        "Sie will ausschließlich per Volksentscheid über die Finanzierung von Vereinen abstimmen lassen.",
+        "Sie plant, NGOs automatisch in staatliche Behörden umzuwandeln.",
+        "Sie möchte die Organisationen nur über Social-Media-Kampagnen und nicht juristisch bekämpfen.",
+        "Die Partei setzt unter anderem auf KI, bundesweite Rechercheteams und Hinweise an Finanzämter."
+      ],
+      "correctIndex": 3,
+      "event": "AfD-Strategie gegen NGOs",
+      "eventDate": "",
+      "explanation": "Der Bericht beschreibt eine strategische Form politischer Auseinandersetzung: Mit Recherche, Datenanalyse und steuerlichen Hinweisen versucht die AfD, zivilgesellschaftliche Gruppen unter Druck zu setzen. Das ist relevant, weil es zeigt, wie Konflikte um Demokratiearbeit und staatliche Förderung geführt werden können.",
+      "id": "news_73ab2522-c54c-48dd-a948-0c175fa5bb96",
+      "published": "2026-12-05T09:18:44.998000+01:00",
+      "question": "Im Dezember 2026 berichtete der MDR darüber, wie die AfD gegen Nichtregierungsorganisationen vorgehen will. Welches Instrument nennt die Meldung dabei ausdrücklich?",
+      "sourceTitle": "Wie die AfD gegen NGOs vorgeht",
+      "topic": "Innenpolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-ngos-strategie-100.html"
+    },
+    {
+      "answers": [
+        "Er wurde nach einem Notausstieg vor der Küste Omans geborgen.",
+        "Er landete sicher auf einer US-Basis in Katar.",
+        "Er wurde von iranischen Rettungskräften in eine Klinik gebracht.",
+        "Er sprang mit dem Fallschirm an Land und wurde dort festgenommen."
+      ],
+      "correctIndex": 0,
+      "event": "Absturz eines US-F-16 bei Hormus",
+      "eventDate": "",
+      "explanation": "Der Fall zeigt, wie schnell militärische Zwischenfälle in einer ohnehin angespannten Region internationale Aufmerksamkeit erzeugen. Zugleich macht er deutlich, dass die Ursache zunächst unklar blieb und deshalb eine Untersuchung eingeleitet wurde.",
+      "id": "news_8ce8ec7b-00cd-4725-b091-9a3f67219e6f",
+      "published": "2026-12-05T16:57:47.184000+01:00",
+      "question": "Anfang Dezember 2026 stürzte über der Straße von Hormus ein US-Kampfflugzeug ab. Wie wurde der Pilot nach Angaben des US-Zentralkommandos gerettet?",
+      "sourceTitle": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
+      "topic": "Militärischer Zwischenfall",
+      "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"
+    },
+    {
+      "answers": [
+        "Thar Coal",
+        "Reko Diq",
+        "Gwadar Port",
+        "Karakorum Highway"
+      ],
+      "correctIndex": 1,
+      "event": "Geiselnahme an Reko Diq",
+      "eventDate": "",
+      "explanation": "Reko Diq ist eines der bedeutenden Bergbauprojekte Pakistans und daher ein politisch und wirtschaftlich sensibles Ziel. Die Meldung zeigt, wie instabil die Lage in Belutschistan bleibt und warum solche Anlagen besonders geschützt werden müssen.",
+      "id": "news_9d34ce22-a14a-4444-abc8-6c82abad911e",
+      "published": "2026-12-05T13:48:00.762000+01:00",
+      "question": "Im Dezember 2026 griffen Bewaffnete in Belutschistan ein Bergbauprojekt an. Wie heißt das betroffene Gold- und Kupferprojekt in Pakistan?",
+      "sourceTitle": "Geiselnahme an Kupfermine in Pakistan",
+      "topic": "Pakistan",
+      "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html"
+    }
+  ],
+  "validFrom": "2026-12-06T00:00:00+01:00",
+  "validUntil": "2026-12-07T00:00:00+01:00"
+}

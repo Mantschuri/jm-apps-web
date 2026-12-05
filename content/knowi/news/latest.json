@@ -1,187 +1,187 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "items": [
     {
       "answers": [
-        "Nur die Kommunen sollen Drohnenabwehr und Feuerwerksregeln künftig allein festlegen.",
-        "Ein sofortiges bundesweites Böllerverbot wurde beschlossen, die Drohnenabwehr blieb offen.",
-        "Die Innenminister verabschiedeten nur neue Regeln für Grenzkontrollen, nicht für Drohnen oder Feuerwerk.",
-        "Bund und Länder sollen bei der Drohnenabwehr enger zusammenarbeiten, aber ein verschärftes Böllerverbot kam nicht zustande."
-      ],
-      "correctIndex": 3,
-      "event": "Innenministerkonferenz in Hamburg",
-      "eventDate": "",
-      "explanation": "Die Ministerinnen und Minister einigten sich auf eine gemeinsame Strategie für die Drohnenabwehr von Bund und Ländern. Beim Böllerverbot blieb es aber bei der bisherigen Rechtslage, weil keine Mehrheit für eine Änderung zustande kam.",
-      "id": "news_4d4b7edd-2745-4d84-bada-a12cea798af3",
-      "published": "2026-12-04T15:41:17.404000+01:00",
-      "question": "Was beschlossen die Innenministerinnen und Innenminister auf ihrer Herbsttagung im Dezember 2026 zur Drohnenabwehr, während sie beim Böllerverbot keine Einigung erzielten?",
-      "sourceTitle": "Drohnenabwehr, Schutzräume - aber kein Böllerverbot",
-      "topic": "Drohnenabwehr und Böllerverbot",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/beschluesse-innenministerkonferenz-hamburg-100.html"
-    },
-    {
-      "answers": [
-        "Sie wollten die Sanktionen auf Kapitäne und das gesamte Umfeld der Schattenflotte ausweiten.",
-        "Sie wollten den Seehandel mit Russland vollständig liberalisieren.",
-        "Sie wollten nur die Häfen in der Ostsee für zivile Schiffe schließen.",
-        "Sie wollten Russland für kurze Zeit von allen Rohstoffexporten ausnehmen."
+        "Der Grundfreibetrag soll angehoben werden, damit ein Teil des Einkommens länger steuerfrei bleibt.",
+        "Die Mehrwertsteuer soll für alle Waren und Dienstleistungen dauerhaft auf null gesetzt werden.",
+        "Der Solidaritätszuschlag soll für alle Steuerpflichtigen vollständig neu eingeführt werden.",
+        "Die Kirchensteuer soll automatisch an den Verbraucherpreisindex gekoppelt werden."
       ],
       "correctIndex": 0,
-      "event": "Sanktionen gegen Russlands Schattenflotte",
+      "event": "Einigung zur Einkommensteuerreform",
       "eventDate": "",
-      "explanation": "Die Sanktionen sollten nicht nur einzelne Schiffe treffen, sondern auch die Kapitäne und weitere wirtschaftliche sowie technische Dienstleistungen. Damit soll das System getroffen werden, mit dem Russland Öl und andere Güter trotz bestehender Beschränkungen exportiert.",
-      "id": "news_29d6a2f6-2d1f-46c7-af00-54c8ecb1809f",
-      "published": "2026-12-04T17:07:03.576000+01:00",
-      "question": "Was wollten die westlichen Verbündeten der Ukraine im Dezember 2026 mit neuen Sanktionen gegen Russlands sogenannte Schattenflotte erreichen?",
-      "sourceTitle": "Härteres Durchgreifen gegen Russlands Schattenflotte",
-      "topic": "Öl- und Schifffahrtssanktionen gegen Russland",
-      "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html"
+      "explanation": "Die Reform zielt darauf, kleinere und mittlere Einkommen zu entlasten. Der Grundfreibetrag ist der Teil des Einkommens, bis zu dem keine Einkommensteuer fällig wird.",
+      "id": "news_361e8ff5-0371-4b58-9017-6551e2d367ff",
+      "published": "2026-12-05T10:57:56.759000+01:00",
+      "question": "Welche zentrale Änderung sieht die in Dezember 2026 diskutierte Einkommensteuerreform vor, über die Finanzminister Lars Klingbeil Druck auf die Union machte?",
+      "sourceTitle": "Klingbeil erhöht bei der Einkommensteuerreform den Druck",
+      "topic": "Steuerpolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/klingbeil-einkommensteuerreform-100.html"
     },
     {
       "answers": [
-        "Für die Entwicklung der deutschen Fernsehkrimis in den 1980er-Jahren.",
-        "Für prägende Schlagerproduktionen und Kompositionen wie „Ein bisschen Frieden“.",
-        "Für seine Arbeit als Bundestagsabgeordneter und Kulturminister.",
-        "Für internationale Fußballhymnen und Stadionmusik."
+        "Sie trat von allen Parteiämtern zurück und kündigte ihren Bundestagsabschied an.",
+        "Sie wurde mit rund 80 Prozent der Stimmen als Co-Vorsitzende der Grünen wiedergewählt.",
+        "Sie wechselte zur Union und übernahm dort ein Spitzengremium.",
+        "Sie wurde zur Spitzenkandidatin für das Bundeskanzleramt nominiert."
       ],
       "correctIndex": 1,
-      "event": "Tod von Ralph Siegel",
+      "event": "Brantner bleibt Grünen-Vorsitzende",
       "eventDate": "",
-      "explanation": "Ralph Siegel prägte über Jahrzehnte die deutsche Schlagermusik und arbeitete mit zahlreichen bekannten Künstlerinnen und Künstlern. Sein größter Erfolg war „Ein bisschen Frieden“, mit dem Nicole 1982 den Grand Prix Eurovision gewann.",
-      "id": "news_2ebd0904-ebb2-4834-980d-bef4a18684b4",
-      "published": "2026-12-04T21:31:11.676000+01:00",
-      "question": "Wofür war Ralph Siegel, der im Dezember 2026 mit 81 Jahren starb, besonders bekannt?",
-      "sourceTitle": "Ralph Siegel ist tot",
-      "topic": "Ralph Siegels Bedeutung für den deutschen Schlager",
-      "url": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html"
+      "explanation": "Brantner wurde mit 80,3 Prozent bestätigt und bleibt damit an der Spitze der Grünen. Das Ergebnis zeigte Rückhalt trotz politischer Debatten über die Ausrichtung der Partei.",
+      "id": "news_4de2b611-846d-4b12-bf61-be50f800c883",
+      "published": "2026-12-05T19:20:29.299000+01:00",
+      "question": "Was geschah auf der Bundesdelegiertenkonferenz in Berlin im Dezember 2026 mit Franziska Brantner?",
+      "sourceTitle": "Brantner als Grünen-Chefin wiedergewählt",
+      "topic": "Parteipolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/gruene-brantner-vorsitzende-100.html"
     },
     {
       "answers": [
-        "Weil das Protokoll von einer UNO-Kommission offiziell bestätigt worden war.",
-        "Weil es ausschließlich um Handelszölle in der Ostsee ging.",
-        "Weil Frankreich und Großbritannien es als Fälschung bezeichneten und die EU darin russische Propaganda sah.",
-        "Weil die EU den Inhalt für eine verbindliche Friedensvereinbarung hielt."
+        "Alle Werke werden geschlossen, dafür erhalten die Beschäftigten eine einmalige Sonderprämie.",
+        "Nur die Forschungszentren bleiben offen, die Produktion wird ins Ausland verlagert.",
+        "Alle deutschen Produktionsstandorte bleiben erhalten, dafür wird die Arbeitszeit verlängert.",
+        "Die Wochenarbeitszeit wird verkürzt, ohne dass Investitionen zugesagt werden."
       ],
       "correctIndex": 2,
-      "event": "EU warnt vor russischer Propaganda",
+      "event": "Mercedes-Kompromiss zu deutschen Werken",
       "eventDate": "",
-      "explanation": "Die Kommission sprach von einer russischen Ablenkung und einer Propagandamethode, um vom Angriffskrieg gegen die Ukraine abzulenken. Paris und London hatten das Dokument ebenfalls als Fälschung zurückgewiesen.",
-      "id": "news_5e8b6670-857c-4aa8-9de8-5fef7964bdf2",
-      "published": "2026-12-04T16:18:40.682000+01:00",
-      "question": "Warum wies die EU-Kommission im Dezember 2026 ein angebliches Gesprächsprotokoll über den Ukraine-Krieg zwischen Frankreich und Großbritannien zurück?",
-      "sourceTitle": "EU warnt vor russischer Propaganda",
-      "topic": "Falsches Gesprächsprotokoll zum Ukraine-Krieg",
-      "url": "https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html"
+      "explanation": "Der Kompromiss verhindert Werksschließungen in Deutschland und sichert Investitionen zu. Im Gegenzug sollen Beschäftigte mehr Arbeitszeit leisten und auf einige tarifliche Leistungen verzichten.",
+      "id": "news_4e73025c-3a63-461a-a6cf-e7162a1039c1",
+      "published": "2026-12-05T18:24:38.186000+01:00",
+      "question": "Worauf einigten sich Mercedes-Benz und die Arbeitnehmerseite im Dezember 2026 nach langen Verhandlungen?",
+      "sourceTitle": "Mercedes-Benz will alle deutschen Werke erhalten",
+      "topic": "Wirtschaft und Arbeit",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html"
     },
     {
       "answers": [
-        "Dass die NATO künftig keine Rolle mehr in Europa spielen werde.",
-        "Dass die Ukraine keine strategischen Ziele gegen Russland verfolgen dürfe.",
-        "Dass der Krieg bereits diplomatisch beendet worden sei.",
-        "Dass die aktuelle Lage eine besonders gefährliche Phase für die NATO und ihre Partnerländer sei."
+        "Es gab keine Einschläge, weil alle Waffen vor dem Start zerstört wurden.",
+        "Nur militärische Stellungen wurden getroffen, Zivilisten kamen nach offiziellen Angaben nicht zu Schaden.",
+        "Die Angriffe betrafen ausschließlich die Schwarzmeerflotte, nicht das Festland.",
+        "Mehrere Menschen wurden getötet, obwohl viele Marschflugkörper abgefangen wurden."
       ],
       "correctIndex": 3,
-      "event": "Warnung vor Eskalation im Ukraine-Krieg",
+      "event": "Neue russische Angriffe auf die Ukraine",
       "eventDate": "",
-      "explanation": "Breuer betonte, die Lage sei hochgefährlich und könne auch Partnerländer betreffen, wenn Angriffe auf Schiffe oder andere Ziele weiter eskalieren. Er forderte deshalb, dass die NATO schneller handeln müsse.",
-      "id": "news_6a87ff7f-58aa-417d-a73c-5b23745a70d8",
-      "published": "2026-12-04T17:07:03.256000+01:00",
-      "question": "Wovor warnte General Carsten Breuer Anfang Dezember 2026 im Zusammenhang mit dem Krieg Russlands gegen die Ukraine?",
-      "sourceTitle": "\"Gefährlichste Phase in meinen 42 Jahren als Soldat\"",
-      "topic": "NATO-Sicht auf die Sicherheitslage",
-      "url": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html"
+      "explanation": "Die Meldung zeigt, dass auch erfolgreiche Luftabwehr Angriffe nicht vollständig verhindert. Ballistische Raketen trafen dennoch Ziele, wodurch erneut Zivilisten starben.",
+      "id": "news_26762f84-6d38-4608-ac3d-512006232903",
+      "published": "2026-12-05T15:49:53.309000+01:00",
+      "question": "Was meldeten ukrainische Behörden nach den russischen Angriffen im Dezember 2026 über die Lage in Kiew und Kaniw?",
+      "sourceTitle": "Am Tag der Trauer tötet Russland weitere Zivilisten",
+      "topic": "Ukraine-Krieg",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html"
     },
     {
       "answers": [
-        "Sie stand im Kader der österreichischen Nationalmannschaft für die Handball-Europameisterschaft.",
-        "Sie wurde zur Bundestrainerin der deutschen Frauen-Nationalmannschaft ernannt.",
-        "Sie wechselte als Profi in die norwegische Fußballliga.",
-        "Sie gewann bereits vor Turnierbeginn die EM-Torschützenkrone."
+        "Weil sie die Annäherung der Partei an die AfD kritisierten.",
+        "Weil das BSW eine Fusion mit den Grünen beschlossen hatte.",
+        "Weil sie in eine andere Partei als Spitzenkandidaten wechselten.",
+        "Weil sie nach einem Wahlausschluss keine Mitgliedschaft mehr erhielten."
       ],
       "correctIndex": 0,
-      "event": "Österreichs Kader bei der Handball-EM",
+      "event": "Großspender verlassen das BSW",
       "eventDate": "",
-      "explanation": "Die Kreisläuferin aus Schwerin war für Österreich für die Handball-EM nominiert worden. Das zeigt, wie Spielerinnen aus kleineren Vereinsstrukturen über nationale Kader den Sprung auf die große Turnierbühne schaffen.",
-      "id": "news_6b8f6160-0c26-4f33-953f-daaed4681e53",
-      "published": "2026-12-04T16:31:08.125000+01:00",
-      "question": "Was war im Dezember 2026 an Rebecca Rappitsch aus Schwerin sportlich bemerkenswert?",
-      "sourceTitle": "Schweriner Handballerin bei der Europameisterschaft",
-      "topic": "Eine Schweriner Spielerin im EM-Kader",
-      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/westmecklenburg/schweriner-handballerin-bei-der-europameisterschaft,mvregioschwerin-6802.html"
+      "explanation": "Der Ausstieg zeigt, dass die Debatte über die Abgrenzung zur AfD das BSW auch finanziell und organisatorisch belastet. Großspenden ersetzen keine politische Einigung über den Kurs einer Partei.",
+      "id": "news_14031ff9-eddc-4aac-97e5-01bcce8ca82c",
+      "published": "2026-12-05T10:44:55.542000+01:00",
+      "question": "Warum traten die Großspender Lotte Salingré und Thomas Stanger im Dezember 2026 aus dem BSW aus?",
+      "sourceTitle": "Großspender treten aus dem BSW aus",
+      "topic": "Parteipolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html"
     },
     {
       "answers": [
-        "Die Stadt wurde wegen eines Erdbebens vollständig evakuiert.",
-        "Israelische Siedler bezogen mehrere Häuser am Rand der Stadt im besetzten Westjordanland.",
-        "Palästinensische Familien erhielten neue Wohnrechte in der Altstadt.",
-        "Ein internationaler Friedensgipfel ordnete die Rückgabe des Gebiets an."
+        "Es dient ausschließlich als sportliches Winterturnier.",
+        "Es soll das Zusammenleben in Haifa stärken.",
+        "Es wurde zur Vorbereitung nationaler Parlamentswahlen gegründet.",
+        "Es ist ein reines Filmfestival ohne religiösen Bezug."
       ],
       "correctIndex": 1,
-      "event": "Siedlerkonflikt bei Jericho",
+      "event": "Fest der Feste in Haifa",
       "eventDate": "",
-      "explanation": "Der Bericht schildert, dass Siedler Anfang November mehrere Häuser am Rand von Jericho bezogen. Die Nachricht ordnet ein, wie solche Siedlungsbewegungen das Leben der palästinensischen Bevölkerung vor Ort massiv verändern können.",
-      "id": "news_7d74404e-833a-4a9d-9ad2-306654d98cd1",
-      "published": "2026-12-04T16:42:33.388000+01:00",
-      "question": "Was war der Auslöser für die Spannungen in Jericho Anfang November 2026?",
-      "sourceTitle": "Wenn die Siedler kommen",
-      "topic": "Übernahme von Häusern im Westjordanland",
-      "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html"
+      "explanation": "Das Festival findet in der Zeit von Weihnachten und Chanukka statt und setzt bewusst ein Zeichen des Miteinanders. Gerade in einer vielfältigen Stadt wie Haifa hat das eine wichtige gesellschaftliche Bedeutung.",
+      "id": "news_056f297c-751c-464d-91d0-6005f06d7ed3",
+      "published": "2026-12-05T13:11:39.446000+01:00",
+      "question": "Wofür ist das seit 1993 gefeierte Festival „Fest der Feste“ in Haifa laut Bericht gedacht?",
+      "sourceTitle": "Zwischen Chanukka, Advent und Kriegsnarben",
+      "topic": "Stadt und Zusammenleben",
+      "url": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html"
     },
     {
       "answers": [
-        "Weil der Golfsport landesweit als unzulässige Winterdisziplin verboten wurde.",
-        "Weil die Flächen für neue Fußballstadien umgewidmet werden mussten.",
-        "Weil sie als verdächtige Treffpunkte im Rahmen einer Anti-Korruptionskampagne galten.",
-        "Weil die Betreiber freiwillig aufgeben wollten, um Energie zu sparen."
+        "Der Tunnel blieb offen, weil der Brand sofort von selbst erlosch.",
+        "Nur ein einzelnes Fahrzeug wurde beschädigt, Verletzte gab es nicht.",
+        "Ein Bus wurde blockiert, dichter Rauch breitete sich aus und mehrere Menschen starben.",
+        "Die Behörden meldeten lediglich Sachschäden, aber keine eingeschlossenen Personen."
       ],
       "correctIndex": 2,
-      "event": "Schließung von Golfplätzen in China",
+      "event": "Brand in Autobahntunnel in Fujian",
       "eventDate": "",
-      "explanation": "Der Bericht verbindet die Schließungen mit der laufenden Anti-Korruptionskampagne von Xi Jinping. Golfclubs gelten in diesem Zusammenhang als mögliche Orte für intransparente Absprachen und politische Netzwerke.",
-      "id": "news_12bb5be4-36d8-492b-a988-239256021355",
-      "published": "2026-12-04T16:44:18.061000+01:00",
-      "question": "Warum schlossen die Behörden in China im Dezember 2026 mehrere Golfplätze?",
-      "sourceTitle": "China schließt Golfplätze",
-      "topic": "Anti-Korruptionskampagne und Golfplätze",
-      "url": "https://www.tagesschau.de/ausland/asien/china-golfplaetze-geschlossen-100.html"
+      "explanation": "Der Brand im Tunnel wurde besonders gefährlich, weil der brennende Auflieger die Fluchtwege blockierte. So konnte sich Rauch ausbreiten und viele Insassen wurden eingeschlossen.",
+      "id": "news_15afc388-b4cf-47a3-a96b-de12d4e13b8f",
+      "published": "2026-12-05T17:01:48.151000+01:00",
+      "question": "Was war nach Angaben der chinesischen Behörden die Folge des Brandes in einem Autobahntunnel in Fujian im Dezember 2026?",
+      "sourceTitle": "26 Tote bei Feuer in Autobahntunnel",
+      "topic": "Verkehr und Katastrophen",
+      "url": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html"
     },
     {
       "answers": [
-        "Sie wird neue Präsidentin der Europäischen Zentralbank bleiben.",
-        "Sie wird Generalsekretärin der Vereinten Nationen werden.",
-        "Sie wird den Direktorposten der Europäischen Investitionsbank übernehmen.",
-        "Sie wird den Vorsitz des Weltwirtschaftsforums in Davos übernehmen."
+        "Sie will ausschließlich per Volksentscheid über die Finanzierung von Vereinen abstimmen lassen.",
+        "Sie plant, NGOs automatisch in staatliche Behörden umzuwandeln.",
+        "Sie möchte die Organisationen nur über Social-Media-Kampagnen und nicht juristisch bekämpfen.",
+        "Die Partei setzt unter anderem auf KI, bundesweite Rechercheteams und Hinweise an Finanzämter."
       ],
       "correctIndex": 3,
-      "event": "Lagarde wechselt zum WEF",
+      "event": "AfD-Strategie gegen NGOs",
       "eventDate": "",
-      "explanation": "Die Meldung beschreibt Lagardes geplanten Wechsel vom EZB-Präsidentenamt an die Spitze des Weltwirtschaftsforums. Das ist relevant, weil das WEF als einflussreiche Plattform für internationale Wirtschafts- und Politikdebatten gilt.",
-      "id": "news_8106ace7-4f91-41d9-9359-0b6372435edd",
-      "published": "2026-12-04T19:15:13.192000+01:00",
-      "question": "Im März 2027 soll Christine Lagarde nach ihrem Abschied von der EZB eine neue Spitzenrolle übernehmen. Welche Position wird sie dort laut Meldung übernehmen?",
-      "sourceTitle": "EZB-Präsidentin Lagarde geht zum Weltwirtschaftsforum",
-      "topic": "Weltwirtschaftsforum",
-      "url": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html"
+      "explanation": "Der Bericht beschreibt eine strategische Form politischer Auseinandersetzung: Mit Recherche, Datenanalyse und steuerlichen Hinweisen versucht die AfD, zivilgesellschaftliche Gruppen unter Druck zu setzen. Das ist relevant, weil es zeigt, wie Konflikte um Demokratiearbeit und staatliche Förderung geführt werden können.",
+      "id": "news_73ab2522-c54c-48dd-a948-0c175fa5bb96",
+      "published": "2026-12-05T09:18:44.998000+01:00",
+      "question": "Im Dezember 2026 berichtete der MDR darüber, wie die AfD gegen Nichtregierungsorganisationen vorgehen will. Welches Instrument nennt die Meldung dabei ausdrücklich?",
+      "sourceTitle": "Wie die AfD gegen NGOs vorgeht",
+      "topic": "Innenpolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-ngos-strategie-100.html"
     },
     {
       "answers": [
-        "Nach anfänglichen Reformen verschlechterten sich die Leistungen in den letzten Jahren wieder.",
-        "Die Leistungen blieben seit 2001 unverändert auf dem gleichen hohen Niveau.",
-        "Deutschland zog sich vollständig aus internationalen Bildungsstudien zurück.",
-        "Bund und Länder schafften alle Bildungsstandards wieder ab."
+        "Er wurde nach einem Notausstieg vor der Küste Omans geborgen.",
+        "Er landete sicher auf einer US-Basis in Katar.",
+        "Er wurde von iranischen Rettungskräften in eine Klinik gebracht.",
+        "Er sprang mit dem Fallschirm an Land und wurde dort festgenommen."
       ],
       "correctIndex": 0,
-      "event": "PISA-Entwicklung in Deutschland",
+      "event": "Absturz eines US-F-16 bei Hormus",
       "eventDate": "",
-      "explanation": "Der Artikel ordnet ein, dass Deutschland nach dem PISA-Schock Reformen anstieß und sich zeitweise verbesserte, die Leistungen aber seit einigen Jahren wieder sinken. Das ist wichtig, weil PISA Entwicklungen im Bildungssystem international vergleichbar macht.",
-      "id": "news_89d17362-66c5-4c6d-bc56-05b0cec66fec",
-      "published": "2026-12-04T18:27:28.690000+01:00",
-      "question": "Welche Entwicklung wird im Rückblick auf den PISA-Schock vor 25 Jahren im Dezember 2026 für das deutsche Bildungssystem beschrieben?",
-      "sourceTitle": "Das Auf und Ab bei Deutschlands Bildung",
-      "topic": "Bildungssystem",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/pisa-studie-schule-100.html"
+      "explanation": "Der Fall zeigt, wie schnell militärische Zwischenfälle in einer ohnehin angespannten Region internationale Aufmerksamkeit erzeugen. Zugleich macht er deutlich, dass die Ursache zunächst unklar blieb und deshalb eine Untersuchung eingeleitet wurde.",
+      "id": "news_8ce8ec7b-00cd-4725-b091-9a3f67219e6f",
+      "published": "2026-12-05T16:57:47.184000+01:00",
+      "question": "Anfang Dezember 2026 stürzte über der Straße von Hormus ein US-Kampfflugzeug ab. Wie wurde der Pilot nach Angaben des US-Zentralkommandos gerettet?",
+      "sourceTitle": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
+      "topic": "Militärischer Zwischenfall",
+      "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"
+    },
+    {
+      "answers": [
+        "Thar Coal",
+        "Reko Diq",
+        "Gwadar Port",
+        "Karakorum Highway"
+      ],
+      "correctIndex": 1,
+      "event": "Geiselnahme an Reko Diq",
+      "eventDate": "",
+      "explanation": "Reko Diq ist eines der bedeutenden Bergbauprojekte Pakistans und daher ein politisch und wirtschaftlich sensibles Ziel. Die Meldung zeigt, wie instabil die Lage in Belutschistan bleibt und warum solche Anlagen besonders geschützt werden müssen.",
+      "id": "news_9d34ce22-a14a-4444-abc8-6c82abad911e",
+      "published": "2026-12-05T13:48:00.762000+01:00",
+      "question": "Im Dezember 2026 griffen Bewaffnete in Belutschistan ein Bergbauprojekt an. Wie heißt das betroffene Gold- und Kupferprojekt in Pakistan?",
+      "sourceTitle": "Geiselnahme an Kupfermine in Pakistan",
+      "topic": "Pakistan",
+      "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html"
     }
   ],
-  "validFrom": "2026-12-05T00:00:00+01:00",
-  "validUntil": "2026-12-06T00:00:00+01:00"
+  "validFrom": "2026-12-06T00:00:00+01:00",
+  "validUntil": "2026-12-07T00:00:00+01:00"
 }

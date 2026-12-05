@@ -1,6 +1,6 @@
 {
-  "available": 60,
-  "editions": 6,
+  "available": 70,
+  "editions": 7,
   "items": [
     {
       "answers": [
@@ -99,22 +99,41 @@
     },
     {
       "answers": [
-        "Dass sie zu strenge, moderne Kontrollregeln eingeführt hätten.",
-        "Dass sie alle Präventionsregeln bereits vollständig erfüllt hätten.",
-        "Dass es an Kontrolle und zeitgemäßen Richtlinien beim Missbrauchsschutz fehle.",
-        "Dass sie keine Rolle bei der Aufarbeitung kirchlicher Geschichte spielten."
+        "Es dient ausschließlich als sportliches Winterturnier.",
+        "Es soll das Zusammenleben in Haifa stärken.",
+        "Es wurde zur Vorbereitung nationaler Parlamentswahlen gegründet.",
+        "Es ist ein reines Filmfestival ohne religiösen Bezug."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-06",
+      "event": "Fest der Feste in Haifa",
+      "eventDate": "",
+      "explanation": "Das Festival findet in der Zeit von Weihnachten und Chanukka statt und setzt bewusst ein Zeichen des Miteinanders. Gerade in einer vielfältigen Stadt wie Haifa hat das eine wichtige gesellschaftliche Bedeutung.",
+      "id": "news_056f297c-751c-464d-91d0-6005f06d7ed3",
+      "published": "2026-12-05T13:11:39.446000+01:00",
+      "question": "Wofür ist das seit 1993 gefeierte Festival „Fest der Feste“ in Haifa laut Bericht gedacht?",
+      "sourceTitle": "Zwischen Chanukka, Advent und Kriegsnarben",
+      "topic": "Stadt und Zusammenleben",
+      "url": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html"
+    },
+    {
+      "answers": [
+        "Es wurden mehr Dieselautos als Benziner neu zugelassen.",
+        "Es wurden mehr Wasserstoffautos als Plug-in-Hybride neu zugelassen.",
+        "Es wurden mehr reine Elektroautos als Hybridfahrzeuge neu zugelassen.",
+        "Es wurden mehr Fahrzeuge mit reinem Verbrennungsmotor als Autos mit E-Antrieb neu zugelassen."
       ],
       "correctIndex": 2,
       "editionDate": "2026-12-04",
-      "event": "Vatikan rügt Orden in Deutschland",
+      "event": "Mehr reine E-Autos als Hybride im November",
       "eventDate": "",
-      "explanation": "Der Bericht rügt vor allem Lücken bei Prävention, Kontrolle und Aktualisierung von Richtlinien. Das ist bedeutsam, weil Schutzkonzepte nur dann wirksam sind, wenn sie überprüfbar sind und mit dem aktuellen Kirchenrecht Schritt halten.",
-      "id": "news_00b754c5-8a06-4da9-aa09-1a4e2168fa0c",
-      "published": "2026-12-03T14:11:14.168000+01:00",
-      "question": "Was kritisierte die Päpstliche Kinderschutzkommission in ihrem Jahresbericht Anfang Dezember 2026 an deutschen Ordensgemeinschaften?",
-      "sourceTitle": "Vatikan mahnt deutsche Orden zu besserer Prävention",
-      "topic": "Missbrauchsprävention in der Kirche",
-      "url": "https://www.tagesschau.de/ausland/europa/vatikan-missbrauch-jahresbericht-kritik-orden-deutschland-100.html"
+      "explanation": "Der Bericht zeigt den laufenden Strukturwandel auf dem deutschen Automarkt: Reine E-Autos haben im November sowohl Hybrid- als auch Plug-in-Hybrid-Modelle überholt. Das ist relevant, weil sich daran Kaufverhalten, Förderpolitik und die Antriebswende ablesen lassen.",
+      "id": "news_50d35462-d4b5-4202-8882-f23d6dadc226",
+      "published": "2026-12-03T14:35:26.365000+01:00",
+      "question": "Was war im November 2026 in Deutschland bei den Neuzulassungen erstmals der Fall, wie das Kraftfahrt-Bundesamt meldete?",
+      "sourceTitle": "Im November mehr reine E-Autos als Hybride verkauft",
+      "topic": "Kfz-Neuzulassungen",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html"
     },
     {
       "answers": [
@@ -156,44 +175,25 @@
     },
     {
       "answers": [
-        "Es wurden mehr Dieselautos als Benziner neu zugelassen.",
-        "Es wurden mehr Wasserstoffautos als Plug-in-Hybride neu zugelassen.",
-        "Es wurden mehr reine Elektroautos als Hybridfahrzeuge neu zugelassen.",
-        "Es wurden mehr Fahrzeuge mit reinem Verbrennungsmotor als Autos mit E-Antrieb neu zugelassen."
-      ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-04",
-      "event": "Mehr reine E-Autos als Hybride im November",
-      "eventDate": "",
-      "explanation": "Der Bericht zeigt den laufenden Strukturwandel auf dem deutschen Automarkt: Reine E-Autos haben im November sowohl Hybrid- als auch Plug-in-Hybrid-Modelle überholt. Das ist relevant, weil sich daran Kaufverhalten, Förderpolitik und die Antriebswende ablesen lassen.",
-      "id": "news_50d35462-d4b5-4202-8882-f23d6dadc226",
-      "published": "2026-12-03T14:35:26.365000+01:00",
-      "question": "Was war im November 2026 in Deutschland bei den Neuzulassungen erstmals der Fall, wie das Kraftfahrt-Bundesamt meldete?",
-      "sourceTitle": "Im November mehr reine E-Autos als Hybride verkauft",
-      "topic": "Kfz-Neuzulassungen",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html"
-    },
-    {
-      "answers": [
-        "Charkiw",
-        "Lwiw",
-        "Odessa",
-        "Winnyzja"
+        "Er wurde nach einem Notausstieg vor der Küste Omans geborgen.",
+        "Er landete sicher auf einer US-Basis in Katar.",
+        "Er wurde von iranischen Rettungskräften in eine Klinik gebracht.",
+        "Er sprang mit dem Fallschirm an Land und wurde dort festgenommen."
       ],
       "correctIndex": 0,
-      "editionDate": "2026-12-02",
-      "event": "Russischer Angriff auf Busbahnhof in Charkiw",
+      "editionDate": "2026-12-06",
+      "event": "Absturz eines US-F-16 bei Hormus",
       "eventDate": "",
-      "explanation": "Der Bericht nennt Charkiw als Ort des Angriffs auf den Busbahnhof. Die Stadt liegt nahe der russischen Grenze und ist seit Beginn des Kriegs immer wieder Ziel schwerer Attacken.",
-      "id": "news_42372502-fd0c-43e3-8545-079d23e22ace",
-      "published": "2026-12-02T15:21:53.211000+01:00",
-      "question": "Welche ukrainische Großstadt war im Dezember 2026 Ziel des russischen Angriffs auf einen Busbahnhof?",
-      "sourceTitle": "Mehrere Tote bei russischem Angriff auf Busbahnhof",
-      "topic": "Kriegslage in der Ukraine",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html"
+      "explanation": "Der Fall zeigt, wie schnell militärische Zwischenfälle in einer ohnehin angespannten Region internationale Aufmerksamkeit erzeugen. Zugleich macht er deutlich, dass die Ursache zunächst unklar blieb und deshalb eine Untersuchung eingeleitet wurde.",
+      "id": "news_8ce8ec7b-00cd-4725-b091-9a3f67219e6f",
+      "published": "2026-12-05T16:57:47.184000+01:00",
+      "question": "Anfang Dezember 2026 stürzte über der Straße von Hormus ein US-Kampfflugzeug ab. Wie wurde der Pilot nach Angaben des US-Zentralkommandos gerettet?",
+      "sourceTitle": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
+      "topic": "Militärischer Zwischenfall",
+      "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"
     }
   ],
   "period": "week",
   "start": "2026-11-30",
-  "through": "2026-12-05"
+  "through": "2026-12-06"
 }

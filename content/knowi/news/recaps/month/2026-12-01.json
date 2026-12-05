@@ -1,6 +1,6 @@
 {
-  "available": 50,
-  "editions": 5,
+  "available": 60,
+  "editions": 6,
   "items": [
     {
       "answers": [
@@ -137,22 +137,22 @@
     },
     {
       "answers": [
-        "Sie wird neue Präsidentin der Europäischen Zentralbank bleiben.",
-        "Sie wird Generalsekretärin der Vereinten Nationen werden.",
-        "Sie wird den Direktorposten der Europäischen Investitionsbank übernehmen.",
-        "Sie wird den Vorsitz des Weltwirtschaftsforums in Davos übernehmen."
+        "Er wurde nach einem Notausstieg vor der Küste Omans geborgen.",
+        "Er landete sicher auf einer US-Basis in Katar.",
+        "Er wurde von iranischen Rettungskräften in eine Klinik gebracht.",
+        "Er sprang mit dem Fallschirm an Land und wurde dort festgenommen."
       ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-05",
-      "event": "Lagarde wechselt zum WEF",
+      "correctIndex": 0,
+      "editionDate": "2026-12-06",
+      "event": "Absturz eines US-F-16 bei Hormus",
       "eventDate": "",
-      "explanation": "Die Meldung beschreibt Lagardes geplanten Wechsel vom EZB-Präsidentenamt an die Spitze des Weltwirtschaftsforums. Das ist relevant, weil das WEF als einflussreiche Plattform für internationale Wirtschafts- und Politikdebatten gilt.",
-      "id": "news_8106ace7-4f91-41d9-9359-0b6372435edd",
-      "published": "2026-12-04T19:15:13.192000+01:00",
-      "question": "Im März 2027 soll Christine Lagarde nach ihrem Abschied von der EZB eine neue Spitzenrolle übernehmen. Welche Position wird sie dort laut Meldung übernehmen?",
-      "sourceTitle": "EZB-Präsidentin Lagarde geht zum Weltwirtschaftsforum",
-      "topic": "Weltwirtschaftsforum",
-      "url": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html"
+      "explanation": "Der Fall zeigt, wie schnell militärische Zwischenfälle in einer ohnehin angespannten Region internationale Aufmerksamkeit erzeugen. Zugleich macht er deutlich, dass die Ursache zunächst unklar blieb und deshalb eine Untersuchung eingeleitet wurde.",
+      "id": "news_8ce8ec7b-00cd-4725-b091-9a3f67219e6f",
+      "published": "2026-12-05T16:57:47.184000+01:00",
+      "question": "Anfang Dezember 2026 stürzte über der Straße von Hormus ein US-Kampfflugzeug ab. Wie wurde der Pilot nach Angaben des US-Zentralkommandos gerettet?",
+      "sourceTitle": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
+      "topic": "Militärischer Zwischenfall",
+      "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"
     },
     {
       "answers": [
@@ -195,5 +195,5 @@
   ],
   "period": "month",
   "start": "2026-12-01",
-  "through": "2026-12-05"
+  "through": "2026-12-06"
 }

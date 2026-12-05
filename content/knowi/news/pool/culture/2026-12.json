@@ -26,6 +26,33 @@
       "subtopic": "everyday_culture",
       "topic": "Kritische Erinnerungskultur und Namensgebung im öffentlichen Raum",
       "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-flughafen-umbennung-100.html"
+    },
+    {
+      "answers": [
+        "Zur Stärkung des Zusammenlebens in Haifa",
+        "Zur Vorbereitung nationaler Wahlen",
+        "Als reines Winter-Sportfest",
+        "Als Filmfestival ohne religiösen Bezug"
+      ],
+      "aspect": "purpose",
+      "canonicalId": "knowi_news_6c2e4b1e_31ca_53c6_bd8f_159f50be4828",
+      "category": "culture",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-06",
+      "event": "Fest der Feste in Haifa",
+      "eventDate": "",
+      "explanation": "Im Bericht heißt es ausdrücklich, das Festival sei 1993 gegründet worden, um das Zusammenleben in Haifa zu stärken. Es findet in der Zeit von Weihnachten und Chanukka statt.",
+      "family": "cultural_customs",
+      "id": "news_6c2e4b1e-31ca-53c6-bd8f-159f50be4828",
+      "newsOrigin": "news_056f297c-751c-464d-91d0-6005f06d7ed3",
+      "published": "2026-12-05T13:11:39.446000+01:00",
+      "question": "Wozu wurde das Festival „Fest der Feste“ in Haifa 1993 gegründet?",
+      "sourceTitle": "Zwischen Chanukka, Advent und Kriegsnarben",
+      "subject": "festival_tradition",
+      "subtopic": "religion_mythology",
+      "topic": "Stadt und Zusammenleben",
+      "url": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html"
     }
   ]
 }
