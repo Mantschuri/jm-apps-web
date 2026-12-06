@@ -1,25 +1,25 @@
 {
-  "available": 70,
-  "editions": 7,
+  "available": 80,
+  "editions": 8,
   "items": [
     {
       "answers": [
-        "Die ukrainische Regierung meldete ausschließlich Sachschäden, aber keine weiteren Opfer in den betroffenen Regionen.",
-        "Die Zahl der Todesopfer stieg landesweit auf mindestens 24, weil auch Kiew, Umgebung und Charkiw betroffen waren.",
-        "Die Angriffe führten vor allem zu einem großflächigen Stromausfall in ganz Europa, ohne Verletzte in der Ukraine.",
-        "Die Kämpfe verlagerten sich nur an die Frontlinie, während Städte und Botschaften unbeschädigt blieben."
+        "Ihre Umsätze gingen weltweit in allen Regionen zurück.",
+        "Ihre Umsätze stiegen deutlich auf einen neuen Rekordwert.",
+        "Ihre Umsätze blieben gegenüber dem Vorjahr praktisch unverändert.",
+        "Ihre Umsätze sanken nur in Europa, während sie anderswo stark wuchsen."
       ],
       "correctIndex": 1,
-      "editionDate": "2026-12-03",
-      "event": "Russische Angriffe auf die Ukraine",
+      "editionDate": "2026-12-07",
+      "event": "SIPRI-Bericht zu Rüstungsumsätzen 2025",
       "eventDate": "",
-      "explanation": "Der Bericht ordnet die Angriffe als neue Eskalation ein und nennt ausdrücklich die gestiegene Opferzahl. Für das Verständnis wichtig ist, dass nicht nur Frontgebiete, sondern auch zivile Ziele in mehreren Städten betroffen waren.",
-      "id": "news_94edc1aa-24b2-46d6-94b5-a73a81be1333",
-      "published": "2026-12-03T08:46:07.857000+01:00",
-      "question": "Welche Folge der russischen Angriffe vom 2. Dezember 2026 wird in dem Bericht besonders hervorgehoben, nachdem mehrere ukrainische Städte getroffen wurden?",
-      "sourceTitle": "Zahl der Toten nach russischen Angriffen gestiegen",
-      "topic": "Folgen der Angriffe",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html"
+      "explanation": "Das Stockholmer Friedensforschungsinstitut SIPRI wertete die Umsätze der großen Rüstungskonzerne für 2025 aus und kam auf einen neuen Höchstwert. Die Meldung ist relevant, weil sie zeigt, wie stark der weltweite Rüstungsbedarf und der Krieg in der Ukraine die Branche antreiben.",
+      "id": "news_d0f99bce-0865-41a4-8d08-c296270fd603",
+      "published": "2026-12-07T00:03:13.779000+01:00",
+      "question": "Welche Entwicklung meldete SIPRI im Dezember 2026 für die 100 größten Rüstungsunternehmen weltweit im Jahr 2025?",
+      "sourceTitle": "Die Welt rüstet weiter auf",
+      "topic": "Rüstungsindustrie",
+      "url": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html"
     },
     {
       "answers": [
@@ -42,22 +42,22 @@
     },
     {
       "answers": [
-        "Ein neues Verfahren, mit dem man jede Gleichung ohne Rechenregeln lösen kann.",
-        "Den Nachweis, dass klassische Mathematikprogramme künftig verboten werden sollten.",
-        "Eine vollständige Liste aller bislang unbekannten Primzahlen.",
-        "Einen Beweis für die Riemannsche Vermutung, also für ein seit langem offenes Problem."
+        "Die ukrainische Regierung meldete ausschließlich Sachschäden, aber keine weiteren Opfer in den betroffenen Regionen.",
+        "Die Zahl der Todesopfer stieg landesweit auf mindestens 24, weil auch Kiew, Umgebung und Charkiw betroffen waren.",
+        "Die Angriffe führten vor allem zu einem großflächigen Stromausfall in ganz Europa, ohne Verletzte in der Ukraine.",
+        "Die Kämpfe verlagerten sich nur an die Frontlinie, während Städte und Botschaften unbeschädigt blieben."
       ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-02",
-      "event": "KI-Beweis zur Riemannschen Vermutung",
+      "correctIndex": 1,
+      "editionDate": "2026-12-03",
+      "event": "Russische Angriffe auf die Ukraine",
       "eventDate": "",
-      "explanation": "Laut Bericht wurde mit KI ein Beweis für die Riemannsche Vermutung vorgelegt, ein berühmtes offenes Problem. Das ist wichtig, weil es zeigt, wie KI wissenschaftliche Forschung in Grundlagenfächern verändern könnte.",
-      "id": "news_458f2dc3-7329-4f29-a733-1c9b4d338cc2",
-      "published": "2026-12-02T08:45:44.233000+01:00",
-      "question": "Was hat das KI-Unternehmen Anthropic nach dem Bericht vom Dezember 2026 mit einem neuen Modell in der Mathematik vorgelegt?",
-      "sourceTitle": "Bedroht Künstliche Intelligenz die Mathematik?",
-      "topic": "Künstliche Intelligenz und mathematische Forschung",
-      "url": "https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html"
+      "explanation": "Der Bericht ordnet die Angriffe als neue Eskalation ein und nennt ausdrücklich die gestiegene Opferzahl. Für das Verständnis wichtig ist, dass nicht nur Frontgebiete, sondern auch zivile Ziele in mehreren Städten betroffen waren.",
+      "id": "news_94edc1aa-24b2-46d6-94b5-a73a81be1333",
+      "published": "2026-12-03T08:46:07.857000+01:00",
+      "question": "Welche Folge der russischen Angriffe vom 2. Dezember 2026 wird in dem Bericht besonders hervorgehoben, nachdem mehrere ukrainische Städte getroffen wurden?",
+      "sourceTitle": "Zahl der Toten nach russischen Angriffen gestiegen",
+      "topic": "Folgen der Angriffe",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html"
     },
     {
       "answers": [
@@ -195,5 +195,5 @@
   ],
   "period": "year",
   "start": "2026-01-01",
-  "through": "2026-12-06"
+  "through": "2026-12-07"
 }

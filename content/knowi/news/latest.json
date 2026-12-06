@@ -1,187 +1,187 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "items": [
     {
       "answers": [
-        "Der Grundfreibetrag soll angehoben werden, damit ein Teil des Einkommens länger steuerfrei bleibt.",
-        "Die Mehrwertsteuer soll für alle Waren und Dienstleistungen dauerhaft auf null gesetzt werden.",
-        "Der Solidaritätszuschlag soll für alle Steuerpflichtigen vollständig neu eingeführt werden.",
-        "Die Kirchensteuer soll automatisch an den Verbraucherpreisindex gekoppelt werden."
-      ],
-      "correctIndex": 0,
-      "event": "Einigung zur Einkommensteuerreform",
-      "eventDate": "",
-      "explanation": "Die Reform zielt darauf, kleinere und mittlere Einkommen zu entlasten. Der Grundfreibetrag ist der Teil des Einkommens, bis zu dem keine Einkommensteuer fällig wird.",
-      "id": "news_361e8ff5-0371-4b58-9017-6551e2d367ff",
-      "published": "2026-12-05T10:57:56.759000+01:00",
-      "question": "Welche zentrale Änderung sieht die in Dezember 2026 diskutierte Einkommensteuerreform vor, über die Finanzminister Lars Klingbeil Druck auf die Union machte?",
-      "sourceTitle": "Klingbeil erhöht bei der Einkommensteuerreform den Druck",
-      "topic": "Steuerpolitik",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/klingbeil-einkommensteuerreform-100.html"
-    },
-    {
-      "answers": [
-        "Sie trat von allen Parteiämtern zurück und kündigte ihren Bundestagsabschied an.",
-        "Sie wurde mit rund 80 Prozent der Stimmen als Co-Vorsitzende der Grünen wiedergewählt.",
-        "Sie wechselte zur Union und übernahm dort ein Spitzengremium.",
-        "Sie wurde zur Spitzenkandidatin für das Bundeskanzleramt nominiert."
+        "Er kündigte eine deutsche Anerkennung Jerusalems als alleinige Hauptstadt an.",
+        "Er warb in Jerusalem erneut für eine Zweistaatenlösung im Nahost-Konflikt.",
+        "Er sprach sich für einen sofortigen Abbruch aller diplomatischen Beziehungen aus.",
+        "Er forderte einen deutschen Truppenstützpunkt in Israel."
       ],
       "correctIndex": 1,
-      "event": "Brantner bleibt Grünen-Vorsitzende",
+      "event": "Steinmeier-Besuch in Israel",
       "eventDate": "",
-      "explanation": "Brantner wurde mit 80,3 Prozent bestätigt und bleibt damit an der Spitze der Grünen. Das Ergebnis zeigte Rückhalt trotz politischer Debatten über die Ausrichtung der Partei.",
-      "id": "news_4de2b611-846d-4b12-bf61-be50f800c883",
-      "published": "2026-12-05T19:20:29.299000+01:00",
-      "question": "Was geschah auf der Bundesdelegiertenkonferenz in Berlin im Dezember 2026 mit Franziska Brantner?",
-      "sourceTitle": "Brantner als Grünen-Chefin wiedergewählt",
-      "topic": "Parteipolitik",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/gruene-brantner-vorsitzende-100.html"
+      "explanation": "Steinmeier nutzte den Besuch, um für eine politische Lösung auf Basis von zwei Staaten zu werben. Das ist relevant, weil solche Appelle die deutsche Linie im Nahost-Konflikt und die Debatte über Sicherheits- und Friedensperspektiven sichtbar machen.",
+      "id": "news_122bcace-e56e-4b61-b3c9-1081d17cde2a",
+      "published": "2026-12-06T18:45:29.626000+01:00",
+      "question": "Welches Ziel hat Bundespräsident Frank-Walter Steinmeier bei seinem Abschiedsbesuch in Israel im Dezember 2026 besonders betont?",
+      "sourceTitle": "Steinmeier wirbt in Israel für Zweistaatenlösung",
+      "topic": "Außenpolitik und Nahostkonflikt",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html"
     },
     {
       "answers": [
-        "Alle Werke werden geschlossen, dafür erhalten die Beschäftigten eine einmalige Sonderprämie.",
-        "Nur die Forschungszentren bleiben offen, die Produktion wird ins Ausland verlagert.",
-        "Alle deutschen Produktionsstandorte bleiben erhalten, dafür wird die Arbeitszeit verlängert.",
-        "Die Wochenarbeitszeit wird verkürzt, ohne dass Investitionen zugesagt werden."
+        "Beide wechselten aus dem Parteivorsitz in die Bundesregierung.",
+        "Beide traten wegen der Wahlniederlage zurück.",
+        "Beide wurden als Parteivorsitzende im Amt bestätigt.",
+        "Beide wurden zu Spitzenkandidaten für die nächste Bundestagswahl gewählt."
       ],
       "correctIndex": 2,
-      "event": "Mercedes-Kompromiss zu deutschen Werken",
+      "event": "Grüne-Parteitag 2026",
       "eventDate": "",
-      "explanation": "Der Kompromiss verhindert Werksschließungen in Deutschland und sichert Investitionen zu. Im Gegenzug sollen Beschäftigte mehr Arbeitszeit leisten und auf einige tarifliche Leistungen verzichten.",
-      "id": "news_4e73025c-3a63-461a-a6cf-e7162a1039c1",
-      "published": "2026-12-05T18:24:38.186000+01:00",
-      "question": "Worauf einigten sich Mercedes-Benz und die Arbeitnehmerseite im Dezember 2026 nach langen Verhandlungen?",
-      "sourceTitle": "Mercedes-Benz will alle deutschen Werke erhalten",
-      "topic": "Wirtschaft und Arbeit",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html"
+      "explanation": "Die Delegierten bestätigten Brantner und Banaszak an der Parteispitze. Das zeigt, wie Parteien personell stabilisiert werden und mit welcher Führung sie in das nächste politische Jahr gehen.",
+      "id": "news_110ab75d-d454-4e99-a215-e9386a4a0653",
+      "published": "2026-12-06T15:51:45.450000+01:00",
+      "question": "Was wurde auf dem Grünen-Parteitag Anfang Dezember 2026 für Franziska Brantner und Felix Banaszak beschlossen?",
+      "sourceTitle": "Mit hochgesteckten Zielen ins nächste Jahr",
+      "topic": "Parteipolitik in Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-290.html"
     },
     {
       "answers": [
-        "Es gab keine Einschläge, weil alle Waffen vor dem Start zerstört wurden.",
-        "Nur militärische Stellungen wurden getroffen, Zivilisten kamen nach offiziellen Angaben nicht zu Schaden.",
-        "Die Angriffe betrafen ausschließlich die Schwarzmeerflotte, nicht das Festland.",
-        "Mehrere Menschen wurden getötet, obwohl viele Marschflugkörper abgefangen wurden."
+        "Ein neues Kohlekraftwerk zur Netzstabilisierung.",
+        "Ein Forschungsreaktor für Kernfusion.",
+        "Ein Ölterminal für den Import von Rohöl.",
+        "Ein Batteriegroßspeicher, der ab 2028 in Betrieb gehen soll."
       ],
       "correctIndex": 3,
-      "event": "Neue russische Angriffe auf die Ukraine",
+      "event": "Batteriespeicher Brunsbüttel",
       "eventDate": "",
-      "explanation": "Die Meldung zeigt, dass auch erfolgreiche Luftabwehr Angriffe nicht vollständig verhindert. Ballistische Raketen trafen dennoch Ziele, wodurch erneut Zivilisten starben.",
-      "id": "news_26762f84-6d38-4608-ac3d-512006232903",
-      "published": "2026-12-05T15:49:53.309000+01:00",
-      "question": "Was meldeten ukrainische Behörden nach den russischen Angriffen im Dezember 2026 über die Lage in Kiew und Kaniw?",
-      "sourceTitle": "Am Tag der Trauer tötet Russland weitere Zivilisten",
-      "topic": "Ukraine-Krieg",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html"
+      "explanation": "Am Standort Brunsbüttel soll ein großer Batteriespeicher entstehen, der Strom aus Erneuerbaren flexibler nutzbar macht. Solche Speicher sind wichtig, weil sie schwankende Wind- und Solarproduktion ausgleichen können.",
+      "id": "news_15707b24-aabc-4e88-a046-ca286db27238",
+      "published": "2026-12-06T14:51:20.695000+01:00",
+      "question": "Was entsteht laut Bericht am ehemaligen AKW-Standort Brunsbüttel als neuer Baustein der Energiewende?",
+      "sourceTitle": "Wo die Energiewende gerade in Fahrt kommt",
+      "topic": "Energiewende und Stromspeicher",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html"
     },
     {
       "answers": [
-        "Weil sie die Annäherung der Partei an die AfD kritisierten.",
-        "Weil das BSW eine Fusion mit den Grünen beschlossen hatte.",
-        "Weil sie in eine andere Partei als Spitzenkandidaten wechselten.",
-        "Weil sie nach einem Wahlausschluss keine Mitgliedschaft mehr erhielten."
+        "2raumwohnung",
+        "Nina Hagen",
+        "Die Toten Hosen",
+        "Helene Fischer"
       ],
       "correctIndex": 0,
-      "event": "Großspender verlassen das BSW",
+      "event": "Kulturarena Jena 2027",
       "eventDate": "",
-      "explanation": "Der Ausstieg zeigt, dass die Debatte über die Abgrenzung zur AfD das BSW auch finanziell und organisatorisch belastet. Großspenden ersetzen keine politische Einigung über den Kurs einer Partei.",
-      "id": "news_14031ff9-eddc-4aac-97e5-01bcce8ca82c",
-      "published": "2026-12-05T10:44:55.542000+01:00",
-      "question": "Warum traten die Großspender Lotte Salingré und Thomas Stanger im Dezember 2026 aus dem BSW aus?",
-      "sourceTitle": "Großspender treten aus dem BSW aus",
-      "topic": "Parteipolitik",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html"
+      "explanation": "Das Festivalprogramm wurde um mehrere Acts ergänzt, darunter 2raumwohnung. Solche Ankündigungen zeigen, wie Kulturfestivals ihr Publikum frühzeitig über das kommende Programm informieren.",
+      "id": "news_1ab3321c-c7ad-473c-bbba-70e12aa4c6be",
+      "published": "2026-12-06T20:00:00.451000+01:00",
+      "question": "Welche der folgenden Künstlergruppen wurde im Dezember 2026 für die Kulturarena Jena im Sommer 2027 angekündigt?",
+      "sourceTitle": "Kulturarena Jena 2027: Diese Künstler stehen auf der Bühne",
+      "topic": "Festivalprogramm",
+      "url": "https://www.mdr.de/nachrichten/thueringen/ost-thueringen/jena/2raumwohnung-sophie-hunger-wanda,kulturarena-158.html"
     },
     {
       "answers": [
-        "Es dient ausschließlich als sportliches Winterturnier.",
-        "Es soll das Zusammenleben in Haifa stärken.",
-        "Es wurde zur Vorbereitung nationaler Parlamentswahlen gegründet.",
-        "Es ist ein reines Filmfestival ohne religiösen Bezug."
+        "Die Zahl der Behandlungen ging auf einen historischen Tiefstand zurück.",
+        "Die Zahl der Krankenhausbehandlungen wegen Alkoholvergiftungen stieg wieder an.",
+        "Alkoholvergiftungen kamen nur noch bei Erwachsenen vor.",
+        "Es gab keine Veränderungen gegenüber dem Vorjahr."
       ],
       "correctIndex": 1,
-      "event": "Fest der Feste in Haifa",
+      "event": "Alkoholvergiftungen bei Jugendlichen",
       "eventDate": "",
-      "explanation": "Das Festival findet in der Zeit von Weihnachten und Chanukka statt und setzt bewusst ein Zeichen des Miteinanders. Gerade in einer vielfältigen Stadt wie Haifa hat das eine wichtige gesellschaftliche Bedeutung.",
-      "id": "news_056f297c-751c-464d-91d0-6005f06d7ed3",
-      "published": "2026-12-05T13:11:39.446000+01:00",
-      "question": "Wofür ist das seit 1993 gefeierte Festival „Fest der Feste“ in Haifa laut Bericht gedacht?",
-      "sourceTitle": "Zwischen Chanukka, Advent und Kriegsnarben",
-      "topic": "Stadt und Zusammenleben",
-      "url": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html"
+      "explanation": "Der Bericht zeigt einen erneuten Anstieg alkoholbedingter Krankenhausbehandlungen unter jungen Menschen. Das ist relevant, weil es Präventionsarbeit und Gesundheitsaufklärung gezielt auf die betroffenen Altersgruppen lenkt.",
+      "id": "news_43c79559-8cc6-4f4e-b567-30aafc9e34ae",
+      "published": "2026-12-06T16:38:20.293000+01:00",
+      "question": "Was meldete die DAK-Gesundheit für das Jahr 2025 beim Rauschtrinken von Kindern und Jugendlichen in Deutschland?",
+      "sourceTitle": "Wieder mehr Rauschtrinken unter jungen Menschen",
+      "topic": "Gesundheit und Prävention",
+      "url": "https://www.tagesschau.de/inland/alkohol-jugendliche-106.html"
     },
     {
       "answers": [
-        "Der Tunnel blieb offen, weil der Brand sofort von selbst erlosch.",
-        "Nur ein einzelnes Fahrzeug wurde beschädigt, Verletzte gab es nicht.",
-        "Ein Bus wurde blockiert, dichter Rauch breitete sich aus und mehrere Menschen starben.",
-        "Die Behörden meldeten lediglich Sachschäden, aber keine eingeschlossenen Personen."
+        "Gegen ein neues EU-Beitrittsreferendum im Land.",
+        "Gegen die Einführung eines nationalen Sommerzeit-Gesetzes.",
+        "Gegen die proiranische Hisbollah-Miliz und ihre gewaltsamen Straßenproteste.",
+        "Gegen ein Sportverbot für Demonstrationen."
       ],
       "correctIndex": 2,
-      "event": "Brand in Autobahntunnel in Fujian",
+      "event": "Hisbollah-Proteste im Libanon",
       "eventDate": "",
-      "explanation": "Der Brand im Tunnel wurde besonders gefährlich, weil der brennende Auflieger die Fluchtwege blockierte. So konnte sich Rauch ausbreiten und viele Insassen wurden eingeschlossen.",
-      "id": "news_15afc388-b4cf-47a3-a96b-de12d4e13b8f",
-      "published": "2026-12-05T17:01:48.151000+01:00",
-      "question": "Was war nach Angaben der chinesischen Behörden die Folge des Brandes in einem Autobahntunnel in Fujian im Dezember 2026?",
-      "sourceTitle": "26 Tote bei Feuer in Autobahntunnel",
-      "topic": "Verkehr und Katastrophen",
-      "url": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html"
+      "explanation": "Der Artikel beschreibt eskalierende Auseinandersetzungen zwischen Anhängern der Hisbollah und staatlichen Sicherheitskräften. Das ist politisch relevant, weil daraus eine breitere Staatskrise und weitere Instabilität entstehen kann.",
+      "id": "news_5337abab-243d-47fd-b989-3e7c1364e61a",
+      "published": "2026-12-06T14:56:06.471000+01:00",
+      "question": "Wogegen richtet sich die Zuspitzung im Libanon Anfang Dezember 2026 laut Bericht besonders?",
+      "sourceTitle": "Warum sich die Lage mit der Hisbollah jetzt zuspitzt",
+      "topic": "Innere Lage im Libanon",
+      "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html"
     },
     {
       "answers": [
-        "Sie will ausschließlich per Volksentscheid über die Finanzierung von Vereinen abstimmen lassen.",
-        "Sie plant, NGOs automatisch in staatliche Behörden umzuwandeln.",
-        "Sie möchte die Organisationen nur über Social-Media-Kampagnen und nicht juristisch bekämpfen.",
-        "Die Partei setzt unter anderem auf KI, bundesweite Rechercheteams und Hinweise an Finanzämter."
+        "Der internationale Flughafen der Stadt",
+        "Ein Hafenlager für Öl",
+        "Das Gebäude der saudi-arabischen Börse",
+        "Der Al-Faisalijah-Wolkenkratzer"
       ],
       "correctIndex": 3,
-      "event": "AfD-Strategie gegen NGOs",
+      "event": "Huthi-Angriff auf Riad",
       "eventDate": "",
-      "explanation": "Der Bericht beschreibt eine strategische Form politischer Auseinandersetzung: Mit Recherche, Datenanalyse und steuerlichen Hinweisen versucht die AfD, zivilgesellschaftliche Gruppen unter Druck zu setzen. Das ist relevant, weil es zeigt, wie Konflikte um Demokratiearbeit und staatliche Förderung geführt werden können.",
-      "id": "news_73ab2522-c54c-48dd-a948-0c175fa5bb96",
-      "published": "2026-12-05T09:18:44.998000+01:00",
-      "question": "Im Dezember 2026 berichtete der MDR darüber, wie die AfD gegen Nichtregierungsorganisationen vorgehen will. Welches Instrument nennt die Meldung dabei ausdrücklich?",
-      "sourceTitle": "Wie die AfD gegen NGOs vorgeht",
-      "topic": "Innenpolitik",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-ngos-strategie-100.html"
+      "explanation": "Nach Angaben des Berichts traf eine Drohne den markanten Al-Faisalijah-Turm in Riad. Solche Angriffe sind bedeutend, weil sie die regionale Spannungseskalation und die Verwundbarkeit ziviler Ziele zeigen.",
+      "id": "news_3692cf8e-e648-4c3a-9a85-b17dd2fbf31b",
+      "published": "2026-12-06T20:08:47.163000+01:00",
+      "question": "Was wurde laut Bericht in Riad im Dezember 2026 von einem Angriff getroffen?",
+      "sourceTitle": "Huthi-Miliz beschießt Wolkenkratzer in Riad",
+      "topic": "Sicherheit am Golf",
+      "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
     },
     {
       "answers": [
-        "Er wurde nach einem Notausstieg vor der Küste Omans geborgen.",
-        "Er landete sicher auf einer US-Basis in Katar.",
-        "Er wurde von iranischen Rettungskräften in eine Klinik gebracht.",
-        "Er sprang mit dem Fallschirm an Land und wurde dort festgenommen."
+        "Bei der kostenfreien Recherche nach NS-Vergangenheit in Familiengeschichten.",
+        "Bei der Anmeldung für historische Auslandsreisen.",
+        "Bei der Suche nach aktuellen Wahlprogrammen der Parteien.",
+        "Bei der Archivierung von Wetterdaten aus dem Krieg."
       ],
       "correctIndex": 0,
-      "event": "Absturz eines US-F-16 bei Hormus",
+      "event": "Online-Tool Spurensuche",
       "eventDate": "",
-      "explanation": "Der Fall zeigt, wie schnell militärische Zwischenfälle in einer ohnehin angespannten Region internationale Aufmerksamkeit erzeugen. Zugleich macht er deutlich, dass die Ursache zunächst unklar blieb und deshalb eine Untersuchung eingeleitet wurde.",
-      "id": "news_8ce8ec7b-00cd-4725-b091-9a3f67219e6f",
-      "published": "2026-12-05T16:57:47.184000+01:00",
-      "question": "Anfang Dezember 2026 stürzte über der Straße von Hormus ein US-Kampfflugzeug ab. Wie wurde der Pilot nach Angaben des US-Zentralkommandos gerettet?",
-      "sourceTitle": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
-      "topic": "Militärischer Zwischenfall",
-      "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"
+      "explanation": "Das Tool soll Menschen helfen, kostenlos zu recherchieren, ob Vorfahren in die NS-Zeit verstrickt waren. Das ist wichtig, weil es private Familienforschung mit historischer Aufarbeitung verbindet.",
+      "id": "news_00c457b6-273d-4706-81b3-3aa5a23f92da",
+      "published": "2026-12-06T19:50:52.629000+01:00",
+      "question": "Wofür soll das neue Online-Tool \"Spurensuche\" laut Bericht helfen?",
+      "sourceTitle": "Mehr als eine \"weitere Nazi-Suchmaschine\"",
+      "topic": "NS-Familienforschung",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/ns-spurensuche-tool-koeln-100.html"
     },
     {
       "answers": [
-        "Thar Coal",
-        "Reko Diq",
-        "Gwadar Port",
-        "Karakorum Highway"
+        "Ihre Umsätze gingen weltweit in allen Regionen zurück.",
+        "Ihre Umsätze stiegen deutlich auf einen neuen Rekordwert.",
+        "Ihre Umsätze blieben gegenüber dem Vorjahr praktisch unverändert.",
+        "Ihre Umsätze sanken nur in Europa, während sie anderswo stark wuchsen."
       ],
       "correctIndex": 1,
-      "event": "Geiselnahme an Reko Diq",
+      "event": "SIPRI-Bericht zu Rüstungsumsätzen 2025",
       "eventDate": "",
-      "explanation": "Reko Diq ist eines der bedeutenden Bergbauprojekte Pakistans und daher ein politisch und wirtschaftlich sensibles Ziel. Die Meldung zeigt, wie instabil die Lage in Belutschistan bleibt und warum solche Anlagen besonders geschützt werden müssen.",
-      "id": "news_9d34ce22-a14a-4444-abc8-6c82abad911e",
-      "published": "2026-12-05T13:48:00.762000+01:00",
-      "question": "Im Dezember 2026 griffen Bewaffnete in Belutschistan ein Bergbauprojekt an. Wie heißt das betroffene Gold- und Kupferprojekt in Pakistan?",
-      "sourceTitle": "Geiselnahme an Kupfermine in Pakistan",
-      "topic": "Pakistan",
-      "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html"
+      "explanation": "Das Stockholmer Friedensforschungsinstitut SIPRI wertete die Umsätze der großen Rüstungskonzerne für 2025 aus und kam auf einen neuen Höchstwert. Die Meldung ist relevant, weil sie zeigt, wie stark der weltweite Rüstungsbedarf und der Krieg in der Ukraine die Branche antreiben.",
+      "id": "news_d0f99bce-0865-41a4-8d08-c296270fd603",
+      "published": "2026-12-07T00:03:13.779000+01:00",
+      "question": "Welche Entwicklung meldete SIPRI im Dezember 2026 für die 100 größten Rüstungsunternehmen weltweit im Jahr 2025?",
+      "sourceTitle": "Die Welt rüstet weiter auf",
+      "topic": "Rüstungsindustrie",
+      "url": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html"
+    },
+    {
+      "answers": [
+        "Eine komplette Sammlung seiner Malkurse wurde an ein Museum verschenkt.",
+        "Ein noch nie gezeigtes Porträt wurde für einen Millionenbetrag versteigert.",
+        "Ein Landschaftsbild aus seiner Fernsehsendung wurde für mehr als 400.000 Euro verkauft.",
+        "Ein unfertiges Atelierbild wurde nachträglich von seinen Schülern vollendet."
+      ],
+      "correctIndex": 2,
+      "event": "Versteigerung eines Bob-Ross-Gemäldes",
+      "eventDate": "",
+      "explanation": "Versteigert wurde das Gemälde „Mountain Splendor“, das Bob Ross 1986 live in seiner Sendung gemalt hatte. Der Erlös soll US-Öffentlich-Rechtlichen helfen und macht deutlich, wie Kunst und Mediengeschichte hier für einen konkreten Finanzierungszweck zusammenkommen.",
+      "id": "news_9d6ef472-9d68-40ab-825e-2a466f067ab1",
+      "published": "2026-12-06T11:43:14.494000+01:00",
+      "question": "Was wurde in München im Dezember 2026 von Bob Ross für einen guten Zweck versteigert?",
+      "sourceTitle": "Gemälde von TV-Maler Bob Ross versteigert",
+      "topic": "Kunst und Fernsehen",
+      "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html"
     }
   ],
-  "validFrom": "2026-12-06T00:00:00+01:00",
-  "validUntil": "2026-12-07T00:00:00+01:00"
+  "validFrom": "2026-12-07T00:00:00+01:00",
+  "validUntil": "2026-12-08T00:00:00+01:00"
 }

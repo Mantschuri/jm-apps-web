@@ -53,6 +53,33 @@
       "subtopic": "religion_mythology",
       "topic": "Stadt und Zusammenleben",
       "url": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html"
+    },
+    {
+      "answers": [
+        "Mountain Splendor",
+        "Joy of Painting",
+        "Autumn Lake",
+        "Blue Ridge Dawn"
+      ],
+      "aspect": "charity_auction",
+      "canonicalId": "knowi_news_c0fc9c4b_0342_5427_ba7a_2d9ecbd338d9",
+      "category": "culture",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-07",
+      "event": "Versteigerung eines Bob-Ross-Gemäldes",
+      "eventDate": "",
+      "explanation": "Versteigert wurde das Gemälde „Mountain Splendor“, das Bob Ross 1986 live in seiner Sendung gemalt hatte. Es brachte 413.000 Euro ein und soll öffentliche US-Sender unterstützen.",
+      "family": "famous_artworks",
+      "id": "news_c0fc9c4b-0342-5427-ba7a-2d9ecbd338d9",
+      "newsOrigin": "news_9d6ef472-9d68-40ab-825e-2a466f067ab1",
+      "published": "2026-12-06T11:43:14.494000+01:00",
+      "question": "Welches Bob-Ross-Bild wurde 2026 für mehr als 400.000 Euro versteigert?",
+      "sourceTitle": "Gemälde von TV-Maler Bob Ross versteigert",
+      "subject": "bob_ross",
+      "subtopic": "visual_arts",
+      "topic": "Kunst und Fernsehen",
+      "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html"
     }
   ]
 }

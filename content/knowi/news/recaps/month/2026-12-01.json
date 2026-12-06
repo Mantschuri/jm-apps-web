@@ -1,7 +1,26 @@
 {
-  "available": 60,
-  "editions": 6,
+  "available": 70,
+  "editions": 7,
   "items": [
+    {
+      "answers": [
+        "Ihre Umsätze gingen weltweit in allen Regionen zurück.",
+        "Ihre Umsätze stiegen deutlich auf einen neuen Rekordwert.",
+        "Ihre Umsätze blieben gegenüber dem Vorjahr praktisch unverändert.",
+        "Ihre Umsätze sanken nur in Europa, während sie anderswo stark wuchsen."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-07",
+      "event": "SIPRI-Bericht zu Rüstungsumsätzen 2025",
+      "eventDate": "",
+      "explanation": "Das Stockholmer Friedensforschungsinstitut SIPRI wertete die Umsätze der großen Rüstungskonzerne für 2025 aus und kam auf einen neuen Höchstwert. Die Meldung ist relevant, weil sie zeigt, wie stark der weltweite Rüstungsbedarf und der Krieg in der Ukraine die Branche antreiben.",
+      "id": "news_d0f99bce-0865-41a4-8d08-c296270fd603",
+      "published": "2026-12-07T00:03:13.779000+01:00",
+      "question": "Welche Entwicklung meldete SIPRI im Dezember 2026 für die 100 größten Rüstungsunternehmen weltweit im Jahr 2025?",
+      "sourceTitle": "Die Welt rüstet weiter auf",
+      "topic": "Rüstungsindustrie",
+      "url": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html"
+    },
     {
       "answers": [
         "Die ukrainische Regierung meldete ausschließlich Sachschäden, aber keine weiteren Opfer in den betroffenen Regionen.",
@@ -20,25 +39,6 @@
       "sourceTitle": "Zahl der Toten nach russischen Angriffen gestiegen",
       "topic": "Folgen der Angriffe",
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html"
-    },
-    {
-      "answers": [
-        "Ein neues Verfahren, mit dem man jede Gleichung ohne Rechenregeln lösen kann.",
-        "Den Nachweis, dass klassische Mathematikprogramme künftig verboten werden sollten.",
-        "Eine vollständige Liste aller bislang unbekannten Primzahlen.",
-        "Einen Beweis für die Riemannsche Vermutung, also für ein seit langem offenes Problem."
-      ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-02",
-      "event": "KI-Beweis zur Riemannschen Vermutung",
-      "eventDate": "",
-      "explanation": "Laut Bericht wurde mit KI ein Beweis für die Riemannsche Vermutung vorgelegt, ein berühmtes offenes Problem. Das ist wichtig, weil es zeigt, wie KI wissenschaftliche Forschung in Grundlagenfächern verändern könnte.",
-      "id": "news_458f2dc3-7329-4f29-a733-1c9b4d338cc2",
-      "published": "2026-12-02T08:45:44.233000+01:00",
-      "question": "Was hat das KI-Unternehmen Anthropic nach dem Bericht vom Dezember 2026 mit einem neuen Modell in der Mathematik vorgelegt?",
-      "sourceTitle": "Bedroht Künstliche Intelligenz die Mathematik?",
-      "topic": "Künstliche Intelligenz und mathematische Forschung",
-      "url": "https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html"
     },
     {
       "answers": [
@@ -61,22 +61,22 @@
     },
     {
       "answers": [
-        "Vor lebensbedrohlichen Überschwemmungen und möglichen Erdrutschen.",
-        "Vor einer langanhaltenden Dürre ohne jeglichen Niederschlag.",
-        "Vor einer Schneelawine in den Vororten der Stadt.",
-        "Vor einem Erdbeben mit unmittelbarer Küstenabsenkung."
+        "Der internationale Flughafen der Stadt",
+        "Ein Hafenlager für Öl",
+        "Das Gebäude der saudi-arabischen Börse",
+        "Der Al-Faisalijah-Wolkenkratzer"
       ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-01",
-      "event": "Sturmwarnung für Los Angeles",
+      "correctIndex": 3,
+      "editionDate": "2026-12-07",
+      "event": "Huthi-Angriff auf Riad",
       "eventDate": "",
-      "explanation": "Der Artikel beschreibt außergewöhnlich starke Regenfälle mit Gefahr für Überschwemmungen, Stromausfälle und Schlammlawinen. Das ist relevant, weil Extremwetter in Brandgebieten besonders gefährlich werden kann.",
-      "id": "news_85232a7e-f7ed-4fcd-a6b6-3562f42854bb",
-      "published": "2026-12-01T08:44:17.205000+01:00",
-      "question": "Wovor warnen die Behörden in Los Angeles Anfang Dezember 2026 im Zusammenhang mit dem Sturm?",
-      "sourceTitle": "Behörden warnen vor lebensbedrohlichen Überschwemmungen",
-      "topic": "Extremwetter",
-      "url": "https://www.tagesschau.de/ausland/amerika/sturmwarnung-los-angeles-100.html"
+      "explanation": "Nach Angaben des Berichts traf eine Drohne den markanten Al-Faisalijah-Turm in Riad. Solche Angriffe sind bedeutend, weil sie die regionale Spannungseskalation und die Verwundbarkeit ziviler Ziele zeigen.",
+      "id": "news_3692cf8e-e648-4c3a-9a85-b17dd2fbf31b",
+      "published": "2026-12-06T20:08:47.163000+01:00",
+      "question": "Was wurde laut Bericht in Riad im Dezember 2026 von einem Angriff getroffen?",
+      "sourceTitle": "Huthi-Miliz beschießt Wolkenkratzer in Riad",
+      "topic": "Sicherheit am Golf",
+      "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
     },
     {
       "answers": [
@@ -99,22 +99,22 @@
     },
     {
       "answers": [
-        "Sie erlaubt Forschung nur mit direktem Bezug zur Landesverteidigung.",
-        "Sie verpflichtet zu Forschung, Lehre und Studium ausschließlich für friedliche Zwecke.",
-        "Sie schreibt vor, dass alle Hochschulen nur noch online lehren dürfen.",
-        "Sie verbietet die Zusammenarbeit mit ausländischen Universitäten grundsätzlich."
+        "Eine komplette Sammlung seiner Malkurse wurde an ein Museum verschenkt.",
+        "Ein noch nie gezeigtes Porträt wurde für einen Millionenbetrag versteigert.",
+        "Ein Landschaftsbild aus seiner Fernsehsendung wurde für mehr als 400.000 Euro verkauft.",
+        "Ein unfertiges Atelierbild wurde nachträglich von seinen Schülern vollendet."
       ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-03",
-      "event": "Streit um Bremer Zivilklausel",
-      "eventDate": "2026-12-03",
-      "explanation": "Die Zivilklausel ist eine Regelung im Bremer Hochschulgesetz, die Forschung und Lehre auf friedliche Zwecke festlegt. Der Streit zeigt, wie stark Wissenschaftsfreiheit und politische Vorgaben bei Militärforschung aufeinandertreffen.",
-      "id": "news_tagesschau_fm-story-id-3abefb80-e337-4500-b4f0-ff9da9da3855-nimex",
-      "published": "2026-12-03T07:47:00+01:00",
-      "question": "Im Dezember 2026 wollen CDU und FDP in Bremen gegen die sogenannte Zivilklausel klagen. Was regelt diese Klausel an den Hochschulen bisher?",
-      "sourceTitle": "Streit um Militärforschung: Opposition klagt gegen Bremer Zivilklausel",
-      "topic": "Hochschulpolitik",
-      "url": "https://www.tagesschau.de/inland/regional/bremen/rb-cdu-und-fdp-klagen-gegen-militaer-foschungsverbot-an-bremer-hochschulen-100.html"
+      "correctIndex": 2,
+      "editionDate": "2026-12-07",
+      "event": "Versteigerung eines Bob-Ross-Gemäldes",
+      "eventDate": "",
+      "explanation": "Versteigert wurde das Gemälde „Mountain Splendor“, das Bob Ross 1986 live in seiner Sendung gemalt hatte. Der Erlös soll US-Öffentlich-Rechtlichen helfen und macht deutlich, wie Kunst und Mediengeschichte hier für einen konkreten Finanzierungszweck zusammenkommen.",
+      "id": "news_9d6ef472-9d68-40ab-825e-2a466f067ab1",
+      "published": "2026-12-06T11:43:14.494000+01:00",
+      "question": "Was wurde in München im Dezember 2026 von Bob Ross für einen guten Zweck versteigert?",
+      "sourceTitle": "Gemälde von TV-Maler Bob Ross versteigert",
+      "topic": "Kunst und Fernsehen",
+      "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html"
     },
     {
       "answers": [
@@ -137,6 +137,25 @@
     },
     {
       "answers": [
+        "Die Zahl der Behandlungen ging auf einen historischen Tiefstand zurück.",
+        "Die Zahl der Krankenhausbehandlungen wegen Alkoholvergiftungen stieg wieder an.",
+        "Alkoholvergiftungen kamen nur noch bei Erwachsenen vor.",
+        "Es gab keine Veränderungen gegenüber dem Vorjahr."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-07",
+      "event": "Alkoholvergiftungen bei Jugendlichen",
+      "eventDate": "",
+      "explanation": "Der Bericht zeigt einen erneuten Anstieg alkoholbedingter Krankenhausbehandlungen unter jungen Menschen. Das ist relevant, weil es Präventionsarbeit und Gesundheitsaufklärung gezielt auf die betroffenen Altersgruppen lenkt.",
+      "id": "news_43c79559-8cc6-4f4e-b567-30aafc9e34ae",
+      "published": "2026-12-06T16:38:20.293000+01:00",
+      "question": "Was meldete die DAK-Gesundheit für das Jahr 2025 beim Rauschtrinken von Kindern und Jugendlichen in Deutschland?",
+      "sourceTitle": "Wieder mehr Rauschtrinken unter jungen Menschen",
+      "topic": "Gesundheit und Prävention",
+      "url": "https://www.tagesschau.de/inland/alkohol-jugendliche-106.html"
+    },
+    {
+      "answers": [
         "Er wurde nach einem Notausstieg vor der Küste Omans geborgen.",
         "Er landete sicher auf einer US-Basis in Katar.",
         "Er wurde von iranischen Rettungskräften in eine Klinik gebracht.",
@@ -156,44 +175,25 @@
     },
     {
       "answers": [
-        "Es wurden mehr Dieselautos als Benziner neu zugelassen.",
-        "Es wurden mehr Wasserstoffautos als Plug-in-Hybride neu zugelassen.",
-        "Es wurden mehr reine Elektroautos als Hybridfahrzeuge neu zugelassen.",
-        "Es wurden mehr Fahrzeuge mit reinem Verbrennungsmotor als Autos mit E-Antrieb neu zugelassen."
-      ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-04",
-      "event": "Mehr reine E-Autos als Hybride im November",
-      "eventDate": "",
-      "explanation": "Der Bericht zeigt den laufenden Strukturwandel auf dem deutschen Automarkt: Reine E-Autos haben im November sowohl Hybrid- als auch Plug-in-Hybrid-Modelle überholt. Das ist relevant, weil sich daran Kaufverhalten, Förderpolitik und die Antriebswende ablesen lassen.",
-      "id": "news_50d35462-d4b5-4202-8882-f23d6dadc226",
-      "published": "2026-12-03T14:35:26.365000+01:00",
-      "question": "Was war im November 2026 in Deutschland bei den Neuzulassungen erstmals der Fall, wie das Kraftfahrt-Bundesamt meldete?",
-      "sourceTitle": "Im November mehr reine E-Autos als Hybride verkauft",
-      "topic": "Kfz-Neuzulassungen",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html"
-    },
-    {
-      "answers": [
-        "Charkiw",
-        "Lwiw",
-        "Odessa",
-        "Winnyzja"
+        "Bei der kostenfreien Recherche nach NS-Vergangenheit in Familiengeschichten.",
+        "Bei der Anmeldung für historische Auslandsreisen.",
+        "Bei der Suche nach aktuellen Wahlprogrammen der Parteien.",
+        "Bei der Archivierung von Wetterdaten aus dem Krieg."
       ],
       "correctIndex": 0,
-      "editionDate": "2026-12-02",
-      "event": "Russischer Angriff auf Busbahnhof in Charkiw",
+      "editionDate": "2026-12-07",
+      "event": "Online-Tool Spurensuche",
       "eventDate": "",
-      "explanation": "Der Bericht nennt Charkiw als Ort des Angriffs auf den Busbahnhof. Die Stadt liegt nahe der russischen Grenze und ist seit Beginn des Kriegs immer wieder Ziel schwerer Attacken.",
-      "id": "news_42372502-fd0c-43e3-8545-079d23e22ace",
-      "published": "2026-12-02T15:21:53.211000+01:00",
-      "question": "Welche ukrainische Großstadt war im Dezember 2026 Ziel des russischen Angriffs auf einen Busbahnhof?",
-      "sourceTitle": "Mehrere Tote bei russischem Angriff auf Busbahnhof",
-      "topic": "Kriegslage in der Ukraine",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html"
+      "explanation": "Das Tool soll Menschen helfen, kostenlos zu recherchieren, ob Vorfahren in die NS-Zeit verstrickt waren. Das ist wichtig, weil es private Familienforschung mit historischer Aufarbeitung verbindet.",
+      "id": "news_00c457b6-273d-4706-81b3-3aa5a23f92da",
+      "published": "2026-12-06T19:50:52.629000+01:00",
+      "question": "Wofür soll das neue Online-Tool \"Spurensuche\" laut Bericht helfen?",
+      "sourceTitle": "Mehr als eine \"weitere Nazi-Suchmaschine\"",
+      "topic": "NS-Familienforschung",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/ns-spurensuche-tool-koeln-100.html"
     }
   ],
   "period": "month",
   "start": "2026-12-01",
-  "through": "2026-12-06"
+  "through": "2026-12-07"
 }

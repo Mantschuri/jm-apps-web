@@ -1,0 +1,161 @@
+{
+  "available": 10,
+  "editions": 1,
+  "items": [
+    {
+      "answers": [
+        "Ihre Umsätze gingen weltweit in allen Regionen zurück.",
+        "Ihre Umsätze stiegen deutlich auf einen neuen Rekordwert.",
+        "Ihre Umsätze blieben gegenüber dem Vorjahr praktisch unverändert.",
+        "Ihre Umsätze sanken nur in Europa, während sie anderswo stark wuchsen."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-07",
+      "event": "SIPRI-Bericht zu Rüstungsumsätzen 2025",
+      "eventDate": "",
+      "explanation": "Das Stockholmer Friedensforschungsinstitut SIPRI wertete die Umsätze der großen Rüstungskonzerne für 2025 aus und kam auf einen neuen Höchstwert. Die Meldung ist relevant, weil sie zeigt, wie stark der weltweite Rüstungsbedarf und der Krieg in der Ukraine die Branche antreiben.",
+      "id": "news_d0f99bce-0865-41a4-8d08-c296270fd603",
+      "published": "2026-12-07T00:03:13.779000+01:00",
+      "question": "Welche Entwicklung meldete SIPRI im Dezember 2026 für die 100 größten Rüstungsunternehmen weltweit im Jahr 2025?",
+      "sourceTitle": "Die Welt rüstet weiter auf",
+      "topic": "Rüstungsindustrie",
+      "url": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html"
+    },
+    {
+      "answers": [
+        "Der internationale Flughafen der Stadt",
+        "Ein Hafenlager für Öl",
+        "Das Gebäude der saudi-arabischen Börse",
+        "Der Al-Faisalijah-Wolkenkratzer"
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-07",
+      "event": "Huthi-Angriff auf Riad",
+      "eventDate": "",
+      "explanation": "Nach Angaben des Berichts traf eine Drohne den markanten Al-Faisalijah-Turm in Riad. Solche Angriffe sind bedeutend, weil sie die regionale Spannungseskalation und die Verwundbarkeit ziviler Ziele zeigen.",
+      "id": "news_3692cf8e-e648-4c3a-9a85-b17dd2fbf31b",
+      "published": "2026-12-06T20:08:47.163000+01:00",
+      "question": "Was wurde laut Bericht in Riad im Dezember 2026 von einem Angriff getroffen?",
+      "sourceTitle": "Huthi-Miliz beschießt Wolkenkratzer in Riad",
+      "topic": "Sicherheit am Golf",
+      "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
+    },
+    {
+      "answers": [
+        "Eine komplette Sammlung seiner Malkurse wurde an ein Museum verschenkt.",
+        "Ein noch nie gezeigtes Porträt wurde für einen Millionenbetrag versteigert.",
+        "Ein Landschaftsbild aus seiner Fernsehsendung wurde für mehr als 400.000 Euro verkauft.",
+        "Ein unfertiges Atelierbild wurde nachträglich von seinen Schülern vollendet."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-07",
+      "event": "Versteigerung eines Bob-Ross-Gemäldes",
+      "eventDate": "",
+      "explanation": "Versteigert wurde das Gemälde „Mountain Splendor“, das Bob Ross 1986 live in seiner Sendung gemalt hatte. Der Erlös soll US-Öffentlich-Rechtlichen helfen und macht deutlich, wie Kunst und Mediengeschichte hier für einen konkreten Finanzierungszweck zusammenkommen.",
+      "id": "news_9d6ef472-9d68-40ab-825e-2a466f067ab1",
+      "published": "2026-12-06T11:43:14.494000+01:00",
+      "question": "Was wurde in München im Dezember 2026 von Bob Ross für einen guten Zweck versteigert?",
+      "sourceTitle": "Gemälde von TV-Maler Bob Ross versteigert",
+      "topic": "Kunst und Fernsehen",
+      "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html"
+    },
+    {
+      "answers": [
+        "Er kündigte eine deutsche Anerkennung Jerusalems als alleinige Hauptstadt an.",
+        "Er warb in Jerusalem erneut für eine Zweistaatenlösung im Nahost-Konflikt.",
+        "Er sprach sich für einen sofortigen Abbruch aller diplomatischen Beziehungen aus.",
+        "Er forderte einen deutschen Truppenstützpunkt in Israel."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-07",
+      "event": "Steinmeier-Besuch in Israel",
+      "eventDate": "",
+      "explanation": "Steinmeier nutzte den Besuch, um für eine politische Lösung auf Basis von zwei Staaten zu werben. Das ist relevant, weil solche Appelle die deutsche Linie im Nahost-Konflikt und die Debatte über Sicherheits- und Friedensperspektiven sichtbar machen.",
+      "id": "news_122bcace-e56e-4b61-b3c9-1081d17cde2a",
+      "published": "2026-12-06T18:45:29.626000+01:00",
+      "question": "Welches Ziel hat Bundespräsident Frank-Walter Steinmeier bei seinem Abschiedsbesuch in Israel im Dezember 2026 besonders betont?",
+      "sourceTitle": "Steinmeier wirbt in Israel für Zweistaatenlösung",
+      "topic": "Außenpolitik und Nahostkonflikt",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html"
+    },
+    {
+      "answers": [
+        "Bei der kostenfreien Recherche nach NS-Vergangenheit in Familiengeschichten.",
+        "Bei der Anmeldung für historische Auslandsreisen.",
+        "Bei der Suche nach aktuellen Wahlprogrammen der Parteien.",
+        "Bei der Archivierung von Wetterdaten aus dem Krieg."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-07",
+      "event": "Online-Tool Spurensuche",
+      "eventDate": "",
+      "explanation": "Das Tool soll Menschen helfen, kostenlos zu recherchieren, ob Vorfahren in die NS-Zeit verstrickt waren. Das ist wichtig, weil es private Familienforschung mit historischer Aufarbeitung verbindet.",
+      "id": "news_00c457b6-273d-4706-81b3-3aa5a23f92da",
+      "published": "2026-12-06T19:50:52.629000+01:00",
+      "question": "Wofür soll das neue Online-Tool \"Spurensuche\" laut Bericht helfen?",
+      "sourceTitle": "Mehr als eine \"weitere Nazi-Suchmaschine\"",
+      "topic": "NS-Familienforschung",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/ns-spurensuche-tool-koeln-100.html"
+    },
+    {
+      "answers": [
+        "Die Zahl der Behandlungen ging auf einen historischen Tiefstand zurück.",
+        "Die Zahl der Krankenhausbehandlungen wegen Alkoholvergiftungen stieg wieder an.",
+        "Alkoholvergiftungen kamen nur noch bei Erwachsenen vor.",
+        "Es gab keine Veränderungen gegenüber dem Vorjahr."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-07",
+      "event": "Alkoholvergiftungen bei Jugendlichen",
+      "eventDate": "",
+      "explanation": "Der Bericht zeigt einen erneuten Anstieg alkoholbedingter Krankenhausbehandlungen unter jungen Menschen. Das ist relevant, weil es Präventionsarbeit und Gesundheitsaufklärung gezielt auf die betroffenen Altersgruppen lenkt.",
+      "id": "news_43c79559-8cc6-4f4e-b567-30aafc9e34ae",
+      "published": "2026-12-06T16:38:20.293000+01:00",
+      "question": "Was meldete die DAK-Gesundheit für das Jahr 2025 beim Rauschtrinken von Kindern und Jugendlichen in Deutschland?",
+      "sourceTitle": "Wieder mehr Rauschtrinken unter jungen Menschen",
+      "topic": "Gesundheit und Prävention",
+      "url": "https://www.tagesschau.de/inland/alkohol-jugendliche-106.html"
+    },
+    {
+      "answers": [
+        "Gegen ein neues EU-Beitrittsreferendum im Land.",
+        "Gegen die Einführung eines nationalen Sommerzeit-Gesetzes.",
+        "Gegen die proiranische Hisbollah-Miliz und ihre gewaltsamen Straßenproteste.",
+        "Gegen ein Sportverbot für Demonstrationen."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-07",
+      "event": "Hisbollah-Proteste im Libanon",
+      "eventDate": "",
+      "explanation": "Der Artikel beschreibt eskalierende Auseinandersetzungen zwischen Anhängern der Hisbollah und staatlichen Sicherheitskräften. Das ist politisch relevant, weil daraus eine breitere Staatskrise und weitere Instabilität entstehen kann.",
+      "id": "news_5337abab-243d-47fd-b989-3e7c1364e61a",
+      "published": "2026-12-06T14:56:06.471000+01:00",
+      "question": "Wogegen richtet sich die Zuspitzung im Libanon Anfang Dezember 2026 laut Bericht besonders?",
+      "sourceTitle": "Warum sich die Lage mit der Hisbollah jetzt zuspitzt",
+      "topic": "Innere Lage im Libanon",
+      "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html"
+    },
+    {
+      "answers": [
+        "Ein neues Kohlekraftwerk zur Netzstabilisierung.",
+        "Ein Forschungsreaktor für Kernfusion.",
+        "Ein Ölterminal für den Import von Rohöl.",
+        "Ein Batteriegroßspeicher, der ab 2028 in Betrieb gehen soll."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-07",
+      "event": "Batteriespeicher Brunsbüttel",
+      "eventDate": "",
+      "explanation": "Am Standort Brunsbüttel soll ein großer Batteriespeicher entstehen, der Strom aus Erneuerbaren flexibler nutzbar macht. Solche Speicher sind wichtig, weil sie schwankende Wind- und Solarproduktion ausgleichen können.",
+      "id": "news_15707b24-aabc-4e88-a046-ca286db27238",
+      "published": "2026-12-06T14:51:20.695000+01:00",
+      "question": "Was entsteht laut Bericht am ehemaligen AKW-Standort Brunsbüttel als neuer Baustein der Energiewende?",
+      "sourceTitle": "Wo die Energiewende gerade in Fahrt kommt",
+      "topic": "Energiewende und Stromspeicher",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html"
+    }
+  ],
+  "period": "week",
+  "start": "2026-12-07",
+  "through": "2026-12-07"
+}
