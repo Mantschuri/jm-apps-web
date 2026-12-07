@@ -1,6 +1,6 @@
 {
-  "available": 70,
-  "editions": 7,
+  "available": 80,
+  "editions": 8,
   "items": [
     {
       "answers": [
@@ -137,22 +137,22 @@
     },
     {
       "answers": [
-        "Die Zahl der Behandlungen ging auf einen historischen Tiefstand zurück.",
-        "Die Zahl der Krankenhausbehandlungen wegen Alkoholvergiftungen stieg wieder an.",
-        "Alkoholvergiftungen kamen nur noch bei Erwachsenen vor.",
-        "Es gab keine Veränderungen gegenüber dem Vorjahr."
+        "Die Maschine verschwand mit 239 Menschen an Bord vom Radar und blieb bis heute nur teilweise aufgeklärt.",
+        "Die Maschine landete notfalls in Australien, bevor sie aus dem Verkehr gezogen wurde.",
+        "Das Flugzeug geriet in einen planmäßigen Sturmflug über dem Indischen Ozean und wurde danach geborgen.",
+        "Der Flug wurde wegen eines technischen Defekts sofort in Kuala Lumpur wieder abgefertigt und kehrte zurück."
       ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-07",
-      "event": "Alkoholvergiftungen bei Jugendlichen",
-      "eventDate": "",
-      "explanation": "Der Bericht zeigt einen erneuten Anstieg alkoholbedingter Krankenhausbehandlungen unter jungen Menschen. Das ist relevant, weil es Präventionsarbeit und Gesundheitsaufklärung gezielt auf die betroffenen Altersgruppen lenkt.",
-      "id": "news_43c79559-8cc6-4f4e-b567-30aafc9e34ae",
-      "published": "2026-12-06T16:38:20.293000+01:00",
-      "question": "Was meldete die DAK-Gesundheit für das Jahr 2025 beim Rauschtrinken von Kindern und Jugendlichen in Deutschland?",
-      "sourceTitle": "Wieder mehr Rauschtrinken unter jungen Menschen",
-      "topic": "Gesundheit und Prävention",
-      "url": "https://www.tagesschau.de/inland/alkohol-jugendliche-106.html"
+      "correctIndex": 0,
+      "editionDate": "2026-12-08",
+      "event": "Neue Suche nach MH370",
+      "eventDate": "2014-03-08",
+      "explanation": "MH370 gilt als eines der größten Rätsel der Luftfahrtgeschichte, weil die Maschine im März 2014 verschwand und nur wenige Wrackteile gefunden wurden. Die erneute Suche ist deshalb international beachtet.",
+      "id": "news_1ad87004-9818-4ffc-a0c0-244ef427c753",
+      "published": "2026-12-07T11:04:58.416000+01:00",
+      "question": "Im Dezember 2026 wurde die Suche nach dem Flug MH370 erneut aufgenommen. Wodurch ist das Unglück des Malaysia-Airlines-Flugs vom März 2014 vor allem bekannt?",
+      "sourceTitle": "Neue Suche nach Flug MH370 gestartet",
+      "topic": "Luftfahrträtsel MH370",
+      "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html"
     },
     {
       "answers": [
@@ -195,5 +195,5 @@
   ],
   "period": "month",
   "start": "2026-12-01",
-  "through": "2026-12-07"
+  "through": "2026-12-08"
 }

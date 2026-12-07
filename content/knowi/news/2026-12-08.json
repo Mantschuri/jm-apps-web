@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "answers": [
+        "Die Mehrheit der Befragten sieht sich klar im linken Lager, während das Parteienspektrum insgesamt als weniger polarisiert gilt.",
+        "Die meisten Befragten verorten sich rechts der Mitte, und die politische Polarisierung nimmt laut Studie deutlich ab.",
+        "Die meisten Befragten ordnen sich selbst in der politischen Mitte ein, obwohl das Parteienspektrum polarisiert wahrgenommen wird.",
+        "Die Umfrage zeigt vor allem, dass sich niemand mehr einer politischen Mitte zuordnet und alle Parteien ähnlich wahrgenommen werden."
+      ],
+      "correctIndex": 2,
+      "event": "Politische Selbstverortung in Deutschland",
+      "eventDate": "",
+      "explanation": "Die ARD-Umfrage zeigt einerseits eine stärkere Polarisierung der Parteienwahrnehmung, andererseits verorten sich viele Menschen persönlich weiterhin in der Mitte. Das ist relevant, weil solche Studien die gesellschaftliche Selbstwahrnehmung und politische Debatten einordnen helfen.",
+      "id": "news_04183b73-289f-4337-884e-2c41648e1ca5",
+      "published": "2026-12-07T19:20:32.717000+01:00",
+      "question": "Im Dezember 2026 zeigt eine ARD-Umfrage zur politischen Einordnung in Deutschland ein neues Bild. Was beschreibt die Studie am besten?",
+      "sourceTitle": "Leichte Verschiebung nach rechts",
+      "topic": "Deutschlandtrend und Polarisierung",
+      "url": "https://www.tagesschau.de/inland/deutschlandtrend/ard-umfrage-parteienspektrum-100.html"
+    },
+    {
+      "answers": [
+        "Der Niedriglohnsektor ist deutlich gewachsen, weil der Mindestlohn gesunken ist.",
+        "Der Anteil von Niedriglohnjobs blieb unverändert, obwohl die Löhne in allen Branchen gleich stark stiegen.",
+        "Der Niedriglohnsektor verschwand nahezu vollständig, weil nur noch Vollzeitstellen darunter fallen.",
+        "Der Niedriglohnsektor ist geschrumpft, auch weil der gesetzliche Mindestlohn gestiegen ist."
+      ],
+      "correctIndex": 3,
+      "event": "Schrumpfender Niedriglohnsektor",
+      "eventDate": "",
+      "explanation": "Der Bericht verbindet den Rückgang mit dem höheren gesetzlichen Mindestlohn. Das zeigt, wie Mindestlohnerhöhungen das Lohngefüge nach oben verschieben können.",
+      "id": "news_13fe0fc0-e1ea-48f7-944f-bf86653ba0b0",
+      "published": "2026-12-07T11:09:40.492000+01:00",
+      "question": "Welche Entwicklung beschreibt die Meldung zum Niedriglohnsektor in Deutschland im Dezember 2026 am besten?",
+      "sourceTitle": "Niedriglohnsektor in Deutschland schrumpft",
+      "topic": "Arbeitsmarkt und Mindestlohn",
+      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/niedriglohnsektor-deutschland-gehalt-100.html"
+    },
+    {
+      "answers": [
+        "Die Maschine verschwand mit 239 Menschen an Bord vom Radar und blieb bis heute nur teilweise aufgeklärt.",
+        "Die Maschine landete notfalls in Australien, bevor sie aus dem Verkehr gezogen wurde.",
+        "Das Flugzeug geriet in einen planmäßigen Sturmflug über dem Indischen Ozean und wurde danach geborgen.",
+        "Der Flug wurde wegen eines technischen Defekts sofort in Kuala Lumpur wieder abgefertigt und kehrte zurück."
+      ],
+      "correctIndex": 0,
+      "event": "Neue Suche nach MH370",
+      "eventDate": "2014-03-08",
+      "explanation": "MH370 gilt als eines der größten Rätsel der Luftfahrtgeschichte, weil die Maschine im März 2014 verschwand und nur wenige Wrackteile gefunden wurden. Die erneute Suche ist deshalb international beachtet.",
+      "id": "news_1ad87004-9818-4ffc-a0c0-244ef427c753",
+      "published": "2026-12-07T11:04:58.416000+01:00",
+      "question": "Im Dezember 2026 wurde die Suche nach dem Flug MH370 erneut aufgenommen. Wodurch ist das Unglück des Malaysia-Airlines-Flugs vom März 2014 vor allem bekannt?",
+      "sourceTitle": "Neue Suche nach Flug MH370 gestartet",
+      "topic": "Luftfahrträtsel MH370",
+      "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html"
+    },
+    {
+      "answers": [
+        "Die Stadt strich die Förderung vollständig und beendete alle Zuschüsse für Sportvereine.",
+        "Die Stadt nahm geplante Kürzungen zurück und sicherte die Förderung für die Vereine weiter ab.",
+        "Die Kürzungen wurden verdoppelt, um das Sportprogramm 2040 voranzutreiben.",
+        "Die Vereine müssen ihre Förderung künftig ausschließlich über Bundesmittel finanzieren."
+      ],
+      "correctIndex": 1,
+      "event": "Rücknahme der Sportkürzungen in Leipzig",
+      "eventDate": "",
+      "explanation": "Leipzig machte die angekündigten Einsparungen wieder rückgängig. Das ist wichtig, weil Sportvereine oft von kommunalen Zuschüssen für Anlagen und Trainingsbetrieb abhängen.",
+      "id": "news_3fe48791-02fc-4c0d-b485-cbe13ceadb44",
+      "published": "2026-12-07T15:02:01.530000+01:00",
+      "question": "Wie entwickelte sich die geplante Sportförderung für Leipziger Vereine im Dezember 2026?",
+      "sourceTitle": "200.000 Euro für Sportvereine: Leipzig nimmt geplante Kürzungen zurück",
+      "topic": "Kommunale Sportförderung",
+      "url": "https://www.mdr.de/nachrichten/sachsen/leipzig/leipzig-leipzig-land/finanzen-foerderung,sport-vereine-kuerzungen-100.html"
+    },
+    {
+      "answers": [
+        "Nach Berlin-Mitte, wo es sofort in ein neues staatliches Museum integriert wird.",
+        "Zurück in denselben Gasthof in Radebeul, nachdem die Räumung gestoppt wurde.",
+        "Nach Molmerswende in Sachsen-Anhalt, wo die Wiedereröffnung für 2027 geplant ist.",
+        "Nach Leipzig, weil dort ein bestehendes Lügenmuseum bereits eröffnet wurde."
+      ],
+      "correctIndex": 2,
+      "event": "Neuer Standort für das Lügenmuseum",
+      "eventDate": "",
+      "explanation": "Das Museum sucht sich nach der Räumung in Radebeul einen neuen Standort in Sachsen-Anhalt. Die Meldung zeigt, wie Kulturprojekte durch Ortswechsel weiterbestehen können.",
+      "id": "news_46899468-035e-4466-9353-439e2a23ab0f",
+      "published": "2026-12-07T14:43:12.214000+01:00",
+      "question": "Wohin soll das Lügenmuseum nach dem Aus in Radebeul umziehen?",
+      "sourceTitle": "Nach Aus in Radebeul: Lügenmuseum eröffnet 2027 in Molmerswende neu",
+      "topic": "Museums- und Kulturort",
+      "url": "https://www.mdr.de/nachrichten/sachsen/museum-luegenmuseum-sachsen-anhalt-neustart,zabka-kultur-news-100.html"
+    },
+    {
+      "answers": [
+        "Weil sie die NATO-Erweiterung im Sicherheitsrat offen abgelehnt hat.",
+        "Weil sie angekündigt hat, die UNO aus New York nach Genf zu verlegen.",
+        "Weil sie bereits zweimal offiziell zur UN-Generalsekretärin gewählt worden ist.",
+        "Weil ihr Heimatland mit den brutalen RSF-Milizen im Sudan in Verbindung gebracht wird."
+      ],
+      "correctIndex": 3,
+      "event": "UN-Favoritin Lana Nusseibeh",
+      "eventDate": "",
+      "explanation": "Die Debatte dreht sich um Vorwürfe, die Vereinigten Arabischen Emirate könnten die RSF im Sudan unterstützen. Das macht eine mögliche Kandidatur politisch heikel, weil es um Glaubwürdigkeit und Menschenrechtsfragen geht.",
+      "id": "news_5dbaa892-8adc-48fe-9176-ff0d15d65097",
+      "published": "2026-12-07T13:21:18.789000+01:00",
+      "question": "Warum sorgt die als Favoritin für das Amt der UN-Generalsekretärin gehandelte Lana Nusseibeh im Dezember 2026 für Kontroversen?",
+      "sourceTitle": "Lana Nusseibeh - ein Risiko für die UN?",
+      "topic": "Vereinte Nationen",
+      "url": "https://www.tagesschau.de/ausland/un-nusseibeh-100.html"
+    },
+    {
+      "answers": [
+        "Gegen drei Energie- und Umweltgesetze der Bundesregierung.",
+        "Gegen die Abschaffung des Passivwahlrechts für Umweltverbände.",
+        "Gegen neue Regeln für kommunale Klimaneutralitätsziele in Mecklenburg-Vorpommern.",
+        "Gegen die geplante Aussetzung aller Umweltverträglichkeitsprüfungen in Deutschland."
+      ],
+      "correctIndex": 0,
+      "event": "Verfassungsbeschwerde zum Klimaschutz",
+      "eventDate": "",
+      "explanation": "Die Beschwerde zielt auf Gesetze, die aus Sicht der Kläger den Klimaschutz schwächen könnten, etwa beim Heizungsgesetz und bei fossiler Energie. Der Fall zeigt, wie Klimapolitik auch vor dem Verfassungsgericht verhandelt wird.",
+      "id": "news_6191cf8b-4abc-44ed-b311-0e9ab459ede1",
+      "published": "2026-12-07T17:35:53.056000+01:00",
+      "question": "Wogegen richtet sich die Verfassungsbeschwerde von Theresia Crone und dem BUND Anfang Dezember 2026?",
+      "sourceTitle": "Klima-Aktivistin: \"Die Bundesregierung ist verpflichtet, das Klima zu schützen\"",
+      "topic": "Verfassungsrecht und Klimapolitik",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/klima-aktivistin-die-bundesregierung-ist-verpflichtet-klima-zu-schuetzen,klima-384.html"
+    },
+    {
+      "answers": [
+        "Er will das Parlament auflösen und Neuwahlen per Dekret ausrufen.",
+        "Er will Benjamin Netanjahu mit einer zunächst nur als Notstandsregierung gedachten Minderheitsregierung ablösen.",
+        "Er will eine Koalition ausschließlich mit der ultraorthodoxen Parteienlandschaft bilden.",
+        "Er will das Amt des Staatspräsidenten mit dem des Regierungschefs zusammenlegen."
+      ],
+      "correctIndex": 1,
+      "event": "Eisenkot will Minderheitsregierung bilden",
+      "eventDate": "",
+      "explanation": "Eisenkot versucht, eine Regierung ohne klare Mehrheit aufzubauen und Netanjahu abzulösen. Das ist relevant, weil es zeigt, wie in einer politischen Krise erst eine Übergangslösung geschaffen und später erweitert werden soll.",
+      "id": "news_69853a26-4634-42ca-bc95-56113e0b77d8",
+      "published": "2026-12-07T15:12:47.188000+01:00",
+      "question": "Was ist der Kern von Gadi Eisenkots Plan Anfang Dezember 2026 in Israel?",
+      "sourceTitle": "Eisenkots wackeliges Regierungskonstrukt",
+      "topic": "Israelische Innenpolitik",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html"
+    },
+    {
+      "answers": [
+        "Weil der DAX wegen einer neuen Steuer auf Aktienkäufe automatisch fiel.",
+        "Weil die Europäische Zentralbank den Handel an allen Börsen ausgesetzt hatte.",
+        "Weil die Sorgen um Nvidia und die Schwäche der Techbranche die Märkte belasteten.",
+        "Weil deutsche Energiepreise an diesem Tag alle Industrieaktien gleichzeitig stoppten."
+      ],
+      "correctIndex": 2,
+      "event": "DAX gerät unter Druck wegen Nvidia",
+      "eventDate": "",
+      "explanation": "Im Bericht werden die Unsicherheit über Nvidia und der Druck auf Technologiewerte als Hauptgründe genannt. Das zeigt, wie stark einzelne große Tech-Konzerne inzwischen die Stimmung an den Märkten beeinflussen können.",
+      "id": "news_74bf831b-84e9-43bd-9d34-30909c638470",
+      "published": "2026-12-07T18:19:33.054000+01:00",
+      "question": "Warum verlor der DAX Anfang Dezember 2026 nach mehreren Gewinntagen wieder an Boden?",
+      "sourceTitle": "DAX gerät aus dem Tritt",
+      "topic": "Börse und Tech-Sektor",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html"
+    },
+    {
+      "answers": [
+        "Der Dieselpreis war erstmals niedriger als der von Leitungswasser.",
+        "Der Tankrabatt hatte die Preise auf ein historisches Tief gedrückt.",
+        "Sprit war nur in Ostdeutschland teurer als im Rest des Landes.",
+        "Tanken war schon vor Jahresende so teuer wie noch nie seit Beginn der Aufzeichnungen."
+      ],
+      "correctIndex": 3,
+      "event": "Spritpreis-Rekord 2026",
+      "eventDate": "",
+      "explanation": "Die Auswertung zeigt einen Jahresrekord bei den Kraftstoffpreisen, noch bevor das Jahr überhaupt endet. Das ist relevant, weil solche Preisentwicklungen unmittelbar den Alltag und die Kosten vieler Menschen beeinflussen.",
+      "id": "news_a0d4dcbe-5dd8-4ec3-9b02-ce4919627056",
+      "published": "2026-12-07T14:16:12.134000+01:00",
+      "question": "Was machte der Dezember 2026 laut Bericht für Autofahrerinnen und Autofahrer besonders bemerkenswert?",
+      "sourceTitle": "Tanken war noch nie so teuer wie 2026",
+      "topic": "Verbraucherpreise und Energie",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/spritpreis-rekord-2026-100.html"
+    }
+  ],
+  "validFrom": "2026-12-08T00:00:00+01:00",
+  "validUntil": "2026-12-09T00:00:00+01:00"
+}

@@ -1,6 +1,6 @@
 {
-  "available": 10,
-  "editions": 1,
+  "available": 20,
+  "editions": 2,
   "items": [
     {
       "answers": [
@@ -23,6 +23,25 @@
     },
     {
       "answers": [
+        "Der Niedriglohnsektor ist deutlich gewachsen, weil der Mindestlohn gesunken ist.",
+        "Der Anteil von Niedriglohnjobs blieb unverändert, obwohl die Löhne in allen Branchen gleich stark stiegen.",
+        "Der Niedriglohnsektor verschwand nahezu vollständig, weil nur noch Vollzeitstellen darunter fallen.",
+        "Der Niedriglohnsektor ist geschrumpft, auch weil der gesetzliche Mindestlohn gestiegen ist."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-08",
+      "event": "Schrumpfender Niedriglohnsektor",
+      "eventDate": "",
+      "explanation": "Der Bericht verbindet den Rückgang mit dem höheren gesetzlichen Mindestlohn. Das zeigt, wie Mindestlohnerhöhungen das Lohngefüge nach oben verschieben können.",
+      "id": "news_13fe0fc0-e1ea-48f7-944f-bf86653ba0b0",
+      "published": "2026-12-07T11:09:40.492000+01:00",
+      "question": "Welche Entwicklung beschreibt die Meldung zum Niedriglohnsektor in Deutschland im Dezember 2026 am besten?",
+      "sourceTitle": "Niedriglohnsektor in Deutschland schrumpft",
+      "topic": "Arbeitsmarkt und Mindestlohn",
+      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/niedriglohnsektor-deutschland-gehalt-100.html"
+    },
+    {
+      "answers": [
         "Der internationale Flughafen der Stadt",
         "Ein Hafenlager für Öl",
         "Das Gebäude der saudi-arabischen Börse",
@@ -42,6 +61,25 @@
     },
     {
       "answers": [
+        "Er will das Parlament auflösen und Neuwahlen per Dekret ausrufen.",
+        "Er will Benjamin Netanjahu mit einer zunächst nur als Notstandsregierung gedachten Minderheitsregierung ablösen.",
+        "Er will eine Koalition ausschließlich mit der ultraorthodoxen Parteienlandschaft bilden.",
+        "Er will das Amt des Staatspräsidenten mit dem des Regierungschefs zusammenlegen."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-08",
+      "event": "Eisenkot will Minderheitsregierung bilden",
+      "eventDate": "",
+      "explanation": "Eisenkot versucht, eine Regierung ohne klare Mehrheit aufzubauen und Netanjahu abzulösen. Das ist relevant, weil es zeigt, wie in einer politischen Krise erst eine Übergangslösung geschaffen und später erweitert werden soll.",
+      "id": "news_69853a26-4634-42ca-bc95-56113e0b77d8",
+      "published": "2026-12-07T15:12:47.188000+01:00",
+      "question": "Was ist der Kern von Gadi Eisenkots Plan Anfang Dezember 2026 in Israel?",
+      "sourceTitle": "Eisenkots wackeliges Regierungskonstrukt",
+      "topic": "Israelische Innenpolitik",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html"
+    },
+    {
+      "answers": [
         "Eine komplette Sammlung seiner Malkurse wurde an ein Museum verschenkt.",
         "Ein noch nie gezeigtes Porträt wurde für einen Millionenbetrag versteigert.",
         "Ein Landschaftsbild aus seiner Fernsehsendung wurde für mehr als 400.000 Euro verkauft.",
@@ -58,6 +96,44 @@
       "sourceTitle": "Gemälde von TV-Maler Bob Ross versteigert",
       "topic": "Kunst und Fernsehen",
       "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html"
+    },
+    {
+      "answers": [
+        "Die Stadt strich die Förderung vollständig und beendete alle Zuschüsse für Sportvereine.",
+        "Die Stadt nahm geplante Kürzungen zurück und sicherte die Förderung für die Vereine weiter ab.",
+        "Die Kürzungen wurden verdoppelt, um das Sportprogramm 2040 voranzutreiben.",
+        "Die Vereine müssen ihre Förderung künftig ausschließlich über Bundesmittel finanzieren."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-08",
+      "event": "Rücknahme der Sportkürzungen in Leipzig",
+      "eventDate": "",
+      "explanation": "Leipzig machte die angekündigten Einsparungen wieder rückgängig. Das ist wichtig, weil Sportvereine oft von kommunalen Zuschüssen für Anlagen und Trainingsbetrieb abhängen.",
+      "id": "news_3fe48791-02fc-4c0d-b485-cbe13ceadb44",
+      "published": "2026-12-07T15:02:01.530000+01:00",
+      "question": "Wie entwickelte sich die geplante Sportförderung für Leipziger Vereine im Dezember 2026?",
+      "sourceTitle": "200.000 Euro für Sportvereine: Leipzig nimmt geplante Kürzungen zurück",
+      "topic": "Kommunale Sportförderung",
+      "url": "https://www.mdr.de/nachrichten/sachsen/leipzig/leipzig-leipzig-land/finanzen-foerderung,sport-vereine-kuerzungen-100.html"
+    },
+    {
+      "answers": [
+        "Die Maschine verschwand mit 239 Menschen an Bord vom Radar und blieb bis heute nur teilweise aufgeklärt.",
+        "Die Maschine landete notfalls in Australien, bevor sie aus dem Verkehr gezogen wurde.",
+        "Das Flugzeug geriet in einen planmäßigen Sturmflug über dem Indischen Ozean und wurde danach geborgen.",
+        "Der Flug wurde wegen eines technischen Defekts sofort in Kuala Lumpur wieder abgefertigt und kehrte zurück."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-08",
+      "event": "Neue Suche nach MH370",
+      "eventDate": "2014-03-08",
+      "explanation": "MH370 gilt als eines der größten Rätsel der Luftfahrtgeschichte, weil die Maschine im März 2014 verschwand und nur wenige Wrackteile gefunden wurden. Die erneute Suche ist deshalb international beachtet.",
+      "id": "news_1ad87004-9818-4ffc-a0c0-244ef427c753",
+      "published": "2026-12-07T11:04:58.416000+01:00",
+      "question": "Im Dezember 2026 wurde die Suche nach dem Flug MH370 erneut aufgenommen. Wodurch ist das Unglück des Malaysia-Airlines-Flugs vom März 2014 vor allem bekannt?",
+      "sourceTitle": "Neue Suche nach Flug MH370 gestartet",
+      "topic": "Luftfahrträtsel MH370",
+      "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html"
     },
     {
       "answers": [
@@ -99,63 +175,25 @@
     },
     {
       "answers": [
-        "Die Zahl der Behandlungen ging auf einen historischen Tiefstand zurück.",
-        "Die Zahl der Krankenhausbehandlungen wegen Alkoholvergiftungen stieg wieder an.",
-        "Alkoholvergiftungen kamen nur noch bei Erwachsenen vor.",
-        "Es gab keine Veränderungen gegenüber dem Vorjahr."
-      ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-07",
-      "event": "Alkoholvergiftungen bei Jugendlichen",
-      "eventDate": "",
-      "explanation": "Der Bericht zeigt einen erneuten Anstieg alkoholbedingter Krankenhausbehandlungen unter jungen Menschen. Das ist relevant, weil es Präventionsarbeit und Gesundheitsaufklärung gezielt auf die betroffenen Altersgruppen lenkt.",
-      "id": "news_43c79559-8cc6-4f4e-b567-30aafc9e34ae",
-      "published": "2026-12-06T16:38:20.293000+01:00",
-      "question": "Was meldete die DAK-Gesundheit für das Jahr 2025 beim Rauschtrinken von Kindern und Jugendlichen in Deutschland?",
-      "sourceTitle": "Wieder mehr Rauschtrinken unter jungen Menschen",
-      "topic": "Gesundheit und Prävention",
-      "url": "https://www.tagesschau.de/inland/alkohol-jugendliche-106.html"
-    },
-    {
-      "answers": [
-        "Gegen ein neues EU-Beitrittsreferendum im Land.",
-        "Gegen die Einführung eines nationalen Sommerzeit-Gesetzes.",
-        "Gegen die proiranische Hisbollah-Miliz und ihre gewaltsamen Straßenproteste.",
-        "Gegen ein Sportverbot für Demonstrationen."
+        "Die Mehrheit der Befragten sieht sich klar im linken Lager, während das Parteienspektrum insgesamt als weniger polarisiert gilt.",
+        "Die meisten Befragten verorten sich rechts der Mitte, und die politische Polarisierung nimmt laut Studie deutlich ab.",
+        "Die meisten Befragten ordnen sich selbst in der politischen Mitte ein, obwohl das Parteienspektrum polarisiert wahrgenommen wird.",
+        "Die Umfrage zeigt vor allem, dass sich niemand mehr einer politischen Mitte zuordnet und alle Parteien ähnlich wahrgenommen werden."
       ],
       "correctIndex": 2,
-      "editionDate": "2026-12-07",
-      "event": "Hisbollah-Proteste im Libanon",
+      "editionDate": "2026-12-08",
+      "event": "Politische Selbstverortung in Deutschland",
       "eventDate": "",
-      "explanation": "Der Artikel beschreibt eskalierende Auseinandersetzungen zwischen Anhängern der Hisbollah und staatlichen Sicherheitskräften. Das ist politisch relevant, weil daraus eine breitere Staatskrise und weitere Instabilität entstehen kann.",
-      "id": "news_5337abab-243d-47fd-b989-3e7c1364e61a",
-      "published": "2026-12-06T14:56:06.471000+01:00",
-      "question": "Wogegen richtet sich die Zuspitzung im Libanon Anfang Dezember 2026 laut Bericht besonders?",
-      "sourceTitle": "Warum sich die Lage mit der Hisbollah jetzt zuspitzt",
-      "topic": "Innere Lage im Libanon",
-      "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html"
-    },
-    {
-      "answers": [
-        "Ein neues Kohlekraftwerk zur Netzstabilisierung.",
-        "Ein Forschungsreaktor für Kernfusion.",
-        "Ein Ölterminal für den Import von Rohöl.",
-        "Ein Batteriegroßspeicher, der ab 2028 in Betrieb gehen soll."
-      ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-07",
-      "event": "Batteriespeicher Brunsbüttel",
-      "eventDate": "",
-      "explanation": "Am Standort Brunsbüttel soll ein großer Batteriespeicher entstehen, der Strom aus Erneuerbaren flexibler nutzbar macht. Solche Speicher sind wichtig, weil sie schwankende Wind- und Solarproduktion ausgleichen können.",
-      "id": "news_15707b24-aabc-4e88-a046-ca286db27238",
-      "published": "2026-12-06T14:51:20.695000+01:00",
-      "question": "Was entsteht laut Bericht am ehemaligen AKW-Standort Brunsbüttel als neuer Baustein der Energiewende?",
-      "sourceTitle": "Wo die Energiewende gerade in Fahrt kommt",
-      "topic": "Energiewende und Stromspeicher",
-      "url": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html"
+      "explanation": "Die ARD-Umfrage zeigt einerseits eine stärkere Polarisierung der Parteienwahrnehmung, andererseits verorten sich viele Menschen persönlich weiterhin in der Mitte. Das ist relevant, weil solche Studien die gesellschaftliche Selbstwahrnehmung und politische Debatten einordnen helfen.",
+      "id": "news_04183b73-289f-4337-884e-2c41648e1ca5",
+      "published": "2026-12-07T19:20:32.717000+01:00",
+      "question": "Im Dezember 2026 zeigt eine ARD-Umfrage zur politischen Einordnung in Deutschland ein neues Bild. Was beschreibt die Studie am besten?",
+      "sourceTitle": "Leichte Verschiebung nach rechts",
+      "topic": "Deutschlandtrend und Polarisierung",
+      "url": "https://www.tagesschau.de/inland/deutschlandtrend/ard-umfrage-parteienspektrum-100.html"
     }
   ],
   "period": "week",
   "start": "2026-12-07",
-  "through": "2026-12-07"
+  "through": "2026-12-08"
 }
