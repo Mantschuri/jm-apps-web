@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "approvedPool": {
+        "news_5ecaeec6-07a8-459c-adc9-a292b86d611d": "knowi_news_6eee4132_aa2b_598b_8f91_45806cb28dba"
+      },
+      "count": 10,
+      "date": "2026-12-10",
+      "validFrom": "2026-12-10T00:00:00+01:00",
+      "validUntil": "2026-12-11T00:00:00+01:00"
+    },
+    {
       "approvedPool": {},
       "count": 10,
       "date": "2026-12-09",
@@ -116,7 +125,7 @@
     },
     {
       "category": "science",
-      "count": 1,
+      "count": 2,
       "month": "2026-12"
     }
   ],
@@ -128,8 +137,8 @@
     },
     "recaps/month/2026-12-01": {
       "count": 10,
-      "editions": 9,
-      "through": "2026-12-09"
+      "editions": 10,
+      "through": "2026-12-10"
     },
     "recaps/week/2026-11-30": {
       "count": 10,
@@ -138,13 +147,13 @@
     },
     "recaps/week/2026-12-07": {
       "count": 10,
-      "editions": 3,
-      "through": "2026-12-09"
+      "editions": 4,
+      "through": "2026-12-10"
     },
     "recaps/year/2026-01-01": {
       "count": 10,
-      "editions": 10,
-      "through": "2026-12-09"
+      "editions": 11,
+      "through": "2026-12-10"
     }
   },
   "schemaVersion": 1,

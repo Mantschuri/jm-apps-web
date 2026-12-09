@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "answers": [
+        "Sie hat wesentliche Teile der Reform zurückgenommen.",
+        "Sie hat die Reform um weitere Einschränkungen für Gerichte erweitert.",
+        "Sie hat die Reform unverändert bestätigt.",
+        "Sie hat die Reform auf unbestimmte Zeit ausgesetzt, ohne darüber abzustimmen."
+      ],
+      "correctIndex": 0,
+      "event": "Teile von Netanjahus Justizreform gekippt",
+      "eventDate": "",
+      "explanation": "Das Parlament machte zentrale Reformschritte rückgängig, die Justiz und Staatsanwaltschaft politisch schwächen sollten. Der Vorgang ist wichtig, weil er zeigt, wie stark die Gewaltenteilung in Israel weiter umkämpft bleibt.",
+      "id": "news_55db03a7-0d51-42bb-86f3-c9da040c1e7d",
+      "published": "2026-12-09T15:45:04.582000+01:00",
+      "question": "Was hat die neue Knesset in Israel im Dezember 2026 mit Teilen von Benjamin Netanjahus umstrittener Justizreform getan?",
+      "sourceTitle": "Teile von Netanjahus Justizreform in Knesset gekippt",
+      "topic": "Israel, Justizreform und parlamentarische Kontrolle",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-parlament-kippt-justizreform-teilweise-100.html"
+    },
+    {
+      "answers": [
+        "Darüber, ob Organspenden nur noch nach einer privaten Volksabstimmung erlaubt sein sollen.",
+        "Darüber, ob künftig ein fehlender Widerspruch für eine Organspende reichen soll.",
+        "Darüber, ob nur noch lebende Spender Organe abgeben dürfen.",
+        "Darüber, ob Organspenden in Deutschland generell verboten werden sollen."
+      ],
+      "correctIndex": 1,
+      "event": "Bundestag berät Widerspruchslösung bei Organspende",
+      "eventDate": "",
+      "explanation": "Gemeint ist die sogenannte Widerspruchslösung: Wer nicht widersprochen hat, könnte als potenzieller Spender gelten. Das wäre ein grundlegender Wechsel im bisherigen deutschen Zustimmungsmodell und soll die Zahl verfügbarer Organe beeinflussen.",
+      "id": "news_5ecaeec6-07a8-459c-adc9-a292b86d611d",
+      "published": "2026-12-09T16:22:17.561000+01:00",
+      "question": "Worüber hat der Bundestag im Dezember 2026 bei der Organspende beraten?",
+      "sourceTitle": "Ist eine Widerspruchsregelung die Lösung?",
+      "topic": "Organspende und gesetzliche Zustimmung",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/organspende-widerspruchsloesung-102.html"
+    },
+    {
+      "answers": [
+        "Es hat den Online-Verkauf aller Medikamente verboten.",
+        "Es hat dm verpflichtet, die Apotheke an die Wettbewerbszentrale zu verkaufen.",
+        "Es hat den Betrieb von dm-med vorerst erlaubt.",
+        "Es hat die Apotheke nur für rezeptpflichtige Arzneien freigegeben."
+      ],
+      "correctIndex": 2,
+      "event": "Gericht erlaubt dm-Versandapotheke",
+      "eventDate": "",
+      "explanation": "Das Gericht wies die Klage der Wettbewerbszentrale in erster Instanz ab. Der Fall ist relevant, weil er zeigt, wie Arzneimittelrecht und neue Vertriebswege im Handel juristisch austariert werden.",
+      "id": "news_9405026c-008b-4b7e-a1a0-cc182cb31628",
+      "published": "2026-12-09T15:20:31.183000+01:00",
+      "question": "Welche Entscheidung hat das Landgericht Karlsruhe im Dezember 2026 zur Online-Apotheke von dm getroffen?",
+      "sourceTitle": "Gericht erlaubt Versandapotheke von dm",
+      "topic": "Arzneimittelrecht und Online-Handel",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dm-online-apotheke-urteil-100.html"
+    },
+    {
+      "answers": [
+        "Er gründete den Flugzeugbauer Airbus und leitete ihn bis zuletzt.",
+        "Er entwickelte die ersten deutschen Elektroautos und gründete einen Batteriekonzern.",
+        "Er war langjähriger Präsident des Deutschen Fußball-Bunds.",
+        "Er prägte den Motorsägenhersteller Stihl über Jahrzehnte und machte die Marke weltweit führend."
+      ],
+      "correctIndex": 3,
+      "event": "Hans Peter Stihl ist gestorben",
+      "eventDate": "",
+      "explanation": "Hans Peter Stihl führte das Familienunternehmen über viele Jahre und machte daraus einen Weltmarktführer. Die Nachricht ist ein Beispiel dafür, wie stark einzelne Unternehmer die Industriegeschichte einer Marke prägen können.",
+      "id": "news_67f88ad8-7f66-45f1-b54b-ffce681ae6fa",
+      "published": "2026-12-09T16:12:55.434000+01:00",
+      "question": "Wofür war Hans Peter Stihl, der im Dezember 2026 starb, besonders bekannt?",
+      "sourceTitle": "Unternehmer Hans Peter Stihl ist tot",
+      "topic": "Unternehmensgeschichte und Mittelstand",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/unternehmer-hans-peter-stihl-tot-100.html"
+    },
+    {
+      "answers": [
+        "Sie erhöhte den Leitzins um 0,25 Prozentpunkte.",
+        "Sie senkte den Leitzins deutlich, um Kredite billiger zu machen.",
+        "Sie ließ den Leitzins unverändert und kündigte keine weitere Prüfung an.",
+        "Sie ersetzte den Leitzins durch eine feste Wechselkursbindung."
+      ],
+      "correctIndex": 0,
+      "event": "Fed hebt Leitzins erneut an",
+      "eventDate": "",
+      "explanation": "Die Fed hob den Leitzins erneut an, um die Inflation einzudämmen. Solche Entscheidungen wirken auch international, weil sie Wechselkurse, Kredite und Investitionen beeinflussen können.",
+      "id": "news_9479fab4-db4a-4173-afdc-26a80062c59a",
+      "published": "2026-12-09T21:41:45.577000+01:00",
+      "question": "Wie reagierte die US-Notenbank Federal Reserve im Dezember 2026 auf die hartnäckige Inflation?",
+      "sourceTitle": "Fed hebt Leitzins erneut an",
+      "topic": "Geldpolitik in den USA",
+      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html"
+    },
+    {
+      "answers": [
+        "Die Bundeswehr soll vollständig aufgelöst und durch private Sicherheitsdienste ersetzt werden.",
+        "Es sollen in den kommenden Jahren zahlreiche neue Verbände und Dienststellen aufgebaut und bestehende Standorte teilweise ausgebaut werden.",
+        "Deutschland will seine Verteidigungsausgaben stark senken und Standorte schließen.",
+        "Die Truppe soll vor allem auf zivile Katastrophenhilfe ohne militärische Verbände umgestellt werden."
+      ],
+      "correctIndex": 1,
+      "event": "Bundeswehr-Strukturreform",
+      "eventDate": "",
+      "explanation": "Der Bericht beschreibt eine umfassende Neuordnung der Bundeswehr mit mehr Personal, neuen Einheiten und ausgebauten Standorten. Das ist relevant, weil solche Strukturreformen den Alltag an vielen Orten und die Einsatzfähigkeit der Streitkräfte verändern.",
+      "id": "news_e8f005dd-1c53-4be3-a651-518c5595be86",
+      "published": "2026-12-09T19:56:47.311000+01:00",
+      "question": "Im Dezember 2026 stellte Boris Pistorius eine neue Struktur der Bundeswehr vor. Was ist das zentrale Vorhaben dieses Plans?",
+      "sourceTitle": "Mehr Standorte, mehr Personal",
+      "topic": "Bundeswehr",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/pistorius-bundeswehrstruktur-100.html"
+    },
+    {
+      "answers": [
+        "Sie kündigte an, das Amt der Ministerpräsidentin sofort niederzulegen.",
+        "Sie wollte nur noch als Bundestagsabgeordnete weitermachen und keine Parteiämter übernehmen.",
+        "Sie erklärte, dass sie Ministerpräsidentin bleiben werde und parallel für den Parteivorsitz kandidiere.",
+        "Sie sagte, sie werde in die Bundespolitik wechseln und Mecklenburg-Vorpommern verlassen."
+      ],
+      "correctIndex": 2,
+      "event": "Schwesig kandidiert für SPD-Vorsitz",
+      "eventDate": "",
+      "explanation": "Schwesig verband ihre Bewerbung um den SPD-Vorsitz ausdrücklich mit dem Hinweis, dass sie Ministerpräsidentin bleibe. Das ist politisch bedeutsam, weil es zeigt, wie Landes- und Bundespolitik in einer Parteikarriere zusammenlaufen können.",
+      "id": "news_df0d523e-4f17-4d56-89ba-8543030260c4",
+      "published": "2026-12-09T20:39:49.513000+01:00",
+      "question": "Im Dezember 2026 kündigte Manuela Schwesig ihre Kandidatur für den SPD-Vorsitz an. Was sagte sie über ihre künftige Rolle als Regierungschefin in Mecklenburg-Vorpommern?",
+      "sourceTitle": "Schwesig will für SPD-Vorsitz kandidieren",
+      "topic": "SPD",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html"
+    },
+    {
+      "answers": [
+        "Es war das Kleid ihrer Krönung als Prinzessin von Wales.",
+        "Sie trug es bei ihrer Hochzeit mit Prinz Charles.",
+        "Es war ein Sportoutfit, das sie bei einem Wohltätigkeitslauf trug.",
+        "Diana trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand."
+      ],
+      "correctIndex": 3,
+      "event": "Diana-Kleid erzielt Rekordpreis",
+      "eventDate": "",
+      "explanation": "Das sogenannte „Rachekleid“ wurde berühmt, weil Diana es trug, nachdem Charles' Untreue öffentlich geworden war. Der Fall zeigt, wie Mode zu einem politischen und medialen Symbol werden kann.",
+      "id": "news_a6e436cb-c632-41ac-b7fa-e9efd24f246e",
+      "published": "2026-12-09T18:51:57.283000+01:00",
+      "question": "Im Dezember 2026 wurde ein berühmtes Kleid von Prinzessin Diana versteigert. Wodurch wurde dieses Kleid vor allem bekannt?",
+      "sourceTitle": "7,2 Millionen für Kleid von Prinzessin Diana",
+      "topic": "Prinzessin Diana",
+      "url": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html"
+    },
+    {
+      "answers": [
+        "Die Flächen wurden im Schnitt deutlich günstiger verkauft als 2024.",
+        "Die Preise stiegen landesweit auf einen neuen Höchststand.",
+        "Es gab überhaupt keine Verkäufe landwirtschaftlicher Flächen.",
+        "Die Hektarpreise blieben in allen Regionen exakt unverändert."
+      ],
+      "correctIndex": 0,
+      "event": "Ackerlandpreise in Schleswig-Holstein sinken",
+      "eventDate": "",
+      "explanation": "Die Auswertung zeigt einen spürbaren Preisrückgang bei Agrarflächen, allerdings mit regionalen Unterschieden. Solche Daten sind wichtig, weil sie etwas über Bodenmarkt, Investitionsdruck und die Lage der Landwirtschaft aussagen.",
+      "id": "news_b57c845c-b192-4db6-bce8-43f5d5173dfc",
+      "published": "2026-12-09T09:50:28.095000+01:00",
+      "question": "Welche Entwicklung meldete das Statistikamt Nord für 2025 bei landwirtschaftlichen Flächen in Schleswig-Holstein?",
+      "sourceTitle": "Ackerlandpreise in Schleswig-Holstein gefallen",
+      "topic": "Agrarflächen",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/luebeck_herzogtum-lauenburg_ostholstein/ackerlandpreise-in-schleswig-holstein-gefallen,regionluebecknews-3510.html"
+    },
+    {
+      "answers": [
+        "Sie erwarten automatisch einen massiven Exportboom innerhalb weniger Monate.",
+        "Sie rechnen eher mit negativen Folgen bis hin zu einem schwächeren Bruttoinlandsprodukt.",
+        "Sie gehen davon aus, dass der Bundeslandhaushalt sofort schuldenfrei wird.",
+        "Sie sehen vor allem steigende Löhne ohne jedes Risiko für Unternehmen."
+      ],
+      "correctIndex": 1,
+      "event": "AfD-Regierung und Wirtschaft in Sachsen-Anhalt",
+      "eventDate": "",
+      "explanation": "Der Bericht fasst die Sorgen von Ökonomen zusammen, die wegen des politischen Kurses negative Folgen für Wachstum und Investitionen erwarten. Das ist relevant, weil Wirtschaftspolitik und politisches Klima eng miteinander verbunden sind.",
+      "id": "news_bc6f0c39-ebca-4b06-837a-c1644d3f52df",
+      "published": "2026-12-09T15:59:16.015000+01:00",
+      "question": "Nach dem Regierungswechsel in Sachsen-Anhalt Ende 2026: Welche wirtschaftliche Entwicklung befürchten Fachleute laut Bericht unter einer AfD-Regierung?",
+      "sourceTitle": "Was die AfD-Regierung für die Wirtschaft bedeutet",
+      "topic": "Sachsen-Anhalt",
+      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/afd-sachsen-anhalt-wirtschaft-100.html"
+    }
+  ],
+  "validFrom": "2026-12-10T00:00:00+01:00",
+  "validUntil": "2026-12-11T00:00:00+01:00"
+}

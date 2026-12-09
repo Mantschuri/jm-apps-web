@@ -1,187 +1,187 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "items": [
     {
       "answers": [
-        "Weil er bei einer Bundeswahl gegen die CDU-Kampagne gearbeitet und öffentlich zum Austritt aus allen Parteien aufgerufen hat.",
-        "Weil er nach seinem Rücktritt sofort zur SPD gewechselt ist und dort ein Spitzenamt übernehmen soll.",
-        "Weil er wegen eines Gerichtsverfahrens automatisch aus allen Ämtern entfernt werden musste.",
-        "Weil er als CDU-Mitglied in die neue AfD-Landesregierung in Sachsen-Anhalt eintritt und damit gegen den Unvereinbarkeitsbeschluss verstößt."
-      ],
-      "correctIndex": 3,
-      "event": "CDU will Mohring aus Partei ausschließen",
-      "eventDate": "",
-      "explanation": "Die CDU wertet den Eintritt in eine AfD-Regierung als unvereinbar mit ihren Beschlüssen und ihren politischen Grundsätzen. Solche Unvereinbarkeitsregeln sind wichtig, weil sie innerparteiliche Grenzen für Kooperationen festlegen.",
-      "id": "news_31f0b061-9c58-4de0-bbc8-d97c3322067a",
-      "published": "2026-12-08T20:41:21.401000+01:00",
-      "question": "Warum leitete die CDU Anfang Dezember 2026 ein Parteiausschlussverfahren gegen Mike Mohring ein?",
-      "sourceTitle": "CDU will Mohring aus Partei ausschließen",
-      "topic": "Parteien und innerparteiliche Regeln",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html"
-    },
-    {
-      "answers": [
-        "Die Branche steckt im vierten schwierigen Jahr in Folge, die Produktion sinkt erneut und die Anlagen laufen unter ihrem wirtschaftlich sinnvollen Niveau.",
-        "Die Branche verzeichnet erstmals seit Jahren einen Produktionssprung und meldet eine außergewöhnlich hohe Auslastung der Werke.",
-        "Die chemische Industrie stellt in diesem Jahr fast vollständig auf erneuerbare Rohstoffe um und erzielt dadurch Rekordgewinne.",
-        "Die Firmen investieren kaum noch in Forschung, weil die Nachfrage nach Pharmazeutika stark eingebrochen ist."
+        "Sie hat wesentliche Teile der Reform zurückgenommen.",
+        "Sie hat die Reform um weitere Einschränkungen für Gerichte erweitert.",
+        "Sie hat die Reform unverändert bestätigt.",
+        "Sie hat die Reform auf unbestimmte Zeit ausgesetzt, ohne darüber abzustimmen."
       ],
       "correctIndex": 0,
-      "event": "Chemiebranche zieht Jahresbilanz 2026",
+      "event": "Teile von Netanjahus Justizreform gekippt",
       "eventDate": "",
-      "explanation": "Die Meldung zeigt eine anhaltende Schwächephase: Produktion und Auslastung bleiben zu niedrig, obwohl die Umsätze teilweise steigen. Das ist relevant, weil hohe Kosten und geringe Auslastung auf strukturelle Probleme in einer Schlüsselindustrie hindeuten.",
-      "id": "news_36018731-3eed-48b2-91d9-4e8c04f6d7f4",
-      "published": "2026-12-08T17:11:12.711000+01:00",
-      "question": "Was beschreibt die Jahresbilanz der deutschen Chemie- und Pharmaindustrie 2026 am treffendsten?",
-      "sourceTitle": "\"Nichts gewonnen, nur teuer gewirtschaftet\"",
-      "topic": "Industrie und Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/chemieindustrie-bilanz-2026-100.html"
+      "explanation": "Das Parlament machte zentrale Reformschritte rückgängig, die Justiz und Staatsanwaltschaft politisch schwächen sollten. Der Vorgang ist wichtig, weil er zeigt, wie stark die Gewaltenteilung in Israel weiter umkämpft bleibt.",
+      "id": "news_55db03a7-0d51-42bb-86f3-c9da040c1e7d",
+      "published": "2026-12-09T15:45:04.582000+01:00",
+      "question": "Was hat die neue Knesset in Israel im Dezember 2026 mit Teilen von Benjamin Netanjahus umstrittener Justizreform getan?",
+      "sourceTitle": "Teile von Netanjahus Justizreform in Knesset gekippt",
+      "topic": "Israel, Justizreform und parlamentarische Kontrolle",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-parlament-kippt-justizreform-teilweise-100.html"
     },
     {
       "answers": [
-        "Sie blieb wegen Sanierungsarbeiten komplett geschlossen und konnte deshalb keinen einzigen Gast empfangen.",
-        "Sie zog knapp 32.000 Besucherinnen und Besucher an und wurde damit zur erfolgreichsten Sonderausstellung seit Eröffnung des Museums.",
-        "Sie war die erste Ausstellung des Museums, die nur digital und ohne Originale gezeigt wurde.",
-        "Sie fand ausschließlich für Schulklassen statt und war für die Allgemeinheit nicht zugänglich."
+        "Darüber, ob Organspenden nur noch nach einer privaten Volksabstimmung erlaubt sein sollen.",
+        "Darüber, ob künftig ein fehlender Widerspruch für eine Organspende reichen soll.",
+        "Darüber, ob nur noch lebende Spender Organe abgeben dürfen.",
+        "Darüber, ob Organspenden in Deutschland generell verboten werden sollen."
       ],
       "correctIndex": 1,
-      "event": "Rembrandt-Schau in Gotha bricht Besucherrekord",
+      "event": "Bundestag berät Widerspruchslösung bei Organspende",
       "eventDate": "",
-      "explanation": "Die Ausstellung verband Originale, Forschung und eine erzählerische Kuratierung so erfolgreich, dass sie einen Besucherrekord aufstellte. Das zeigt, wie stark gute Vermittlung das Interesse an Kunst und Kunstgeschichte erhöhen kann.",
-      "id": "news_3d0485f2-cc9f-4d73-b977-0ab21ecdc6d2",
-      "published": "2026-12-08T14:30:01.507000+01:00",
-      "question": "Womit wurde die Rembrandt-Ausstellung in Gotha Anfang Dezember 2026 zum Rekordfall?",
-      "sourceTitle": "Ausstellung in Gotha zu Rembrandt erzielt Besucherrekord",
-      "topic": "Museen und Ausstellungen",
-      "url": "https://www.mdr.de/nachrichten/thueringen/west-thueringen/gotha/ausstellung-besucher-rekord,rembrandt-schau-kultur-news-100.html"
+      "explanation": "Gemeint ist die sogenannte Widerspruchslösung: Wer nicht widersprochen hat, könnte als potenzieller Spender gelten. Das wäre ein grundlegender Wechsel im bisherigen deutschen Zustimmungsmodell und soll die Zahl verfügbarer Organe beeinflussen.",
+      "id": "news_5ecaeec6-07a8-459c-adc9-a292b86d611d",
+      "published": "2026-12-09T16:22:17.561000+01:00",
+      "question": "Worüber hat der Bundestag im Dezember 2026 bei der Organspende beraten?",
+      "sourceTitle": "Ist eine Widerspruchsregelung die Lösung?",
+      "topic": "Organspende und gesetzliche Zustimmung",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/organspende-widerspruchsloesung-102.html"
     },
     {
       "answers": [
-        "Weil ein europaweites Handelsverbot für deutsche Aktien sofort in Kraft trat.",
-        "Weil der Index nach einer neuen Steuer auf Onlinehandel automatisch ausgesetzt wurde.",
-        "Wegen schwacher Konjunkturdaten und vor dem anstehenden Zinsentscheid in den USA blieben die Anleger vorsichtig.",
-        "Weil die Börse an diesem Tag wegen eines technischen Fehlers komplett geschlossen blieb."
+        "Es hat den Online-Verkauf aller Medikamente verboten.",
+        "Es hat dm verpflichtet, die Apotheke an die Wettbewerbszentrale zu verkaufen.",
+        "Es hat den Betrieb von dm-med vorerst erlaubt.",
+        "Es hat die Apotheke nur für rezeptpflichtige Arzneien freigegeben."
       ],
       "correctIndex": 2,
-      "event": "DAX driftet erneut ins Minus",
+      "event": "Gericht erlaubt dm-Versandapotheke",
       "eventDate": "",
-      "explanation": "Die Börse reagierte nicht auf einen einzelnen Schock, sondern auf eine Mischung aus Konjunktursorgen und Unsicherheit vor geldpolitischen Entscheidungen. Das ist ein typisches Beispiel dafür, wie Erwartungen die Kurse stärker bewegen können als aktuelle Unternehmensmeldungen.",
-      "id": "news_42c666cd-2191-4d47-8627-d79bbf536317",
-      "published": "2026-12-08T18:16:45.294000+01:00",
-      "question": "Warum konnte der DAX am 8. Dezember 2026 seine frühen Gewinne erneut nicht halten?",
-      "sourceTitle": "DAX driftet erneut ins Minus",
-      "topic": "Aktienmarkt und Börsen",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html"
+      "explanation": "Das Gericht wies die Klage der Wettbewerbszentrale in erster Instanz ab. Der Fall ist relevant, weil er zeigt, wie Arzneimittelrecht und neue Vertriebswege im Handel juristisch austariert werden.",
+      "id": "news_9405026c-008b-4b7e-a1a0-cc182cb31628",
+      "published": "2026-12-09T15:20:31.183000+01:00",
+      "question": "Welche Entscheidung hat das Landgericht Karlsruhe im Dezember 2026 zur Online-Apotheke von dm getroffen?",
+      "sourceTitle": "Gericht erlaubt Versandapotheke von dm",
+      "topic": "Arzneimittelrecht und Online-Handel",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dm-online-apotheke-urteil-100.html"
     },
     {
       "answers": [
-        "Es dient ausschließlich dazu, bereits bekannte Filmregisseure an das Haus zu holen.",
-        "Es ersetzt dauerhaft das Ensemble und produziert nur noch Gastspiele.",
-        "Es ist ein Programm für Bühnenbild, das keine Inszenierungen zulässt.",
-        "Es soll junge Regietalente fördern und ihnen den Einstieg ins Theater erleichtern."
+        "Er gründete den Flugzeugbauer Airbus und leitete ihn bis zuletzt.",
+        "Er entwickelte die ersten deutschen Elektroautos und gründete einen Batteriekonzern.",
+        "Er war langjähriger Präsident des Deutschen Fußball-Bunds.",
+        "Er prägte den Motorsägenhersteller Stihl über Jahrzehnte und machte die Marke weltweit führend."
       ],
       "correctIndex": 3,
-      "event": "Regie-Studio startet in Weimar",
+      "event": "Hans Peter Stihl ist gestorben",
       "eventDate": "",
-      "explanation": "Das Programm will Nachwuchs fördern und den oft schwierigen Berufseinstieg im Theater abfedern. Solche Stipendien sind wichtig, weil sie jungen Künstlerinnen und Künstlern praktische Erfahrung und Sichtbarkeit verschaffen.",
-      "id": "news_431c976d-9d7f-4eca-b165-aed5af06b175",
-      "published": "2026-12-08T09:01:55.918000+01:00",
-      "question": "Welches Ziel verfolgt das neue Regie-Studio am Deutschen Nationaltheater Weimar laut Meldung vom Dezember 2026?",
-      "sourceTitle": "\"Pirsch\": Theater in Weimar fördert junge Regie-Talente",
-      "topic": "Theater und Nachwuchsförderung",
-      "url": "https://www.mdr.de/nachrichten/thueringen/mitte-thueringen/weimar/theater-dnt-regie-nachwuchs-programm-kohler,regie-kultur-news-100.html"
+      "explanation": "Hans Peter Stihl führte das Familienunternehmen über viele Jahre und machte daraus einen Weltmarktführer. Die Nachricht ist ein Beispiel dafür, wie stark einzelne Unternehmer die Industriegeschichte einer Marke prägen können.",
+      "id": "news_67f88ad8-7f66-45f1-b54b-ffce681ae6fa",
+      "published": "2026-12-09T16:12:55.434000+01:00",
+      "question": "Wofür war Hans Peter Stihl, der im Dezember 2026 starb, besonders bekannt?",
+      "sourceTitle": "Unternehmer Hans Peter Stihl ist tot",
+      "topic": "Unternehmensgeschichte und Mittelstand",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/unternehmer-hans-peter-stihl-tot-100.html"
     },
     {
       "answers": [
-        "Weil ohne Sanierung der Betrieb dauerhaft eingestellt werden müsste und damit ein letztes großes DDR-Kulturhaus gefährdet wäre.",
-        "Weil das Gebäude gerade erst eröffnet wurde und nun wegen Überfüllung geschlossen werden soll.",
-        "Weil es in den kommenden Jahren komplett abgerissen und durch ein Einkaufszentrum ersetzt werden soll.",
-        "Weil es nie öffentlich genutzt wurde und deshalb als Privatimmobilie verkauft werden soll."
+        "Sie erhöhte den Leitzins um 0,25 Prozentpunkte.",
+        "Sie senkte den Leitzins deutlich, um Kredite billiger zu machen.",
+        "Sie ließ den Leitzins unverändert und kündigte keine weitere Prüfung an.",
+        "Sie ersetzte den Leitzins durch eine feste Wechselkursbindung."
       ],
       "correctIndex": 0,
-      "event": "Kultur- und Kongresszentrum Gera vor Sanierung",
+      "event": "Fed hebt Leitzins erneut an",
       "eventDate": "",
-      "explanation": "Das Haus gilt als letzter großer originaler Kulturpalast der DDR und steht zugleich vor einer teuren Sanierungsfrage. Der Fall zeigt, wie Denkmalschutz, Kulturgeschichte und kommunale Finanzen bei solchen Gebäuden zusammenprallen.",
-      "id": "news_459d6d64-20c4-4a29-814f-657f8d510b50",
-      "published": "2026-12-08T18:43:04.362000+01:00",
-      "question": "Warum ist das Kultur- und Kongresszentrum in Gera Anfang Dezember 2026 besonders umstritten?",
-      "sourceTitle": "70 Millionen Euro - Wie es mit dem Kultur- und Kongresszentrum Gera weitergeht",
-      "topic": "DDR-Erbe und Denkmalpflege",
-      "url": "https://www.mdr.de/nachrichten/thueringen/ost-thueringen/gera/kultur-und-kongresszentrum-sanierung-kuk,sanierung-kuk-100.html"
+      "explanation": "Die Fed hob den Leitzins erneut an, um die Inflation einzudämmen. Solche Entscheidungen wirken auch international, weil sie Wechselkurse, Kredite und Investitionen beeinflussen können.",
+      "id": "news_9479fab4-db4a-4173-afdc-26a80062c59a",
+      "published": "2026-12-09T21:41:45.577000+01:00",
+      "question": "Wie reagierte die US-Notenbank Federal Reserve im Dezember 2026 auf die hartnäckige Inflation?",
+      "sourceTitle": "Fed hebt Leitzins erneut an",
+      "topic": "Geldpolitik in den USA",
+      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html"
     },
     {
       "answers": [
-        "Zum ersten Mal übernimmt dort eine Minderheitsregierung ohne Parlament und ohne Wahlen die Amtsgeschäfte.",
-        "Zum ersten Mal wird ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft ist.",
-        "Zum ersten Mal wird ein Bundesland direkt vom Bundestag verwaltet, weil die Landesregierung aufgehoben wurde.",
-        "Zum ersten Mal zieht eine Partei in Sachsen-Anhalt nur mit einer Zwei-Drittel-Mehrheit in die Regierung ein."
+        "Die Bundeswehr soll vollständig aufgelöst und durch private Sicherheitsdienste ersetzt werden.",
+        "Es sollen in den kommenden Jahren zahlreiche neue Verbände und Dienststellen aufgebaut und bestehende Standorte teilweise ausgebaut werden.",
+        "Deutschland will seine Verteidigungsausgaben stark senken und Standorte schließen.",
+        "Die Truppe soll vor allem auf zivile Katastrophenhilfe ohne militärische Verbände umgestellt werden."
       ],
       "correctIndex": 1,
-      "event": "Erste AfD-Regierung in Sachsen-Anhalt",
+      "event": "Bundeswehr-Strukturreform",
       "eventDate": "",
-      "explanation": "Die Besonderheit liegt nicht nur im Wahlergebnis, sondern vor allem in der verfassungs- und demokratietheoretischen Dimension. Der Lernmoment: Einstufungen des Verfassungsschutzes haben keine automatische Sperrwirkung, sind politisch aber hochbedeutsam.",
-      "id": "news_1de6149c-8c8e-4fea-9ead-b24c5d8de03b",
-      "published": "2026-12-08T16:03:52.311000+01:00",
-      "question": "Was macht die Regierungsbildung in Sachsen-Anhalt Anfang Dezember 2026 laut Meldung besonders?",
-      "sourceTitle": "Was eine AfD-Regierung verändern könnte",
-      "topic": "Verfassungsschutz und Landespolitik",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html"
+      "explanation": "Der Bericht beschreibt eine umfassende Neuordnung der Bundeswehr mit mehr Personal, neuen Einheiten und ausgebauten Standorten. Das ist relevant, weil solche Strukturreformen den Alltag an vielen Orten und die Einsatzfähigkeit der Streitkräfte verändern.",
+      "id": "news_e8f005dd-1c53-4be3-a651-518c5595be86",
+      "published": "2026-12-09T19:56:47.311000+01:00",
+      "question": "Im Dezember 2026 stellte Boris Pistorius eine neue Struktur der Bundeswehr vor. Was ist das zentrale Vorhaben dieses Plans?",
+      "sourceTitle": "Mehr Standorte, mehr Personal",
+      "topic": "Bundeswehr",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/pistorius-bundeswehrstruktur-100.html"
     },
     {
       "answers": [
-        "In mehreren Bundesländern wurden sofort Neuwahlen angesetzt, um die Regierung wieder abzuwählen.",
-        "Die Proteste richteten sich vor allem gegen ein neues Bahnpreissystem und hatten keinen politischen Bezug.",
-        "In zahlreichen Städten gingen Menschen unter dem Motto „Licht an, Hass aus!“ gegen die AfD-Regierung auf die Straße.",
-        "Die Demonstrationen fanden nur in Magdeburg statt und blieben auf eine kleine Kundgebung begrenzt."
+        "Sie kündigte an, das Amt der Ministerpräsidentin sofort niederzulegen.",
+        "Sie wollte nur noch als Bundestagsabgeordnete weitermachen und keine Parteiämter übernehmen.",
+        "Sie erklärte, dass sie Ministerpräsidentin bleiben werde und parallel für den Parteivorsitz kandidiere.",
+        "Sie sagte, sie werde in die Bundespolitik wechseln und Mecklenburg-Vorpommern verlassen."
       ],
       "correctIndex": 2,
-      "event": "Demonstrationen gegen AfD-Regierung",
+      "event": "Schwesig kandidiert für SPD-Vorsitz",
       "eventDate": "",
-      "explanation": "Die Wahl löste breite Proteste aus, weil viele Menschen darin eine historische Zäsur sehen. Das zeigt, wie gesellschaftlicher Widerstand nach einer politischen Verschiebung schnell überregional mobilisieren kann.",
-      "id": "news_4482eb1e-76ca-4c8b-b1ea-1c2f3d41063a",
-      "published": "2026-12-08T22:03:39.579000+01:00",
-      "question": "Was geschah bundesweit nach der Wahl von Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt am 8. Dezember 2026?",
-      "sourceTitle": "Tausende demonstrieren gegen AfD-Regierung",
-      "topic": "Protest und politische Mobilisierung",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html"
+      "explanation": "Schwesig verband ihre Bewerbung um den SPD-Vorsitz ausdrücklich mit dem Hinweis, dass sie Ministerpräsidentin bleibe. Das ist politisch bedeutsam, weil es zeigt, wie Landes- und Bundespolitik in einer Parteikarriere zusammenlaufen können.",
+      "id": "news_df0d523e-4f17-4d56-89ba-8543030260c4",
+      "published": "2026-12-09T20:39:49.513000+01:00",
+      "question": "Im Dezember 2026 kündigte Manuela Schwesig ihre Kandidatur für den SPD-Vorsitz an. Was sagte sie über ihre künftige Rolle als Regierungschefin in Mecklenburg-Vorpommern?",
+      "sourceTitle": "Schwesig will für SPD-Vorsitz kandidieren",
+      "topic": "SPD",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html"
     },
     {
       "answers": [
-        "Die Rentenbeiträge sollen ab 2027 vollständig sinken.",
-        "Die gesetzliche Rente soll sofort in ein rein privates Modell umgewandelt werden.",
-        "Die Rentenreform wird noch vor Weihnachten beschlossen.",
-        "Die Kapitalrente soll ab 2028 eingeführt werden."
+        "Es war das Kleid ihrer Krönung als Prinzessin von Wales.",
+        "Sie trug es bei ihrer Hochzeit mit Prinz Charles.",
+        "Es war ein Sportoutfit, das sie bei einem Wohltätigkeitslauf trug.",
+        "Diana trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand."
       ],
       "correctIndex": 3,
-      "event": "Verschiebung der Rentenreform",
+      "event": "Diana-Kleid erzielt Rekordpreis",
       "eventDate": "",
-      "explanation": "Die Reform wird verschoben, aber ein Baustein ist schon festgehalten: eine Kapitalrente ab 2028. Der Bericht zeigt damit, wie komplex Rentenpolitik ist, weil mehrere Teile eines Gesetzespakets zusammenpassen müssen.",
-      "id": "news_b6fd77f3-bd2c-4566-9aab-5e2c4baf0008",
-      "published": "2026-12-08T11:31:47.642000+01:00",
-      "question": "Im Dezember 2026 verschiebt die schwarz-rote Koalition die geplante Rentenreform. Was ist laut Bericht trotzdem bereits geklärt?",
-      "sourceTitle": "Koalition verschiebt Rentenreform ins nächste Jahr",
-      "topic": "Sozialpolitik",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html"
+      "explanation": "Das sogenannte „Rachekleid“ wurde berühmt, weil Diana es trug, nachdem Charles' Untreue öffentlich geworden war. Der Fall zeigt, wie Mode zu einem politischen und medialen Symbol werden kann.",
+      "id": "news_a6e436cb-c632-41ac-b7fa-e9efd24f246e",
+      "published": "2026-12-09T18:51:57.283000+01:00",
+      "question": "Im Dezember 2026 wurde ein berühmtes Kleid von Prinzessin Diana versteigert. Wodurch wurde dieses Kleid vor allem bekannt?",
+      "sourceTitle": "7,2 Millionen für Kleid von Prinzessin Diana",
+      "topic": "Prinzessin Diana",
+      "url": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html"
     },
     {
       "answers": [
-        "Für das Zusammenspiel von Bahn, Bus und Fahrrad.",
-        "Für den Ausbau eines internationalen Fernverkehrsknotens.",
-        "Für ein neues System aus Lufttaxi und Seilbahn.",
-        "Für besonders günstige Parkgebühren am Bahnhof."
+        "Die Flächen wurden im Schnitt deutlich günstiger verkauft als 2024.",
+        "Die Preise stiegen landesweit auf einen neuen Höchststand.",
+        "Es gab überhaupt keine Verkäufe landwirtschaftlicher Flächen.",
+        "Die Hektarpreise blieben in allen Regionen exakt unverändert."
       ],
       "correctIndex": 0,
-      "event": "Auszeichnung des Bahnhofs Bramsche",
+      "event": "Ackerlandpreise in Schleswig-Holstein sinken",
       "eventDate": "",
-      "explanation": "Gewürdigt wurde ein Konzept, das verschiedene Verkehrsmittel besser verknüpft und so die Mobilität im ländlichen Raum erleichtert. Solche Projekte sind relevant, weil Umsteigen nur dann attraktiv wird, wenn die Verbindungen im Alltag funktionieren.",
-      "id": "news_aa3c478d-4d57-4095-9502-8addcad65eed",
-      "published": "2026-12-08T12:54:04.994000+01:00",
-      "question": "Der Bahnhof Bramsche wurde im Dezember 2026 für ein Modellprojekt ausgezeichnet. Wofür genau bekam er den Preis?",
-      "sourceTitle": "\"Moin+\": Mobilitätspreis für den Bahnhof in Bramsche",
-      "topic": "Mobilität im ländlichen Raum",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/moin-mobilitaetspreis-fuer-bahnhof-in-bramsche,aktuellosnabrueck-3318.html"
+      "explanation": "Die Auswertung zeigt einen spürbaren Preisrückgang bei Agrarflächen, allerdings mit regionalen Unterschieden. Solche Daten sind wichtig, weil sie etwas über Bodenmarkt, Investitionsdruck und die Lage der Landwirtschaft aussagen.",
+      "id": "news_b57c845c-b192-4db6-bce8-43f5d5173dfc",
+      "published": "2026-12-09T09:50:28.095000+01:00",
+      "question": "Welche Entwicklung meldete das Statistikamt Nord für 2025 bei landwirtschaftlichen Flächen in Schleswig-Holstein?",
+      "sourceTitle": "Ackerlandpreise in Schleswig-Holstein gefallen",
+      "topic": "Agrarflächen",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/luebeck_herzogtum-lauenburg_ostholstein/ackerlandpreise-in-schleswig-holstein-gefallen,regionluebecknews-3510.html"
+    },
+    {
+      "answers": [
+        "Sie erwarten automatisch einen massiven Exportboom innerhalb weniger Monate.",
+        "Sie rechnen eher mit negativen Folgen bis hin zu einem schwächeren Bruttoinlandsprodukt.",
+        "Sie gehen davon aus, dass der Bundeslandhaushalt sofort schuldenfrei wird.",
+        "Sie sehen vor allem steigende Löhne ohne jedes Risiko für Unternehmen."
+      ],
+      "correctIndex": 1,
+      "event": "AfD-Regierung und Wirtschaft in Sachsen-Anhalt",
+      "eventDate": "",
+      "explanation": "Der Bericht fasst die Sorgen von Ökonomen zusammen, die wegen des politischen Kurses negative Folgen für Wachstum und Investitionen erwarten. Das ist relevant, weil Wirtschaftspolitik und politisches Klima eng miteinander verbunden sind.",
+      "id": "news_bc6f0c39-ebca-4b06-837a-c1644d3f52df",
+      "published": "2026-12-09T15:59:16.015000+01:00",
+      "question": "Nach dem Regierungswechsel in Sachsen-Anhalt Ende 2026: Welche wirtschaftliche Entwicklung befürchten Fachleute laut Bericht unter einer AfD-Regierung?",
+      "sourceTitle": "Was die AfD-Regierung für die Wirtschaft bedeutet",
+      "topic": "Sachsen-Anhalt",
+      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/afd-sachsen-anhalt-wirtschaft-100.html"
     }
   ],
-  "validFrom": "2026-12-09T00:00:00+01:00",
-  "validUntil": "2026-12-10T00:00:00+01:00"
+  "validFrom": "2026-12-10T00:00:00+01:00",
+  "validUntil": "2026-12-11T00:00:00+01:00"
 }

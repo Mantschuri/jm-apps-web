@@ -26,6 +26,33 @@
       "subtopic": "medicine",
       "topic": "Individuelle Gesundheitsleistungen",
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/umstrittene-igel-leistungen-gesundheit-100.html"
+    },
+    {
+      "answers": [
+        "Darüber, ob künftig ein fehlender Widerspruch reichen soll.",
+        "Darüber, ob Organspenden verboten werden sollen.",
+        "Darüber, ob nur lebende Spender Organe abgeben dürfen.",
+        "Darüber, ob nur eine Volksabstimmung erlauben soll."
+      ],
+      "aspect": "consent_model",
+      "canonicalId": "knowi_news_6eee4132_aa2b_598b_8f91_45806cb28dba",
+      "category": "science",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-10",
+      "event": "Bundestag berät Widerspruchslösung bei Organspende",
+      "eventDate": "",
+      "explanation": "Gemeint ist die Widerspruchslösung: Eine Organspende wäre möglich, wenn die betroffene Person nicht ausdrücklich widersprochen hat.",
+      "family": "medical_discoveries",
+      "id": "news_6eee4132-aa2b-598b-8f91-45806cb28dba",
+      "newsOrigin": "news_5ecaeec6-07a8-459c-adc9-a292b86d611d",
+      "published": "2026-12-09T16:22:17.561000+01:00",
+      "question": "Worüber hat der Bundestag bei der Organspende beraten?",
+      "sourceTitle": "Ist eine Widerspruchsregelung die Lösung?",
+      "subject": "organ_donation_law",
+      "subtopic": "medicine",
+      "topic": "Organspende und gesetzliche Zustimmung",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/organspende-widerspruchsloesung-102.html"
     }
   ]
 }

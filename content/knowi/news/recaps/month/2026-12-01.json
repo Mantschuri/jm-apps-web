@@ -1,6 +1,6 @@
 {
-  "available": 90,
-  "editions": 9,
+  "available": 100,
+  "editions": 10,
   "items": [
     {
       "answers": [
@@ -99,22 +99,22 @@
     },
     {
       "answers": [
-        "Eine komplette Sammlung seiner Malkurse wurde an ein Museum verschenkt.",
-        "Ein noch nie gezeigtes Porträt wurde für einen Millionenbetrag versteigert.",
-        "Ein Landschaftsbild aus seiner Fernsehsendung wurde für mehr als 400.000 Euro verkauft.",
-        "Ein unfertiges Atelierbild wurde nachträglich von seinen Schülern vollendet."
+        "Es war das Kleid ihrer Krönung als Prinzessin von Wales.",
+        "Sie trug es bei ihrer Hochzeit mit Prinz Charles.",
+        "Es war ein Sportoutfit, das sie bei einem Wohltätigkeitslauf trug.",
+        "Diana trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand."
       ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-07",
-      "event": "Versteigerung eines Bob-Ross-Gemäldes",
+      "correctIndex": 3,
+      "editionDate": "2026-12-10",
+      "event": "Diana-Kleid erzielt Rekordpreis",
       "eventDate": "",
-      "explanation": "Versteigert wurde das Gemälde „Mountain Splendor“, das Bob Ross 1986 live in seiner Sendung gemalt hatte. Der Erlös soll US-Öffentlich-Rechtlichen helfen und macht deutlich, wie Kunst und Mediengeschichte hier für einen konkreten Finanzierungszweck zusammenkommen.",
-      "id": "news_9d6ef472-9d68-40ab-825e-2a466f067ab1",
-      "published": "2026-12-06T11:43:14.494000+01:00",
-      "question": "Was wurde in München im Dezember 2026 von Bob Ross für einen guten Zweck versteigert?",
-      "sourceTitle": "Gemälde von TV-Maler Bob Ross versteigert",
-      "topic": "Kunst und Fernsehen",
-      "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html"
+      "explanation": "Das sogenannte „Rachekleid“ wurde berühmt, weil Diana es trug, nachdem Charles' Untreue öffentlich geworden war. Der Fall zeigt, wie Mode zu einem politischen und medialen Symbol werden kann.",
+      "id": "news_a6e436cb-c632-41ac-b7fa-e9efd24f246e",
+      "published": "2026-12-09T18:51:57.283000+01:00",
+      "question": "Im Dezember 2026 wurde ein berühmtes Kleid von Prinzessin Diana versteigert. Wodurch wurde dieses Kleid vor allem bekannt?",
+      "sourceTitle": "7,2 Millionen für Kleid von Prinzessin Diana",
+      "topic": "Prinzessin Diana",
+      "url": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html"
     },
     {
       "answers": [
@@ -195,5 +195,5 @@
   ],
   "period": "month",
   "start": "2026-12-01",
-  "through": "2026-12-09"
+  "through": "2026-12-10"
 }

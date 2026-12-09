@@ -1,6 +1,6 @@
 {
-  "available": 30,
-  "editions": 3,
+  "available": 40,
+  "editions": 4,
   "items": [
     {
       "answers": [
@@ -42,6 +42,25 @@
     },
     {
       "answers": [
+        "Die Flächen wurden im Schnitt deutlich günstiger verkauft als 2024.",
+        "Die Preise stiegen landesweit auf einen neuen Höchststand.",
+        "Es gab überhaupt keine Verkäufe landwirtschaftlicher Flächen.",
+        "Die Hektarpreise blieben in allen Regionen exakt unverändert."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-10",
+      "event": "Ackerlandpreise in Schleswig-Holstein sinken",
+      "eventDate": "",
+      "explanation": "Die Auswertung zeigt einen spürbaren Preisrückgang bei Agrarflächen, allerdings mit regionalen Unterschieden. Solche Daten sind wichtig, weil sie etwas über Bodenmarkt, Investitionsdruck und die Lage der Landwirtschaft aussagen.",
+      "id": "news_b57c845c-b192-4db6-bce8-43f5d5173dfc",
+      "published": "2026-12-09T09:50:28.095000+01:00",
+      "question": "Welche Entwicklung meldete das Statistikamt Nord für 2025 bei landwirtschaftlichen Flächen in Schleswig-Holstein?",
+      "sourceTitle": "Ackerlandpreise in Schleswig-Holstein gefallen",
+      "topic": "Agrarflächen",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/luebeck_herzogtum-lauenburg_ostholstein/ackerlandpreise-in-schleswig-holstein-gefallen,regionluebecknews-3510.html"
+    },
+    {
+      "answers": [
         "Der Niedriglohnsektor ist deutlich gewachsen, weil der Mindestlohn gesunken ist.",
         "Der Anteil von Niedriglohnjobs blieb unverändert, obwohl die Löhne in allen Branchen gleich stark stiegen.",
         "Der Niedriglohnsektor verschwand nahezu vollständig, weil nur noch Vollzeitstellen darunter fallen.",
@@ -58,6 +77,82 @@
       "sourceTitle": "Niedriglohnsektor in Deutschland schrumpft",
       "topic": "Arbeitsmarkt und Mindestlohn",
       "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/niedriglohnsektor-deutschland-gehalt-100.html"
+    },
+    {
+      "answers": [
+        "Es war das Kleid ihrer Krönung als Prinzessin von Wales.",
+        "Sie trug es bei ihrer Hochzeit mit Prinz Charles.",
+        "Es war ein Sportoutfit, das sie bei einem Wohltätigkeitslauf trug.",
+        "Diana trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-10",
+      "event": "Diana-Kleid erzielt Rekordpreis",
+      "eventDate": "",
+      "explanation": "Das sogenannte „Rachekleid“ wurde berühmt, weil Diana es trug, nachdem Charles' Untreue öffentlich geworden war. Der Fall zeigt, wie Mode zu einem politischen und medialen Symbol werden kann.",
+      "id": "news_a6e436cb-c632-41ac-b7fa-e9efd24f246e",
+      "published": "2026-12-09T18:51:57.283000+01:00",
+      "question": "Im Dezember 2026 wurde ein berühmtes Kleid von Prinzessin Diana versteigert. Wodurch wurde dieses Kleid vor allem bekannt?",
+      "sourceTitle": "7,2 Millionen für Kleid von Prinzessin Diana",
+      "topic": "Prinzessin Diana",
+      "url": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html"
+    },
+    {
+      "answers": [
+        "Die Stadt strich die Förderung vollständig und beendete alle Zuschüsse für Sportvereine.",
+        "Die Stadt nahm geplante Kürzungen zurück und sicherte die Förderung für die Vereine weiter ab.",
+        "Die Kürzungen wurden verdoppelt, um das Sportprogramm 2040 voranzutreiben.",
+        "Die Vereine müssen ihre Förderung künftig ausschließlich über Bundesmittel finanzieren."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-08",
+      "event": "Rücknahme der Sportkürzungen in Leipzig",
+      "eventDate": "",
+      "explanation": "Leipzig machte die angekündigten Einsparungen wieder rückgängig. Das ist wichtig, weil Sportvereine oft von kommunalen Zuschüssen für Anlagen und Trainingsbetrieb abhängen.",
+      "id": "news_3fe48791-02fc-4c0d-b485-cbe13ceadb44",
+      "published": "2026-12-07T15:02:01.530000+01:00",
+      "question": "Wie entwickelte sich die geplante Sportförderung für Leipziger Vereine im Dezember 2026?",
+      "sourceTitle": "200.000 Euro für Sportvereine: Leipzig nimmt geplante Kürzungen zurück",
+      "topic": "Kommunale Sportförderung",
+      "url": "https://www.mdr.de/nachrichten/sachsen/leipzig/leipzig-leipzig-land/finanzen-foerderung,sport-vereine-kuerzungen-100.html"
+    },
+    {
+      "answers": [
+        "Weil ohne Sanierung der Betrieb dauerhaft eingestellt werden müsste und damit ein letztes großes DDR-Kulturhaus gefährdet wäre.",
+        "Weil das Gebäude gerade erst eröffnet wurde und nun wegen Überfüllung geschlossen werden soll.",
+        "Weil es in den kommenden Jahren komplett abgerissen und durch ein Einkaufszentrum ersetzt werden soll.",
+        "Weil es nie öffentlich genutzt wurde und deshalb als Privatimmobilie verkauft werden soll."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-09",
+      "event": "Kultur- und Kongresszentrum Gera vor Sanierung",
+      "eventDate": "",
+      "explanation": "Das Haus gilt als letzter großer originaler Kulturpalast der DDR und steht zugleich vor einer teuren Sanierungsfrage. Der Fall zeigt, wie Denkmalschutz, Kulturgeschichte und kommunale Finanzen bei solchen Gebäuden zusammenprallen.",
+      "id": "news_459d6d64-20c4-4a29-814f-657f8d510b50",
+      "published": "2026-12-08T18:43:04.362000+01:00",
+      "question": "Warum ist das Kultur- und Kongresszentrum in Gera Anfang Dezember 2026 besonders umstritten?",
+      "sourceTitle": "70 Millionen Euro - Wie es mit dem Kultur- und Kongresszentrum Gera weitergeht",
+      "topic": "DDR-Erbe und Denkmalpflege",
+      "url": "https://www.mdr.de/nachrichten/thueringen/ost-thueringen/gera/kultur-und-kongresszentrum-sanierung-kuk,sanierung-kuk-100.html"
+    },
+    {
+      "answers": [
+        "Die Zahl der Behandlungen ging auf einen historischen Tiefstand zurück.",
+        "Die Zahl der Krankenhausbehandlungen wegen Alkoholvergiftungen stieg wieder an.",
+        "Alkoholvergiftungen kamen nur noch bei Erwachsenen vor.",
+        "Es gab keine Veränderungen gegenüber dem Vorjahr."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-07",
+      "event": "Alkoholvergiftungen bei Jugendlichen",
+      "eventDate": "",
+      "explanation": "Der Bericht zeigt einen erneuten Anstieg alkoholbedingter Krankenhausbehandlungen unter jungen Menschen. Das ist relevant, weil es Präventionsarbeit und Gesundheitsaufklärung gezielt auf die betroffenen Altersgruppen lenkt.",
+      "id": "news_43c79559-8cc6-4f4e-b567-30aafc9e34ae",
+      "published": "2026-12-06T16:38:20.293000+01:00",
+      "question": "Was meldete die DAK-Gesundheit für das Jahr 2025 beim Rauschtrinken von Kindern und Jugendlichen in Deutschland?",
+      "sourceTitle": "Wieder mehr Rauschtrinken unter jungen Menschen",
+      "topic": "Gesundheit und Prävention",
+      "url": "https://www.tagesschau.de/inland/alkohol-jugendliche-106.html"
     },
     {
       "answers": [
@@ -96,104 +191,9 @@
       "sourceTitle": "Ausstellung in Gotha zu Rembrandt erzielt Besucherrekord",
       "topic": "Museen und Ausstellungen",
       "url": "https://www.mdr.de/nachrichten/thueringen/west-thueringen/gotha/ausstellung-besucher-rekord,rembrandt-schau-kultur-news-100.html"
-    },
-    {
-      "answers": [
-        "Die Stadt strich die Förderung vollständig und beendete alle Zuschüsse für Sportvereine.",
-        "Die Stadt nahm geplante Kürzungen zurück und sicherte die Förderung für die Vereine weiter ab.",
-        "Die Kürzungen wurden verdoppelt, um das Sportprogramm 2040 voranzutreiben.",
-        "Die Vereine müssen ihre Förderung künftig ausschließlich über Bundesmittel finanzieren."
-      ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-08",
-      "event": "Rücknahme der Sportkürzungen in Leipzig",
-      "eventDate": "",
-      "explanation": "Leipzig machte die angekündigten Einsparungen wieder rückgängig. Das ist wichtig, weil Sportvereine oft von kommunalen Zuschüssen für Anlagen und Trainingsbetrieb abhängen.",
-      "id": "news_3fe48791-02fc-4c0d-b485-cbe13ceadb44",
-      "published": "2026-12-07T15:02:01.530000+01:00",
-      "question": "Wie entwickelte sich die geplante Sportförderung für Leipziger Vereine im Dezember 2026?",
-      "sourceTitle": "200.000 Euro für Sportvereine: Leipzig nimmt geplante Kürzungen zurück",
-      "topic": "Kommunale Sportförderung",
-      "url": "https://www.mdr.de/nachrichten/sachsen/leipzig/leipzig-leipzig-land/finanzen-foerderung,sport-vereine-kuerzungen-100.html"
-    },
-    {
-      "answers": [
-        "Die Maschine verschwand mit 239 Menschen an Bord vom Radar und blieb bis heute nur teilweise aufgeklärt.",
-        "Die Maschine landete notfalls in Australien, bevor sie aus dem Verkehr gezogen wurde.",
-        "Das Flugzeug geriet in einen planmäßigen Sturmflug über dem Indischen Ozean und wurde danach geborgen.",
-        "Der Flug wurde wegen eines technischen Defekts sofort in Kuala Lumpur wieder abgefertigt und kehrte zurück."
-      ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-08",
-      "event": "Neue Suche nach MH370",
-      "eventDate": "2014-03-08",
-      "explanation": "MH370 gilt als eines der größten Rätsel der Luftfahrtgeschichte, weil die Maschine im März 2014 verschwand und nur wenige Wrackteile gefunden wurden. Die erneute Suche ist deshalb international beachtet.",
-      "id": "news_1ad87004-9818-4ffc-a0c0-244ef427c753",
-      "published": "2026-12-07T11:04:58.416000+01:00",
-      "question": "Im Dezember 2026 wurde die Suche nach dem Flug MH370 erneut aufgenommen. Wodurch ist das Unglück des Malaysia-Airlines-Flugs vom März 2014 vor allem bekannt?",
-      "sourceTitle": "Neue Suche nach Flug MH370 gestartet",
-      "topic": "Luftfahrträtsel MH370",
-      "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html"
-    },
-    {
-      "answers": [
-        "Weil ohne Sanierung der Betrieb dauerhaft eingestellt werden müsste und damit ein letztes großes DDR-Kulturhaus gefährdet wäre.",
-        "Weil das Gebäude gerade erst eröffnet wurde und nun wegen Überfüllung geschlossen werden soll.",
-        "Weil es in den kommenden Jahren komplett abgerissen und durch ein Einkaufszentrum ersetzt werden soll.",
-        "Weil es nie öffentlich genutzt wurde und deshalb als Privatimmobilie verkauft werden soll."
-      ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-09",
-      "event": "Kultur- und Kongresszentrum Gera vor Sanierung",
-      "eventDate": "",
-      "explanation": "Das Haus gilt als letzter großer originaler Kulturpalast der DDR und steht zugleich vor einer teuren Sanierungsfrage. Der Fall zeigt, wie Denkmalschutz, Kulturgeschichte und kommunale Finanzen bei solchen Gebäuden zusammenprallen.",
-      "id": "news_459d6d64-20c4-4a29-814f-657f8d510b50",
-      "published": "2026-12-08T18:43:04.362000+01:00",
-      "question": "Warum ist das Kultur- und Kongresszentrum in Gera Anfang Dezember 2026 besonders umstritten?",
-      "sourceTitle": "70 Millionen Euro - Wie es mit dem Kultur- und Kongresszentrum Gera weitergeht",
-      "topic": "DDR-Erbe und Denkmalpflege",
-      "url": "https://www.mdr.de/nachrichten/thueringen/ost-thueringen/gera/kultur-und-kongresszentrum-sanierung-kuk,sanierung-kuk-100.html"
-    },
-    {
-      "answers": [
-        "Eine komplette Sammlung seiner Malkurse wurde an ein Museum verschenkt.",
-        "Ein noch nie gezeigtes Porträt wurde für einen Millionenbetrag versteigert.",
-        "Ein Landschaftsbild aus seiner Fernsehsendung wurde für mehr als 400.000 Euro verkauft.",
-        "Ein unfertiges Atelierbild wurde nachträglich von seinen Schülern vollendet."
-      ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-07",
-      "event": "Versteigerung eines Bob-Ross-Gemäldes",
-      "eventDate": "",
-      "explanation": "Versteigert wurde das Gemälde „Mountain Splendor“, das Bob Ross 1986 live in seiner Sendung gemalt hatte. Der Erlös soll US-Öffentlich-Rechtlichen helfen und macht deutlich, wie Kunst und Mediengeschichte hier für einen konkreten Finanzierungszweck zusammenkommen.",
-      "id": "news_9d6ef472-9d68-40ab-825e-2a466f067ab1",
-      "published": "2026-12-06T11:43:14.494000+01:00",
-      "question": "Was wurde in München im Dezember 2026 von Bob Ross für einen guten Zweck versteigert?",
-      "sourceTitle": "Gemälde von TV-Maler Bob Ross versteigert",
-      "topic": "Kunst und Fernsehen",
-      "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html"
-    },
-    {
-      "answers": [
-        "Er kündigte eine deutsche Anerkennung Jerusalems als alleinige Hauptstadt an.",
-        "Er warb in Jerusalem erneut für eine Zweistaatenlösung im Nahost-Konflikt.",
-        "Er sprach sich für einen sofortigen Abbruch aller diplomatischen Beziehungen aus.",
-        "Er forderte einen deutschen Truppenstützpunkt in Israel."
-      ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-07",
-      "event": "Steinmeier-Besuch in Israel",
-      "eventDate": "",
-      "explanation": "Steinmeier nutzte den Besuch, um für eine politische Lösung auf Basis von zwei Staaten zu werben. Das ist relevant, weil solche Appelle die deutsche Linie im Nahost-Konflikt und die Debatte über Sicherheits- und Friedensperspektiven sichtbar machen.",
-      "id": "news_122bcace-e56e-4b61-b3c9-1081d17cde2a",
-      "published": "2026-12-06T18:45:29.626000+01:00",
-      "question": "Welches Ziel hat Bundespräsident Frank-Walter Steinmeier bei seinem Abschiedsbesuch in Israel im Dezember 2026 besonders betont?",
-      "sourceTitle": "Steinmeier wirbt in Israel für Zweistaatenlösung",
-      "topic": "Außenpolitik und Nahostkonflikt",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html"
     }
   ],
   "period": "week",
   "start": "2026-12-07",
-  "through": "2026-12-09"
+  "through": "2026-12-10"
 }
