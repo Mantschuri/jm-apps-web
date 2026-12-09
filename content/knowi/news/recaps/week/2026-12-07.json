@@ -1,6 +1,6 @@
 {
-  "available": 20,
-  "editions": 2,
+  "available": 30,
+  "editions": 3,
   "items": [
     {
       "answers": [
@@ -20,6 +20,25 @@
       "sourceTitle": "Die Welt rüstet weiter auf",
       "topic": "Rüstungsindustrie",
       "url": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html"
+    },
+    {
+      "answers": [
+        "Zum ersten Mal übernimmt dort eine Minderheitsregierung ohne Parlament und ohne Wahlen die Amtsgeschäfte.",
+        "Zum ersten Mal wird ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft ist.",
+        "Zum ersten Mal wird ein Bundesland direkt vom Bundestag verwaltet, weil die Landesregierung aufgehoben wurde.",
+        "Zum ersten Mal zieht eine Partei in Sachsen-Anhalt nur mit einer Zwei-Drittel-Mehrheit in die Regierung ein."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-09",
+      "event": "Erste AfD-Regierung in Sachsen-Anhalt",
+      "eventDate": "",
+      "explanation": "Die Besonderheit liegt nicht nur im Wahlergebnis, sondern vor allem in der verfassungs- und demokratietheoretischen Dimension. Der Lernmoment: Einstufungen des Verfassungsschutzes haben keine automatische Sperrwirkung, sind politisch aber hochbedeutsam.",
+      "id": "news_1de6149c-8c8e-4fea-9ead-b24c5d8de03b",
+      "published": "2026-12-08T16:03:52.311000+01:00",
+      "question": "Was macht die Regierungsbildung in Sachsen-Anhalt Anfang Dezember 2026 laut Meldung besonders?",
+      "sourceTitle": "Was eine AfD-Regierung verändern könnte",
+      "topic": "Verfassungsschutz und Landespolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html"
     },
     {
       "answers": [
@@ -61,41 +80,22 @@
     },
     {
       "answers": [
-        "Er will das Parlament auflösen und Neuwahlen per Dekret ausrufen.",
-        "Er will Benjamin Netanjahu mit einer zunächst nur als Notstandsregierung gedachten Minderheitsregierung ablösen.",
-        "Er will eine Koalition ausschließlich mit der ultraorthodoxen Parteienlandschaft bilden.",
-        "Er will das Amt des Staatspräsidenten mit dem des Regierungschefs zusammenlegen."
+        "Sie blieb wegen Sanierungsarbeiten komplett geschlossen und konnte deshalb keinen einzigen Gast empfangen.",
+        "Sie zog knapp 32.000 Besucherinnen und Besucher an und wurde damit zur erfolgreichsten Sonderausstellung seit Eröffnung des Museums.",
+        "Sie war die erste Ausstellung des Museums, die nur digital und ohne Originale gezeigt wurde.",
+        "Sie fand ausschließlich für Schulklassen statt und war für die Allgemeinheit nicht zugänglich."
       ],
       "correctIndex": 1,
-      "editionDate": "2026-12-08",
-      "event": "Eisenkot will Minderheitsregierung bilden",
+      "editionDate": "2026-12-09",
+      "event": "Rembrandt-Schau in Gotha bricht Besucherrekord",
       "eventDate": "",
-      "explanation": "Eisenkot versucht, eine Regierung ohne klare Mehrheit aufzubauen und Netanjahu abzulösen. Das ist relevant, weil es zeigt, wie in einer politischen Krise erst eine Übergangslösung geschaffen und später erweitert werden soll.",
-      "id": "news_69853a26-4634-42ca-bc95-56113e0b77d8",
-      "published": "2026-12-07T15:12:47.188000+01:00",
-      "question": "Was ist der Kern von Gadi Eisenkots Plan Anfang Dezember 2026 in Israel?",
-      "sourceTitle": "Eisenkots wackeliges Regierungskonstrukt",
-      "topic": "Israelische Innenpolitik",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html"
-    },
-    {
-      "answers": [
-        "Eine komplette Sammlung seiner Malkurse wurde an ein Museum verschenkt.",
-        "Ein noch nie gezeigtes Porträt wurde für einen Millionenbetrag versteigert.",
-        "Ein Landschaftsbild aus seiner Fernsehsendung wurde für mehr als 400.000 Euro verkauft.",
-        "Ein unfertiges Atelierbild wurde nachträglich von seinen Schülern vollendet."
-      ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-07",
-      "event": "Versteigerung eines Bob-Ross-Gemäldes",
-      "eventDate": "",
-      "explanation": "Versteigert wurde das Gemälde „Mountain Splendor“, das Bob Ross 1986 live in seiner Sendung gemalt hatte. Der Erlös soll US-Öffentlich-Rechtlichen helfen und macht deutlich, wie Kunst und Mediengeschichte hier für einen konkreten Finanzierungszweck zusammenkommen.",
-      "id": "news_9d6ef472-9d68-40ab-825e-2a466f067ab1",
-      "published": "2026-12-06T11:43:14.494000+01:00",
-      "question": "Was wurde in München im Dezember 2026 von Bob Ross für einen guten Zweck versteigert?",
-      "sourceTitle": "Gemälde von TV-Maler Bob Ross versteigert",
-      "topic": "Kunst und Fernsehen",
-      "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html"
+      "explanation": "Die Ausstellung verband Originale, Forschung und eine erzählerische Kuratierung so erfolgreich, dass sie einen Besucherrekord aufstellte. Das zeigt, wie stark gute Vermittlung das Interesse an Kunst und Kunstgeschichte erhöhen kann.",
+      "id": "news_3d0485f2-cc9f-4d73-b977-0ab21ecdc6d2",
+      "published": "2026-12-08T14:30:01.507000+01:00",
+      "question": "Womit wurde die Rembrandt-Ausstellung in Gotha Anfang Dezember 2026 zum Rekordfall?",
+      "sourceTitle": "Ausstellung in Gotha zu Rembrandt erzielt Besucherrekord",
+      "topic": "Museen und Ausstellungen",
+      "url": "https://www.mdr.de/nachrichten/thueringen/west-thueringen/gotha/ausstellung-besucher-rekord,rembrandt-schau-kultur-news-100.html"
     },
     {
       "answers": [
@@ -137,6 +137,44 @@
     },
     {
       "answers": [
+        "Weil ohne Sanierung der Betrieb dauerhaft eingestellt werden müsste und damit ein letztes großes DDR-Kulturhaus gefährdet wäre.",
+        "Weil das Gebäude gerade erst eröffnet wurde und nun wegen Überfüllung geschlossen werden soll.",
+        "Weil es in den kommenden Jahren komplett abgerissen und durch ein Einkaufszentrum ersetzt werden soll.",
+        "Weil es nie öffentlich genutzt wurde und deshalb als Privatimmobilie verkauft werden soll."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-09",
+      "event": "Kultur- und Kongresszentrum Gera vor Sanierung",
+      "eventDate": "",
+      "explanation": "Das Haus gilt als letzter großer originaler Kulturpalast der DDR und steht zugleich vor einer teuren Sanierungsfrage. Der Fall zeigt, wie Denkmalschutz, Kulturgeschichte und kommunale Finanzen bei solchen Gebäuden zusammenprallen.",
+      "id": "news_459d6d64-20c4-4a29-814f-657f8d510b50",
+      "published": "2026-12-08T18:43:04.362000+01:00",
+      "question": "Warum ist das Kultur- und Kongresszentrum in Gera Anfang Dezember 2026 besonders umstritten?",
+      "sourceTitle": "70 Millionen Euro - Wie es mit dem Kultur- und Kongresszentrum Gera weitergeht",
+      "topic": "DDR-Erbe und Denkmalpflege",
+      "url": "https://www.mdr.de/nachrichten/thueringen/ost-thueringen/gera/kultur-und-kongresszentrum-sanierung-kuk,sanierung-kuk-100.html"
+    },
+    {
+      "answers": [
+        "Eine komplette Sammlung seiner Malkurse wurde an ein Museum verschenkt.",
+        "Ein noch nie gezeigtes Porträt wurde für einen Millionenbetrag versteigert.",
+        "Ein Landschaftsbild aus seiner Fernsehsendung wurde für mehr als 400.000 Euro verkauft.",
+        "Ein unfertiges Atelierbild wurde nachträglich von seinen Schülern vollendet."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-07",
+      "event": "Versteigerung eines Bob-Ross-Gemäldes",
+      "eventDate": "",
+      "explanation": "Versteigert wurde das Gemälde „Mountain Splendor“, das Bob Ross 1986 live in seiner Sendung gemalt hatte. Der Erlös soll US-Öffentlich-Rechtlichen helfen und macht deutlich, wie Kunst und Mediengeschichte hier für einen konkreten Finanzierungszweck zusammenkommen.",
+      "id": "news_9d6ef472-9d68-40ab-825e-2a466f067ab1",
+      "published": "2026-12-06T11:43:14.494000+01:00",
+      "question": "Was wurde in München im Dezember 2026 von Bob Ross für einen guten Zweck versteigert?",
+      "sourceTitle": "Gemälde von TV-Maler Bob Ross versteigert",
+      "topic": "Kunst und Fernsehen",
+      "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html"
+    },
+    {
+      "answers": [
         "Er kündigte eine deutsche Anerkennung Jerusalems als alleinige Hauptstadt an.",
         "Er warb in Jerusalem erneut für eine Zweistaatenlösung im Nahost-Konflikt.",
         "Er sprach sich für einen sofortigen Abbruch aller diplomatischen Beziehungen aus.",
@@ -153,47 +191,9 @@
       "sourceTitle": "Steinmeier wirbt in Israel für Zweistaatenlösung",
       "topic": "Außenpolitik und Nahostkonflikt",
       "url": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html"
-    },
-    {
-      "answers": [
-        "Bei der kostenfreien Recherche nach NS-Vergangenheit in Familiengeschichten.",
-        "Bei der Anmeldung für historische Auslandsreisen.",
-        "Bei der Suche nach aktuellen Wahlprogrammen der Parteien.",
-        "Bei der Archivierung von Wetterdaten aus dem Krieg."
-      ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-07",
-      "event": "Online-Tool Spurensuche",
-      "eventDate": "",
-      "explanation": "Das Tool soll Menschen helfen, kostenlos zu recherchieren, ob Vorfahren in die NS-Zeit verstrickt waren. Das ist wichtig, weil es private Familienforschung mit historischer Aufarbeitung verbindet.",
-      "id": "news_00c457b6-273d-4706-81b3-3aa5a23f92da",
-      "published": "2026-12-06T19:50:52.629000+01:00",
-      "question": "Wofür soll das neue Online-Tool \"Spurensuche\" laut Bericht helfen?",
-      "sourceTitle": "Mehr als eine \"weitere Nazi-Suchmaschine\"",
-      "topic": "NS-Familienforschung",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/ns-spurensuche-tool-koeln-100.html"
-    },
-    {
-      "answers": [
-        "Die Mehrheit der Befragten sieht sich klar im linken Lager, während das Parteienspektrum insgesamt als weniger polarisiert gilt.",
-        "Die meisten Befragten verorten sich rechts der Mitte, und die politische Polarisierung nimmt laut Studie deutlich ab.",
-        "Die meisten Befragten ordnen sich selbst in der politischen Mitte ein, obwohl das Parteienspektrum polarisiert wahrgenommen wird.",
-        "Die Umfrage zeigt vor allem, dass sich niemand mehr einer politischen Mitte zuordnet und alle Parteien ähnlich wahrgenommen werden."
-      ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-08",
-      "event": "Politische Selbstverortung in Deutschland",
-      "eventDate": "",
-      "explanation": "Die ARD-Umfrage zeigt einerseits eine stärkere Polarisierung der Parteienwahrnehmung, andererseits verorten sich viele Menschen persönlich weiterhin in der Mitte. Das ist relevant, weil solche Studien die gesellschaftliche Selbstwahrnehmung und politische Debatten einordnen helfen.",
-      "id": "news_04183b73-289f-4337-884e-2c41648e1ca5",
-      "published": "2026-12-07T19:20:32.717000+01:00",
-      "question": "Im Dezember 2026 zeigt eine ARD-Umfrage zur politischen Einordnung in Deutschland ein neues Bild. Was beschreibt die Studie am besten?",
-      "sourceTitle": "Leichte Verschiebung nach rechts",
-      "topic": "Deutschlandtrend und Polarisierung",
-      "url": "https://www.tagesschau.de/inland/deutschlandtrend/ard-umfrage-parteienspektrum-100.html"
     }
   ],
   "period": "week",
   "start": "2026-12-07",
-  "through": "2026-12-08"
+  "through": "2026-12-09"
 }

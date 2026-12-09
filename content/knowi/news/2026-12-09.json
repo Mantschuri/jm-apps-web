@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "answers": [
+        "Weil er bei einer Bundeswahl gegen die CDU-Kampagne gearbeitet und öffentlich zum Austritt aus allen Parteien aufgerufen hat.",
+        "Weil er nach seinem Rücktritt sofort zur SPD gewechselt ist und dort ein Spitzenamt übernehmen soll.",
+        "Weil er wegen eines Gerichtsverfahrens automatisch aus allen Ämtern entfernt werden musste.",
+        "Weil er als CDU-Mitglied in die neue AfD-Landesregierung in Sachsen-Anhalt eintritt und damit gegen den Unvereinbarkeitsbeschluss verstößt."
+      ],
+      "correctIndex": 3,
+      "event": "CDU will Mohring aus Partei ausschließen",
+      "eventDate": "",
+      "explanation": "Die CDU wertet den Eintritt in eine AfD-Regierung als unvereinbar mit ihren Beschlüssen und ihren politischen Grundsätzen. Solche Unvereinbarkeitsregeln sind wichtig, weil sie innerparteiliche Grenzen für Kooperationen festlegen.",
+      "id": "news_31f0b061-9c58-4de0-bbc8-d97c3322067a",
+      "published": "2026-12-08T20:41:21.401000+01:00",
+      "question": "Warum leitete die CDU Anfang Dezember 2026 ein Parteiausschlussverfahren gegen Mike Mohring ein?",
+      "sourceTitle": "CDU will Mohring aus Partei ausschließen",
+      "topic": "Parteien und innerparteiliche Regeln",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html"
+    },
+    {
+      "answers": [
+        "Die Branche steckt im vierten schwierigen Jahr in Folge, die Produktion sinkt erneut und die Anlagen laufen unter ihrem wirtschaftlich sinnvollen Niveau.",
+        "Die Branche verzeichnet erstmals seit Jahren einen Produktionssprung und meldet eine außergewöhnlich hohe Auslastung der Werke.",
+        "Die chemische Industrie stellt in diesem Jahr fast vollständig auf erneuerbare Rohstoffe um und erzielt dadurch Rekordgewinne.",
+        "Die Firmen investieren kaum noch in Forschung, weil die Nachfrage nach Pharmazeutika stark eingebrochen ist."
+      ],
+      "correctIndex": 0,
+      "event": "Chemiebranche zieht Jahresbilanz 2026",
+      "eventDate": "",
+      "explanation": "Die Meldung zeigt eine anhaltende Schwächephase: Produktion und Auslastung bleiben zu niedrig, obwohl die Umsätze teilweise steigen. Das ist relevant, weil hohe Kosten und geringe Auslastung auf strukturelle Probleme in einer Schlüsselindustrie hindeuten.",
+      "id": "news_36018731-3eed-48b2-91d9-4e8c04f6d7f4",
+      "published": "2026-12-08T17:11:12.711000+01:00",
+      "question": "Was beschreibt die Jahresbilanz der deutschen Chemie- und Pharmaindustrie 2026 am treffendsten?",
+      "sourceTitle": "\"Nichts gewonnen, nur teuer gewirtschaftet\"",
+      "topic": "Industrie und Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/chemieindustrie-bilanz-2026-100.html"
+    },
+    {
+      "answers": [
+        "Sie blieb wegen Sanierungsarbeiten komplett geschlossen und konnte deshalb keinen einzigen Gast empfangen.",
+        "Sie zog knapp 32.000 Besucherinnen und Besucher an und wurde damit zur erfolgreichsten Sonderausstellung seit Eröffnung des Museums.",
+        "Sie war die erste Ausstellung des Museums, die nur digital und ohne Originale gezeigt wurde.",
+        "Sie fand ausschließlich für Schulklassen statt und war für die Allgemeinheit nicht zugänglich."
+      ],
+      "correctIndex": 1,
+      "event": "Rembrandt-Schau in Gotha bricht Besucherrekord",
+      "eventDate": "",
+      "explanation": "Die Ausstellung verband Originale, Forschung und eine erzählerische Kuratierung so erfolgreich, dass sie einen Besucherrekord aufstellte. Das zeigt, wie stark gute Vermittlung das Interesse an Kunst und Kunstgeschichte erhöhen kann.",
+      "id": "news_3d0485f2-cc9f-4d73-b977-0ab21ecdc6d2",
+      "published": "2026-12-08T14:30:01.507000+01:00",
+      "question": "Womit wurde die Rembrandt-Ausstellung in Gotha Anfang Dezember 2026 zum Rekordfall?",
+      "sourceTitle": "Ausstellung in Gotha zu Rembrandt erzielt Besucherrekord",
+      "topic": "Museen und Ausstellungen",
+      "url": "https://www.mdr.de/nachrichten/thueringen/west-thueringen/gotha/ausstellung-besucher-rekord,rembrandt-schau-kultur-news-100.html"
+    },
+    {
+      "answers": [
+        "Weil ein europaweites Handelsverbot für deutsche Aktien sofort in Kraft trat.",
+        "Weil der Index nach einer neuen Steuer auf Onlinehandel automatisch ausgesetzt wurde.",
+        "Wegen schwacher Konjunkturdaten und vor dem anstehenden Zinsentscheid in den USA blieben die Anleger vorsichtig.",
+        "Weil die Börse an diesem Tag wegen eines technischen Fehlers komplett geschlossen blieb."
+      ],
+      "correctIndex": 2,
+      "event": "DAX driftet erneut ins Minus",
+      "eventDate": "",
+      "explanation": "Die Börse reagierte nicht auf einen einzelnen Schock, sondern auf eine Mischung aus Konjunktursorgen und Unsicherheit vor geldpolitischen Entscheidungen. Das ist ein typisches Beispiel dafür, wie Erwartungen die Kurse stärker bewegen können als aktuelle Unternehmensmeldungen.",
+      "id": "news_42c666cd-2191-4d47-8627-d79bbf536317",
+      "published": "2026-12-08T18:16:45.294000+01:00",
+      "question": "Warum konnte der DAX am 8. Dezember 2026 seine frühen Gewinne erneut nicht halten?",
+      "sourceTitle": "DAX driftet erneut ins Minus",
+      "topic": "Aktienmarkt und Börsen",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html"
+    },
+    {
+      "answers": [
+        "Es dient ausschließlich dazu, bereits bekannte Filmregisseure an das Haus zu holen.",
+        "Es ersetzt dauerhaft das Ensemble und produziert nur noch Gastspiele.",
+        "Es ist ein Programm für Bühnenbild, das keine Inszenierungen zulässt.",
+        "Es soll junge Regietalente fördern und ihnen den Einstieg ins Theater erleichtern."
+      ],
+      "correctIndex": 3,
+      "event": "Regie-Studio startet in Weimar",
+      "eventDate": "",
+      "explanation": "Das Programm will Nachwuchs fördern und den oft schwierigen Berufseinstieg im Theater abfedern. Solche Stipendien sind wichtig, weil sie jungen Künstlerinnen und Künstlern praktische Erfahrung und Sichtbarkeit verschaffen.",
+      "id": "news_431c976d-9d7f-4eca-b165-aed5af06b175",
+      "published": "2026-12-08T09:01:55.918000+01:00",
+      "question": "Welches Ziel verfolgt das neue Regie-Studio am Deutschen Nationaltheater Weimar laut Meldung vom Dezember 2026?",
+      "sourceTitle": "\"Pirsch\": Theater in Weimar fördert junge Regie-Talente",
+      "topic": "Theater und Nachwuchsförderung",
+      "url": "https://www.mdr.de/nachrichten/thueringen/mitte-thueringen/weimar/theater-dnt-regie-nachwuchs-programm-kohler,regie-kultur-news-100.html"
+    },
+    {
+      "answers": [
+        "Weil ohne Sanierung der Betrieb dauerhaft eingestellt werden müsste und damit ein letztes großes DDR-Kulturhaus gefährdet wäre.",
+        "Weil das Gebäude gerade erst eröffnet wurde und nun wegen Überfüllung geschlossen werden soll.",
+        "Weil es in den kommenden Jahren komplett abgerissen und durch ein Einkaufszentrum ersetzt werden soll.",
+        "Weil es nie öffentlich genutzt wurde und deshalb als Privatimmobilie verkauft werden soll."
+      ],
+      "correctIndex": 0,
+      "event": "Kultur- und Kongresszentrum Gera vor Sanierung",
+      "eventDate": "",
+      "explanation": "Das Haus gilt als letzter großer originaler Kulturpalast der DDR und steht zugleich vor einer teuren Sanierungsfrage. Der Fall zeigt, wie Denkmalschutz, Kulturgeschichte und kommunale Finanzen bei solchen Gebäuden zusammenprallen.",
+      "id": "news_459d6d64-20c4-4a29-814f-657f8d510b50",
+      "published": "2026-12-08T18:43:04.362000+01:00",
+      "question": "Warum ist das Kultur- und Kongresszentrum in Gera Anfang Dezember 2026 besonders umstritten?",
+      "sourceTitle": "70 Millionen Euro - Wie es mit dem Kultur- und Kongresszentrum Gera weitergeht",
+      "topic": "DDR-Erbe und Denkmalpflege",
+      "url": "https://www.mdr.de/nachrichten/thueringen/ost-thueringen/gera/kultur-und-kongresszentrum-sanierung-kuk,sanierung-kuk-100.html"
+    },
+    {
+      "answers": [
+        "Zum ersten Mal übernimmt dort eine Minderheitsregierung ohne Parlament und ohne Wahlen die Amtsgeschäfte.",
+        "Zum ersten Mal wird ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft ist.",
+        "Zum ersten Mal wird ein Bundesland direkt vom Bundestag verwaltet, weil die Landesregierung aufgehoben wurde.",
+        "Zum ersten Mal zieht eine Partei in Sachsen-Anhalt nur mit einer Zwei-Drittel-Mehrheit in die Regierung ein."
+      ],
+      "correctIndex": 1,
+      "event": "Erste AfD-Regierung in Sachsen-Anhalt",
+      "eventDate": "",
+      "explanation": "Die Besonderheit liegt nicht nur im Wahlergebnis, sondern vor allem in der verfassungs- und demokratietheoretischen Dimension. Der Lernmoment: Einstufungen des Verfassungsschutzes haben keine automatische Sperrwirkung, sind politisch aber hochbedeutsam.",
+      "id": "news_1de6149c-8c8e-4fea-9ead-b24c5d8de03b",
+      "published": "2026-12-08T16:03:52.311000+01:00",
+      "question": "Was macht die Regierungsbildung in Sachsen-Anhalt Anfang Dezember 2026 laut Meldung besonders?",
+      "sourceTitle": "Was eine AfD-Regierung verändern könnte",
+      "topic": "Verfassungsschutz und Landespolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html"
+    },
+    {
+      "answers": [
+        "In mehreren Bundesländern wurden sofort Neuwahlen angesetzt, um die Regierung wieder abzuwählen.",
+        "Die Proteste richteten sich vor allem gegen ein neues Bahnpreissystem und hatten keinen politischen Bezug.",
+        "In zahlreichen Städten gingen Menschen unter dem Motto „Licht an, Hass aus!“ gegen die AfD-Regierung auf die Straße.",
+        "Die Demonstrationen fanden nur in Magdeburg statt und blieben auf eine kleine Kundgebung begrenzt."
+      ],
+      "correctIndex": 2,
+      "event": "Demonstrationen gegen AfD-Regierung",
+      "eventDate": "",
+      "explanation": "Die Wahl löste breite Proteste aus, weil viele Menschen darin eine historische Zäsur sehen. Das zeigt, wie gesellschaftlicher Widerstand nach einer politischen Verschiebung schnell überregional mobilisieren kann.",
+      "id": "news_4482eb1e-76ca-4c8b-b1ea-1c2f3d41063a",
+      "published": "2026-12-08T22:03:39.579000+01:00",
+      "question": "Was geschah bundesweit nach der Wahl von Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt am 8. Dezember 2026?",
+      "sourceTitle": "Tausende demonstrieren gegen AfD-Regierung",
+      "topic": "Protest und politische Mobilisierung",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html"
+    },
+    {
+      "answers": [
+        "Die Rentenbeiträge sollen ab 2027 vollständig sinken.",
+        "Die gesetzliche Rente soll sofort in ein rein privates Modell umgewandelt werden.",
+        "Die Rentenreform wird noch vor Weihnachten beschlossen.",
+        "Die Kapitalrente soll ab 2028 eingeführt werden."
+      ],
+      "correctIndex": 3,
+      "event": "Verschiebung der Rentenreform",
+      "eventDate": "",
+      "explanation": "Die Reform wird verschoben, aber ein Baustein ist schon festgehalten: eine Kapitalrente ab 2028. Der Bericht zeigt damit, wie komplex Rentenpolitik ist, weil mehrere Teile eines Gesetzespakets zusammenpassen müssen.",
+      "id": "news_b6fd77f3-bd2c-4566-9aab-5e2c4baf0008",
+      "published": "2026-12-08T11:31:47.642000+01:00",
+      "question": "Im Dezember 2026 verschiebt die schwarz-rote Koalition die geplante Rentenreform. Was ist laut Bericht trotzdem bereits geklärt?",
+      "sourceTitle": "Koalition verschiebt Rentenreform ins nächste Jahr",
+      "topic": "Sozialpolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html"
+    },
+    {
+      "answers": [
+        "Für das Zusammenspiel von Bahn, Bus und Fahrrad.",
+        "Für den Ausbau eines internationalen Fernverkehrsknotens.",
+        "Für ein neues System aus Lufttaxi und Seilbahn.",
+        "Für besonders günstige Parkgebühren am Bahnhof."
+      ],
+      "correctIndex": 0,
+      "event": "Auszeichnung des Bahnhofs Bramsche",
+      "eventDate": "",
+      "explanation": "Gewürdigt wurde ein Konzept, das verschiedene Verkehrsmittel besser verknüpft und so die Mobilität im ländlichen Raum erleichtert. Solche Projekte sind relevant, weil Umsteigen nur dann attraktiv wird, wenn die Verbindungen im Alltag funktionieren.",
+      "id": "news_aa3c478d-4d57-4095-9502-8addcad65eed",
+      "published": "2026-12-08T12:54:04.994000+01:00",
+      "question": "Der Bahnhof Bramsche wurde im Dezember 2026 für ein Modellprojekt ausgezeichnet. Wofür genau bekam er den Preis?",
+      "sourceTitle": "\"Moin+\": Mobilitätspreis für den Bahnhof in Bramsche",
+      "topic": "Mobilität im ländlichen Raum",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/moin-mobilitaetspreis-fuer-bahnhof-in-bramsche,aktuellosnabrueck-3318.html"
+    }
+  ],
+  "validFrom": "2026-12-09T00:00:00+01:00",
+  "validUntil": "2026-12-10T00:00:00+01:00"
+}

@@ -1,6 +1,6 @@
 {
-  "available": 80,
-  "editions": 8,
+  "available": 90,
+  "editions": 9,
   "items": [
     {
       "answers": [
@@ -42,41 +42,41 @@
     },
     {
       "answers": [
-        "Es handelt sich um die erste zivile Hinrichtung in den USA seit 65 Jahren, die von einem Bundesstaat vollstreckt wird.",
-        "Die Strafe wäre die erste US-Exekution überhaupt, die nicht per Giftspritze, sondern per Erschießungskommando erfolgt.",
-        "Es wäre die erste Militärverurteilung in den USA seit 65 Jahren, bei der keine Berufung möglich ist.",
-        "Es wäre die erste Militärhinrichtung in den USA seit 65 Jahren und zugleich die erste Exekution durch ein US-Militär-Erschießungskommando seit dem Zweiten Weltkrieg."
+        "Zum ersten Mal übernimmt dort eine Minderheitsregierung ohne Parlament und ohne Wahlen die Amtsgeschäfte.",
+        "Zum ersten Mal wird ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft ist.",
+        "Zum ersten Mal wird ein Bundesland direkt vom Bundestag verwaltet, weil die Landesregierung aufgehoben wurde.",
+        "Zum ersten Mal zieht eine Partei in Sachsen-Anhalt nur mit einer Zwei-Drittel-Mehrheit in die Regierung ein."
       ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-03",
-      "event": "Hinrichtung von Nidal Hasan",
+      "correctIndex": 1,
+      "editionDate": "2026-12-09",
+      "event": "Erste AfD-Regierung in Sachsen-Anhalt",
       "eventDate": "",
-      "explanation": "Der Bericht erklärt den historischen Ausnahmecharakter dieser angekündigten Militärhinrichtung. Entscheidend ist die Kombination aus langer Pause und der besonderen Form der Vollstreckung.",
-      "id": "news_98232f9d-514a-49bd-9722-1ca50ea9edba",
-      "published": "2026-12-03T06:35:43.375000+01:00",
-      "question": "Was macht die vom US-Militär für den 5. Dezember 2026 angekündigte Strafe gegen Nidal Hasan historisch besonders?",
-      "sourceTitle": "US-Berufungsgericht erlaubt Militärhinrichtung",
-      "topic": "US-Militärjustiz",
-      "url": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html"
+      "explanation": "Die Besonderheit liegt nicht nur im Wahlergebnis, sondern vor allem in der verfassungs- und demokratietheoretischen Dimension. Der Lernmoment: Einstufungen des Verfassungsschutzes haben keine automatische Sperrwirkung, sind politisch aber hochbedeutsam.",
+      "id": "news_1de6149c-8c8e-4fea-9ead-b24c5d8de03b",
+      "published": "2026-12-08T16:03:52.311000+01:00",
+      "question": "Was macht die Regierungsbildung in Sachsen-Anhalt Anfang Dezember 2026 laut Meldung besonders?",
+      "sourceTitle": "Was eine AfD-Regierung verändern könnte",
+      "topic": "Verfassungsschutz und Landespolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html"
     },
     {
       "answers": [
-        "Der internationale Flughafen der Stadt",
-        "Ein Hafenlager für Öl",
-        "Das Gebäude der saudi-arabischen Börse",
-        "Der Al-Faisalijah-Wolkenkratzer"
+        "Vor lebensbedrohlichen Überschwemmungen und möglichen Erdrutschen.",
+        "Vor einer langanhaltenden Dürre ohne jeglichen Niederschlag.",
+        "Vor einer Schneelawine in den Vororten der Stadt.",
+        "Vor einem Erdbeben mit unmittelbarer Küstenabsenkung."
       ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-07",
-      "event": "Huthi-Angriff auf Riad",
+      "correctIndex": 0,
+      "editionDate": "2026-12-01",
+      "event": "Sturmwarnung für Los Angeles",
       "eventDate": "",
-      "explanation": "Nach Angaben des Berichts traf eine Drohne den markanten Al-Faisalijah-Turm in Riad. Solche Angriffe sind bedeutend, weil sie die regionale Spannungseskalation und die Verwundbarkeit ziviler Ziele zeigen.",
-      "id": "news_3692cf8e-e648-4c3a-9a85-b17dd2fbf31b",
-      "published": "2026-12-06T20:08:47.163000+01:00",
-      "question": "Was wurde laut Bericht in Riad im Dezember 2026 von einem Angriff getroffen?",
-      "sourceTitle": "Huthi-Miliz beschießt Wolkenkratzer in Riad",
-      "topic": "Sicherheit am Golf",
-      "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
+      "explanation": "Der Artikel beschreibt außergewöhnlich starke Regenfälle mit Gefahr für Überschwemmungen, Stromausfälle und Schlammlawinen. Das ist relevant, weil Extremwetter in Brandgebieten besonders gefährlich werden kann.",
+      "id": "news_85232a7e-f7ed-4fcd-a6b6-3562f42854bb",
+      "published": "2026-12-01T08:44:17.205000+01:00",
+      "question": "Wovor warnen die Behörden in Los Angeles Anfang Dezember 2026 im Zusammenhang mit dem Sturm?",
+      "sourceTitle": "Behörden warnen vor lebensbedrohlichen Überschwemmungen",
+      "topic": "Extremwetter",
+      "url": "https://www.tagesschau.de/ausland/amerika/sturmwarnung-los-angeles-100.html"
     },
     {
       "answers": [
@@ -156,44 +156,44 @@
     },
     {
       "answers": [
-        "Er wurde nach einem Notausstieg vor der Küste Omans geborgen.",
-        "Er landete sicher auf einer US-Basis in Katar.",
-        "Er wurde von iranischen Rettungskräften in eine Klinik gebracht.",
-        "Er sprang mit dem Fallschirm an Land und wurde dort festgenommen."
+        "Es handelt sich um die erste zivile Hinrichtung in den USA seit 65 Jahren, die von einem Bundesstaat vollstreckt wird.",
+        "Die Strafe wäre die erste US-Exekution überhaupt, die nicht per Giftspritze, sondern per Erschießungskommando erfolgt.",
+        "Es wäre die erste Militärverurteilung in den USA seit 65 Jahren, bei der keine Berufung möglich ist.",
+        "Es wäre die erste Militärhinrichtung in den USA seit 65 Jahren und zugleich die erste Exekution durch ein US-Militär-Erschießungskommando seit dem Zweiten Weltkrieg."
       ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-06",
-      "event": "Absturz eines US-F-16 bei Hormus",
+      "correctIndex": 3,
+      "editionDate": "2026-12-03",
+      "event": "Hinrichtung von Nidal Hasan",
       "eventDate": "",
-      "explanation": "Der Fall zeigt, wie schnell militärische Zwischenfälle in einer ohnehin angespannten Region internationale Aufmerksamkeit erzeugen. Zugleich macht er deutlich, dass die Ursache zunächst unklar blieb und deshalb eine Untersuchung eingeleitet wurde.",
-      "id": "news_8ce8ec7b-00cd-4725-b091-9a3f67219e6f",
-      "published": "2026-12-05T16:57:47.184000+01:00",
-      "question": "Anfang Dezember 2026 stürzte über der Straße von Hormus ein US-Kampfflugzeug ab. Wie wurde der Pilot nach Angaben des US-Zentralkommandos gerettet?",
-      "sourceTitle": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
-      "topic": "Militärischer Zwischenfall",
-      "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"
+      "explanation": "Der Bericht erklärt den historischen Ausnahmecharakter dieser angekündigten Militärhinrichtung. Entscheidend ist die Kombination aus langer Pause und der besonderen Form der Vollstreckung.",
+      "id": "news_98232f9d-514a-49bd-9722-1ca50ea9edba",
+      "published": "2026-12-03T06:35:43.375000+01:00",
+      "question": "Was macht die vom US-Militär für den 5. Dezember 2026 angekündigte Strafe gegen Nidal Hasan historisch besonders?",
+      "sourceTitle": "US-Berufungsgericht erlaubt Militärhinrichtung",
+      "topic": "US-Militärjustiz",
+      "url": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html"
     },
     {
       "answers": [
-        "Bei der kostenfreien Recherche nach NS-Vergangenheit in Familiengeschichten.",
-        "Bei der Anmeldung für historische Auslandsreisen.",
-        "Bei der Suche nach aktuellen Wahlprogrammen der Parteien.",
-        "Bei der Archivierung von Wetterdaten aus dem Krieg."
+        "Der internationale Flughafen der Stadt",
+        "Ein Hafenlager für Öl",
+        "Das Gebäude der saudi-arabischen Börse",
+        "Der Al-Faisalijah-Wolkenkratzer"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "editionDate": "2026-12-07",
-      "event": "Online-Tool Spurensuche",
+      "event": "Huthi-Angriff auf Riad",
       "eventDate": "",
-      "explanation": "Das Tool soll Menschen helfen, kostenlos zu recherchieren, ob Vorfahren in die NS-Zeit verstrickt waren. Das ist wichtig, weil es private Familienforschung mit historischer Aufarbeitung verbindet.",
-      "id": "news_00c457b6-273d-4706-81b3-3aa5a23f92da",
-      "published": "2026-12-06T19:50:52.629000+01:00",
-      "question": "Wofür soll das neue Online-Tool \"Spurensuche\" laut Bericht helfen?",
-      "sourceTitle": "Mehr als eine \"weitere Nazi-Suchmaschine\"",
-      "topic": "NS-Familienforschung",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/ns-spurensuche-tool-koeln-100.html"
+      "explanation": "Nach Angaben des Berichts traf eine Drohne den markanten Al-Faisalijah-Turm in Riad. Solche Angriffe sind bedeutend, weil sie die regionale Spannungseskalation und die Verwundbarkeit ziviler Ziele zeigen.",
+      "id": "news_3692cf8e-e648-4c3a-9a85-b17dd2fbf31b",
+      "published": "2026-12-06T20:08:47.163000+01:00",
+      "question": "Was wurde laut Bericht in Riad im Dezember 2026 von einem Angriff getroffen?",
+      "sourceTitle": "Huthi-Miliz beschießt Wolkenkratzer in Riad",
+      "topic": "Sicherheit am Golf",
+      "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
     }
   ],
   "period": "month",
   "start": "2026-12-01",
-  "through": "2026-12-08"
+  "through": "2026-12-09"
 }
