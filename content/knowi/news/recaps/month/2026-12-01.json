@@ -1,6 +1,6 @@
 {
-  "available": 100,
-  "editions": 10,
+  "available": 110,
+  "editions": 11,
   "items": [
     {
       "answers": [
@@ -118,82 +118,82 @@
     },
     {
       "answers": [
-        "Dass die NATO künftig keine Rolle mehr in Europa spielen werde.",
-        "Dass die Ukraine keine strategischen Ziele gegen Russland verfolgen dürfe.",
-        "Dass der Krieg bereits diplomatisch beendet worden sei.",
-        "Dass die aktuelle Lage eine besonders gefährliche Phase für die NATO und ihre Partnerländer sei."
+        "Auf eine Rückkehr zur 35-Stunden-Woche in allen Werken.",
+        "Auf die Schließung aller deutschen Standorte.",
+        "Auf längere Arbeitszeiten bei gleichzeitigem Verzicht auf Werksschließungen.",
+        "Auf eine komplette Auslagerung der Produktion ins Ausland."
       ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-05",
-      "event": "Warnung vor Eskalation im Ukraine-Krieg",
+      "correctIndex": 2,
+      "editionDate": "2026-12-11",
+      "event": "Mercedes-Zukunftspaket",
       "eventDate": "",
-      "explanation": "Breuer betonte, die Lage sei hochgefährlich und könne auch Partnerländer betreffen, wenn Angriffe auf Schiffe oder andere Ziele weiter eskalieren. Er forderte deshalb, dass die NATO schneller handeln müsse.",
-      "id": "news_6a87ff7f-58aa-417d-a73c-5b23745a70d8",
-      "published": "2026-12-04T17:07:03.256000+01:00",
-      "question": "Wovor warnte General Carsten Breuer Anfang Dezember 2026 im Zusammenhang mit dem Krieg Russlands gegen die Ukraine?",
-      "sourceTitle": "\"Gefährlichste Phase in meinen 42 Jahren als Soldat\"",
-      "topic": "NATO-Sicht auf die Sicherheitslage",
-      "url": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html"
+      "explanation": "Die Einigung verbindet höhere Arbeitszeit mit dem Ziel, die deutschen Werke zu sichern. Solche Tarifpakete sind relevant, weil sie Beschäftigung, Kosten und Standortpolitik miteinander verknüpfen.",
+      "id": "news_6fedc8fb-0cf7-4a73-9827-033e8ec8efda",
+      "published": "2026-12-10T19:33:30.722000+01:00",
+      "question": "Worauf einigte sich Mercedes-Benz im Dezember 2026 mit der IG Metall?",
+      "sourceTitle": "Lohnverzicht und kleinerer Vorstand bei Mercedes",
+      "topic": "Arbeitszeit bei Mercedes-Benz",
+      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/mercedes-gewerkschaft-tarifeinigung-100.html"
     },
     {
       "answers": [
-        "Die Maschine verschwand mit 239 Menschen an Bord vom Radar und blieb bis heute nur teilweise aufgeklärt.",
-        "Die Maschine landete notfalls in Australien, bevor sie aus dem Verkehr gezogen wurde.",
-        "Das Flugzeug geriet in einen planmäßigen Sturmflug über dem Indischen Ozean und wurde danach geborgen.",
-        "Der Flug wurde wegen eines technischen Defekts sofort in Kuala Lumpur wieder abgefertigt und kehrte zurück."
+        "Ein neues Verfahren, mit dem man jede Gleichung ohne Rechenregeln lösen kann.",
+        "Den Nachweis, dass klassische Mathematikprogramme künftig verboten werden sollten.",
+        "Eine vollständige Liste aller bislang unbekannten Primzahlen.",
+        "Einen Beweis für die Riemannsche Vermutung, also für ein seit langem offenes Problem."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-02",
+      "event": "KI-Beweis zur Riemannschen Vermutung",
+      "eventDate": "",
+      "explanation": "Laut Bericht wurde mit KI ein Beweis für die Riemannsche Vermutung vorgelegt, ein berühmtes offenes Problem. Das ist wichtig, weil es zeigt, wie KI wissenschaftliche Forschung in Grundlagenfächern verändern könnte.",
+      "id": "news_458f2dc3-7329-4f29-a733-1c9b4d338cc2",
+      "published": "2026-12-02T08:45:44.233000+01:00",
+      "question": "Was hat das KI-Unternehmen Anthropic nach dem Bericht vom Dezember 2026 mit einem neuen Modell in der Mathematik vorgelegt?",
+      "sourceTitle": "Bedroht Künstliche Intelligenz die Mathematik?",
+      "topic": "Künstliche Intelligenz und mathematische Forschung",
+      "url": "https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html"
+    },
+    {
+      "answers": [
+        "Eine Geldstrafe ohne Freiheitsentzug.",
+        "Eine Haftstrafe von 13 Jahren.",
+        "Die Einstellung des Verfahrens wegen Verjährung.",
+        "Ein Berufsverbot ohne weitere Strafe."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-11",
+      "event": "Staatsanwaltschaft fordert Haftstrafe im Wirecard-Prozess",
+      "eventDate": "",
+      "explanation": "Die Forderung markiert einen zentralen Moment im langjährigen Wirecard-Verfahren. Der Fall ist relevant, weil er für Bilanzbetrug, Marktmanipulation und die Aufarbeitung eines großen deutschen Wirtschaftsskandals steht.",
+      "id": "news_cdfd2769-cda9-4bfc-b8e7-839bf6a136d0",
+      "published": "2026-12-10T17:29:28.287000+01:00",
+      "question": "Was forderte die Staatsanwaltschaft im Dezember 2026 im Wirecard-Prozess gegen Markus Braun?",
+      "sourceTitle": "Anklage fordert 13 Jahre für Ex-Manager Braun",
+      "topic": "Wirecard-Skandal",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html"
+    },
+    {
+      "answers": [
+        "Er wurde nach einem Notausstieg vor der Küste Omans geborgen.",
+        "Er landete sicher auf einer US-Basis in Katar.",
+        "Er wurde von iranischen Rettungskräften in eine Klinik gebracht.",
+        "Er sprang mit dem Fallschirm an Land und wurde dort festgenommen."
       ],
       "correctIndex": 0,
-      "editionDate": "2026-12-08",
-      "event": "Neue Suche nach MH370",
-      "eventDate": "2014-03-08",
-      "explanation": "MH370 gilt als eines der größten Rätsel der Luftfahrtgeschichte, weil die Maschine im März 2014 verschwand und nur wenige Wrackteile gefunden wurden. Die erneute Suche ist deshalb international beachtet.",
-      "id": "news_1ad87004-9818-4ffc-a0c0-244ef427c753",
-      "published": "2026-12-07T11:04:58.416000+01:00",
-      "question": "Im Dezember 2026 wurde die Suche nach dem Flug MH370 erneut aufgenommen. Wodurch ist das Unglück des Malaysia-Airlines-Flugs vom März 2014 vor allem bekannt?",
-      "sourceTitle": "Neue Suche nach Flug MH370 gestartet",
-      "topic": "Luftfahrträtsel MH370",
-      "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html"
-    },
-    {
-      "answers": [
-        "Es handelt sich um die erste zivile Hinrichtung in den USA seit 65 Jahren, die von einem Bundesstaat vollstreckt wird.",
-        "Die Strafe wäre die erste US-Exekution überhaupt, die nicht per Giftspritze, sondern per Erschießungskommando erfolgt.",
-        "Es wäre die erste Militärverurteilung in den USA seit 65 Jahren, bei der keine Berufung möglich ist.",
-        "Es wäre die erste Militärhinrichtung in den USA seit 65 Jahren und zugleich die erste Exekution durch ein US-Militär-Erschießungskommando seit dem Zweiten Weltkrieg."
-      ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-03",
-      "event": "Hinrichtung von Nidal Hasan",
+      "editionDate": "2026-12-06",
+      "event": "Absturz eines US-F-16 bei Hormus",
       "eventDate": "",
-      "explanation": "Der Bericht erklärt den historischen Ausnahmecharakter dieser angekündigten Militärhinrichtung. Entscheidend ist die Kombination aus langer Pause und der besonderen Form der Vollstreckung.",
-      "id": "news_98232f9d-514a-49bd-9722-1ca50ea9edba",
-      "published": "2026-12-03T06:35:43.375000+01:00",
-      "question": "Was macht die vom US-Militär für den 5. Dezember 2026 angekündigte Strafe gegen Nidal Hasan historisch besonders?",
-      "sourceTitle": "US-Berufungsgericht erlaubt Militärhinrichtung",
-      "topic": "US-Militärjustiz",
-      "url": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html"
-    },
-    {
-      "answers": [
-        "Der internationale Flughafen der Stadt",
-        "Ein Hafenlager für Öl",
-        "Das Gebäude der saudi-arabischen Börse",
-        "Der Al-Faisalijah-Wolkenkratzer"
-      ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-07",
-      "event": "Huthi-Angriff auf Riad",
-      "eventDate": "",
-      "explanation": "Nach Angaben des Berichts traf eine Drohne den markanten Al-Faisalijah-Turm in Riad. Solche Angriffe sind bedeutend, weil sie die regionale Spannungseskalation und die Verwundbarkeit ziviler Ziele zeigen.",
-      "id": "news_3692cf8e-e648-4c3a-9a85-b17dd2fbf31b",
-      "published": "2026-12-06T20:08:47.163000+01:00",
-      "question": "Was wurde laut Bericht in Riad im Dezember 2026 von einem Angriff getroffen?",
-      "sourceTitle": "Huthi-Miliz beschießt Wolkenkratzer in Riad",
-      "topic": "Sicherheit am Golf",
-      "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
+      "explanation": "Der Fall zeigt, wie schnell militärische Zwischenfälle in einer ohnehin angespannten Region internationale Aufmerksamkeit erzeugen. Zugleich macht er deutlich, dass die Ursache zunächst unklar blieb und deshalb eine Untersuchung eingeleitet wurde.",
+      "id": "news_8ce8ec7b-00cd-4725-b091-9a3f67219e6f",
+      "published": "2026-12-05T16:57:47.184000+01:00",
+      "question": "Anfang Dezember 2026 stürzte über der Straße von Hormus ein US-Kampfflugzeug ab. Wie wurde der Pilot nach Angaben des US-Zentralkommandos gerettet?",
+      "sourceTitle": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
+      "topic": "Militärischer Zwischenfall",
+      "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"
     }
   ],
   "period": "month",
   "start": "2026-12-01",
-  "through": "2026-12-10"
+  "through": "2026-12-11"
 }

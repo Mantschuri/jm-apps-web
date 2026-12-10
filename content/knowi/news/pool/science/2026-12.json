@@ -53,6 +53,33 @@
       "subtopic": "medicine",
       "topic": "Organspende und gesetzliche Zustimmung",
       "url": "https://www.tagesschau.de/inland/gesellschaft/organspende-widerspruchsloesung-102.html"
+    },
+    {
+      "answers": [
+        "Für ihre Forschung zur Optogenetik.",
+        "Für die Entdeckung eines neuen Impfstoffs.",
+        "Für die Entwicklung eines Krebstests.",
+        "Für die Erfindung der Genschere CRISPR."
+      ],
+      "aspect": "prize_reason",
+      "canonicalId": "knowi_news_6aa6a433_ff44_5d86_9e0d_da017360df2f",
+      "category": "science",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-11",
+      "event": "Nobelpreisverleihung 2026",
+      "eventDate": "",
+      "explanation": "Im Text steht, dass Hegemann, Nagel und Deisseroth für ihre Forschung im Bereich der Optogenetik ausgezeichnet wurden – einer Methode, mit der sich Zellen mit Hilfe von Licht an- oder abschalten lassen.",
+      "family": "nobel_medicine",
+      "id": "news_6aa6a433-ff44-5d86-9e0d-da017360df2f",
+      "newsOrigin": "news_0dae510f-d5d4-4fe1-813b-d03765297e93",
+      "published": "2026-12-10T19:26:09.013000+01:00",
+      "question": "Wofür wurden Peter Hegemann, Georg Nagel und Karl Deisseroth mit dem Medizin-Nobelpreis 2026 geehrt?",
+      "sourceTitle": "Verleihung der Nobelpreise - auch zwei Deutsche geehrt",
+      "subject": "optogenetics",
+      "subtopic": "medicine",
+      "topic": "Optogenetik",
+      "url": "https://www.tagesschau.de/wissen/forschung/nobelpreise-in-stockholm-und-oslo-verliehen-100.html"
     }
   ]
 }

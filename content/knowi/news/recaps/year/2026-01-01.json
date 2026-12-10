@@ -1,6 +1,6 @@
 {
-  "available": 110,
-  "editions": 11,
+  "available": 120,
+  "editions": 12,
   "items": [
     {
       "answers": [
@@ -156,22 +156,22 @@
     },
     {
       "answers": [
-        "Dass die NATO künftig keine Rolle mehr in Europa spielen werde.",
-        "Dass die Ukraine keine strategischen Ziele gegen Russland verfolgen dürfe.",
-        "Dass der Krieg bereits diplomatisch beendet worden sei.",
-        "Dass die aktuelle Lage eine besonders gefährliche Phase für die NATO und ihre Partnerländer sei."
+        "Auf eine Rückkehr zur 35-Stunden-Woche in allen Werken.",
+        "Auf die Schließung aller deutschen Standorte.",
+        "Auf längere Arbeitszeiten bei gleichzeitigem Verzicht auf Werksschließungen.",
+        "Auf eine komplette Auslagerung der Produktion ins Ausland."
       ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-05",
-      "event": "Warnung vor Eskalation im Ukraine-Krieg",
+      "correctIndex": 2,
+      "editionDate": "2026-12-11",
+      "event": "Mercedes-Zukunftspaket",
       "eventDate": "",
-      "explanation": "Breuer betonte, die Lage sei hochgefährlich und könne auch Partnerländer betreffen, wenn Angriffe auf Schiffe oder andere Ziele weiter eskalieren. Er forderte deshalb, dass die NATO schneller handeln müsse.",
-      "id": "news_6a87ff7f-58aa-417d-a73c-5b23745a70d8",
-      "published": "2026-12-04T17:07:03.256000+01:00",
-      "question": "Wovor warnte General Carsten Breuer Anfang Dezember 2026 im Zusammenhang mit dem Krieg Russlands gegen die Ukraine?",
-      "sourceTitle": "\"Gefährlichste Phase in meinen 42 Jahren als Soldat\"",
-      "topic": "NATO-Sicht auf die Sicherheitslage",
-      "url": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html"
+      "explanation": "Die Einigung verbindet höhere Arbeitszeit mit dem Ziel, die deutschen Werke zu sichern. Solche Tarifpakete sind relevant, weil sie Beschäftigung, Kosten und Standortpolitik miteinander verknüpfen.",
+      "id": "news_6fedc8fb-0cf7-4a73-9827-033e8ec8efda",
+      "published": "2026-12-10T19:33:30.722000+01:00",
+      "question": "Worauf einigte sich Mercedes-Benz im Dezember 2026 mit der IG Metall?",
+      "sourceTitle": "Lohnverzicht und kleinerer Vorstand bei Mercedes",
+      "topic": "Arbeitszeit bei Mercedes-Benz",
+      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/mercedes-gewerkschaft-tarifeinigung-100.html"
     },
     {
       "answers": [
@@ -195,5 +195,5 @@
   ],
   "period": "year",
   "start": "2026-01-01",
-  "through": "2026-12-10"
+  "through": "2026-12-11"
 }

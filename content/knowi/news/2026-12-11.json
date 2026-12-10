@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "answers": [
+        "Für die Entwicklung von Impfstoffen gegen seltene Infektionskrankheiten.",
+        "Für ihre Forschung zur Optogenetik, mit der sich Zellen per Licht an- und abschalten lassen.",
+        "Für die Entdeckung eines neuen Teilchens in der Quantenphysik.",
+        "Für die Züchtung besonders widerstandsfähiger Nutzpflanzen."
+      ],
+      "correctIndex": 1,
+      "event": "Nobelpreisverleihung 2026",
+      "eventDate": "",
+      "explanation": "Die Auszeichnung würdigt eine Methode, die die Zellsteuerung mit Licht möglich macht und heute in der Neuro- und Zellbiologie wichtig ist. So wird Grundlagenforschung für die Medizin praktisch nutzbar.",
+      "id": "news_0dae510f-d5d4-4fe1-813b-d03765297e93",
+      "published": "2026-12-10T19:26:09.013000+01:00",
+      "question": "Am 10. Dezember 2026 wurden in Stockholm Nobelpreise verliehen. Wofür erhielten Peter Hegemann, Georg Nagel und Karl Deisseroth den Medizin-Nobelpreis?",
+      "sourceTitle": "Verleihung der Nobelpreise - auch zwei Deutsche geehrt",
+      "topic": "Optogenetik",
+      "url": "https://www.tagesschau.de/wissen/forschung/nobelpreise-in-stockholm-und-oslo-verliehen-100.html"
+    },
+    {
+      "answers": [
+        "Weil ein Mitgliedstaat eine technische Panne an den Abstimmungssystemen meldete.",
+        "Weil das Europäische Parlament die Debatte komplett abgebrochen hatte.",
+        "Weil Spanien wegen der politischen Lage keine verbindliche Verhandlungslinie mittragen konnte.",
+        "Weil die Kommission neue EU-Mitglieder zuerst aufnehmen wollte."
+      ],
+      "correctIndex": 2,
+      "event": "EU-Haushalt vertagt",
+      "eventDate": "",
+      "explanation": "Die Verschiebung hing nicht an der Finanzsumme, sondern an den verfassungsrechtlichen Grenzen einer geschäftsführenden spanischen Regierung. Solche Details zeigen, wie nationale Politik EU-Beschlüsse verzögern kann.",
+      "id": "news_1992a3e8-9ec0-4934-a475-a97f3e05f3b6",
+      "published": "2026-12-10T15:26:52.497000+01:00",
+      "question": "Warum verschob die EU im Dezember 2026 die Entscheidung über den nächsten mehrjährigen Haushalt auf das kommende Jahr?",
+      "sourceTitle": "EU verschiebt Gipfel zu Haushalt",
+      "topic": "Mehrjähriger EU-Haushalt",
+      "url": "https://www.tagesschau.de/ausland/europa/eu-gipfel-verschoben-100.html"
+    },
+    {
+      "answers": [
+        "Er hob alle Steuern bis Jahresende an.",
+        "Er löste den Landtag sofort auf.",
+        "Er führte eine bundesweite Schuldenbremse ein.",
+        "Er verhängte eine Haushaltssperre und stoppte viele neue Ausgaben."
+      ],
+      "correctIndex": 3,
+      "event": "Haushaltssperre Sachsen-Anhalt",
+      "eventDate": "",
+      "explanation": "Mit einer Haushaltssperre dürfen nur noch zwingende Ausgaben geleistet werden. Das ist ein Instrument, um in finanziell angespannten Situationen die Kontrolle über den Etat zu behalten.",
+      "id": "news_1eb7b731-d843-430a-a4f1-db6286f56f19",
+      "published": "2026-12-10T16:24:56.613000+01:00",
+      "question": "Was ordnete der Finanzminister der neuen AfD-Regierung in Sachsen-Anhalt am 10. Dezember 2026 an?",
+      "sourceTitle": "Sachsen-Anhalts Finanzminister erlässt Haushaltssperre",
+      "topic": "Sparen im Landeshaushalt",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html"
+    },
+    {
+      "answers": [
+        "Die feste Einspeisevergütung für neue kleine Solaranlagen bleibt vorerst erhalten.",
+        "Alle Förderungen für Wind- und Solarstrom werden sofort gestrichen.",
+        "Nur Atomstrom erhält künftig staatliche Garantien.",
+        "Die Netzanschlüsse für Erneuerbare werden komplett privatisiert."
+      ],
+      "correctIndex": 0,
+      "event": "EEG-Reform beschlossen",
+      "eventDate": "",
+      "explanation": "Die Reform soll den Ausbau stärker am Markt ausrichten, lässt aber zentrale Förderinstrumente zunächst bestehen. Das ist wichtig, weil Förderregeln direkt beeinflussen, wie schnell sich Solar- und Windkraft wirtschaftlich rechnen.",
+      "id": "news_2309f8d2-7950-4236-9af5-a99ed8c13122",
+      "published": "2026-12-10T17:09:05.682000+01:00",
+      "question": "Was hat der Bundestag im Dezember 2026 bei der Reform der Ökostromförderung beschlossen?",
+      "sourceTitle": "Neue Regeln für Wind- und Solarstrom beschlossen",
+      "topic": "Ökostromförderung",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/bundestag-beschliesst-reform-oekostromfoerderung-100.html"
+    },
+    {
+      "answers": [
+        "Die Konferenz wurde vollständig per Video ohne Politiker durchgeführt.",
+        "Zum ersten Mal nahm ein neu gewählter AfD-Ministerpräsident an dem Treffen der Länderchefs teil.",
+        "Es ging ausschließlich um Sportförderung der Länder.",
+        "Alle Teilnehmer beschlossen gemeinsam eine Verfassungsänderung."
+      ],
+      "correctIndex": 1,
+      "event": "Ministerpräsidentenkonferenz mit AfD-Beteiligung",
+      "eventDate": "",
+      "explanation": "Die Sitzung zeigte, wie schwierig der Umgang mit einer AfD-geführten Landesregierung für andere demokratische Akteure ist. Der Streit drehte sich dabei nicht um ein einzelnes Sachthema, sondern um politische Normalisierung.",
+      "id": "news_5b5fcd60-5363-4315-8144-3afa37bd7ec9",
+      "published": "2026-12-10T21:54:11.387000+01:00",
+      "question": "Was machte die Ministerpräsidentenkonferenz am 10. Dezember 2026 besonders heikel?",
+      "sourceTitle": "Die Länder üben den neuen Spagat",
+      "topic": "Politischer Umgang mit der AfD",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-siegmund-100.html"
+    },
+    {
+      "answers": [
+        "Auf eine Rückkehr zur 35-Stunden-Woche in allen Werken.",
+        "Auf die Schließung aller deutschen Standorte.",
+        "Auf längere Arbeitszeiten bei gleichzeitigem Verzicht auf Werksschließungen.",
+        "Auf eine komplette Auslagerung der Produktion ins Ausland."
+      ],
+      "correctIndex": 2,
+      "event": "Mercedes-Zukunftspaket",
+      "eventDate": "",
+      "explanation": "Die Einigung verbindet höhere Arbeitszeit mit dem Ziel, die deutschen Werke zu sichern. Solche Tarifpakete sind relevant, weil sie Beschäftigung, Kosten und Standortpolitik miteinander verknüpfen.",
+      "id": "news_6fedc8fb-0cf7-4a73-9827-033e8ec8efda",
+      "published": "2026-12-10T19:33:30.722000+01:00",
+      "question": "Worauf einigte sich Mercedes-Benz im Dezember 2026 mit der IG Metall?",
+      "sourceTitle": "Lohnverzicht und kleinerer Vorstand bei Mercedes",
+      "topic": "Arbeitszeit bei Mercedes-Benz",
+      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/mercedes-gewerkschaft-tarifeinigung-100.html"
+    },
+    {
+      "answers": [
+        "Die Molkereien kommen fast vollständig ohne Wasser aus und recyceln alles vor Ort.",
+        "Der Wasserverbrauch ist gesetzlich auf wenige Liter pro Tonne Milch begrenzt.",
+        "Die Betriebe nutzen ausschließlich Regenwasser und keine Brunnen mehr.",
+        "Viele Betriebe entnehmen im Jahr ungefähr so viel Grundwasser wie eine Kleinstadt verbraucht."
+      ],
+      "correctIndex": 3,
+      "event": "Recherche zum Wasserverbrauch der Molkereien in Bayern",
+      "eventDate": "",
+      "explanation": "Die Recherche macht sichtbar, dass industrielle Produktion bei Wasser oft auf eine knappe Ressource zugreift, während die Nutzung für die Öffentlichkeit wenig transparent bleibt. Das ist relevant, weil Grundwasser in Trockenphasen besonders unter Druck steht.",
+      "id": "news_85a3af0b-fc48-4a02-baf0-c30b9ca8e20f",
+      "published": "2026-12-10T16:00:11.833000+01:00",
+      "question": "Was zeigt die BR- und SZ-Recherche im Dezember 2026 über den Wasserverbrauch vieler bayerischer Molkereien?",
+      "sourceTitle": "Hoher Verbrauch, wenig Transparenz",
+      "topic": "Wasserverbrauch und Ressourcennutzung",
+      "url": "https://www.tagesschau.de/investigativ/br-recherche/molkereien-wasserverbrauch-100.html"
+    },
+    {
+      "answers": [
+        "Regenbogenflaggen an Schulen sollen entfernt und durch die Deutschlandfahne ersetzt werden.",
+        "Alle Universitäten sollen sofort ihre Auslandsprogramme einstellen.",
+        "An Schulen soll nur noch Online-Unterricht ohne Lehrkräfte stattfinden.",
+        "Kulturförderung soll ausschließlich an private Musikschulen gehen."
+      ],
+      "correctIndex": 0,
+      "event": "AfD-Pläne für Schulen und Hochschulen in Sachsen-Anhalt",
+      "eventDate": "",
+      "explanation": "Der Bericht beschreibt ein politisches Symbolprojekt, das Schulen stark ideologisch prägen würde. Solche Entscheidungen sind relevant, weil sie den Umgang mit Vielfalt, staatlichen Symbolen und Bildungsinhalten beeinflussen.",
+      "id": "news_a2b5b399-d238-4734-b15d-d5db379b50a7",
+      "published": "2026-12-10T15:04:52.886000+01:00",
+      "question": "Was gehört laut Bericht im Dezember 2026 zu den ersten Plänen der AfD-Landesregierung in Sachsen-Anhalt im Bildungsbereich?",
+      "sourceTitle": "AfD-Pläne für Bildung, Wissenschaft und Kultur lösen Sorgen und Kritik aus",
+      "topic": "Bildung und Kulturpolitik",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/kultur-wissenschaft-vorhaben-afd-sonderklassen,bildung-akt-102.html"
+    },
+    {
+      "answers": [
+        "Eine Geldstrafe ohne Freiheitsentzug.",
+        "Eine Haftstrafe von 13 Jahren.",
+        "Die Einstellung des Verfahrens wegen Verjährung.",
+        "Ein Berufsverbot ohne weitere Strafe."
+      ],
+      "correctIndex": 1,
+      "event": "Staatsanwaltschaft fordert Haftstrafe im Wirecard-Prozess",
+      "eventDate": "",
+      "explanation": "Die Forderung markiert einen zentralen Moment im langjährigen Wirecard-Verfahren. Der Fall ist relevant, weil er für Bilanzbetrug, Marktmanipulation und die Aufarbeitung eines großen deutschen Wirtschaftsskandals steht.",
+      "id": "news_cdfd2769-cda9-4bfc-b8e7-839bf6a136d0",
+      "published": "2026-12-10T17:29:28.287000+01:00",
+      "question": "Was forderte die Staatsanwaltschaft im Dezember 2026 im Wirecard-Prozess gegen Markus Braun?",
+      "sourceTitle": "Anklage fordert 13 Jahre für Ex-Manager Braun",
+      "topic": "Wirecard-Skandal",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html"
+    },
+    {
+      "answers": [
+        "Sie will sofort als Präsidentin des Europäischen Parlaments kandidieren.",
+        "Sie kündigte an, nach 2029 das Amt des Bundespräsidenten zu übernehmen.",
+        "Sie will keine dritte Amtszeit als EU-Kommissionspräsidentin anstreben.",
+        "Sie plant, dauerhaft in die deutsche Innenpolitik zurückzukehren."
+      ],
+      "correctIndex": 2,
+      "event": "Von der Leyen kündigt Ende nach zweiter Amtszeit an",
+      "eventDate": "",
+      "explanation": "Von der Leyen machte deutlich, dass sie nach zwei Amtszeiten aufhören will. Das ist relevant, weil die Frage nach ihrer Nachfolge die Richtung der EU-Kommission frühzeitig beeinflussen kann.",
+      "id": "news_d6743919-2183-472a-8714-a44136fdea66",
+      "published": "2026-12-10T21:43:01.795000+01:00",
+      "question": "Was sagte Ursula von der Leyen im Dezember 2026 über ihre politische Zukunft nach der laufenden Amtszeit?",
+      "sourceTitle": "Von der Leyen will keine dritte Amtszeit",
+      "topic": "EU-Spitzenpolitik",
+      "url": "https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html"
+    }
+  ],
+  "validFrom": "2026-12-11T00:00:00+01:00",
+  "validUntil": "2026-12-12T00:00:00+01:00"
+}
