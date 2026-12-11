@@ -1,6 +1,6 @@
 {
-  "available": 50,
-  "editions": 5,
+  "available": 60,
+  "editions": 6,
   "items": [
     {
       "answers": [
@@ -61,22 +61,22 @@
     },
     {
       "answers": [
-        "Der Niedriglohnsektor ist deutlich gewachsen, weil der Mindestlohn gesunken ist.",
-        "Der Anteil von Niedriglohnjobs blieb unverändert, obwohl die Löhne in allen Branchen gleich stark stiegen.",
-        "Der Niedriglohnsektor verschwand nahezu vollständig, weil nur noch Vollzeitstellen darunter fallen.",
-        "Der Niedriglohnsektor ist geschrumpft, auch weil der gesetzliche Mindestlohn gestiegen ist."
+        "Er will auf dem Parteitag im Januar nicht erneut für den Parteivorsitz kandidieren.",
+        "Er will bei der nächsten Bundestagswahl als Kanzlerkandidat antreten.",
+        "Er will die SPD-Fraktion im Bundestag dauerhaft verlassen.",
+        "Er will künftig nur noch das Amt des Bundespräsidenten anstreben."
       ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-08",
-      "event": "Schrumpfender Niedriglohnsektor",
+      "correctIndex": 0,
+      "editionDate": "2026-12-12",
+      "event": "Klingbeil verzichtet auf SPD-Vorsitz",
       "eventDate": "",
-      "explanation": "Der Bericht verbindet den Rückgang mit dem höheren gesetzlichen Mindestlohn. Das zeigt, wie Mindestlohnerhöhungen das Lohngefüge nach oben verschieben können.",
-      "id": "news_13fe0fc0-e1ea-48f7-944f-bf86653ba0b0",
-      "published": "2026-12-07T11:09:40.492000+01:00",
-      "question": "Welche Entwicklung beschreibt die Meldung zum Niedriglohnsektor in Deutschland im Dezember 2026 am besten?",
-      "sourceTitle": "Niedriglohnsektor in Deutschland schrumpft",
-      "topic": "Arbeitsmarkt und Mindestlohn",
-      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/niedriglohnsektor-deutschland-gehalt-100.html"
+      "explanation": "Klingbeil kündigte an, beim Parteitag im Januar nicht wieder für den Vorsitz zu kandidieren. Die SPD stellt sich damit personell neu auf, nachdem auch an anderer Stelle Führungsposten neu besetzt werden.",
+      "id": "news_69fdbb25-1f67-4ffc-bd16-8c9708d13934",
+      "published": "2026-12-11T19:45:03.537000+01:00",
+      "question": "Wofür ist Lars Klingbeil im Dezember 2026 bei der SPD nach eigener Aussage nicht mehr angetreten?",
+      "sourceTitle": "Klingbeil kandidiert nicht wieder als SPD-Chef",
+      "topic": "SPD-Führung im Januar 2027",
+      "url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html"
     },
     {
       "answers": [
@@ -99,25 +99,6 @@
     },
     {
       "answers": [
-        "Es war das Kleid ihrer Krönung als Prinzessin von Wales.",
-        "Sie trug es bei ihrer Hochzeit mit Prinz Charles.",
-        "Es war ein Sportoutfit, das sie bei einem Wohltätigkeitslauf trug.",
-        "Diana trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand."
-      ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-10",
-      "event": "Diana-Kleid erzielt Rekordpreis",
-      "eventDate": "",
-      "explanation": "Das sogenannte „Rachekleid“ wurde berühmt, weil Diana es trug, nachdem Charles' Untreue öffentlich geworden war. Der Fall zeigt, wie Mode zu einem politischen und medialen Symbol werden kann.",
-      "id": "news_a6e436cb-c632-41ac-b7fa-e9efd24f246e",
-      "published": "2026-12-09T18:51:57.283000+01:00",
-      "question": "Im Dezember 2026 wurde ein berühmtes Kleid von Prinzessin Diana versteigert. Wodurch wurde dieses Kleid vor allem bekannt?",
-      "sourceTitle": "7,2 Millionen für Kleid von Prinzessin Diana",
-      "topic": "Prinzessin Diana",
-      "url": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html"
-    },
-    {
-      "answers": [
         "Die Maschine verschwand mit 239 Menschen an Bord vom Radar und blieb bis heute nur teilweise aufgeklärt.",
         "Die Maschine landete notfalls in Australien, bevor sie aus dem Verkehr gezogen wurde.",
         "Das Flugzeug geriet in einen planmäßigen Sturmflug über dem Indischen Ozean und wurde danach geborgen.",
@@ -134,6 +115,25 @@
       "sourceTitle": "Neue Suche nach Flug MH370 gestartet",
       "topic": "Luftfahrträtsel MH370",
       "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html"
+    },
+    {
+      "answers": [
+        "Es war das Kleid ihrer Krönung als Prinzessin von Wales.",
+        "Sie trug es bei ihrer Hochzeit mit Prinz Charles.",
+        "Es war ein Sportoutfit, das sie bei einem Wohltätigkeitslauf trug.",
+        "Diana trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-10",
+      "event": "Diana-Kleid erzielt Rekordpreis",
+      "eventDate": "",
+      "explanation": "Das sogenannte „Rachekleid“ wurde berühmt, weil Diana es trug, nachdem Charles' Untreue öffentlich geworden war. Der Fall zeigt, wie Mode zu einem politischen und medialen Symbol werden kann.",
+      "id": "news_a6e436cb-c632-41ac-b7fa-e9efd24f246e",
+      "published": "2026-12-09T18:51:57.283000+01:00",
+      "question": "Im Dezember 2026 wurde ein berühmtes Kleid von Prinzessin Diana versteigert. Wodurch wurde dieses Kleid vor allem bekannt?",
+      "sourceTitle": "7,2 Millionen für Kleid von Prinzessin Diana",
+      "topic": "Prinzessin Diana",
+      "url": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html"
     },
     {
       "answers": [
@@ -175,25 +175,25 @@
     },
     {
       "answers": [
-        "Sie blieb wegen Sanierungsarbeiten komplett geschlossen und konnte deshalb keinen einzigen Gast empfangen.",
-        "Sie zog knapp 32.000 Besucherinnen und Besucher an und wurde damit zur erfolgreichsten Sonderausstellung seit Eröffnung des Museums.",
-        "Sie war die erste Ausstellung des Museums, die nur digital und ohne Originale gezeigt wurde.",
-        "Sie fand ausschließlich für Schulklassen statt und war für die Allgemeinheit nicht zugänglich."
+        "Die erlaubte Menge wird auf zwei Stangen mit 400 Zigaretten gesenkt.",
+        "Die erlaubte Menge bleibt unverändert bei vier Stangen mit 800 Zigaretten.",
+        "Die erlaubte Menge wird auf eine Stange mit 200 Zigaretten gesenkt.",
+        "Die Mitnahme von Zigaretten aus anderen EU-Staaten wird komplett verboten."
       ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-09",
-      "event": "Rembrandt-Schau in Gotha bricht Besucherrekord",
+      "correctIndex": 2,
+      "editionDate": "2026-12-12",
+      "event": "EU verschärft Zigaretten-Mitnahme",
       "eventDate": "",
-      "explanation": "Die Ausstellung verband Originale, Forschung und eine erzählerische Kuratierung so erfolgreich, dass sie einen Besucherrekord aufstellte. Das zeigt, wie stark gute Vermittlung das Interesse an Kunst und Kunstgeschichte erhöhen kann.",
-      "id": "news_3d0485f2-cc9f-4d73-b977-0ab21ecdc6d2",
-      "published": "2026-12-08T14:30:01.507000+01:00",
-      "question": "Womit wurde die Rembrandt-Ausstellung in Gotha Anfang Dezember 2026 zum Rekordfall?",
-      "sourceTitle": "Ausstellung in Gotha zu Rembrandt erzielt Besucherrekord",
-      "topic": "Museen und Ausstellungen",
-      "url": "https://www.mdr.de/nachrichten/thueringen/west-thueringen/gotha/ausstellung-besucher-rekord,rembrandt-schau-kultur-news-100.html"
+      "explanation": "Die Minister einigten sich darauf, die persönliche Freimenge deutlich zu senken. Das soll sogenannte Zigarettentouren unattraktiver machen und grenzüberschreitenden Schmuggel erschweren.",
+      "id": "news_48cc8efa-5a94-46a1-bd57-3a5b456b6f5b",
+      "published": "2026-12-11T16:29:35.638000+01:00",
+      "question": "Was haben die EU-Finanzminister im Dezember 2026 bei der privaten Zigaretten-Mitnahme aus dem EU-Ausland nach Deutschland beschlossen?",
+      "sourceTitle": "EU will \"Zigarettentourismus\" einschränken",
+      "topic": "EU-Freimengen für mitgebrachte Zigaretten",
+      "url": "https://www.tagesschau.de/ausland/europa/zigaretten-freimenge-100.html"
     }
   ],
   "period": "week",
   "start": "2026-12-07",
-  "through": "2026-12-11"
+  "through": "2026-12-12"
 }

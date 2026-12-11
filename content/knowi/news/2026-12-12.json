@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "answers": [
+        "Die erlaubte Menge wird auf zwei Stangen mit 400 Zigaretten gesenkt.",
+        "Die erlaubte Menge bleibt unverändert bei vier Stangen mit 800 Zigaretten.",
+        "Die erlaubte Menge wird auf eine Stange mit 200 Zigaretten gesenkt.",
+        "Die Mitnahme von Zigaretten aus anderen EU-Staaten wird komplett verboten."
+      ],
+      "correctIndex": 2,
+      "event": "EU verschärft Zigaretten-Mitnahme",
+      "eventDate": "",
+      "explanation": "Die Minister einigten sich darauf, die persönliche Freimenge deutlich zu senken. Das soll sogenannte Zigarettentouren unattraktiver machen und grenzüberschreitenden Schmuggel erschweren.",
+      "id": "news_48cc8efa-5a94-46a1-bd57-3a5b456b6f5b",
+      "published": "2026-12-11T16:29:35.638000+01:00",
+      "question": "Was haben die EU-Finanzminister im Dezember 2026 bei der privaten Zigaretten-Mitnahme aus dem EU-Ausland nach Deutschland beschlossen?",
+      "sourceTitle": "EU will \"Zigarettentourismus\" einschränken",
+      "topic": "EU-Freimengen für mitgebrachte Zigaretten",
+      "url": "https://www.tagesschau.de/ausland/europa/zigaretten-freimenge-100.html"
+    },
+    {
+      "answers": [
+        "Die Pflegeversicherung soll komplett privatisiert werden.",
+        "Pflegeleistungen sollen nur noch für Menschen über 80 Jahre gelten.",
+        "Die Beiträge sollen sofort und dauerhaft für alle deutlich gesenkt werden.",
+        "Die Finanzen der Pflegeversicherung sollen stabilisiert und weitere Beitragserhöhungen vermieden werden."
+      ],
+      "correctIndex": 3,
+      "event": "Pflegeversicherung reformiert",
+      "eventDate": "",
+      "explanation": "Der Beschluss reagiert auf steigende Ausgaben und Lücken in der Pflegeversicherung. Ziel ist zunächst, das System finanziell zu stabilisieren; ein zweiter Reformteil soll später Strukturfragen angehen.",
+      "id": "news_146755b2-a55f-43d2-8c5c-d6ce62246735",
+      "published": "2026-12-11T17:40:45.138000+01:00",
+      "question": "Was ist mit dem im Dezember 2026 beschlossenen ersten Teil der Pflegereform vor allem beabsichtigt?",
+      "sourceTitle": "Wer künftig mehr zahlen soll",
+      "topic": "Stabilisierung der Pflegeversicherung",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html"
+    },
+    {
+      "answers": [
+        "Er will auf dem Parteitag im Januar nicht erneut für den Parteivorsitz kandidieren.",
+        "Er will bei der nächsten Bundestagswahl als Kanzlerkandidat antreten.",
+        "Er will die SPD-Fraktion im Bundestag dauerhaft verlassen.",
+        "Er will künftig nur noch das Amt des Bundespräsidenten anstreben."
+      ],
+      "correctIndex": 0,
+      "event": "Klingbeil verzichtet auf SPD-Vorsitz",
+      "eventDate": "",
+      "explanation": "Klingbeil kündigte an, beim Parteitag im Januar nicht wieder für den Vorsitz zu kandidieren. Die SPD stellt sich damit personell neu auf, nachdem auch an anderer Stelle Führungsposten neu besetzt werden.",
+      "id": "news_69fdbb25-1f67-4ffc-bd16-8c9708d13934",
+      "published": "2026-12-11T19:45:03.537000+01:00",
+      "question": "Wofür ist Lars Klingbeil im Dezember 2026 bei der SPD nach eigener Aussage nicht mehr angetreten?",
+      "sourceTitle": "Klingbeil kandidiert nicht wieder als SPD-Chef",
+      "topic": "SPD-Führung im Januar 2027",
+      "url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html"
+    },
+    {
+      "answers": [
+        "Alle Probleme der SPD lassen sich vor allem durch neue Gesichter lösen.",
+        "Die SPD sollte lieber auf mehr Emotionen und bessere Ansprache setzen als nur auf Personalwechsel.",
+        "Die SPD müsse aus der Regierung austreten, um wieder glaubwürdig zu werden.",
+        "Die Partei sollte künftig ganz ohne Parteivorsitz organisiert werden."
+      ],
+      "correctIndex": 1,
+      "event": "Kühnert warnt vor Personaldebatten",
+      "eventDate": "",
+      "explanation": "Kühnert hält einen bloßen Personalwechsel nicht für ausreichend. Er betont, die SPD müsse Menschen anders erreichen und politisch überzeugender ansprechen.",
+      "id": "news_6357ec65-364e-4b96-a0a2-9a8fb07e8a6c",
+      "published": "2026-12-11T17:43:48.667000+01:00",
+      "question": "Welche Grundidee vertritt Kevin Kühnert in seinem Dezember-Interview zur Erneuerung der SPD?",
+      "sourceTitle": "Kühnert glaubt nicht an \"Zauberfaktor des Personalwechsels\"",
+      "topic": "SPD und die Wirkung von Personalwechseln",
+      "url": "https://www.tagesschau.de/inland/spd-kuehnert-interview-100.html"
+    },
+    {
+      "answers": [
+        "Die Wahl soll künftig nur noch per Los entschieden werden.",
+        "Nur die Regierungsfraktionen sollen den Ministerpräsidenten bestimmen dürfen.",
+        "Die Abstimmung soll öffentlich statt geheim stattfinden.",
+        "Die Wahl des Ministerpräsidenten soll ganz vom Landtag auf den Bundesrat übertragen werden."
+      ],
+      "correctIndex": 2,
+      "event": "CDU fordert offene Ministerpräsidentenwahl",
+      "eventDate": "",
+      "explanation": "Borchert will die geheime Wahl abschaffen, damit Abgeordnete ihre Entscheidung offen zeigen. Der Vorstoß zielt darauf, spätere Spekulationen über abweichende Stimmen zu vermeiden.",
+      "id": "news_0a4b446b-2389-43e0-adad-fd42c8a3ec61",
+      "published": "2026-12-11T14:21:06.866000+01:00",
+      "question": "Welche Änderung an der Wahl des Ministerpräsidenten von Sachsen-Anhalt hat CDU-Politiker Carsten Borchert im Dezember 2026 vorgeschlagen?",
+      "sourceTitle": "CDU-Politiker wirbt für Ende der geheimen Abstimmung",
+      "topic": "Geheime Wahl des Ministerpräsidenten in Sachsen-Anhalt",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-stimmen-siegmund-100.html"
+    },
+    {
+      "answers": [
+        "Zu einem reinen Museum für die Geschichte des E-Autos.",
+        "Zu einem Logistikzentrum für den weltweiten Fahrzeugexport.",
+        "Zu einer Ausbildungsstätte ausschließlich für Lackierarbeiten.",
+        "Zu einem Forschungs- und Entwicklungsstandort für Halbleiter und Chips."
+      ],
+      "correctIndex": 3,
+      "event": "VW baut Halbleiterstandort Dresden auf",
+      "eventDate": "",
+      "explanation": "VW will in Dresden künftig eigene Chips entwickeln, die auf die Software des Konzerns zugeschnitten sind. Das ist für die Autoindustrie wichtig, weil Halbleiter immer mehr Funktionen im Fahrzeug steuern.",
+      "id": "news_60eb9f3e-e8e5-4f0d-ab16-e14d66a413be",
+      "published": "2026-12-11T16:15:00.188000+01:00",
+      "question": "Wozu will Volkswagen die Gläserne Manufaktur in Dresden ab den 2030er Jahren umbauen?",
+      "sourceTitle": "VW will eigene Chips in Dresden entwickeln",
+      "topic": "Eigene Chipentwicklung für Autos",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/vw-dresden-halbleiter-100.html"
+    },
+    {
+      "answers": [
+        "Sie dürfen dort grundsätzlich nicht mehr als Teams antreten, Einzelsportler können aber als neutrale Athleten starten.",
+        "Sie dürfen weiterhin als Nationalteams antreten, müssen aber auf Werbung ihrer Verbände verzichten.",
+        "Sie dürfen nur noch in Hallenwettbewerben starten, im Freien aber nicht mehr.",
+        "Sie werden aus allen internationalen Wettbewerben weltweit ausgeschlossen."
+      ],
+      "correctIndex": 0,
+      "event": "EU-Sanktionen gegen russische Teams",
+      "eventDate": "",
+      "explanation": "Die EU koppelt die Sportmaßnahmen an ihre Russland-Sanktionen und untersagt Mannschaften aus Russland Wettbewerbe in der EU. Für Einzelsportler gibt es eine eng begrenzte Ausnahme, wenn sie neutral antreten.",
+      "id": "news_7eba71ef-d983-4cfc-b0e4-bc4849025b11",
+      "published": "2026-12-11T19:47:14.909000+01:00",
+      "question": "Im Dezember 2026 verschärfte die EU ihre Russland-Sanktionen auch im Sport. Was ändert sich für russische Mannschaften bei Wettbewerben in der EU?",
+      "sourceTitle": "EU verbannt russische Teams aus Sportwettbewerben",
+      "topic": "Sportwettbewerbe in der EU",
+      "url": "https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html"
+    },
+    {
+      "answers": [
+        "Das Wohngeld wird komplett abgeschafft und durch ein anderes System ersetzt.",
+        "Die Anpassung wird aus Spargründen einmalig ausgesetzt, damit der Bundeshaushalt entlastet wird.",
+        "Die Erhöhung wird gestrichen, weil die Inflation im Jahr 2026 gesunken ist.",
+        "Nur Haushalte mit Kindern bekommen die Erhöhung, alle anderen nicht."
+      ],
+      "correctIndex": 1,
+      "event": "Wohngeldreform ohne Erhöhung",
+      "eventDate": "",
+      "explanation": "Das Wohngeld wird normalerweise regelmäßig an Inflation und Mieten angepasst, hier wird die Erhöhung aber aus Haushaltsgründen ausgesetzt. Für die Betroffenen heißt das: Die Leistung steigt vorerst nicht mit, obwohl die Kosten weiter steigen können.",
+      "id": "news_a298445d-af76-4443-9c2b-14649df9af92",
+      "published": "2026-12-11T14:47:11.833000+01:00",
+      "question": "Warum fällt die geplante Wohngelderhöhung zum 1. Januar 2027 laut Bundestagsbeschluss im Dezember 2026 aus?",
+      "sourceTitle": "Wohngelderhöhung fällt 2027 aus",
+      "topic": "Sozialleistung Wohngeld",
+      "url": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html"
+    },
+    {
+      "answers": [
+        "Die Stadt sucht Freiwillige für ein neues Schwimmteam im Haff-Museum.",
+        "Die Stadt entscheidet per Umfrage über die Schließung aller Sportplätze.",
+        "Die Stadt will wissen, welche neue Sportanlage junge Menschen wünschen und wo sie gebaut werden soll.",
+        "Die Stadt lässt nur über die Eintrittspreise der Bibliothek abstimmen."
+      ],
+      "correctIndex": 2,
+      "event": "Ueckermünde fragt Jugend nach Sportanlage",
+      "eventDate": "",
+      "explanation": "Die Umfrage soll Jugendwünsche für eine neue Sportanlage sichtbar machen und zugleich den Standort klären. Solche Beteiligungsverfahren sind wichtig, weil kommunale Angebote dann besser zu den tatsächlichen Bedürfnissen passen.",
+      "id": "news_6f15c942-3c1d-4c69-b9d9-316a19effd00",
+      "published": "2026-12-11T16:35:00.009000+01:00",
+      "question": "Worum geht es bei der von Ueckermünde im Dezember 2026 beschlossenen Umfrage unter Kindern und Jugendlichen?",
+      "sourceTitle": "Ueckermünde befragt Kinder und Jugendliche zu Sport",
+      "topic": "Kommunale Jugendbeteiligung",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/haff-mueritz/ueckermuende-befragt-kinder-und-jugendliche-zu-sport,mvregioneubrandenburg-6122.html"
+    },
+    {
+      "answers": [
+        "Reis wächst dort durch mehr Niederschlag besonders stark und wird billiger.",
+        "Die Landwirtschaft profitiert, weil El Niño die Bewässerung automatisch verbessert.",
+        "Vor allem der Weizenanbau bricht ein, während Reis kaum betroffen ist.",
+        "Die Produktion sinkt besonders bei Reis, weil Trockenheit und Wassermangel die Ernten belasten."
+      ],
+      "correctIndex": 3,
+      "event": "El-Niño belastet Reisanbau in Südostasien",
+      "eventDate": "",
+      "explanation": "Die Studie beschreibt, wie El Niño in Südostasien Hitze und Trockenheit verstärkt und damit vor allem den Reisanbau trifft. Das ist relevant, weil die Region einen großen Teil der weltweiten Reisexporte liefert und Ernteausfälle auch Preise anderswo beeinflussen können.",
+      "id": "news_80f0ffeb-601a-47ae-a632-baf204e09362",
+      "published": "2026-12-11T15:08:33.226000+01:00",
+      "question": "Was ist laut der Meldung vom Dezember 2026 die wichtigste Folge der starken El-Niño-Saison für die Landwirtschaft in Südostasien?",
+      "sourceTitle": "Weniger Reis, weniger Strom, weniger Wasser",
+      "topic": "Klima und Landwirtschaft",
+      "url": "https://www.tagesschau.de/wissen/klima/el-nino-auswirkungen-asien-ozeanien-100.html"
+    }
+  ],
+  "validFrom": "2026-12-12T00:00:00+01:00",
+  "validUntil": "2026-12-13T00:00:00+01:00"
+}
