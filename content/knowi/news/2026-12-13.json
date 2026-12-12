@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "answers": [
+        "Hubertus Heil wurde bereits einstimmig zum alleinigen Parteivorsitzenden gewählt.",
+        "Die SPD hat ihre Parteitagswahlen auf unbestimmte Zeit abgesagt.",
+        "Der Fraktionsvorsitz soll automatisch mit dem Parteivorsitz verschmolzen werden.",
+        "Manuela Schwesig soll einen Partner für eine künftige Doppelspitze vorschlagen."
+      ],
+      "correctIndex": 3,
+      "event": "SPD-Führungssuche nach Klingbeils Rückzug",
+      "eventDate": "",
+      "explanation": "Die SPD löst die Führungsfrage nicht sofort, sondern überträgt Schwesig ein Vorschlagsrecht für die Teamaufstellung. Das zeigt, wie Parteien personelle Übergänge oft als Verhandlung innerhalb ihrer Gremien organisieren.",
+      "id": "news_2f61e06d-e865-4444-bae8-909e03db7e22",
+      "published": "2026-12-12T12:59:49.113000+01:00",
+      "question": "Was ist nach der Sitzung des SPD-Präsidiums am 12. Dezember 2026 für die neue Parteiführung vereinbart worden?",
+      "sourceTitle": "Schwesig darf ihren Co-Chef selbst vorschlagen",
+      "topic": "Neubesetzung der SPD-Spitze",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html"
+    },
+    {
+      "answers": [
+        "Weil ein 2024 beschlossenes Amnestiegesetz auf ihn angewandt wurde.",
+        "Weil Spanien die Unabhängigkeit Kataloniens inzwischen anerkannt hat.",
+        "Weil ein Gericht ihn nachträglich zum Regionalpräsidenten eingesetzt hat.",
+        "Weil er seine Flucht nach Belgien offiziell als diplomatische Mission erklären konnte."
+      ],
+      "correctIndex": 0,
+      "event": "Rückkehr von Carles Puigdemont nach Spanien",
+      "eventDate": "",
+      "explanation": "Puigdemonts Rückkehr wurde durch ein Amnestiegesetz möglich, das politische Folgen des Unabhängigkeitskonflikts abmildern sollte. Solche Gesetze verändern, wie ein Staat mit früheren Separatismusverfahren umgeht.",
+      "id": "news_453ab350-0913-4f3a-a7d8-dad8070176b4",
+      "published": "2026-12-12T19:36:06.827000+01:00",
+      "question": "Warum konnte Carles Puigdemont im Dezember 2026 nach Spanien zurückkehren?",
+      "sourceTitle": "Puigdemont ist zurück - und der Kampf geht weiter",
+      "topic": "Folgen des katalanischen Unabhängigkeitskonflikts",
+      "url": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html"
+    },
+    {
+      "answers": [
+        "Weil die Ukraine ihre gesamte Getreideernte wegen einer neuen Zollreform selbst sperrt.",
+        "Weil Russland Frachtschiffe angreift, die ukrainische Häfen anlaufen oder verlassen.",
+        "Weil die EU den Import ukrainischen Weizens vollständig verboten hat.",
+        "Weil die Ernte in der Ukraine ausschließlich per Flugzeug exportiert werden muss."
+      ],
+      "correctIndex": 1,
+      "event": "Ukrainische Getreideexporte unter Druck",
+      "eventDate": "",
+      "explanation": "Die Angriffe auf Frachtschiffe erschweren den Export über das Schwarze Meer und verschärfen das Preisproblem auf dem Binnenmarkt. So wird sichtbar, wie Kriegsführung direkt in die Versorgung und in landwirtschaftliche Einkommen eingreift.",
+      "id": "news_4894d2f4-6069-46d1-abc9-944e60751375",
+      "published": "2026-12-12T14:05:49.086000+01:00",
+      "question": "Warum geraten ukrainische Landwirte Ende 2026 besonders unter Druck?",
+      "sourceTitle": "Ukrainischen Landwirten droht die Pleite",
+      "topic": "Krieg und Welthandel",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-getreideexporte-100.html"
+    },
+    {
+      "answers": [
+        "Nur private Social-Media-Profile wurden zeitweise gesperrt, sonst blieb alles unberührt.",
+        "Eine landesweite Stromabschaltung legte das Internet für mehrere Tage lahm.",
+        "Staatliche Stellen, eine Bank, die Post und weitere Unternehmen wurden attackiert und es könnten Millionen Datensätze erbeutet worden sein.",
+        "Ausschließlich die Verkehrsbehörden waren von einem Softwarefehler betroffen."
+      ],
+      "correctIndex": 2,
+      "event": "Cyberattacken auf australische Einrichtungen",
+      "eventDate": "",
+      "explanation": "Der Bericht zeigt, wie breit moderne Cyberangriffe wirken können, wenn öffentliche Stellen und private Unternehmen zugleich betroffen sind. Das macht digitale Sicherheit zu einer gesamtgesellschaftlichen Aufgabe, nicht nur zu einem IT-Problem einzelner Firmen.",
+      "id": "news_5a9e13e5-d78a-4868-aa31-787a40766c8c",
+      "published": "2026-12-12T11:32:55.792000+01:00",
+      "question": "Was traf Australien laut Bericht über Cyberattacken in der Woche vor dem 12. Dezember 2026?",
+      "sourceTitle": "\"Jeden Tag trifft es ein anderes Unternehmen\"",
+      "topic": "Digitale Sicherheit",
+      "url": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html"
+    },
+    {
+      "answers": [
+        "Er nutzt sie, um eine gemeinsame europäische Impfkampagne zu bewerben.",
+        "Er nutzt sie, um die Neutralität Kaliningrads auszurufen.",
+        "Er nutzt sie, um den EU-Beitritt Großbritanniens vorzubereiten.",
+        "Er nutzt die Geschichte, um Europäer zu diskreditieren und Bedrohungsszenarien zu inszenieren."
+      ],
+      "correctIndex": 3,
+      "event": "Kreml nutzt angeblich geleaktes Telefonat zur Propaganda",
+      "eventDate": "",
+      "explanation": "Der Text zeigt, wie der Kreml Informationen oder Gerüchte strategisch einsetzt, um Misstrauen zu säen und eigene Aufrüstung zu rechtfertigen. Propaganda funktioniert hier als politisches Werkzeug, nicht nur als Begleiterscheinung von Konflikten.",
+      "id": "news_370078c2-c967-4bac-839d-3376d2b35e22",
+      "published": "2026-12-12T11:21:24.802000+01:00",
+      "question": "Wofür nutzt der Kreml laut Bericht Anfang Dezember 2026 ein angeblich geleaktes Telefonat zwischen Macron und dem britischen Premier?",
+      "sourceTitle": "Der Kreml und die inszenierte Bedrohung",
+      "topic": "Russische Informationsstrategie",
+      "url": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html"
+    },
+    {
+      "answers": [
+        "Die Europäische Zentralbank soll das Projekt technisch umsetzen und testen.",
+        "Die Europäische Kommission soll die Software entwickeln und betreiben.",
+        "Der Europäische Gerichtshof soll die Zahlungsabwicklung kontrollieren.",
+        "Die NATO soll die Infrastruktur für den digitalen Euro bereitstellen."
+      ],
+      "correctIndex": 0,
+      "event": "Digitaler Euro",
+      "eventDate": "",
+      "explanation": "Der digitale Euro ist ein Vorhaben für ein staatlich begleitetes elektronisches Zahlungsmittel im Euroraum. Die EZB soll dabei die technische und praktische Umsetzung vorbereiten, während Politik und Gesetzgeber den Rahmen setzen.",
+      "id": "news_79681dda-56dc-4c8d-9b10-6c799fbe9107",
+      "published": "2026-12-12T07:48:12.775000+01:00",
+      "question": "Im Dezember 2026 einigten sich EU-Institutionen auf die Einführung eines digitalen Euro im Jahr 2029. Welche Institution soll die technische Umsetzung dieses neuen Zahlungsmittels übernehmen?",
+      "sourceTitle": "Was der digitale Euro bringen soll",
+      "topic": "E-Geld und Zahlungsverkehr",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html"
+    },
+    {
+      "answers": [
+        "Er reiste zunächst nach Madrid.",
+        "Er reiste zunächst nach Barcelona.",
+        "Er reiste zunächst nach Valencia.",
+        "Er reiste zunächst nach Sevilla."
+      ],
+      "correctIndex": 1,
+      "event": "Puigdemont-Rückkehr",
+      "eventDate": "",
+      "explanation": "Puigdemont war nach dem katalanischen Unabhängigkeitskonflikt lange im Exil in Belgien. Seine Rückkehr nach Barcelona war politisch relevant, weil sie die Frage nach seiner rechtlichen und symbolischen Rolle in Katalonien neu aufwarf.",
+      "id": "news_9829e752-b44c-422c-b439-6855a952dc2e",
+      "published": "2026-12-12T11:31:56.324000+01:00",
+      "question": "Im Dezember 2026 kehrte Carles Puigdemont nach Jahren im Exil nach Spanien zurück. In welche Stadt reiste er bei seiner Rückkehr zunächst?",
+      "sourceTitle": "Puigdemont zurück in Spanien",
+      "topic": "Spanien und Katalonien",
+      "url": "https://www.tagesschau.de/ausland/europa/puigdemont-rueckkehr-barcelona-100.html"
+    },
+    {
+      "answers": [
+        "Für einen Verein zur Förderung des innerdeutschen Autobahnbaus.",
+        "Für eine Fluggesellschaft mit Speise- und Nachtservice.",
+        "Für eine Schlafwagen- und Speisewagengesellschaft im Eisenbahnverkehr.",
+        "Für eine Museumskette mit DDR-Designschwerpunkt."
+      ],
+      "correctIndex": 2,
+      "event": "Mitropa-Ausstellung",
+      "eventDate": "",
+      "explanation": "Mitropa war eine zentrale Speise- und Schlafwagengesellschaft und prägte damit die Reise- und Verkehrskultur im deutschsprachigen Raum. Die Ausstellung macht sichtbar, wie sehr Alltagsmobilität auch von Service- und Designgeschichte geprägt ist.",
+      "id": "news_a6a8e31f-e624-41df-97f1-294fdcfcabe2",
+      "published": "2026-12-12T09:58:18.550000+01:00",
+      "question": "Im Dezember 2026 zeigte das Industriemuseum Chemnitz eine Ausstellung zur 110-jährigen Geschichte der Mitropa. Wofür stand die 1916 gegründete Mitropa ursprünglich?",
+      "sourceTitle": "Mehr als DDR-Geschirr: \"Mitropa\"-Ausstellung zeigt 110 Jahre Reisegeschichte",
+      "topic": "Ausstellung zur deutschen Verkehrsgeschichte",
+      "url": "https://www.mdr.de/nachrichten/sachsen/chemnitz/chemnitz-stollberg/mitropa-ausstellung-speisewagen-ddr-design,mitropa-kultur-news-100.html"
+    },
+    {
+      "answers": [
+        "Es ist ein Frachtschiff für den Containertransport.",
+        "Es ist ein Forschungsschiff für Meeresbiologie.",
+        "Es ist eine Fregatte für die Bundesmarine.",
+        "Es ist ein Kreuzfahrtschiff für die Carnival Cruise Line."
+      ],
+      "correctIndex": 3,
+      "event": "Carnival Festivale ausgedockt",
+      "eventDate": "",
+      "explanation": "Das Schiff gehört zum Kreuzfahrtsegment und zeigt, wie Werften große Passagierschiffe in mehreren Bauphasen fertigstellen. Das Ausdocken markiert dabei einen wichtigen Schritt zwischen Rumpfbau und Innenausbau.",
+      "id": "news_bd699d4b-b8f0-431f-8298-cea4e8326cf3",
+      "published": "2026-12-12T12:12:26.151000+01:00",
+      "question": "Im Dezember 2026 verließ die „Carnival Festivale“ erstmals das Baudock der Meyer Werft. Für welche Art von Schiff steht dieses Projekt?",
+      "sourceTitle": "Meyer Werft: \"Carnival Festivale\" hat Baudock verlassen",
+      "topic": "Schiffbau",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/meyer-werft-carnival-festivale-hat-baudock-verlassen,meyerwerft-172.html"
+    },
+    {
+      "answers": [
+        "Für Vereine und Verbände mit mindestens 100 Jahren Bestehen.",
+        "Für die erfolgreichste Regatta eines Jahres.",
+        "Für die beste Jugendsportförderung in Küstenregionen.",
+        "Für besonders große Mitgliederzuwächse im Segelsport."
+      ],
+      "correctIndex": 0,
+      "event": "Sportplakette für Greifswalder Yachtclub",
+      "eventDate": "",
+      "explanation": "Die Sportplakette ist eine seltene staatliche Ehrung und setzt ein langes Vereinsbestehen voraus. Sie würdigt damit nicht nur sportlichen Erfolg, sondern auch Tradition und kontinuierliche Vereinsarbeit.",
+      "id": "news_c4f2fcbb-95b1-4a81-9967-b5165c0fa137",
+      "published": "2026-12-12T11:53:53.502000+01:00",
+      "question": "Im Dezember 2026 erhält der Greifswalder Yachtclub die Sportplakette des Bundespräsidenten. Wofür wird diese Auszeichnung laut Bericht vergeben?",
+      "sourceTitle": "Greifswalder Yachtclub erhält Sportplakette des Bundespräsidenten",
+      "topic": "Vereinsauszeichnung",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/greifswalder-yachtclub-erhaelt-sportplakette-des-bundespraesidenten,mvregiogreifswald-6810.html"
+    }
+  ],
+  "validFrom": "2026-12-13T00:00:00+01:00",
+  "validUntil": "2026-12-14T00:00:00+01:00"
+}

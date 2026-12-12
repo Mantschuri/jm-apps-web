@@ -53,6 +53,33 @@
       "subtopic": "cities",
       "topic": "Sicherheit am Golf",
       "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
+    },
+    {
+      "answers": [
+        "Weil Russland Frachtschiffe angreift",
+        "Weil die EU ukrainischen Weizen verbietet",
+        "Weil die Ernte nur per Flugzeug exportiert werden darf",
+        "Weil die Ukraine ihr Getreide selbst sperrt"
+      ],
+      "aspect": "export_disruption",
+      "canonicalId": "knowi_news_63e04ecd_64f5_5729_8075_2aeb2402efb7",
+      "category": "geography",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-13",
+      "event": "Ukrainische Getreideexporte unter Druck",
+      "eventDate": "",
+      "explanation": "Laut Meldung erschweren russische Angriffe auf Frachtschiffe den Export über das Schwarze Meer; dadurch drohen vielen Landwirten Verluste. Die anderen Antworten widersprechen dem Text.",
+      "family": "political_geography",
+      "id": "news_63e04ecd-64f5-5729-8075-2aeb2402efb7",
+      "newsOrigin": "news_4894d2f4-6069-46d1-abc9-944e60751375",
+      "published": "2026-12-12T14:05:49.086000+01:00",
+      "question": "Warum geraten ukrainische Landwirte Ende 2026 besonders unter Druck?",
+      "sourceTitle": "Ukrainischen Landwirten droht die Pleite",
+      "subject": "grain_exports",
+      "subtopic": "countries",
+      "topic": "Krieg und Welthandel",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-getreideexporte-100.html"
     }
   ]
 }

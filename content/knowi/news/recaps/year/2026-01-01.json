@@ -1,6 +1,6 @@
 {
-  "available": 130,
-  "editions": 13,
+  "available": 140,
+  "editions": 14,
   "items": [
     {
       "answers": [
@@ -80,22 +80,22 @@
     },
     {
       "answers": [
-        "Vor lebensbedrohlichen Überschwemmungen und möglichen Erdrutschen.",
-        "Vor einer langanhaltenden Dürre ohne jeglichen Niederschlag.",
-        "Vor einer Schneelawine in den Vororten der Stadt.",
-        "Vor einem Erdbeben mit unmittelbarer Küstenabsenkung."
+        "Er reiste zunächst nach Madrid.",
+        "Er reiste zunächst nach Barcelona.",
+        "Er reiste zunächst nach Valencia.",
+        "Er reiste zunächst nach Sevilla."
       ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-01",
-      "event": "Sturmwarnung für Los Angeles",
+      "correctIndex": 1,
+      "editionDate": "2026-12-13",
+      "event": "Puigdemont-Rückkehr",
       "eventDate": "",
-      "explanation": "Der Artikel beschreibt außergewöhnlich starke Regenfälle mit Gefahr für Überschwemmungen, Stromausfälle und Schlammlawinen. Das ist relevant, weil Extremwetter in Brandgebieten besonders gefährlich werden kann.",
-      "id": "news_85232a7e-f7ed-4fcd-a6b6-3562f42854bb",
-      "published": "2026-12-01T08:44:17.205000+01:00",
-      "question": "Wovor warnen die Behörden in Los Angeles Anfang Dezember 2026 im Zusammenhang mit dem Sturm?",
-      "sourceTitle": "Behörden warnen vor lebensbedrohlichen Überschwemmungen",
-      "topic": "Extremwetter",
-      "url": "https://www.tagesschau.de/ausland/amerika/sturmwarnung-los-angeles-100.html"
+      "explanation": "Puigdemont war nach dem katalanischen Unabhängigkeitskonflikt lange im Exil in Belgien. Seine Rückkehr nach Barcelona war politisch relevant, weil sie die Frage nach seiner rechtlichen und symbolischen Rolle in Katalonien neu aufwarf.",
+      "id": "news_9829e752-b44c-422c-b439-6855a952dc2e",
+      "published": "2026-12-12T11:31:56.324000+01:00",
+      "question": "Im Dezember 2026 kehrte Carles Puigdemont nach Jahren im Exil nach Spanien zurück. In welche Stadt reiste er bei seiner Rückkehr zunächst?",
+      "sourceTitle": "Puigdemont zurück in Spanien",
+      "topic": "Spanien und Katalonien",
+      "url": "https://www.tagesschau.de/ausland/europa/puigdemont-rueckkehr-barcelona-100.html"
     },
     {
       "answers": [
@@ -195,5 +195,5 @@
   ],
   "period": "year",
   "start": "2026-01-01",
-  "through": "2026-12-12"
+  "through": "2026-12-13"
 }

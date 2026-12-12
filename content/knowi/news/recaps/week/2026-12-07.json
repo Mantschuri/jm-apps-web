@@ -1,6 +1,6 @@
 {
-  "available": 60,
-  "editions": 6,
+  "available": 70,
+  "editions": 7,
   "items": [
     {
       "answers": [
@@ -42,22 +42,41 @@
     },
     {
       "answers": [
-        "Die Flächen wurden im Schnitt deutlich günstiger verkauft als 2024.",
-        "Die Preise stiegen landesweit auf einen neuen Höchststand.",
-        "Es gab überhaupt keine Verkäufe landwirtschaftlicher Flächen.",
-        "Die Hektarpreise blieben in allen Regionen exakt unverändert."
+        "Er reiste zunächst nach Madrid.",
+        "Er reiste zunächst nach Barcelona.",
+        "Er reiste zunächst nach Valencia.",
+        "Er reiste zunächst nach Sevilla."
       ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-10",
-      "event": "Ackerlandpreise in Schleswig-Holstein sinken",
+      "correctIndex": 1,
+      "editionDate": "2026-12-13",
+      "event": "Puigdemont-Rückkehr",
       "eventDate": "",
-      "explanation": "Die Auswertung zeigt einen spürbaren Preisrückgang bei Agrarflächen, allerdings mit regionalen Unterschieden. Solche Daten sind wichtig, weil sie etwas über Bodenmarkt, Investitionsdruck und die Lage der Landwirtschaft aussagen.",
-      "id": "news_b57c845c-b192-4db6-bce8-43f5d5173dfc",
-      "published": "2026-12-09T09:50:28.095000+01:00",
-      "question": "Welche Entwicklung meldete das Statistikamt Nord für 2025 bei landwirtschaftlichen Flächen in Schleswig-Holstein?",
-      "sourceTitle": "Ackerlandpreise in Schleswig-Holstein gefallen",
-      "topic": "Agrarflächen",
-      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/luebeck_herzogtum-lauenburg_ostholstein/ackerlandpreise-in-schleswig-holstein-gefallen,regionluebecknews-3510.html"
+      "explanation": "Puigdemont war nach dem katalanischen Unabhängigkeitskonflikt lange im Exil in Belgien. Seine Rückkehr nach Barcelona war politisch relevant, weil sie die Frage nach seiner rechtlichen und symbolischen Rolle in Katalonien neu aufwarf.",
+      "id": "news_9829e752-b44c-422c-b439-6855a952dc2e",
+      "published": "2026-12-12T11:31:56.324000+01:00",
+      "question": "Im Dezember 2026 kehrte Carles Puigdemont nach Jahren im Exil nach Spanien zurück. In welche Stadt reiste er bei seiner Rückkehr zunächst?",
+      "sourceTitle": "Puigdemont zurück in Spanien",
+      "topic": "Spanien und Katalonien",
+      "url": "https://www.tagesschau.de/ausland/europa/puigdemont-rueckkehr-barcelona-100.html"
+    },
+    {
+      "answers": [
+        "Es war das Kleid ihrer Krönung als Prinzessin von Wales.",
+        "Sie trug es bei ihrer Hochzeit mit Prinz Charles.",
+        "Es war ein Sportoutfit, das sie bei einem Wohltätigkeitslauf trug.",
+        "Diana trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-10",
+      "event": "Diana-Kleid erzielt Rekordpreis",
+      "eventDate": "",
+      "explanation": "Das sogenannte „Rachekleid“ wurde berühmt, weil Diana es trug, nachdem Charles' Untreue öffentlich geworden war. Der Fall zeigt, wie Mode zu einem politischen und medialen Symbol werden kann.",
+      "id": "news_a6e436cb-c632-41ac-b7fa-e9efd24f246e",
+      "published": "2026-12-09T18:51:57.283000+01:00",
+      "question": "Im Dezember 2026 wurde ein berühmtes Kleid von Prinzessin Diana versteigert. Wodurch wurde dieses Kleid vor allem bekannt?",
+      "sourceTitle": "7,2 Millionen für Kleid von Prinzessin Diana",
+      "topic": "Prinzessin Diana",
+      "url": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html"
     },
     {
       "answers": [
@@ -118,25 +137,6 @@
     },
     {
       "answers": [
-        "Es war das Kleid ihrer Krönung als Prinzessin von Wales.",
-        "Sie trug es bei ihrer Hochzeit mit Prinz Charles.",
-        "Es war ein Sportoutfit, das sie bei einem Wohltätigkeitslauf trug.",
-        "Diana trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand."
-      ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-10",
-      "event": "Diana-Kleid erzielt Rekordpreis",
-      "eventDate": "",
-      "explanation": "Das sogenannte „Rachekleid“ wurde berühmt, weil Diana es trug, nachdem Charles' Untreue öffentlich geworden war. Der Fall zeigt, wie Mode zu einem politischen und medialen Symbol werden kann.",
-      "id": "news_a6e436cb-c632-41ac-b7fa-e9efd24f246e",
-      "published": "2026-12-09T18:51:57.283000+01:00",
-      "question": "Im Dezember 2026 wurde ein berühmtes Kleid von Prinzessin Diana versteigert. Wodurch wurde dieses Kleid vor allem bekannt?",
-      "sourceTitle": "7,2 Millionen für Kleid von Prinzessin Diana",
-      "topic": "Prinzessin Diana",
-      "url": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html"
-    },
-    {
-      "answers": [
         "Eine Geldstrafe ohne Freiheitsentzug.",
         "Eine Haftstrafe von 13 Jahren.",
         "Die Einstellung des Verfahrens wegen Verjährung.",
@@ -156,44 +156,44 @@
     },
     {
       "answers": [
-        "Der internationale Flughafen der Stadt",
-        "Ein Hafenlager für Öl",
-        "Das Gebäude der saudi-arabischen Börse",
-        "Der Al-Faisalijah-Wolkenkratzer"
+        "Weil die Ukraine ihre gesamte Getreideernte wegen einer neuen Zollreform selbst sperrt.",
+        "Weil Russland Frachtschiffe angreift, die ukrainische Häfen anlaufen oder verlassen.",
+        "Weil die EU den Import ukrainischen Weizens vollständig verboten hat.",
+        "Weil die Ernte in der Ukraine ausschließlich per Flugzeug exportiert werden muss."
       ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-07",
-      "event": "Huthi-Angriff auf Riad",
+      "correctIndex": 1,
+      "editionDate": "2026-12-13",
+      "event": "Ukrainische Getreideexporte unter Druck",
       "eventDate": "",
-      "explanation": "Nach Angaben des Berichts traf eine Drohne den markanten Al-Faisalijah-Turm in Riad. Solche Angriffe sind bedeutend, weil sie die regionale Spannungseskalation und die Verwundbarkeit ziviler Ziele zeigen.",
-      "id": "news_3692cf8e-e648-4c3a-9a85-b17dd2fbf31b",
-      "published": "2026-12-06T20:08:47.163000+01:00",
-      "question": "Was wurde laut Bericht in Riad im Dezember 2026 von einem Angriff getroffen?",
-      "sourceTitle": "Huthi-Miliz beschießt Wolkenkratzer in Riad",
-      "topic": "Sicherheit am Golf",
-      "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
+      "explanation": "Die Angriffe auf Frachtschiffe erschweren den Export über das Schwarze Meer und verschärfen das Preisproblem auf dem Binnenmarkt. So wird sichtbar, wie Kriegsführung direkt in die Versorgung und in landwirtschaftliche Einkommen eingreift.",
+      "id": "news_4894d2f4-6069-46d1-abc9-944e60751375",
+      "published": "2026-12-12T14:05:49.086000+01:00",
+      "question": "Warum geraten ukrainische Landwirte Ende 2026 besonders unter Druck?",
+      "sourceTitle": "Ukrainischen Landwirten droht die Pleite",
+      "topic": "Krieg und Welthandel",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-getreideexporte-100.html"
     },
     {
       "answers": [
-        "Die erlaubte Menge wird auf zwei Stangen mit 400 Zigaretten gesenkt.",
-        "Die erlaubte Menge bleibt unverändert bei vier Stangen mit 800 Zigaretten.",
-        "Die erlaubte Menge wird auf eine Stange mit 200 Zigaretten gesenkt.",
-        "Die Mitnahme von Zigaretten aus anderen EU-Staaten wird komplett verboten."
+        "Eine komplette Sammlung seiner Malkurse wurde an ein Museum verschenkt.",
+        "Ein noch nie gezeigtes Porträt wurde für einen Millionenbetrag versteigert.",
+        "Ein Landschaftsbild aus seiner Fernsehsendung wurde für mehr als 400.000 Euro verkauft.",
+        "Ein unfertiges Atelierbild wurde nachträglich von seinen Schülern vollendet."
       ],
       "correctIndex": 2,
-      "editionDate": "2026-12-12",
-      "event": "EU verschärft Zigaretten-Mitnahme",
+      "editionDate": "2026-12-07",
+      "event": "Versteigerung eines Bob-Ross-Gemäldes",
       "eventDate": "",
-      "explanation": "Die Minister einigten sich darauf, die persönliche Freimenge deutlich zu senken. Das soll sogenannte Zigarettentouren unattraktiver machen und grenzüberschreitenden Schmuggel erschweren.",
-      "id": "news_48cc8efa-5a94-46a1-bd57-3a5b456b6f5b",
-      "published": "2026-12-11T16:29:35.638000+01:00",
-      "question": "Was haben die EU-Finanzminister im Dezember 2026 bei der privaten Zigaretten-Mitnahme aus dem EU-Ausland nach Deutschland beschlossen?",
-      "sourceTitle": "EU will \"Zigarettentourismus\" einschränken",
-      "topic": "EU-Freimengen für mitgebrachte Zigaretten",
-      "url": "https://www.tagesschau.de/ausland/europa/zigaretten-freimenge-100.html"
+      "explanation": "Versteigert wurde das Gemälde „Mountain Splendor“, das Bob Ross 1986 live in seiner Sendung gemalt hatte. Der Erlös soll US-Öffentlich-Rechtlichen helfen und macht deutlich, wie Kunst und Mediengeschichte hier für einen konkreten Finanzierungszweck zusammenkommen.",
+      "id": "news_9d6ef472-9d68-40ab-825e-2a466f067ab1",
+      "published": "2026-12-06T11:43:14.494000+01:00",
+      "question": "Was wurde in München im Dezember 2026 von Bob Ross für einen guten Zweck versteigert?",
+      "sourceTitle": "Gemälde von TV-Maler Bob Ross versteigert",
+      "topic": "Kunst und Fernsehen",
+      "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html"
     }
   ],
   "period": "week",
   "start": "2026-12-07",
-  "through": "2026-12-12"
+  "through": "2026-12-13"
 }
