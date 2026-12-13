@@ -10,12 +10,15 @@ from scripts.predeploy_validate import validate
 
 
 class PredeployValidatorTests(unittest.TestCase):
-    def test_android_template_is_parseable_but_missing_play_signing_values_block(self):
-        result = validate()
-        self.assertEqual(result["state"], "BLOCKED")
-        self.assertEqual(result["networkCalls"], 0)
-        self.assertTrue(any(item.startswith("placeholders:assetlinks") for item in result["blockers"]))
-        self.assertTrue(all(item.get("jsonSyntax") == "PASS" for item in result["checks"] if item["file"].endswith("json")))
+    def test_unfilled_android_signing_value_blocks_deploy(self):
+        with tempfile.TemporaryDirectory() as folder:
+            candidates = Path(folder)
+            (candidates / "assetlinks.json").write_text(json.dumps([{"fingerprint": "<PLAY_SIGNING>"}]))
+            result = validate(candidates=candidates)
+            self.assertEqual(result["state"], "BLOCKED")
+            self.assertEqual(result["networkCalls"], 0)
+            self.assertIn("placeholders:assetlinks.json", result["blockers"])
+            self.assertEqual(result["checks"][0]["jsonSyntax"], "PASS")
 
     def test_complete_isolated_package_can_be_ready(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -26,7 +29,7 @@ class PredeployValidatorTests(unittest.TestCase):
                 path = root / page
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_text('<a href="https://jm-apps.de/">ok</a>')
-            (candidates / "assetlinks.template.json").write_text(json.dumps([]))
+            (candidates / "assetlinks.json").write_text(json.dumps([]))
             (root / "app-ads.txt").write_text("google.com, pub-9100319027189512, DIRECT, f08c47fec0942fa0")
             finalize(root, "26TTLFCACJ")
             self.assertEqual(validate(root, candidates)["state"], "READY")
@@ -52,7 +55,7 @@ class PredeployValidatorTests(unittest.TestCase):
                 path = root / page
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_text('<a href="https://jm-apps.de/">ok</a>')
-            (candidates / "assetlinks.template.json").write_text(json.dumps([]))
+            (candidates / "assetlinks.json").write_text(json.dumps([]))
             (root / "app-ads.txt").write_text("google.com, pub-9100319027189512, DIRECT, f08c47fec0942fa0")
             document = {
                 "applinks": {
