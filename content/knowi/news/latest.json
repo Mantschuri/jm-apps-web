@@ -1,187 +1,187 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "items": [
     {
       "answers": [
-        "Hubertus Heil wurde bereits einstimmig zum alleinigen Parteivorsitzenden gewählt.",
-        "Die SPD hat ihre Parteitagswahlen auf unbestimmte Zeit abgesagt.",
-        "Der Fraktionsvorsitz soll automatisch mit dem Parteivorsitz verschmolzen werden.",
-        "Manuela Schwesig soll einen Partner für eine künftige Doppelspitze vorschlagen."
-      ],
-      "correctIndex": 3,
-      "event": "SPD-Führungssuche nach Klingbeils Rückzug",
-      "eventDate": "",
-      "explanation": "Die SPD löst die Führungsfrage nicht sofort, sondern überträgt Schwesig ein Vorschlagsrecht für die Teamaufstellung. Das zeigt, wie Parteien personelle Übergänge oft als Verhandlung innerhalb ihrer Gremien organisieren.",
-      "id": "news_2f61e06d-e865-4444-bae8-909e03db7e22",
-      "published": "2026-12-12T12:59:49.113000+01:00",
-      "question": "Was ist nach der Sitzung des SPD-Präsidiums am 12. Dezember 2026 für die neue Parteiführung vereinbart worden?",
-      "sourceTitle": "Schwesig darf ihren Co-Chef selbst vorschlagen",
-      "topic": "Neubesetzung der SPD-Spitze",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html"
-    },
-    {
-      "answers": [
-        "Weil ein 2024 beschlossenes Amnestiegesetz auf ihn angewandt wurde.",
-        "Weil Spanien die Unabhängigkeit Kataloniens inzwischen anerkannt hat.",
-        "Weil ein Gericht ihn nachträglich zum Regionalpräsidenten eingesetzt hat.",
-        "Weil er seine Flucht nach Belgien offiziell als diplomatische Mission erklären konnte."
+        "Weil er nach dem Machtwechsel in Sachsen-Anhalt kein gemeinsames Wertefundament mehr sieht.",
+        "Weil die Runde zu teuer geworden ist und die Länder nur noch per Video beraten wollen.",
+        "Weil die Konferenz laut Satzung automatisch endet, sobald ein neuer Bundeskanzler gewählt wird.",
+        "Weil sich die ostdeutschen Länder bereits auf eine gemeinsame Verfassung geeinigt haben."
       ],
       "correctIndex": 0,
-      "event": "Rückkehr von Carles Puigdemont nach Spanien",
+      "event": "Debatte über die MPK-Ost nach dem Machtwechsel in Sachsen-Anhalt",
       "eventDate": "",
-      "explanation": "Puigdemonts Rückkehr wurde durch ein Amnestiegesetz möglich, das politische Folgen des Unabhängigkeitskonflikts abmildern sollte. Solche Gesetze verändern, wie ein Staat mit früheren Separatismusverfahren umgeht.",
-      "id": "news_453ab350-0913-4f3a-a7d8-dad8070176b4",
-      "published": "2026-12-12T19:36:06.827000+01:00",
-      "question": "Warum konnte Carles Puigdemont im Dezember 2026 nach Spanien zurückkehren?",
-      "sourceTitle": "Puigdemont ist zurück - und der Kampf geht weiter",
-      "topic": "Folgen des katalanischen Unabhängigkeitskonflikts",
-      "url": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html"
+      "explanation": "Woidke zweifelt daran, dass das Format mit einem AfD-Ministerpräsidenten in Sachsen-Anhalt noch auf einem gemeinsamen Wertefundament beruht. Die Frage ist politisch relevant, weil solche Formate die Zusammenarbeit der Länder prägen.",
+      "id": "news_2619fd17-1318-436b-bb65-08a325a3cedf",
+      "published": "2026-12-13T14:33:45.577000+01:00",
+      "question": "Warum stellt Brandenburgs Ministerpräsident Woidke im Dezember 2026 die Zukunft der Ministerpräsidentenkonferenz-Ost infrage?",
+      "sourceTitle": "Ungewisse Zukunft für Treffen der Ostländer",
+      "topic": "Ostdeutsche Länderkooperation",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-ost-siegmund-streit-100.html"
     },
     {
       "answers": [
-        "Weil die Ukraine ihre gesamte Getreideernte wegen einer neuen Zollreform selbst sperrt.",
-        "Weil Russland Frachtschiffe angreift, die ukrainische Häfen anlaufen oder verlassen.",
-        "Weil die EU den Import ukrainischen Weizens vollständig verboten hat.",
-        "Weil die Ernte in der Ukraine ausschließlich per Flugzeug exportiert werden muss."
+        "Über eine sofortige Aufnahme der Ukraine in die G20 ohne weitere Gespräche.",
+        "Über den russischen Angriffskrieg gegen die Ukraine und mögliche Verhandlungen.",
+        "Über neue Handelszölle zwischen Deutschland und Florida als Hauptpunkt des Treffens.",
+        "Über die Abschaffung aller bilateralen Gespräche zugunsten eines reinen Festakts."
       ],
       "correctIndex": 1,
-      "event": "Ukrainische Getreideexporte unter Druck",
+      "event": "Merz beim G20-Gipfel mit Ukraine-Schwerpunkt",
       "eventDate": "",
-      "explanation": "Die Angriffe auf Frachtschiffe erschweren den Export über das Schwarze Meer und verschärfen das Preisproblem auf dem Binnenmarkt. So wird sichtbar, wie Kriegsführung direkt in die Versorgung und in landwirtschaftliche Einkommen eingreift.",
-      "id": "news_4894d2f4-6069-46d1-abc9-944e60751375",
-      "published": "2026-12-12T14:05:49.086000+01:00",
-      "question": "Warum geraten ukrainische Landwirte Ende 2026 besonders unter Druck?",
-      "sourceTitle": "Ukrainischen Landwirten droht die Pleite",
-      "topic": "Krieg und Welthandel",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-getreideexporte-100.html"
+      "explanation": "Deutschland will den Gipfel auch nutzen, um den russischen Angriffskrieg gegen die Ukraine auf die Agenda zu setzen. Das ist relevant, weil Gipfeltreffen oft nicht nur die offiziellen US-Schwerpunkte, sondern auch internationale Krisen verhandeln.",
+      "id": "news_1efac9d8-e666-43e9-8afd-4cebab1574d0",
+      "published": "2026-12-13T14:19:14.340000+01:00",
+      "question": "Worüber will Bundeskanzler Merz beim G20-Gipfel in Miami laut Bericht im Dezember 2026 zusätzlich zu den US-Themen sprechen?",
+      "sourceTitle": "Merz will über mehr als Trumps Themen reden",
+      "topic": "G20 und Ukraine",
+      "url": "https://www.tagesschau.de/ausland/amerika/g20-deutsche-erwartungen-100.html"
     },
     {
       "answers": [
-        "Nur private Social-Media-Profile wurden zeitweise gesperrt, sonst blieb alles unberührt.",
-        "Eine landesweite Stromabschaltung legte das Internet für mehrere Tage lahm.",
-        "Staatliche Stellen, eine Bank, die Post und weitere Unternehmen wurden attackiert und es könnten Millionen Datensätze erbeutet worden sein.",
-        "Ausschließlich die Verkehrsbehörden waren von einem Softwarefehler betroffen."
+        "Auf der A1 bei Bremen im Bereich des Bremer Kreuzes.",
+        "Auf der A7 nahe Würzburg auf einer frisch eröffneten Baustelle.",
+        "Auf der A24 in Mecklenburg-Vorpommern im Bereich der Anschlussstelle Hagenow.",
+        "Auf der A9 südlich von Leipzig in einer Tunnelfahrt."
       ],
       "correctIndex": 2,
-      "event": "Cyberattacken auf australische Einrichtungen",
+      "event": "Busunfall auf der A24 bei Hagenow",
       "eventDate": "",
-      "explanation": "Der Bericht zeigt, wie breit moderne Cyberangriffe wirken können, wenn öffentliche Stellen und private Unternehmen zugleich betroffen sind. Das macht digitale Sicherheit zu einer gesamtgesellschaftlichen Aufgabe, nicht nur zu einem IT-Problem einzelner Firmen.",
-      "id": "news_5a9e13e5-d78a-4868-aa31-787a40766c8c",
-      "published": "2026-12-12T11:32:55.792000+01:00",
-      "question": "Was traf Australien laut Bericht über Cyberattacken in der Woche vor dem 12. Dezember 2026?",
-      "sourceTitle": "\"Jeden Tag trifft es ein anderes Unternehmen\"",
-      "topic": "Digitale Sicherheit",
-      "url": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html"
+      "explanation": "Der Unfall geschah auf der A24 bei Hagenow südlich von Schwerin. Solche Meldungen sind relevant, weil sie zeigen, wie gefährlich winterliche Straßenverhältnisse im Fernverkehr sein können.",
+      "id": "news_64d2036f-acd8-49a0-9dc9-8c8b350a9eba",
+      "published": "2026-12-13T21:12:30.764000+01:00",
+      "question": "Wo ereignete sich der Busunfall mit Toten und Verletzten am 13. Dezember 2026 laut Bericht?",
+      "sourceTitle": "Tote und viele Verletzte bei Busunfall",
+      "topic": "Verkehrsunfall",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/schnee-unfaelle-100.html"
     },
     {
       "answers": [
-        "Er nutzt sie, um eine gemeinsame europäische Impfkampagne zu bewerben.",
-        "Er nutzt sie, um die Neutralität Kaliningrads auszurufen.",
-        "Er nutzt sie, um den EU-Beitritt Großbritanniens vorzubereiten.",
-        "Er nutzt die Geschichte, um Europäer zu diskreditieren und Bedrohungsszenarien zu inszenieren."
+        "Weil ein neuer Impfstoff die Krankheit versehentlich verstärkt hat.",
+        "Weil kalte Temperaturen die Übertragung durch Wasserleitungen erhöhen.",
+        "Weil die Krankheit ausschließlich in Hochgebirgsregionen ausbricht.",
+        "Weil Hitze und Regen durch El Niño die Mückenvermehrung fördern."
       ],
       "correctIndex": 3,
-      "event": "Kreml nutzt angeblich geleaktes Telefonat zur Propaganda",
+      "event": "Dengue-Ausbreitung in Peru",
       "eventDate": "",
-      "explanation": "Der Text zeigt, wie der Kreml Informationen oder Gerüchte strategisch einsetzt, um Misstrauen zu säen und eigene Aufrüstung zu rechtfertigen. Propaganda funktioniert hier als politisches Werkzeug, nicht nur als Begleiterscheinung von Konflikten.",
-      "id": "news_370078c2-c967-4bac-839d-3376d2b35e22",
-      "published": "2026-12-12T11:21:24.802000+01:00",
-      "question": "Wofür nutzt der Kreml laut Bericht Anfang Dezember 2026 ein angeblich geleaktes Telefonat zwischen Macron und dem britischen Premier?",
-      "sourceTitle": "Der Kreml und die inszenierte Bedrohung",
-      "topic": "Russische Informationsstrategie",
-      "url": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html"
+      "explanation": "El Niño bringt in Peru Hitze und starke Regenfälle, was ideale Bedingungen für die übertragenden Mücken schafft. Der Zusammenhang macht deutlich, wie Klimaereignisse Infektionskrankheiten beeinflussen können.",
+      "id": "news_71a86d0d-906b-4a36-abf3-7bd5e3088875",
+      "published": "2026-12-13T10:39:46.681000+01:00",
+      "question": "Warum breitet sich Dengue-Fieber in Peru laut Bericht Ende 2026 besonders stark aus?",
+      "sourceTitle": "Zahl der Dengue-Toten in Peru mehr als verdreifacht",
+      "topic": "Gesundheit und Klima",
+      "url": "https://www.tagesschau.de/ausland/amerika/dengue-fieber-todesopfer-peru-100.html"
     },
     {
       "answers": [
-        "Die Europäische Zentralbank soll das Projekt technisch umsetzen und testen.",
-        "Die Europäische Kommission soll die Software entwickeln und betreiben.",
-        "Der Europäische Gerichtshof soll die Zahlungsabwicklung kontrollieren.",
-        "Die NATO soll die Infrastruktur für den digitalen Euro bereitstellen."
+        "Für den 22. Februar 2027, am ersten Tag des angekündigten Konsistoriums.",
+        "Für den 2. Februar 2027, am Fest Mariä Lichtmess.",
+        "Für den 14. Februar 2027, am Valentinstag.",
+        "Für den 31. Dezember 2027, zum Jahreswechsel."
       ],
       "correctIndex": 0,
-      "event": "Digitaler Euro",
+      "event": "Kardinalsernennungen von Papst Leo XIV.",
       "eventDate": "",
-      "explanation": "Der digitale Euro ist ein Vorhaben für ein staatlich begleitetes elektronisches Zahlungsmittel im Euroraum. Die EZB soll dabei die technische und praktische Umsetzung vorbereiten, während Politik und Gesetzgeber den Rahmen setzen.",
-      "id": "news_79681dda-56dc-4c8d-9b10-6c799fbe9107",
-      "published": "2026-12-12T07:48:12.775000+01:00",
-      "question": "Im Dezember 2026 einigten sich EU-Institutionen auf die Einführung eines digitalen Euro im Jahr 2029. Welche Institution soll die technische Umsetzung dieses neuen Zahlungsmittels übernehmen?",
-      "sourceTitle": "Was der digitale Euro bringen soll",
-      "topic": "E-Geld und Zahlungsverkehr",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html"
+      "explanation": "Ein Konsistorium ist für die Ernennung neuer Kardinäle der zentrale formelle Rahmen. Die Ankündigung ist kirchenpolitisch wichtig, weil Kardinäle später an der Wahl eines Papstes beteiligt sind.",
+      "id": "news_c717018a-49cd-40ea-a322-b89f10d5edeb",
+      "published": "2026-12-13T16:14:51.253000+01:00",
+      "question": "Für welchen Termin im Februar 2027 hat Papst Leo XIV. neue Kardinalsernennungen angekündigt?",
+      "sourceTitle": "Papst will sieben neue Kardinäle ernennen",
+      "topic": "Katholische Kirche",
+      "url": "https://www.tagesschau.de/ausland/europa/papst-kardinaele-100.html"
     },
     {
       "answers": [
-        "Er reiste zunächst nach Madrid.",
-        "Er reiste zunächst nach Barcelona.",
-        "Er reiste zunächst nach Valencia.",
-        "Er reiste zunächst nach Sevilla."
+        "Weil sie ein neu entdeckter Komet sind, der erstmals in Sonnennähe auftaucht.",
+        "Weil sie als Sternschnuppenstrom ungewöhnlich stark sind, obwohl ihr Ursprung lange unklar war.",
+        "Weil sie nur über der Südhalbkugel sichtbar sind und deshalb dort besonders gut erforscht werden.",
+        "Weil sie ein Planetensystem mit einer eigenen Atmosphäre bilden."
       ],
       "correctIndex": 1,
-      "event": "Puigdemont-Rückkehr",
+      "event": "Geminiden am Himmel",
       "eventDate": "",
-      "explanation": "Puigdemont war nach dem katalanischen Unabhängigkeitskonflikt lange im Exil in Belgien. Seine Rückkehr nach Barcelona war politisch relevant, weil sie die Frage nach seiner rechtlichen und symbolischen Rolle in Katalonien neu aufwarf.",
-      "id": "news_9829e752-b44c-422c-b439-6855a952dc2e",
-      "published": "2026-12-12T11:31:56.324000+01:00",
-      "question": "Im Dezember 2026 kehrte Carles Puigdemont nach Jahren im Exil nach Spanien zurück. In welche Stadt reiste er bei seiner Rückkehr zunächst?",
-      "sourceTitle": "Puigdemont zurück in Spanien",
-      "topic": "Spanien und Katalonien",
-      "url": "https://www.tagesschau.de/ausland/europa/puigdemont-rueckkehr-barcelona-100.html"
+      "explanation": "Die Geminiden sind der stärkste Sternschnuppenstrom des Jahres und waren lange rätselhaft, weil ihr Ursprung nicht zu einem typischen Kometen passte. Solche Beobachtungen helfen, Kleinkörper im Sonnensystem und ihre Entwicklung besser zu verstehen.",
+      "id": "news_e8d7a8be-67a0-416f-b6ba-fe7fb8ca9855",
+      "published": "2026-12-13T09:05:31.595000+01:00",
+      "question": "Warum gelten die Geminiden im Dezember 2026 als wissenschaftlich bemerkenswert?",
+      "sourceTitle": "Geminiden-Sternschnuppen erreichen ihren Höhepunkt",
+      "topic": "Astronomie",
+      "url": "https://www.tagesschau.de/wissen/weltraum/sternschnuppen-geminiden-norddeutschland-100.html"
     },
     {
       "answers": [
-        "Für einen Verein zur Förderung des innerdeutschen Autobahnbaus.",
-        "Für eine Fluggesellschaft mit Speise- und Nachtservice.",
-        "Für eine Schlafwagen- und Speisewagengesellschaft im Eisenbahnverkehr.",
-        "Für eine Museumskette mit DDR-Designschwerpunkt."
+        "Um einen staatlichen Wettbewerb, bei dem Familien Weihnachtsgeld beantragen können.",
+        "Um ein Musikfestival für wohltätige Zwecke, das jedes Jahr in Warschau stattfindet.",
+        "Um eine vorweihnachtliche Spendenaktion, bei der Bedürftige Pakete mit wichtigen Dingen erhalten.",
+        "Um eine Kampagne, die nur alte Kleidung für Secondhand-Läden sammelt."
       ],
       "correctIndex": 2,
-      "event": "Mitropa-Ausstellung",
+      "event": "Szlachetna Paczka",
       "eventDate": "",
-      "explanation": "Mitropa war eine zentrale Speise- und Schlafwagengesellschaft und prägte damit die Reise- und Verkehrskultur im deutschsprachigen Raum. Die Ausstellung macht sichtbar, wie sehr Alltagsmobilität auch von Service- und Designgeschichte geprägt ist.",
-      "id": "news_a6a8e31f-e624-41df-97f1-294fdcfcabe2",
-      "published": "2026-12-12T09:58:18.550000+01:00",
-      "question": "Im Dezember 2026 zeigte das Industriemuseum Chemnitz eine Ausstellung zur 110-jährigen Geschichte der Mitropa. Wofür stand die 1916 gegründete Mitropa ursprünglich?",
-      "sourceTitle": "Mehr als DDR-Geschirr: \"Mitropa\"-Ausstellung zeigt 110 Jahre Reisegeschichte",
-      "topic": "Ausstellung zur deutschen Verkehrsgeschichte",
-      "url": "https://www.mdr.de/nachrichten/sachsen/chemnitz/chemnitz-stollberg/mitropa-ausstellung-speisewagen-ddr-design,mitropa-kultur-news-100.html"
+      "explanation": "„Szlachetna Paczka“ ist eine große Hilfsaktion, bei der Freiwillige konkrete Bedürfnisse von Familien mit Geschenken und Alltagsdingen decken. Solche Formate zeigen, wie Spenden zielgerichtet dort ankommen können, wo sie besonders gebraucht werden.",
+      "id": "news_ea895c28-085e-4253-81f8-4d09f4effee8",
+      "published": "2026-12-13T09:38:31.074000+01:00",
+      "question": "Worum geht es bei der polnischen Aktion „Szlachetna Paczka“, über die im Dezember 2026 berichtet wurde?",
+      "sourceTitle": "Bedürftige Polen freuen sich über ein \"edles Paket\"",
+      "topic": "Soziales und Hilfsaktion",
+      "url": "https://www.tagesschau.de/ausland/europa/polen-weihnachsaktion-spende-edles-paket-100.html"
     },
     {
       "answers": [
-        "Es ist ein Frachtschiff für den Containertransport.",
-        "Es ist ein Forschungsschiff für Meeresbiologie.",
-        "Es ist eine Fregatte für die Bundesmarine.",
-        "Es ist ein Kreuzfahrtschiff für die Carnival Cruise Line."
+        "Die Pläne sind vollständig mit deutschem und europäischem Recht vereinbar.",
+        "Nur die Maßnahmen zur Familienpolitik sind unzulässig, alle anderen nicht.",
+        "Die AfD könnte ihre Vorschläge nur auf Bundesebene, nicht im Land, umsetzen.",
+        "Ein Großteil der Vorhaben wäre rechtlich gar nicht umsetzbar."
       ],
       "correctIndex": 3,
-      "event": "Carnival Festivale ausgedockt",
+      "event": "AfD-Migrationspläne in Sachsen-Anhalt",
       "eventDate": "",
-      "explanation": "Das Schiff gehört zum Kreuzfahrtsegment und zeigt, wie Werften große Passagierschiffe in mehreren Bauphasen fertigstellen. Das Ausdocken markiert dabei einen wichtigen Schritt zwischen Rumpfbau und Innenausbau.",
-      "id": "news_bd699d4b-b8f0-431f-8298-cea4e8326cf3",
-      "published": "2026-12-12T12:12:26.151000+01:00",
-      "question": "Im Dezember 2026 verließ die „Carnival Festivale“ erstmals das Baudock der Meyer Werft. Für welche Art von Schiff steht dieses Projekt?",
-      "sourceTitle": "Meyer Werft: \"Carnival Festivale\" hat Baudock verlassen",
-      "topic": "Schiffbau",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/meyer-werft-carnival-festivale-hat-baudock-verlassen,meyerwerft-172.html"
+      "explanation": "Der Bericht zeigt, dass viele Ankündigungen rechtlich nicht tragen, weil Zuständigkeiten und Grundrechte dagegenstehen. Das ist wichtig, weil politische Programme nur dann Wirkung entfalten können, wenn sie rechtlich überhaupt umsetzbar sind.",
+      "id": "news_98cc574e-4b2a-4be4-a396-7419a80e24e4",
+      "published": "2026-12-13T17:29:04.919000+01:00",
+      "question": "Was ist laut ARD-Rechtsredaktion das zentrale Ergebnis der Prüfung der AfD-Migrationspläne für Sachsen-Anhalt im Dezember 2026?",
+      "sourceTitle": "Sind Siegmunds Migrationspläne rechtlich zulässig?",
+      "topic": "Recht und Migration",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html"
     },
     {
       "answers": [
-        "Für Vereine und Verbände mit mindestens 100 Jahren Bestehen.",
-        "Für die erfolgreichste Regatta eines Jahres.",
-        "Für die beste Jugendsportförderung in Küstenregionen.",
-        "Für besonders große Mitgliederzuwächse im Segelsport."
+        "Auf die Wahl des AfD-Politikers Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt.",
+        "Auf den Rücktritt des Bundespräsidenten nach einer Vertrauenskrise.",
+        "Auf eine Koalition von Grünen und CDU im Bund.",
+        "Auf die Einführung einer neuen Wahlrechtsreform in Berlin."
       ],
       "correctIndex": 0,
-      "event": "Sportplakette für Greifswalder Yachtclub",
+      "event": "Anti-AfD-Plan der Linken",
       "eventDate": "",
-      "explanation": "Die Sportplakette ist eine seltene staatliche Ehrung und setzt ein langes Vereinsbestehen voraus. Sie würdigt damit nicht nur sportlichen Erfolg, sondern auch Tradition und kontinuierliche Vereinsarbeit.",
-      "id": "news_c4f2fcbb-95b1-4a81-9967-b5165c0fa137",
-      "published": "2026-12-12T11:53:53.502000+01:00",
-      "question": "Im Dezember 2026 erhält der Greifswalder Yachtclub die Sportplakette des Bundespräsidenten. Wofür wird diese Auszeichnung laut Bericht vergeben?",
-      "sourceTitle": "Greifswalder Yachtclub erhält Sportplakette des Bundespräsidenten",
-      "topic": "Vereinsauszeichnung",
-      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/greifswalder-yachtclub-erhaelt-sportplakette-des-bundespraesidenten,mvregiogreifswald-6810.html"
+      "explanation": "Die Linke verbindet ihren Kurswechsel ausdrücklich mit dem Machtgewinn der AfD in Sachsen-Anhalt. Das zeigt, wie Wahlergebnisse andere Parteien zu strategischen und programmatischen Reaktionen zwingen können.",
+      "id": "news_a80c905e-546a-4398-88fc-6c8349af2a70",
+      "published": "2026-12-13T06:03:32.600000+01:00",
+      "question": "Worauf reagiert die Linke mit ihrem im Dezember 2026 beschlossenen Fünf-Punkte-Plan gegen Rechts?",
+      "sourceTitle": "Linke beschließt Anti-AfD-Plan",
+      "topic": "Parteipolitik in Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/linke-schwerdtner-pantisano-afd-siegmund-100.html"
+    },
+    {
+      "answers": [
+        "Durch ein internationales Filmfestival für Winterfilme.",
+        "Durch ein großes Weihnachtslichtermeer, das viele Besucher anzieht.",
+        "Durch eine historische Messe für Weihnachtsbäume aus Europa.",
+        "Durch ein Verbot privater Beleuchtung in der Innenstadt."
+      ],
+      "correctIndex": 1,
+      "event": "Weihnachtslichter in McAdenville",
+      "eventDate": "",
+      "explanation": "McAdenville verwandelt sich jedes Jahr in eine leuchtende Weihnachtskulisse und zieht damit zahlreiche Besucher an. Solche lokalen Traditionen können wirtschaftlich und kulturell weit über den Ort hinaus Wirkung entfalten.",
+      "id": "news_d35692e6-a1d4-4164-b90c-3f842ae59eb0",
+      "published": "2026-12-13T15:50:43.654000+01:00",
+      "question": "Wodurch ist McAdenville in North Carolina in der Adventszeit besonders bekannt?",
+      "sourceTitle": "Wo der Buchhalter zum Weihnachtself wird",
+      "topic": "Brauchtum in den USA",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-weihnachten-christmas-town-100.html"
     }
   ],
-  "validFrom": "2026-12-13T00:00:00+01:00",
-  "validUntil": "2026-12-14T00:00:00+01:00"
+  "validFrom": "2026-12-14T00:00:00+01:00",
+  "validUntil": "2026-12-15T00:00:00+01:00"
 }

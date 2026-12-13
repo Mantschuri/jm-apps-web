@@ -1,6 +1,6 @@
 {
-  "available": 130,
-  "editions": 13,
+  "available": 140,
+  "editions": 14,
   "items": [
     {
       "answers": [
@@ -23,6 +23,25 @@
     },
     {
       "answers": [
+        "Die Pläne sind vollständig mit deutschem und europäischem Recht vereinbar.",
+        "Nur die Maßnahmen zur Familienpolitik sind unzulässig, alle anderen nicht.",
+        "Die AfD könnte ihre Vorschläge nur auf Bundesebene, nicht im Land, umsetzen.",
+        "Ein Großteil der Vorhaben wäre rechtlich gar nicht umsetzbar."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-14",
+      "event": "AfD-Migrationspläne in Sachsen-Anhalt",
+      "eventDate": "",
+      "explanation": "Der Bericht zeigt, dass viele Ankündigungen rechtlich nicht tragen, weil Zuständigkeiten und Grundrechte dagegenstehen. Das ist wichtig, weil politische Programme nur dann Wirkung entfalten können, wenn sie rechtlich überhaupt umsetzbar sind.",
+      "id": "news_98cc574e-4b2a-4be4-a396-7419a80e24e4",
+      "published": "2026-12-13T17:29:04.919000+01:00",
+      "question": "Was ist laut ARD-Rechtsredaktion das zentrale Ergebnis der Prüfung der AfD-Migrationspläne für Sachsen-Anhalt im Dezember 2026?",
+      "sourceTitle": "Sind Siegmunds Migrationspläne rechtlich zulässig?",
+      "topic": "Recht und Migration",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html"
+    },
+    {
+      "answers": [
         "Die ukrainische Regierung meldete ausschließlich Sachschäden, aber keine weiteren Opfer in den betroffenen Regionen.",
         "Die Zahl der Todesopfer stieg landesweit auf mindestens 24, weil auch Kiew, Umgebung und Charkiw betroffen waren.",
         "Die Angriffe führten vor allem zu einem großflächigen Stromausfall in ganz Europa, ohne Verletzte in der Ukraine.",
@@ -42,41 +61,22 @@
     },
     {
       "answers": [
-        "Zum ersten Mal übernimmt dort eine Minderheitsregierung ohne Parlament und ohne Wahlen die Amtsgeschäfte.",
-        "Zum ersten Mal wird ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft ist.",
-        "Zum ersten Mal wird ein Bundesland direkt vom Bundestag verwaltet, weil die Landesregierung aufgehoben wurde.",
-        "Zum ersten Mal zieht eine Partei in Sachsen-Anhalt nur mit einer Zwei-Drittel-Mehrheit in die Regierung ein."
+        "Er reiste zunächst nach Madrid.",
+        "Er reiste zunächst nach Barcelona.",
+        "Er reiste zunächst nach Valencia.",
+        "Er reiste zunächst nach Sevilla."
       ],
       "correctIndex": 1,
-      "editionDate": "2026-12-09",
-      "event": "Erste AfD-Regierung in Sachsen-Anhalt",
+      "editionDate": "2026-12-13",
+      "event": "Puigdemont-Rückkehr",
       "eventDate": "",
-      "explanation": "Die Besonderheit liegt nicht nur im Wahlergebnis, sondern vor allem in der verfassungs- und demokratietheoretischen Dimension. Der Lernmoment: Einstufungen des Verfassungsschutzes haben keine automatische Sperrwirkung, sind politisch aber hochbedeutsam.",
-      "id": "news_1de6149c-8c8e-4fea-9ead-b24c5d8de03b",
-      "published": "2026-12-08T16:03:52.311000+01:00",
-      "question": "Was macht die Regierungsbildung in Sachsen-Anhalt Anfang Dezember 2026 laut Meldung besonders?",
-      "sourceTitle": "Was eine AfD-Regierung verändern könnte",
-      "topic": "Verfassungsschutz und Landespolitik",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html"
-    },
-    {
-      "answers": [
-        "Vor lebensbedrohlichen Überschwemmungen und möglichen Erdrutschen.",
-        "Vor einer langanhaltenden Dürre ohne jeglichen Niederschlag.",
-        "Vor einer Schneelawine in den Vororten der Stadt.",
-        "Vor einem Erdbeben mit unmittelbarer Küstenabsenkung."
-      ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-01",
-      "event": "Sturmwarnung für Los Angeles",
-      "eventDate": "",
-      "explanation": "Der Artikel beschreibt außergewöhnlich starke Regenfälle mit Gefahr für Überschwemmungen, Stromausfälle und Schlammlawinen. Das ist relevant, weil Extremwetter in Brandgebieten besonders gefährlich werden kann.",
-      "id": "news_85232a7e-f7ed-4fcd-a6b6-3562f42854bb",
-      "published": "2026-12-01T08:44:17.205000+01:00",
-      "question": "Wovor warnen die Behörden in Los Angeles Anfang Dezember 2026 im Zusammenhang mit dem Sturm?",
-      "sourceTitle": "Behörden warnen vor lebensbedrohlichen Überschwemmungen",
-      "topic": "Extremwetter",
-      "url": "https://www.tagesschau.de/ausland/amerika/sturmwarnung-los-angeles-100.html"
+      "explanation": "Puigdemont war nach dem katalanischen Unabhängigkeitskonflikt lange im Exil in Belgien. Seine Rückkehr nach Barcelona war politisch relevant, weil sie die Frage nach seiner rechtlichen und symbolischen Rolle in Katalonien neu aufwarf.",
+      "id": "news_9829e752-b44c-422c-b439-6855a952dc2e",
+      "published": "2026-12-12T11:31:56.324000+01:00",
+      "question": "Im Dezember 2026 kehrte Carles Puigdemont nach Jahren im Exil nach Spanien zurück. In welche Stadt reiste er bei seiner Rückkehr zunächst?",
+      "sourceTitle": "Puigdemont zurück in Spanien",
+      "topic": "Spanien und Katalonien",
+      "url": "https://www.tagesschau.de/ausland/europa/puigdemont-rueckkehr-barcelona-100.html"
     },
     {
       "answers": [
@@ -99,22 +99,41 @@
     },
     {
       "answers": [
-        "Es war das Kleid ihrer Krönung als Prinzessin von Wales.",
-        "Sie trug es bei ihrer Hochzeit mit Prinz Charles.",
-        "Es war ein Sportoutfit, das sie bei einem Wohltätigkeitslauf trug.",
-        "Diana trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand."
+        "Weil ein neuer Impfstoff die Krankheit versehentlich verstärkt hat.",
+        "Weil kalte Temperaturen die Übertragung durch Wasserleitungen erhöhen.",
+        "Weil die Krankheit ausschließlich in Hochgebirgsregionen ausbricht.",
+        "Weil Hitze und Regen durch El Niño die Mückenvermehrung fördern."
       ],
       "correctIndex": 3,
-      "editionDate": "2026-12-10",
-      "event": "Diana-Kleid erzielt Rekordpreis",
+      "editionDate": "2026-12-14",
+      "event": "Dengue-Ausbreitung in Peru",
       "eventDate": "",
-      "explanation": "Das sogenannte „Rachekleid“ wurde berühmt, weil Diana es trug, nachdem Charles' Untreue öffentlich geworden war. Der Fall zeigt, wie Mode zu einem politischen und medialen Symbol werden kann.",
-      "id": "news_a6e436cb-c632-41ac-b7fa-e9efd24f246e",
-      "published": "2026-12-09T18:51:57.283000+01:00",
-      "question": "Im Dezember 2026 wurde ein berühmtes Kleid von Prinzessin Diana versteigert. Wodurch wurde dieses Kleid vor allem bekannt?",
-      "sourceTitle": "7,2 Millionen für Kleid von Prinzessin Diana",
-      "topic": "Prinzessin Diana",
-      "url": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html"
+      "explanation": "El Niño bringt in Peru Hitze und starke Regenfälle, was ideale Bedingungen für die übertragenden Mücken schafft. Der Zusammenhang macht deutlich, wie Klimaereignisse Infektionskrankheiten beeinflussen können.",
+      "id": "news_71a86d0d-906b-4a36-abf3-7bd5e3088875",
+      "published": "2026-12-13T10:39:46.681000+01:00",
+      "question": "Warum breitet sich Dengue-Fieber in Peru laut Bericht Ende 2026 besonders stark aus?",
+      "sourceTitle": "Zahl der Dengue-Toten in Peru mehr als verdreifacht",
+      "topic": "Gesundheit und Klima",
+      "url": "https://www.tagesschau.de/ausland/amerika/dengue-fieber-todesopfer-peru-100.html"
+    },
+    {
+      "answers": [
+        "Sie erlaubt Forschung nur mit direktem Bezug zur Landesverteidigung.",
+        "Sie verpflichtet zu Forschung, Lehre und Studium ausschließlich für friedliche Zwecke.",
+        "Sie schreibt vor, dass alle Hochschulen nur noch online lehren dürfen.",
+        "Sie verbietet die Zusammenarbeit mit ausländischen Universitäten grundsätzlich."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-03",
+      "event": "Streit um Bremer Zivilklausel",
+      "eventDate": "2026-12-03",
+      "explanation": "Die Zivilklausel ist eine Regelung im Bremer Hochschulgesetz, die Forschung und Lehre auf friedliche Zwecke festlegt. Der Streit zeigt, wie stark Wissenschaftsfreiheit und politische Vorgaben bei Militärforschung aufeinandertreffen.",
+      "id": "news_tagesschau_fm-story-id-3abefb80-e337-4500-b4f0-ff9da9da3855-nimex",
+      "published": "2026-12-03T07:47:00+01:00",
+      "question": "Im Dezember 2026 wollen CDU und FDP in Bremen gegen die sogenannte Zivilklausel klagen. Was regelt diese Klausel an den Hochschulen bisher?",
+      "sourceTitle": "Streit um Militärforschung: Opposition klagt gegen Bremer Zivilklausel",
+      "topic": "Hochschulpolitik",
+      "url": "https://www.tagesschau.de/inland/regional/bremen/rb-cdu-und-fdp-klagen-gegen-militaer-foschungsverbot-an-bremer-hochschulen-100.html"
     },
     {
       "answers": [
@@ -137,41 +156,22 @@
     },
     {
       "answers": [
-        "Ein neues Verfahren, mit dem man jede Gleichung ohne Rechenregeln lösen kann.",
-        "Den Nachweis, dass klassische Mathematikprogramme künftig verboten werden sollten.",
-        "Eine vollständige Liste aller bislang unbekannten Primzahlen.",
-        "Einen Beweis für die Riemannsche Vermutung, also für ein seit langem offenes Problem."
+        "Auf die Wahl des AfD-Politikers Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt.",
+        "Auf den Rücktritt des Bundespräsidenten nach einer Vertrauenskrise.",
+        "Auf eine Koalition von Grünen und CDU im Bund.",
+        "Auf die Einführung einer neuen Wahlrechtsreform in Berlin."
       ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-02",
-      "event": "KI-Beweis zur Riemannschen Vermutung",
+      "correctIndex": 0,
+      "editionDate": "2026-12-14",
+      "event": "Anti-AfD-Plan der Linken",
       "eventDate": "",
-      "explanation": "Laut Bericht wurde mit KI ein Beweis für die Riemannsche Vermutung vorgelegt, ein berühmtes offenes Problem. Das ist wichtig, weil es zeigt, wie KI wissenschaftliche Forschung in Grundlagenfächern verändern könnte.",
-      "id": "news_458f2dc3-7329-4f29-a733-1c9b4d338cc2",
-      "published": "2026-12-02T08:45:44.233000+01:00",
-      "question": "Was hat das KI-Unternehmen Anthropic nach dem Bericht vom Dezember 2026 mit einem neuen Modell in der Mathematik vorgelegt?",
-      "sourceTitle": "Bedroht Künstliche Intelligenz die Mathematik?",
-      "topic": "Künstliche Intelligenz und mathematische Forschung",
-      "url": "https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html"
-    },
-    {
-      "answers": [
-        "Eine Geldstrafe ohne Freiheitsentzug.",
-        "Eine Haftstrafe von 13 Jahren.",
-        "Die Einstellung des Verfahrens wegen Verjährung.",
-        "Ein Berufsverbot ohne weitere Strafe."
-      ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-11",
-      "event": "Staatsanwaltschaft fordert Haftstrafe im Wirecard-Prozess",
-      "eventDate": "",
-      "explanation": "Die Forderung markiert einen zentralen Moment im langjährigen Wirecard-Verfahren. Der Fall ist relevant, weil er für Bilanzbetrug, Marktmanipulation und die Aufarbeitung eines großen deutschen Wirtschaftsskandals steht.",
-      "id": "news_cdfd2769-cda9-4bfc-b8e7-839bf6a136d0",
-      "published": "2026-12-10T17:29:28.287000+01:00",
-      "question": "Was forderte die Staatsanwaltschaft im Dezember 2026 im Wirecard-Prozess gegen Markus Braun?",
-      "sourceTitle": "Anklage fordert 13 Jahre für Ex-Manager Braun",
-      "topic": "Wirecard-Skandal",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html"
+      "explanation": "Die Linke verbindet ihren Kurswechsel ausdrücklich mit dem Machtgewinn der AfD in Sachsen-Anhalt. Das zeigt, wie Wahlergebnisse andere Parteien zu strategischen und programmatischen Reaktionen zwingen können.",
+      "id": "news_a80c905e-546a-4398-88fc-6c8349af2a70",
+      "published": "2026-12-13T06:03:32.600000+01:00",
+      "question": "Worauf reagiert die Linke mit ihrem im Dezember 2026 beschlossenen Fünf-Punkte-Plan gegen Rechts?",
+      "sourceTitle": "Linke beschließt Anti-AfD-Plan",
+      "topic": "Parteipolitik in Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/linke-schwerdtner-pantisano-afd-siegmund-100.html"
     },
     {
       "answers": [
@@ -195,5 +195,5 @@
   ],
   "period": "month",
   "start": "2026-12-01",
-  "through": "2026-12-13"
+  "through": "2026-12-14"
 }

@@ -1,0 +1,180 @@
+{
+  "available": 10,
+  "editions": 1,
+  "items": [
+    {
+      "answers": [
+        "Die Pläne sind vollständig mit deutschem und europäischem Recht vereinbar.",
+        "Nur die Maßnahmen zur Familienpolitik sind unzulässig, alle anderen nicht.",
+        "Die AfD könnte ihre Vorschläge nur auf Bundesebene, nicht im Land, umsetzen.",
+        "Ein Großteil der Vorhaben wäre rechtlich gar nicht umsetzbar."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-14",
+      "event": "AfD-Migrationspläne in Sachsen-Anhalt",
+      "eventDate": "",
+      "explanation": "Der Bericht zeigt, dass viele Ankündigungen rechtlich nicht tragen, weil Zuständigkeiten und Grundrechte dagegenstehen. Das ist wichtig, weil politische Programme nur dann Wirkung entfalten können, wenn sie rechtlich überhaupt umsetzbar sind.",
+      "id": "news_98cc574e-4b2a-4be4-a396-7419a80e24e4",
+      "published": "2026-12-13T17:29:04.919000+01:00",
+      "question": "Was ist laut ARD-Rechtsredaktion das zentrale Ergebnis der Prüfung der AfD-Migrationspläne für Sachsen-Anhalt im Dezember 2026?",
+      "sourceTitle": "Sind Siegmunds Migrationspläne rechtlich zulässig?",
+      "topic": "Recht und Migration",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html"
+    },
+    {
+      "answers": [
+        "Weil ein neuer Impfstoff die Krankheit versehentlich verstärkt hat.",
+        "Weil kalte Temperaturen die Übertragung durch Wasserleitungen erhöhen.",
+        "Weil die Krankheit ausschließlich in Hochgebirgsregionen ausbricht.",
+        "Weil Hitze und Regen durch El Niño die Mückenvermehrung fördern."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-14",
+      "event": "Dengue-Ausbreitung in Peru",
+      "eventDate": "",
+      "explanation": "El Niño bringt in Peru Hitze und starke Regenfälle, was ideale Bedingungen für die übertragenden Mücken schafft. Der Zusammenhang macht deutlich, wie Klimaereignisse Infektionskrankheiten beeinflussen können.",
+      "id": "news_71a86d0d-906b-4a36-abf3-7bd5e3088875",
+      "published": "2026-12-13T10:39:46.681000+01:00",
+      "question": "Warum breitet sich Dengue-Fieber in Peru laut Bericht Ende 2026 besonders stark aus?",
+      "sourceTitle": "Zahl der Dengue-Toten in Peru mehr als verdreifacht",
+      "topic": "Gesundheit und Klima",
+      "url": "https://www.tagesschau.de/ausland/amerika/dengue-fieber-todesopfer-peru-100.html"
+    },
+    {
+      "answers": [
+        "Um einen staatlichen Wettbewerb, bei dem Familien Weihnachtsgeld beantragen können.",
+        "Um ein Musikfestival für wohltätige Zwecke, das jedes Jahr in Warschau stattfindet.",
+        "Um eine vorweihnachtliche Spendenaktion, bei der Bedürftige Pakete mit wichtigen Dingen erhalten.",
+        "Um eine Kampagne, die nur alte Kleidung für Secondhand-Läden sammelt."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-14",
+      "event": "Szlachetna Paczka",
+      "eventDate": "",
+      "explanation": "„Szlachetna Paczka“ ist eine große Hilfsaktion, bei der Freiwillige konkrete Bedürfnisse von Familien mit Geschenken und Alltagsdingen decken. Solche Formate zeigen, wie Spenden zielgerichtet dort ankommen können, wo sie besonders gebraucht werden.",
+      "id": "news_ea895c28-085e-4253-81f8-4d09f4effee8",
+      "published": "2026-12-13T09:38:31.074000+01:00",
+      "question": "Worum geht es bei der polnischen Aktion „Szlachetna Paczka“, über die im Dezember 2026 berichtet wurde?",
+      "sourceTitle": "Bedürftige Polen freuen sich über ein \"edles Paket\"",
+      "topic": "Soziales und Hilfsaktion",
+      "url": "https://www.tagesschau.de/ausland/europa/polen-weihnachsaktion-spende-edles-paket-100.html"
+    },
+    {
+      "answers": [
+        "Auf der A1 bei Bremen im Bereich des Bremer Kreuzes.",
+        "Auf der A7 nahe Würzburg auf einer frisch eröffneten Baustelle.",
+        "Auf der A24 in Mecklenburg-Vorpommern im Bereich der Anschlussstelle Hagenow.",
+        "Auf der A9 südlich von Leipzig in einer Tunnelfahrt."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-14",
+      "event": "Busunfall auf der A24 bei Hagenow",
+      "eventDate": "",
+      "explanation": "Der Unfall geschah auf der A24 bei Hagenow südlich von Schwerin. Solche Meldungen sind relevant, weil sie zeigen, wie gefährlich winterliche Straßenverhältnisse im Fernverkehr sein können.",
+      "id": "news_64d2036f-acd8-49a0-9dc9-8c8b350a9eba",
+      "published": "2026-12-13T21:12:30.764000+01:00",
+      "question": "Wo ereignete sich der Busunfall mit Toten und Verletzten am 13. Dezember 2026 laut Bericht?",
+      "sourceTitle": "Tote und viele Verletzte bei Busunfall",
+      "topic": "Verkehrsunfall",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/schnee-unfaelle-100.html"
+    },
+    {
+      "answers": [
+        "Auf die Wahl des AfD-Politikers Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt.",
+        "Auf den Rücktritt des Bundespräsidenten nach einer Vertrauenskrise.",
+        "Auf eine Koalition von Grünen und CDU im Bund.",
+        "Auf die Einführung einer neuen Wahlrechtsreform in Berlin."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-14",
+      "event": "Anti-AfD-Plan der Linken",
+      "eventDate": "",
+      "explanation": "Die Linke verbindet ihren Kurswechsel ausdrücklich mit dem Machtgewinn der AfD in Sachsen-Anhalt. Das zeigt, wie Wahlergebnisse andere Parteien zu strategischen und programmatischen Reaktionen zwingen können.",
+      "id": "news_a80c905e-546a-4398-88fc-6c8349af2a70",
+      "published": "2026-12-13T06:03:32.600000+01:00",
+      "question": "Worauf reagiert die Linke mit ihrem im Dezember 2026 beschlossenen Fünf-Punkte-Plan gegen Rechts?",
+      "sourceTitle": "Linke beschließt Anti-AfD-Plan",
+      "topic": "Parteipolitik in Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/linke-schwerdtner-pantisano-afd-siegmund-100.html"
+    },
+    {
+      "answers": [
+        "Weil sie ein neu entdeckter Komet sind, der erstmals in Sonnennähe auftaucht.",
+        "Weil sie als Sternschnuppenstrom ungewöhnlich stark sind, obwohl ihr Ursprung lange unklar war.",
+        "Weil sie nur über der Südhalbkugel sichtbar sind und deshalb dort besonders gut erforscht werden.",
+        "Weil sie ein Planetensystem mit einer eigenen Atmosphäre bilden."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-14",
+      "event": "Geminiden am Himmel",
+      "eventDate": "",
+      "explanation": "Die Geminiden sind der stärkste Sternschnuppenstrom des Jahres und waren lange rätselhaft, weil ihr Ursprung nicht zu einem typischen Kometen passte. Solche Beobachtungen helfen, Kleinkörper im Sonnensystem und ihre Entwicklung besser zu verstehen.",
+      "id": "news_e8d7a8be-67a0-416f-b6ba-fe7fb8ca9855",
+      "published": "2026-12-13T09:05:31.595000+01:00",
+      "question": "Warum gelten die Geminiden im Dezember 2026 als wissenschaftlich bemerkenswert?",
+      "sourceTitle": "Geminiden-Sternschnuppen erreichen ihren Höhepunkt",
+      "topic": "Astronomie",
+      "url": "https://www.tagesschau.de/wissen/weltraum/sternschnuppen-geminiden-norddeutschland-100.html"
+    },
+    {
+      "answers": [
+        "Für den 22. Februar 2027, am ersten Tag des angekündigten Konsistoriums.",
+        "Für den 2. Februar 2027, am Fest Mariä Lichtmess.",
+        "Für den 14. Februar 2027, am Valentinstag.",
+        "Für den 31. Dezember 2027, zum Jahreswechsel."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-14",
+      "event": "Kardinalsernennungen von Papst Leo XIV.",
+      "eventDate": "",
+      "explanation": "Ein Konsistorium ist für die Ernennung neuer Kardinäle der zentrale formelle Rahmen. Die Ankündigung ist kirchenpolitisch wichtig, weil Kardinäle später an der Wahl eines Papstes beteiligt sind.",
+      "id": "news_c717018a-49cd-40ea-a322-b89f10d5edeb",
+      "published": "2026-12-13T16:14:51.253000+01:00",
+      "question": "Für welchen Termin im Februar 2027 hat Papst Leo XIV. neue Kardinalsernennungen angekündigt?",
+      "sourceTitle": "Papst will sieben neue Kardinäle ernennen",
+      "topic": "Katholische Kirche",
+      "url": "https://www.tagesschau.de/ausland/europa/papst-kardinaele-100.html"
+    },
+    {
+      "answers": [
+        "Über eine sofortige Aufnahme der Ukraine in die G20 ohne weitere Gespräche.",
+        "Über den russischen Angriffskrieg gegen die Ukraine und mögliche Verhandlungen.",
+        "Über neue Handelszölle zwischen Deutschland und Florida als Hauptpunkt des Treffens.",
+        "Über die Abschaffung aller bilateralen Gespräche zugunsten eines reinen Festakts."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-14",
+      "event": "Merz beim G20-Gipfel mit Ukraine-Schwerpunkt",
+      "eventDate": "",
+      "explanation": "Deutschland will den Gipfel auch nutzen, um den russischen Angriffskrieg gegen die Ukraine auf die Agenda zu setzen. Das ist relevant, weil Gipfeltreffen oft nicht nur die offiziellen US-Schwerpunkte, sondern auch internationale Krisen verhandeln.",
+      "id": "news_1efac9d8-e666-43e9-8afd-4cebab1574d0",
+      "published": "2026-12-13T14:19:14.340000+01:00",
+      "question": "Worüber will Bundeskanzler Merz beim G20-Gipfel in Miami laut Bericht im Dezember 2026 zusätzlich zu den US-Themen sprechen?",
+      "sourceTitle": "Merz will über mehr als Trumps Themen reden",
+      "topic": "G20 und Ukraine",
+      "url": "https://www.tagesschau.de/ausland/amerika/g20-deutsche-erwartungen-100.html"
+    },
+    {
+      "answers": [
+        "Weil er nach dem Machtwechsel in Sachsen-Anhalt kein gemeinsames Wertefundament mehr sieht.",
+        "Weil die Runde zu teuer geworden ist und die Länder nur noch per Video beraten wollen.",
+        "Weil die Konferenz laut Satzung automatisch endet, sobald ein neuer Bundeskanzler gewählt wird.",
+        "Weil sich die ostdeutschen Länder bereits auf eine gemeinsame Verfassung geeinigt haben."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-14",
+      "event": "Debatte über die MPK-Ost nach dem Machtwechsel in Sachsen-Anhalt",
+      "eventDate": "",
+      "explanation": "Woidke zweifelt daran, dass das Format mit einem AfD-Ministerpräsidenten in Sachsen-Anhalt noch auf einem gemeinsamen Wertefundament beruht. Die Frage ist politisch relevant, weil solche Formate die Zusammenarbeit der Länder prägen.",
+      "id": "news_2619fd17-1318-436b-bb65-08a325a3cedf",
+      "published": "2026-12-13T14:33:45.577000+01:00",
+      "question": "Warum stellt Brandenburgs Ministerpräsident Woidke im Dezember 2026 die Zukunft der Ministerpräsidentenkonferenz-Ost infrage?",
+      "sourceTitle": "Ungewisse Zukunft für Treffen der Ostländer",
+      "topic": "Ostdeutsche Länderkooperation",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-ost-siegmund-streit-100.html"
+    }
+  ],
+  "period": "week",
+  "start": "2026-12-14",
+  "through": "2026-12-14"
+}

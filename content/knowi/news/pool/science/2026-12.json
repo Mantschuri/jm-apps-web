@@ -80,6 +80,60 @@
       "subtopic": "medicine",
       "topic": "Optogenetik",
       "url": "https://www.tagesschau.de/wissen/forschung/nobelpreise-in-stockholm-und-oslo-verliehen-100.html"
+    },
+    {
+      "answers": [
+        "Weil Hitze und Regen die Mückenvermehrung fördern",
+        "Weil El Niño das Trinkwasser stark abkühlt",
+        "Weil dadurch alle Mücken sofort sterben",
+        "Weil Dengue nur in trockenen Zeiten auftritt"
+      ],
+      "aspect": "cause",
+      "canonicalId": "knowi_news_e7267107_1f2f_5f13_9939_8d7e65bc474c",
+      "category": "science",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-14",
+      "event": "Dengue-Ausbreitung in Peru",
+      "eventDate": "",
+      "explanation": "Im Bericht heißt es, dass El Niño in Peru große Hitze und starke Regenfälle bringt. Das schafft ideale Bedingungen für die Mücken, die das Dengue-Virus übertragen.",
+      "family": "earth_processes",
+      "id": "news_e7267107-1f2f-5f13-9939-8d7e65bc474c",
+      "newsOrigin": "news_71a86d0d-906b-4a36-abf3-7bd5e3088875",
+      "published": "2026-12-13T10:39:46.681000+01:00",
+      "question": "Warum begünstigt El Niño die Dengue-Ausbreitung in Peru?",
+      "sourceTitle": "Zahl der Dengue-Toten in Peru mehr als verdreifacht",
+      "subject": "el_nino_dengue_link",
+      "subtopic": "earth_science",
+      "topic": "Gesundheit und Klima",
+      "url": "https://www.tagesschau.de/ausland/amerika/dengue-fieber-todesopfer-peru-100.html"
+    },
+    {
+      "answers": [
+        "Ihr Ursprung passte nicht zu einem normalen Kometen",
+        "Sie waren nur auf der Südhalbkugel sichtbar",
+        "Sie bestanden aus Wasser statt aus Staub",
+        "Sie traten ausschließlich bei Tag auf"
+      ],
+      "aspect": "origin",
+      "canonicalId": "knowi_news_631f196a_beb5_52c1_ade1_319801818330",
+      "category": "science",
+      "correctIndex": 0,
+      "difficulty": "medium",
+      "editionDate": "2026-12-14",
+      "event": "Geminiden am Himmel",
+      "eventDate": "",
+      "explanation": "Der Bericht erklärt, dass die Geminiden zwar ein Sternschnuppenstrom sind, man aber auf ihrer Bahn keinen passenden Kometen fand, sondern nur den Asteroiden Phaethon. Genau das machte ihren Ursprung lange rätselhaft.",
+      "family": "astronomy_concepts",
+      "id": "news_631f196a-beb5-52c1-ade1-319801818330",
+      "newsOrigin": "news_e8d7a8be-67a0-416f-b6ba-fe7fb8ca9855",
+      "published": "2026-12-13T09:05:31.595000+01:00",
+      "question": "Was machte die Geminiden für Astronomen lange rätselhaft?",
+      "sourceTitle": "Geminiden-Sternschnuppen erreichen ihren Höhepunkt",
+      "subject": "geminids",
+      "subtopic": "astronomy",
+      "topic": "Astronomie",
+      "url": "https://www.tagesschau.de/wissen/weltraum/sternschnuppen-geminiden-norddeutschland-100.html"
     }
   ]
 }
