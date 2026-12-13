@@ -79,10 +79,47 @@ p { margin-top: 0; }
 .button.disabled { border-color: var(--line); background: rgba(255,255,255,.55); color: var(--plum-soft); cursor: default; }
 .button.disabled:hover { transform: none; box-shadow: none; }
 
-.future { padding: 0 0 7rem; }
-.future-card { padding: 2.5rem; border: 1px solid var(--line); border-radius: var(--radius); background: rgba(255,255,255,.38); }
-.future-card h2 { margin-bottom: .6rem; font-size: clamp(1.7rem, 3vw, 2.4rem); }
-.future-card p { margin: 0; color: var(--plum-soft); }
+.pauki-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  margin-top: .5rem;
+  padding: .6rem 1.1rem .6rem .9rem;
+  border: 1px solid var(--line);
+  border-radius: 2rem;
+  background: var(--paper);
+  color: var(--plum);
+  font-weight: 750;
+  text-decoration: none;
+}
+.pauki-link:hover { border-color: var(--mauve); }
+.pauki-link img { width: 1.9rem; }
+.pauki-link span { font-size: 1.15rem; }
+.pauki-announcement {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 32%;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 1.4rem;
+  padding: clamp(1.6rem, 4vw, 2.7rem);
+  scroll-margin-top: 2rem;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(115deg, var(--paper) 22%, #f9e3f0 70%, #d8f3e8);
+  box-shadow: var(--shadow);
+}
+.pauki-announcement h3 { margin-bottom: 1rem; font-size: clamp(2rem, 4vw, 3.25rem); }
+.pauki-announcement p:last-child { max-width: 35rem; margin-bottom: 0; color: var(--plum-soft); }
+.pauki-art {
+  justify-self: center;
+  width: min(100%, 14rem);
+  padding: 1.25rem;
+  border-radius: 50%;
+  background: rgba(255,255,255,.55);
+  box-shadow: 0 0 0 2.25rem rgba(255,255,255,.22), 0 0 0 4.5rem rgba(255,255,255,.16);
+}
+.pauki-art img { filter: drop-shadow(0 10px 12px rgba(83,30,69,.12)); }
 
 .product-hero { padding: 4.5rem 0 5.5rem; }
 .product-layout { display: grid; grid-template-columns: 1.2fr .8fr; gap: 4rem; align-items: center; }
@@ -140,6 +177,12 @@ p { margin-top: 0; }
   .section-heading h2 { margin-bottom: .8rem; }
   .app-grid, .product-layout, .content-grid { grid-template-columns: 1fr; }
   .app-card { min-height: 28rem; }
+  .pauki-announcement {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    background: linear-gradient(155deg, #f9e3f0, #e1f4ec 38%, var(--paper) 70%);
+  }
+  .pauki-art { grid-row: 1; width: 10.5rem; }
   .product-layout { gap: 1.5rem; }
   .product-hero { padding: 2.5rem 0 3.5rem; }
   .product-mark { width: min(100%, 15rem); }
@@ -150,7 +193,7 @@ p { margin-top: 0; }
 @media (max-width: 480px) {
   h1 { font-size: clamp(2.65rem, 15vw, 4rem); }
   .hero { min-height: 27rem; }
-  .app-card { padding: 1.4rem; border-radius: 1.5rem; }
+  .app-card, .pauki-announcement { padding: 1.4rem; border-radius: 1.5rem; }
   .feature-grid { grid-template-columns: 1fr; }
   .app-art { height: 11rem; }
   .app-art img { width: min(100%, 10.5rem); height: auto; }
