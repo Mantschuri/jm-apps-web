@@ -1,6 +1,6 @@
 {
-  "available": 150,
-  "editions": 15,
+  "available": 160,
+  "editions": 16,
   "items": [
     {
       "answers": [
@@ -137,6 +137,25 @@
     },
     {
       "answers": [
+        "Russische Teams werden in der EU ausgeschlossen, Einzelsportler dürfen nur neutral starten.",
+        "Russische Teams erhalten automatisch Startplätze bei allen Europameisterschaften.",
+        "Russische Sportler dürfen nur noch bei Heimspielen im eigenen Land antreten.",
+        "Alle internationalen Sportwettbewerbe in der EU werden für ein Jahr ausgesetzt."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-15",
+      "event": "EU-Sanktionen gegen russischen Sport",
+      "eventDate": "",
+      "explanation": "Die EU greift mit dem Paket erstmals in größerem Maß in die Sportpolitik ein. Damit soll russischen Mannschaften der Start in der EU verwehrt und Einzelathleten nur noch unter neutraler Flagge erlaubt werden.",
+      "id": "news_ad6dac04-1c8c-4726-ab1e-fe0cb9c91c94",
+      "published": "2026-12-14T11:56:06.140000+01:00",
+      "question": "Welche neue Regelung enthält das EU-Sanktionspaket gegen Russland vom Dezember 2026 für den Sport?",
+      "sourceTitle": "EU einigt sich auf Sanktionen gegen russischen Sport",
+      "topic": "Sanktionspolitik",
+      "url": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html"
+    },
+    {
+      "answers": [
         "Sicherer Straßenverkehr",
         "Lesen von Stadtplänen",
         "Erste Hilfe im Sport",
@@ -153,25 +172,6 @@
       "sourceTitle": "KI in der Grundschule: Deutscher Lehrkräftepreis geht nach Wanderup",
       "topic": "Bildung",
       "url": "https://www.ndr.de/nachrichten/schleswig-holstein/ki-in-der-grundschule-deutscher-lehrkraeftepreis-geht-nach-wanderup,lehrkraeftepreis-120.html"
-    },
-    {
-      "answers": [
-        "Auf eine Rückkehr zur 35-Stunden-Woche in allen Werken.",
-        "Auf die Schließung aller deutschen Standorte.",
-        "Auf längere Arbeitszeiten bei gleichzeitigem Verzicht auf Werksschließungen.",
-        "Auf eine komplette Auslagerung der Produktion ins Ausland."
-      ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-11",
-      "event": "Mercedes-Zukunftspaket",
-      "eventDate": "",
-      "explanation": "Die Einigung verbindet höhere Arbeitszeit mit dem Ziel, die deutschen Werke zu sichern. Solche Tarifpakete sind relevant, weil sie Beschäftigung, Kosten und Standortpolitik miteinander verknüpfen.",
-      "id": "news_6fedc8fb-0cf7-4a73-9827-033e8ec8efda",
-      "published": "2026-12-10T19:33:30.722000+01:00",
-      "question": "Worauf einigte sich Mercedes-Benz im Dezember 2026 mit der IG Metall?",
-      "sourceTitle": "Lohnverzicht und kleinerer Vorstand bei Mercedes",
-      "topic": "Arbeitszeit bei Mercedes-Benz",
-      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/mercedes-gewerkschaft-tarifeinigung-100.html"
     },
     {
       "answers": [
@@ -195,5 +195,5 @@
   ],
   "period": "year",
   "start": "2026-01-01",
-  "through": "2026-12-14"
+  "through": "2026-12-15"
 }

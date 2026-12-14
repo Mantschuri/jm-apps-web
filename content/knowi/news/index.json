@@ -1,6 +1,13 @@
 {
   "editions": [
     {
+      "approvedPool": {},
+      "count": 10,
+      "date": "2026-12-15",
+      "validFrom": "2026-12-15T00:00:00+01:00",
+      "validUntil": "2026-12-16T00:00:00+01:00"
+    },
+    {
       "approvedPool": {
         "news_71a86d0d-906b-4a36-abf3-7bd5e3088875": "knowi_news_e7267107_1f2f_5f13_9939_8d7e65bc474c",
         "news_e8d7a8be-67a0-416f-b6ba-fe7fb8ca9855": "knowi_news_631f196a_beb5_52c1_ade1_319801818330"
@@ -172,8 +179,8 @@
     },
     "recaps/month/2026-12-01": {
       "count": 10,
-      "editions": 14,
-      "through": "2026-12-14"
+      "editions": 15,
+      "through": "2026-12-15"
     },
     "recaps/week/2026-11-30": {
       "count": 10,
@@ -186,14 +193,14 @@
       "through": "2026-12-13"
     },
     "recaps/week/2026-12-14": {
-      "count": 9,
-      "editions": 1,
-      "through": "2026-12-14"
+      "count": 10,
+      "editions": 2,
+      "through": "2026-12-15"
     },
     "recaps/year/2026-01-01": {
       "count": 10,
-      "editions": 15,
-      "through": "2026-12-14"
+      "editions": 16,
+      "through": "2026-12-15"
     }
   },
   "schemaVersion": 1,
