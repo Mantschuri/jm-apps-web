@@ -1,6 +1,6 @@
 {
-  "available": 20,
-  "editions": 2,
+  "available": 30,
+  "editions": 3,
   "items": [
     {
       "answers": [
@@ -23,22 +23,22 @@
     },
     {
       "answers": [
-        "Ein plötzlicher Einbruch der Landwirtschaft drückt fast allein das Wachstum.",
-        "Ein starker Boom bei der Binnennachfrage macht neue Preisbremsen nötig.",
-        "Hohe Energiepreise und schwacher Konsum belasten die Konjunktur.",
-        "Vor allem Naturkatastrophen im Süden bremsen laut Institut die Produktion."
+        "Der Gaspreis war unter 70 Euro je Megawattstunde gefallen.",
+        "Der Gaspreis war auf über 100 Euro je Megawattstunde gestiegen.",
+        "Die Gasimporte waren vollständig zum Erliegen gekommen.",
+        "Die Heizkosten waren für alle Haushalte automatisch gesunken."
       ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-15",
-      "event": "ifo senkt Wachstumsprognose",
+      "correctIndex": 0,
+      "editionDate": "2026-12-16",
+      "event": "Gaspreis fällt unter 70 Euro",
       "eventDate": "",
-      "explanation": "Die Forscher sehen die deutsche Wirtschaft weiter auf schwierigem Kurs, aber nicht in einer neuen Krise. Entscheidend sind teure Energie und eine schwache Konsumnachfrage, die die Erholung ausbremsen.",
-      "id": "news_be93abc0-845c-48b2-b9f8-e85db25e5590",
-      "published": "2026-12-14T12:17:30.541000+01:00",
-      "question": "Warum senkte das ifo Institut im Dezember 2026 seine Wachstumsprognose für Deutschland?",
-      "sourceTitle": "Ifo senkt Wachstumsprognose für Deutschland",
-      "topic": "Konjunkturprognose",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html"
+      "explanation": "Der Artikel beschreibt, dass der europäische Gaspreis zeitweise unter die Marke von 70 Euro gefallen ist. Das ist relevant, weil solche Großhandelspreise oft mit Verzögerung Einfluss auf Heizkosten und andere Energiepreise haben.",
+      "id": "news_2d5650c0-2254-40f4-b583-271a798a8899",
+      "published": "2026-12-15T16:18:13.547000+01:00",
+      "question": "Was war im Dezember 2026 am europäischen Gasmarkt erstmals seit mehr als zwei Monaten passiert?",
+      "sourceTitle": "Wird Heizen bald billiger?",
+      "topic": "Energiepreise und Verbraucherkosten",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html"
     },
     {
       "answers": [
@@ -61,25 +61,6 @@
     },
     {
       "answers": [
-        "Auf der A1 bei Bremen im Bereich des Bremer Kreuzes.",
-        "Auf der A7 nahe Würzburg auf einer frisch eröffneten Baustelle.",
-        "Auf der A24 in Mecklenburg-Vorpommern im Bereich der Anschlussstelle Hagenow.",
-        "Auf der A9 südlich von Leipzig in einer Tunnelfahrt."
-      ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-14",
-      "event": "Busunfall auf der A24 bei Hagenow",
-      "eventDate": "",
-      "explanation": "Der Unfall geschah auf der A24 bei Hagenow südlich von Schwerin. Solche Meldungen sind relevant, weil sie zeigen, wie gefährlich winterliche Straßenverhältnisse im Fernverkehr sein können.",
-      "id": "news_64d2036f-acd8-49a0-9dc9-8c8b350a9eba",
-      "published": "2026-12-13T21:12:30.764000+01:00",
-      "question": "Wo ereignete sich der Busunfall mit Toten und Verletzten am 13. Dezember 2026 laut Bericht?",
-      "sourceTitle": "Tote und viele Verletzte bei Busunfall",
-      "topic": "Verkehrsunfall",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/schnee-unfaelle-100.html"
-    },
-    {
-      "answers": [
         "Russische Teams werden in der EU ausgeschlossen, Einzelsportler dürfen nur neutral starten.",
         "Russische Teams erhalten automatisch Startplätze bei allen Europameisterschaften.",
         "Russische Sportler dürfen nur noch bei Heimspielen im eigenen Land antreten.",
@@ -96,6 +77,25 @@
       "sourceTitle": "EU einigt sich auf Sanktionen gegen russischen Sport",
       "topic": "Sanktionspolitik",
       "url": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html"
+    },
+    {
+      "answers": [
+        "Ein zweijähriger Junge wurde von einem rückwärtsfahrenden Kleintransporter erfasst und starb.",
+        "Ein Radfahrer wurde auf einer Kreuzung leicht verletzt und nach Hause entlassen.",
+        "Ein Bus fuhr gegen eine Hauswand, ohne dass jemand verletzt wurde.",
+        "Ein Kind wurde in einer Schule vermisst, konnte aber schnell gefunden werden."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-16",
+      "event": "Tod eines Kleinkinds nach Unfall in Hamburg-Billstedt",
+      "eventDate": "",
+      "explanation": "Der Bericht schildert einen tödlichen Unfall auf einer Grundstückseinfahrt, bei dem ein Transporter rückwärts fuhr. Solche Meldungen verdeutlichen, warum gerade bei Rangiermanövern im Wohnumfeld besondere Vorsicht nötig ist.",
+      "id": "news_14878e49-30cd-4642-90aa-740fb623132b",
+      "published": "2026-12-15T18:24:00+01:00",
+      "question": "Was geschah laut Meldung vom Dezember 2026 in Hamburg-Billstedt?",
+      "sourceTitle": "Hamburg-Billstedt: Kleinkind wird von Transporter erfasst und stirbt",
+      "topic": "Verkehrssicherheit",
+      "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-billstedt-kleinkind-wird-von-transporter-erfasst-und-stirbt,unfall-2388.html"
     },
     {
       "answers": [
@@ -156,6 +156,25 @@
     },
     {
       "answers": [
+        "Ein vollständiges Mountainbike-Verbot für das gesamte Landschaftsschutzgebiet.",
+        "Den sofortigen Rückbau aller bestehenden Radwege ohne Ersatzangebot.",
+        "Ein naturverträgliches Aktionsprogramm mit neuen Trails und finanzieller Unterstützung.",
+        "Die Umwandlung des Deisters in ein reines Wandergebiet ohne Sportnutzung."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-16",
+      "event": "Aktionsprogramm Deister für Mountainbike-Trails",
+      "eventDate": "",
+      "explanation": "Mit dem Programm sollen neue Strecken geschaffen werden, die besser mit dem Landschaftsschutz vereinbar sind. Der Fall zeigt, wie Naturschutz und organisierter Freizeitsport über neue Planungen miteinander in Einklang gebracht werden können.",
+      "id": "news_440c979b-6e42-4b7f-8156-45cffb68815c",
+      "published": "2026-12-15T19:56:03.177000+01:00",
+      "question": "Was hat die Regionsversammlung im Dezember 2026 im Deister beschlossen, um den Streit um Mountainbike-Strecken zu lösen?",
+      "sourceTitle": "Alles neu für Mountainbiker im Deister - Downhill-Sport vor dem Aus?",
+      "topic": "Natursport und Landschaftsschutz",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/alles-neu-fuer-mountainbiker-im-deister-downhill-sport-vor-dem-aus,trails-100.html"
+    },
+    {
+      "answers": [
         "Um einen staatlichen Wettbewerb, bei dem Familien Weihnachtsgeld beantragen können.",
         "Um ein Musikfestival für wohltätige Zwecke, das jedes Jahr in Warschau stattfindet.",
         "Um eine vorweihnachtliche Spendenaktion, bei der Bedürftige Pakete mit wichtigen Dingen erhalten.",
@@ -172,28 +191,9 @@
       "sourceTitle": "Bedürftige Polen freuen sich über ein \"edles Paket\"",
       "topic": "Soziales und Hilfsaktion",
       "url": "https://www.tagesschau.de/ausland/europa/polen-weihnachsaktion-spende-edles-paket-100.html"
-    },
-    {
-      "answers": [
-        "Auf die wirtschaftlichen Folgen der weltweiten Energiekrise für Israel.",
-        "Auf die Organisation der nächsten Parlamentswahl und die Wahlkampffinanzierung.",
-        "Auf den Hamas-Überfall 2023, dessen Vorgeschichte und den folgenden Gaza-Krieg.",
-        "Auf den Ausbau von Infrastrukturprojekten im Norden des Landes."
-      ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-15",
-      "event": "Untersuchungskommission zum Hamas-Überfall",
-      "eventDate": "",
-      "explanation": "Die Kommission soll die Ereignisse rund um den Angriff der Hamas und die Entwicklung danach staatlich aufarbeiten. Solche Untersuchungen sind wichtig, um politische Verantwortung zu klären und das Vertrauen der Öffentlichkeit zu stärken.",
-      "id": "news_4b9117a7-5061-4d20-bb10-27160b873027",
-      "published": "2026-12-14T12:10:37.600000+01:00",
-      "question": "Im Dezember 2026 setzte Israels neue Regierung eine Untersuchungskommission ein. Worauf soll sich dieses Gremium laut Meldung vor allem konzentrieren?",
-      "sourceTitle": "Untersuchungskommission zu Hamas-Überfall eingesetzt",
-      "topic": "Aufarbeitung des Hamas-Überfalls 2023 in Israel",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html"
     }
   ],
   "period": "week",
   "start": "2026-12-14",
-  "through": "2026-12-15"
+  "through": "2026-12-16"
 }

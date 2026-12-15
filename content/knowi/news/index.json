@@ -3,6 +3,13 @@
     {
       "approvedPool": {},
       "count": 10,
+      "date": "2026-12-16",
+      "validFrom": "2026-12-16T00:00:00+01:00",
+      "validUntil": "2026-12-17T00:00:00+01:00"
+    },
+    {
+      "approvedPool": {},
+      "count": 10,
       "date": "2026-12-15",
       "validFrom": "2026-12-15T00:00:00+01:00",
       "validUntil": "2026-12-16T00:00:00+01:00"
@@ -179,8 +186,8 @@
     },
     "recaps/month/2026-12-01": {
       "count": 10,
-      "editions": 15,
-      "through": "2026-12-15"
+      "editions": 16,
+      "through": "2026-12-16"
     },
     "recaps/week/2026-11-30": {
       "count": 10,
@@ -194,13 +201,13 @@
     },
     "recaps/week/2026-12-14": {
       "count": 10,
-      "editions": 2,
-      "through": "2026-12-15"
+      "editions": 3,
+      "through": "2026-12-16"
     },
     "recaps/year/2026-01-01": {
       "count": 10,
-      "editions": 16,
-      "through": "2026-12-15"
+      "editions": 17,
+      "through": "2026-12-16"
     }
   },
   "schemaVersion": 1,

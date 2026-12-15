@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "answers": [
+        "Um die Zulassung eines neuen Lehrplans für alle Grundschulen.",
+        "Um die Finanzierung einer privaten Sprachschule in Bratislava.",
+        "Um die Diskriminierung von Roma-Kindern im Schul- und Bildungssystem.",
+        "Um den Bau zusätzlicher Universitätsstandorte im Osten des Landes."
+      ],
+      "correctIndex": 2,
+      "event": "EuGH-Urteil zur Diskriminierung von Roma-Kindern in der Slowakei",
+      "eventDate": "",
+      "explanation": "Der Gerichtshof bestätigte, dass die Slowakei Roma-Kinder im Bildungssystem benachteiligt hatte. Das Urteil ist wichtig, weil es zeigt, dass EU-Recht auch gegen strukturelle Diskriminierung in nationalen Schulsystemen durchgesetzt werden kann.",
+      "id": "news_165a4239-b097-4e74-be07-667c4b112193",
+      "published": "2026-12-15T15:01:08.957000+01:00",
+      "question": "Worum ging es im Dezember 2026 in dem EuGH-Urteil zur Slowakei, das die EU-Kommission seit Jahren angefochten hatte?",
+      "sourceTitle": "Slowakei wegen Diskriminierung von Roma-Kindern verurteilt ",
+      "topic": "Europarecht und Bildungsgerechtigkeit",
+      "url": "https://www.tagesschau.de/ausland/europa/eugh-slowakei-roma-diskriminierung-100.html"
+    },
+    {
+      "answers": [
+        "Mit einem neuen Parteiprogramm, das die AfD selbst beim Gericht eingereicht hatte.",
+        "Mit einem Gutachten zur Wahlkampffinanzierung aller Bundestagsparteien.",
+        "Mit einer Einigung über eine freiwillige Beobachtung durch mehrere Landesämter.",
+        "Mit umfangreichem Material wie Daten, Videomaterial und Textseiten für die anstehende Verhandlung."
+      ],
+      "correctIndex": 3,
+      "event": "Neue Belege zur AfD-Einstufung",
+      "eventDate": "",
+      "explanation": "Das Bundesamt legte dem Gericht sehr umfangreiche Unterlagen vor, damit die Hochstufung der AfD rechtlich neu bewertet werden kann. Der Fall zeigt, wie Verwaltungsgerichte über die Einstufung verfassungsfeindlicher Bestrebungen entscheiden und welche Belege dafür nötig sind.",
+      "id": "news_18607501-b12d-4c51-8c9c-76534e774934",
+      "published": "2026-12-15T17:29:54.046000+01:00",
+      "question": "Womit begründete der Verfassungsschutz im Dezember 2026 seine neuen Unterlagen zur AfD vor dem Kölner Verwaltungsgericht?",
+      "sourceTitle": "Verfassungsschutz legt neue Belege zur AfD vor",
+      "topic": "Verfassungsschutz und Parteienrecht",
+      "url": "https://www.tagesschau.de/inland/afd-einstufung-104.html"
+    },
+    {
+      "answers": [
+        "Der Gaspreis war unter 70 Euro je Megawattstunde gefallen.",
+        "Der Gaspreis war auf über 100 Euro je Megawattstunde gestiegen.",
+        "Die Gasimporte waren vollständig zum Erliegen gekommen.",
+        "Die Heizkosten waren für alle Haushalte automatisch gesunken."
+      ],
+      "correctIndex": 0,
+      "event": "Gaspreis fällt unter 70 Euro",
+      "eventDate": "",
+      "explanation": "Der Artikel beschreibt, dass der europäische Gaspreis zeitweise unter die Marke von 70 Euro gefallen ist. Das ist relevant, weil solche Großhandelspreise oft mit Verzögerung Einfluss auf Heizkosten und andere Energiepreise haben.",
+      "id": "news_2d5650c0-2254-40f4-b583-271a798a8899",
+      "published": "2026-12-15T16:18:13.547000+01:00",
+      "question": "Was war im Dezember 2026 am europäischen Gasmarkt erstmals seit mehr als zwei Monaten passiert?",
+      "sourceTitle": "Wird Heizen bald billiger?",
+      "topic": "Energiepreise und Verbraucherkosten",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html"
+    },
+    {
+      "answers": [
+        "Der Anteil der Staatsbanken am weltweiten Finanzvermögen erreichte einen Rekordwert.",
+        "Der Anteil der Schattenbanken am weltweiten Finanzvermögen erreichte einen Rekordwert.",
+        "Der Anteil der Bargeldbestände am weltweiten Finanzvermögen erreichte einen Rekordwert.",
+        "Der Anteil der privaten Haushalte am weltweiten Finanzvermögen erreichte einen Rekordwert."
+      ],
+      "correctIndex": 1,
+      "event": "Rekordanteil der Schattenbanken",
+      "eventDate": "",
+      "explanation": "Der Bericht zeigt, dass Nichtbanken wie Fonds, Versicherer und Hedgefonds eine immer größere Rolle spielen. Das ist wichtig für die Finanzstabilität, weil Kreditvergabe und Risiko immer stärker außerhalb klassischer Banken organisiert werden.",
+      "id": "news_394da600-b12a-42a2-a53f-38204e9baca9",
+      "published": "2026-12-15T14:14:03.423000+01:00",
+      "question": "Welche Entwicklung meldete der Finanzstabilitätsrat im Bericht von Dezember 2026 für den weltweiten Finanzmarkt?",
+      "sourceTitle": "Der Kreditmarkt wird immer komplizierter",
+      "topic": "Finanzstabilität und Kreditmärkte",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-fsb-schattenbanken-100.html"
+    },
+    {
+      "answers": [
+        "Ein vollständiges Mountainbike-Verbot für das gesamte Landschaftsschutzgebiet.",
+        "Den sofortigen Rückbau aller bestehenden Radwege ohne Ersatzangebot.",
+        "Ein naturverträgliches Aktionsprogramm mit neuen Trails und finanzieller Unterstützung.",
+        "Die Umwandlung des Deisters in ein reines Wandergebiet ohne Sportnutzung."
+      ],
+      "correctIndex": 2,
+      "event": "Aktionsprogramm Deister für Mountainbike-Trails",
+      "eventDate": "",
+      "explanation": "Mit dem Programm sollen neue Strecken geschaffen werden, die besser mit dem Landschaftsschutz vereinbar sind. Der Fall zeigt, wie Naturschutz und organisierter Freizeitsport über neue Planungen miteinander in Einklang gebracht werden können.",
+      "id": "news_440c979b-6e42-4b7f-8156-45cffb68815c",
+      "published": "2026-12-15T19:56:03.177000+01:00",
+      "question": "Was hat die Regionsversammlung im Dezember 2026 im Deister beschlossen, um den Streit um Mountainbike-Strecken zu lösen?",
+      "sourceTitle": "Alles neu für Mountainbiker im Deister - Downhill-Sport vor dem Aus?",
+      "topic": "Natursport und Landschaftsschutz",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/alles-neu-fuer-mountainbiker-im-deister-downhill-sport-vor-dem-aus,trails-100.html"
+    },
+    {
+      "answers": [
+        "Die 30.000-Punkte-Marke als neue Gewinnschwelle.",
+        "Die 20.000-Punkte-Marke als untere Obergrenze.",
+        "Die 15.000-Punkte-Marke als automatische Kaufzone.",
+        "Die 25.000-Punkte-Marke als zentrale Bastion."
+      ],
+      "correctIndex": 3,
+      "event": "DAX fällt wieder zurück",
+      "eventDate": "",
+      "explanation": "Im Bericht wird erklärt, dass der DAX die 25.000 Punkte halten muss, um eine größere Schwäche zu vermeiden. Solche Marken sind für Anleger wichtig, weil sie Erwartungen über die kurzfristige Marktstimmung bündeln.",
+      "id": "news_6c227010-0042-4701-ae16-33433db5308d",
+      "published": "2026-12-15T18:18:13.177000+01:00",
+      "question": "Welche Marke galt im Dezember 2026 im DAX-Bericht als wichtige technische Grenze?",
+      "sourceTitle": "Die Börse bleibt angeschlagen",
+      "topic": "Aktienmarkt und Konjunktursorgen",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html"
+    },
+    {
+      "answers": [
+        "Ein zweijähriger Junge wurde von einem rückwärtsfahrenden Kleintransporter erfasst und starb.",
+        "Ein Radfahrer wurde auf einer Kreuzung leicht verletzt und nach Hause entlassen.",
+        "Ein Bus fuhr gegen eine Hauswand, ohne dass jemand verletzt wurde.",
+        "Ein Kind wurde in einer Schule vermisst, konnte aber schnell gefunden werden."
+      ],
+      "correctIndex": 0,
+      "event": "Tod eines Kleinkinds nach Unfall in Hamburg-Billstedt",
+      "eventDate": "",
+      "explanation": "Der Bericht schildert einen tödlichen Unfall auf einer Grundstückseinfahrt, bei dem ein Transporter rückwärts fuhr. Solche Meldungen verdeutlichen, warum gerade bei Rangiermanövern im Wohnumfeld besondere Vorsicht nötig ist.",
+      "id": "news_14878e49-30cd-4642-90aa-740fb623132b",
+      "published": "2026-12-15T18:24:00+01:00",
+      "question": "Was geschah laut Meldung vom Dezember 2026 in Hamburg-Billstedt?",
+      "sourceTitle": "Hamburg-Billstedt: Kleinkind wird von Transporter erfasst und stirbt",
+      "topic": "Verkehrssicherheit",
+      "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-billstedt-kleinkind-wird-von-transporter-erfasst-und-stirbt,unfall-2388.html"
+    },
+    {
+      "answers": [
+        "Zur Bewerbung um die Ausrichtung der nächsten Olympischen Spiele.",
+        "Zur Online-Abstimmung über die Sportlerinnen, Sportler und Teams des Jahres.",
+        "Zur Gründung eines neuen Profi-Ligasystems im Land.",
+        "Zur Änderung der Trainingszeiten in allen Sportvereinen."
+      ],
+      "correctIndex": 1,
+      "event": "Sportlerwahl Mecklenburg-Vorpommern 2026",
+      "eventDate": "",
+      "explanation": "Die Sportlerwahl ist eine öffentliche Abstimmung über die besten Athletinnen, Athleten und Teams des Jahres. Solche Auszeichnungen machen sportliche Leistungen sichtbar und binden das Publikum in die Ehrung ein.",
+      "id": "news_29f8ff52-5514-46ee-b213-53a8d4ae00a4",
+      "published": "2026-12-15T21:22:32.817000+01:00",
+      "question": "Wozu rief der Landessportbund Mecklenburg-Vorpommern im Dezember 2026 auf?",
+      "sourceTitle": "Jetzt abstimmen: Mecklenburg-Vorpommern wählt Sportler des Jahres",
+      "topic": "Landessport und Wahlverfahren",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/jetzt-abstimmen-mecklenburg-vorpommern-waehlt-sportler-des-jahres,sportlerwahl-150.html"
+    },
+    {
+      "answers": [
+        "Nur die Ukraine hat Gefangene freigelassen, Russland hat den Austausch abgesagt.",
+        "Die beiden Staaten haben einen dauerhaften Waffenstillstand für die Ostukraine vereinbart.",
+        "Beide Seiten haben mit einem großen Austausch begonnen und jeweils Hunderte Gefangene freigelassen.",
+        "Der Austausch betraf ausschließlich Zivilisten und keine Kriegsgefangenen."
+      ],
+      "correctIndex": 2,
+      "event": "Großer Gefangenenaustausch zwischen Russland und der Ukraine",
+      "eventDate": "",
+      "explanation": "Der Austausch gilt als einer der größten seit Kriegsbeginn und zeigt, dass selbst im Krieg humanitäre Absprachen möglich bleiben. Solche Schritte sind politisch wichtig, weil sie oft auch über Verhandlungen und Vermittlerkanäle laufen.",
+      "id": "news_913bf6cc-1a60-483d-914c-da39745af1c6",
+      "published": "2026-12-15T17:06:33.139000+01:00",
+      "question": "Was ist im Dezember 2026 beim Gefangenenaustausch zwischen Russland und der Ukraine erstmals in dieser Größenordnung passiert?",
+      "sourceTitle": "Großer Gefangenenaustausch gestartet",
+      "topic": "Krieg in der Ukraine",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html"
+    },
+    {
+      "answers": [
+        "Sie fordert die Abschaffung der gesetzlichen Krankenversicherung zugunsten von Privatversicherungen.",
+        "Sie will alle Arzttermine nur noch digital und ohne Praxen organisieren.",
+        "Sie empfiehlt, die Pflegeversicherung komplett aus dem Gesundheitssystem herauszulösen.",
+        "Sie schlägt unter anderem mehr Prävention und ein Primärversorgungssystem mit Hausarztvorrang vor."
+      ],
+      "correctIndex": 3,
+      "event": "Vorschläge der Gesundheitsexpertenkommission",
+      "eventDate": "",
+      "explanation": "Die Kommission will die Versorgung neu ordnen und dabei Prävention stärker machen. Das ist wichtig, weil ein solches Primärversorgungssystem unnötige Behandlungen vermeiden und die Finanzierung der gesetzlichen Krankenversicherung stabilisieren soll.",
+      "id": "news_8484d52f-a76e-4b0b-b4c0-9f9ebd938780",
+      "published": "2026-12-15T14:41:01.226000+01:00",
+      "question": "Was empfiehlt die von der Bundesregierung eingesetzte Expertenkommission im Dezember 2026 für das deutsche Gesundheitssystem?",
+      "sourceTitle": "76 Vorschläge für mehr Gesundheit und stabile Beiträge",
+      "topic": "Reform des Gesundheitssystems",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/expertenkommission-vorschlaege-reform-gesundheit-finanzierung-100.html"
+    }
+  ],
+  "validFrom": "2026-12-16T00:00:00+01:00",
+  "validUntil": "2026-12-17T00:00:00+01:00"
+}
