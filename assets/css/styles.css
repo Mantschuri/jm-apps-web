@@ -286,3 +286,6 @@ details summary:focus-visible { outline: 3px solid var(--plum); outline-offset: 
   .product-layout { gap: .85rem; }
   .product-features { padding-top: 2.5rem; }
 }
+
+.language-links { margin-inline: auto; padding-block: .75rem; align-items: center; gap: .25rem 1rem; font-size: .9rem; }
+.language-links strong { color: var(--plum); }
