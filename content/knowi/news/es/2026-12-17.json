@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "answerIds": [
+        "02e4461eac346a7a606e5b2ab3115fff4c7e89d7b94e584b548786232945bc55",
+        "4abddce9e0db585f64319c5a9d5a821257d82b36543014128c3a55515c6d748d",
+        "f110f3ed215e0c6008ff259de8f878ef969713657220ab35f8026d162253b782",
+        "960cd844bfc49e61b9fca3338e135116d396925c68a23edbfb34f093ffe38da4"
+      ],
+      "answers": [
+        "Obligan a ambas partes a celebrar elecciones comunes y a aplicar impuestos uniformes.",
+        "Prohíben el comercio de bienes industriales y fomentan solo los servicios.",
+        "Sustituyen por completo las leyes nacionales por un derecho aduanero común.",
+        "Reducen las barreras comerciales y facilitan a las empresas el acceso al mercado."
+      ],
+      "correctAnswerId": "960cd844bfc49e61b9fca3338e135116d396925c68a23edbfb34f093ffe38da4",
+      "correctIndex": 3,
+      "event": "Acuerdo de libre comercio UE-India",
+      "eventDate": "",
+      "explanation": "Los acuerdos de libre comercio pretenden sobre todo reducir aranceles y otros obstáculos para que las mercancías y, en parte, también los servicios puedan comerciarse más fácilmente. Para las empresas, eso puede significar nuevos mercados de venta y, para los consumidores, más opciones.",
+      "id": "news_76bb857a-262d-48d4-8a30-8fc44b1c88de",
+      "locale": "es",
+      "published": "2026-12-16T17:07:31.919000+01:00",
+      "question": "En diciembre de 2026, la UE y la India firmaron un acuerdo de libre comercio. ¿Cuál es el efecto económico central de este tipo de acuerdos?",
+      "reviewHash": "ad089fb2b70dd0b2598e4ef2c3f278b2f1f51db140ebad6a1dd844cf4169b079",
+      "sourceHash": "c73ca300eaf1d15626de1f88f62be5c5fa291af49de731522b4a36829b5338fd",
+      "sourceTitle": "Wie das Abkommen den EU-Handel mit Indien verändert",
+      "topic": "Política comercial",
+      "translationHash": "df02c33427edead388faa4202d925b800eed503b37566658ac785a495a01c624",
+      "url": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html"
+    },
+    {
+      "answerIds": [
+        "bec3356e4f051e8342430a5a5680df184535eb6e486f264d3a7ad99d5877beff",
+        "f28780c2be50b866f9b4a13c865e773d5c1aab177e53cfcbb44ff07fe2ccea35",
+        "af42655705cf41999e41be5fa726e604b2ee75096aee52c4580f215e4f15db0d",
+        "e76684aa0b35051b1e704869359adf7ca1d4160696a3794f23778e4c12757595"
+      ],
+      "answers": [
+        "Deben reforzar la protección de la propiedad y unas condiciones de inversión jurídicamente seguras.",
+        "Deben prohibir por completo a las empresas privadas de vivienda.",
+        "Deben igualar automáticamente los alquileres en cada estado federado.",
+        "Deben privatizar los parques públicos de vivienda."
+      ],
+      "correctAnswerId": "bec3356e4f051e8342430a5a5680df184535eb6e486f264d3a7ad99d5877beff",
+      "correctIndex": 0,
+      "event": "Protección de la inversión ante socializaciones de viviendas",
+      "eventDate": "",
+      "explanation": "Las líneas generales deben crear límites y procedimientos claros en caso de que los estados federados estudien o impulsen socializaciones. Con ello se pretende generar seguridad jurídica, que afecta tanto al Estado como a los inversores privados.",
+      "id": "news_031e3199-685c-4dc6-b891-6d8ff56e1ad5",
+      "locale": "es",
+      "published": "2026-12-16T15:02:51.032000+01:00",
+      "question": "El 16 de diciembre de 2026, el Gobierno federal aprobó las líneas generales de una ley sobre posibles socializaciones de viviendas. ¿Cuál es el objetivo político de esas directrices?",
+      "reviewHash": "057ac60d454ee15a631b64a6d6cf716d05fe2a19cda2fc56545ce2e6a43cd11e",
+      "sourceHash": "1d7ff8731fd606188ab5c56df0da05b67ae54a07b6c21d1e4efb738a6327fc1c",
+      "sourceTitle": "Wohnungsbranche begrüßt Pläne gegen Vergesellschaftungen",
+      "topic": "Política de vivienda",
+      "translationHash": "99293fa9ae42bb1f73073451b0f79d5020b0d68a5dba65bfe8a9044f504d629b",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html"
+    },
+    {
+      "answerIds": [
+        "6bb46d2975a3e51a9696ede27e52078a7d93ea5895b870ab20e08a1ebdf76e12",
+        "c969718c5f8f9cf5fecf248cab247ac1d1117450526621fa589bca8f4fded7e2",
+        "3de6b47f086b9eea31a9726a1d13e4fc9ab202e16ad603bcdf6eb581504e5ff8",
+        "83860753749f7ae091fb6db94acaf8c1c338a9a01ec5fc6b96f2dd7e2fd9749d"
+      ],
+      "answers": [
+        "Se pagan exclusivamente con contratos de ahorro privados.",
+        "Son una prestación para antiguos funcionarios y se basan en normas distintas de las del seguro legal de pensiones.",
+        "Son un pago extraordinario a corto plazo para los empleados en activo.",
+        "Solo se aplican a autónomos y profesionales liberales."
+      ],
+      "correctAnswerId": "c969718c5f8f9cf5fecf248cab247ac1d1117450526621fa589bca8f4fded7e2",
+      "correctIndex": 1,
+      "event": "Suben las pensiones en el servicio público",
+      "eventDate": "",
+      "explanation": "Las pensiones forman parte de la previsión especial de vejez para funcionarios y otros empleados públicos. Por eso siguen bases legales distintas de las pensiones del seguro legal de pensiones.",
+      "id": "news_3cee2087-7b70-4677-aa9b-081c095b68e9",
+      "locale": "es",
+      "published": "2026-12-16T13:21:52.140000+01:00",
+      "question": "En diciembre de 2026, la Oficina Federal de Estadística informó de pensiones más altas en el servicio público. ¿En qué se diferencian en principio las pensiones de la pensión legal?",
+      "reviewHash": "f33d4a0556adfcb10265378541f82a3f9a3aaa1c00161628b65c455fb4bcf367",
+      "sourceHash": "f470199b31da63f58899ab71f513d7923ac0141ddb8bd4e31255016dba6fe3eb",
+      "sourceTitle": "Pensionen im Öffentlichen Dienst steigen weiter",
+      "topic": "Finanzas públicas y previsión de vejez",
+      "translationHash": "c3f29e2d47e4986bd50ebd28018f703b1d1822dc70039e3c0b3737d6b37994ab",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html"
+    },
+    {
+      "answerIds": [
+        "ec88940667c0477476ad10f7e5b88c57057e70ee3fafa51bad8dcf522a254489",
+        "33bd26dff988f9455ffd0ab371d6c0eb573d1eb272c2dda1c288a7c916d2d210",
+        "74a5fcf6f8e0ceecc2c39971b302e4e2b43743d46565d23006778812a5f60360",
+        "72ab952d0a6cf5085e581d6b39d2f39087d4f6b9af63b69dd5c23c1c09578fa2"
+      ],
+      "answers": [
+        "Porque solo con inundación se permiten en absoluto los transportes por carretera.",
+        "Porque, si no, el reactor de mezcla no cabe en el puerto.",
+        "Porque, debido al bajo nivel del agua, el transporte no pudo continuar antes por barco.",
+        "Porque, por causa del hielo, el encargo solo era posible con aviones."
+      ],
+      "correctAnswerId": "74a5fcf6f8e0ceecc2c39971b302e4e2b43743d46565d23006778812a5f60360",
+      "correctIndex": 2,
+      "event": "El nivel del Elba permite un transporte pesado desde Aken",
+      "eventDate": "",
+      "explanation": "El caso muestra lo mucho que la navegación interior depende de los niveles de los ríos: si el agua está demasiado baja, las mercancías pesadas se detienen o se reprograman. Con niveles más altos, los transportes pueden volver a hacerse por el río.",
+      "id": "news_5b958cb8-3e07-4639-9f0c-ec45bb6f7989",
+      "locale": "es",
+      "published": "2026-12-16T15:45:26.990000+01:00",
+      "question": "El 16 de diciembre de 2026, pudo volver a planificarse el transporte especial de 61 toneladas en el puerto de Aken. ¿Por qué desempeñó el nivel del agua del Elba el papel clave?",
+      "reviewHash": "a157eaa80593ce7162ad31395bbc76d8371803471fbe4f32bc5684a02c4377d0",
+      "sourceHash": "783ac0bf87bc1cb663b7f3f5494b44d1f674d3bbb4310491c083252ef08ac76a",
+      "sourceTitle": "Elbepegel gestiegen: 61-Tonnen-Schwertransport kann Aken wohl verlassen",
+      "topic": "Navegación interior",
+      "translationHash": "ea03cbdb5144595523d3011c6ed8ea30e3d4c5abe08995457513c4de2e68d627",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/dessau/anhalt/richtung-aken-elbe-weiterfahrt,schwer-transport-100.html"
+    },
+    {
+      "answerIds": [
+        "22e1e931c55e3a6dfc144845fb36d484af7abf1c5bbeb2759a52c7d805132d6f",
+        "f05156622d31c631eaa07ab30d06e6b20faff6befd45729859a88c6363d1ca33",
+        "8586749878e2af62e6a44d232f4b53193b7907746c9a2143ec95d6ffe35cc4f0",
+        "122fc73f31900103830579e0c4a074d1915ff72f56998644dfbec8ad6281eb61"
+      ],
+      "answers": [
+        "Duplicar automáticamente el gasto público.",
+        "Forzar el paso del efectivo a las criptomonedas.",
+        "Desvalorizar de inmediato todos los ahorros.",
+        "Frenar la inflación y estabilizar la evolución de los precios."
+      ],
+      "correctAnswerId": "122fc73f31900103830579e0c4a074d1915ff72f56998644dfbec8ad6281eb61",
+      "correctIndex": 3,
+      "event": "El BCE se prepara para otra subida de tipos",
+      "eventDate": "",
+      "explanation": "Los tipos más altos encarecen los créditos y, así, a menudo frenan el consumo y la inversión. Eso pretende ralentizar la subida de precios y acercar la inflación al objetivo del banco central.",
+      "id": "news_4f039c12-a0e1-45b7-9c4c-4e213e6c792f",
+      "locale": "es",
+      "published": "2026-12-16T14:04:58.131000+01:00",
+      "question": "Para el 17 de diciembre de 2026, los agentes del mercado esperaban otra subida de tipos del BCE. ¿Cuál es el objetivo principal de estas subidas cuando la inflación es alta?",
+      "reviewHash": "00961f5e2cddf2a4e3fd9d6414672953f13782f70ead4a0cde6000b664238d24",
+      "sourceHash": "e1316a70744fcf0c4b2df2d053f6b745fbe50317ddcfb5877a9069381e90aad6",
+      "sourceTitle": "EZB vor weiterer Zinserhöhung",
+      "topic": "Política monetaria",
+      "translationHash": "4173bbd2dd58ac4bf40e59bb657d048c153398847945445fb5f7a3622cccfb1c",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"
+    },
+    {
+      "answerIds": [
+        "4e5fc03a28b5577abdfc28495e8a4f956f5dd33a05490176996a9902964fedd5",
+        "f558f07127da21c9c3227803b3a239482d8c0d31403680d39d183ba9d4e0fb6b",
+        "06d7bd91d7cf7003669fa0ae711dda4efc45ad41166b63b9312ba684caa13deb",
+        "14c19db647d6ee5a900b8a4b26bc6e278d54fec9b0235ba746c2ca2343f1f1a7"
+      ],
+      "answers": [
+        "Para que el secado eléctrico sustituya a los quemadores de gas natural anteriores y puedan bajar las emisiones directas de CO₂.",
+        "Para que la planta cambie por completo su producción al carbón y dependa menos de las importaciones de electricidad.",
+        "Para que la fábrica financie nuevas perforaciones petrolíferas y amplíe su suministro de materias primas.",
+        "Para que la planta aumente sobre todo la exportación de productos químicos a otros Estados de la UE."
+      ],
+      "correctAnswerId": "4e5fc03a28b5577abdfc28495e8a4f956f5dd33a05490176996a9902964fedd5",
+      "correctIndex": 0,
+      "event": "Ayuda para Sasol en Brunsbüttel",
+      "eventDate": "",
+      "explanation": "El Estado federal apoya la reconversión porque Sasol, con el secado eléctrico, necesita menos gas natural y así puede reducir sus emisiones. Este tipo de modelos de ayuda contribuye a que los procesos industriales sean paso a paso más respetuosos con el clima, aunque al principio la electricidad pueda ser más cara.",
+      "id": "news_7c3af6c6-d69c-4d22-80fa-2b3305faff34",
+      "locale": "es",
+      "published": "2026-12-16T16:53:34.585000+01:00",
+      "question": "¿Por qué apoya el Estado federal en diciembre de 2026 la reconversión de Sasol en Brunsbüttel?",
+      "reviewHash": "43ddda67ed09b5855aa61b62534e6653e08b5872100cbd17a18ae3380e021994",
+      "sourceHash": "1600b5aba90e2e09e9bbb4861cce5564b772ffa7ee2e5f42c0657ab78371126e",
+      "sourceTitle": "Sasol in Brunsbüttel erhält Förderung für Klimaschutz",
+      "topic": "Estándar climático industrial",
+      "translationHash": "c3c6c952b3c34609a29d82b6f0272b66c5ab1b680dea178f85162fa85e470224",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/dithmarschen_steinburg/sasol-in-brunsbuettel-erhaelt-foerderung-fuer-klimaschutz,regionheidenews-4410.html"
+    },
+    {
+      "answerIds": [
+        "b84698e6efbabf2eba8e4fa57f749dcfa3e56cb9d5f1b941d75b89e285bee952",
+        "d8d529ec65537fd51008ad613d3f22ab5ac0fe6464f97be8e99bdd308c769ee6",
+        "66e35e1b7d48d8f37856fcde9a84a25948a273885e273f019fa3568ffd18d6e9",
+        "592109a65e099e2bf715c0e06e9c7dcc6d6fa210a9387e52469a4827fb08e059"
+      ],
+      "answers": [
+        "Mediante un modelo de donaciones puramente voluntarias y sin directrices estatales.",
+        "Mediante una aportación fija por hogar, al estilo alemán, independientemente del uso real.",
+        "Mediante ingresos por publicidad y patrocinio en lugar de tasas o aportaciones.",
+        "Mediante un impuesto solo para propietarios de televisores en el extranjero."
+      ],
+      "correctAnswerId": "d8d529ec65537fd51008ad613d3f22ab5ac0fe6464f97be8e99bdd308c769ee6",
+      "correctIndex": 1,
+      "event": "Financiación de la BBC mediante aportación por hogar",
+      "eventDate": "",
+      "explanation": "El Gobierno quiere sustituir el sistema actual por una aportación fija del presupuesto por hogar. Eso debe ampliar la financiación, porque entonces no pagarán solo quienes usan expresamente la BBC o dicen usarla.",
+      "id": "news_8c955633-d441-4074-9d2e-f6e6013b6cb4",
+      "locale": "es",
+      "published": "2026-12-16T12:59:54.894000+01:00",
+      "question": "¿Cómo quiere financiar la BBC, según el Gobierno británico, a partir de diciembre de 2026?",
+      "reviewHash": "b89675d3d1255728845c8031847a2e1d081dbc73fa9497238c16b5b682cb42d5",
+      "sourceHash": "ae1bcae38b80c11b64f01c8148eef459db99c3337f1747a79b6f200341a63912",
+      "sourceTitle": "BBC soll nach deutschem Vorbild finanziert werden",
+      "topic": "Financiación de la radiodifusión",
+      "translationHash": "65d8fb85fcd101e601f0fe62d43264c9ba7b4b940ac75ddd91e47102c56ee7d9",
+      "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html"
+    },
+    {
+      "answerIds": [
+        "5823b2cd0b1f2b70e728167fc1fb96d10b304f04cc9b9a6ba846e320a4287c6f",
+        "36c1e8c811b7047b2456d02198f12e10739c1ca739a78c3a485cae0a948dbb06",
+        "c3c7695344195eac0dc0a18de414ece954eea83aa7441a91a3913e00a8270356",
+        "3e159146b8f225da3a58107e504ef14d336eb73a0942f045d0f0710b97870624"
+      ],
+      "answers": [
+        "Se ha terminado porque todas las promesas ya se han tramitado por completo.",
+        "Solo sigue vigente para estudiantes con procedimientos de visado ya concluidos.",
+        "Sigue en marcha porque varias familias y una mujer pudieron entrar de nuevo en Alemania.",
+        "Se ha ampliado a personas de Siria y ya no se utiliza para Afganistán."
+      ],
+      "correctAnswerId": "c3c7695344195eac0dc0a18de414ece954eea83aa7441a91a3913e00a8270356",
+      "correctIndex": 2,
+      "event": "Más entradas desde Afganistán",
+      "eventDate": "",
+      "explanation": "La noticia muestra que el programa de acogida aún no ha terminado y que siguen siendo posibles más entradas. Al mismo tiempo, queda claro que muchas personas siguen esperando su acogida pese a tener una promesa.",
+      "id": "news_a1f8ab09-1d43-4459-a657-d96cbaad4ef4",
+      "locale": "es",
+      "published": "2026-12-16T18:25:32.194000+01:00",
+      "question": "¿Qué muestra la noticia de diciembre de 2026 sobre el programa alemán de acogida para personas en peligro procedentes de Afganistán?",
+      "reviewHash": "5a66da6f04405050670de23b55a0c57ed48af153235062a4f484960dda480af7",
+      "sourceHash": "01358b66f266d3c9935684a7142267d30de5a5478334ea23503c763973ecef74",
+      "sourceTitle": "Weitere Familien durften einreisen",
+      "topic": "Programa de acogida",
+      "translationHash": "3bb60f718a5e9a193a9b909ae6e7f06feba2071eac553d0145e78b51d041b9e8",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afghanistan-aufnahmeprogramm-106.html"
+    },
+    {
+      "answerIds": [
+        "5532253adb4b825d88dbe970cb9b484ed3cfdb78e5e7a0afbb52dece2e7396ad",
+        "8b89f42a49ac07c269aeca69753f4f08f60a2bd7e28bdf3bab10b02c3b6a8dfe",
+        "18d0d1db197c9444b4f22acfc7dfea51728b41fe0d272578dac3c84dc809a689",
+        "7e18ea274ea019b71bd14e9426906e7d07eab0c16c71077524ad62ed6ed0b223"
+      ],
+      "answers": [
+        "Una misión completa de observación de la ONU fue retirada por completo de Siria.",
+        "Israel y Siria firmaron de inmediato un tratado de paz.",
+        "La ONU informó de que solo hubo daños materiales sin heridos.",
+        "Murieron cuatro soldados nepaleses de cascos azules y otros miembros de la fuerza de paz resultaron heridos."
+      ],
+      "correctAnswerId": "7e18ea274ea019b71bd14e9426906e7d07eab0c16c71077524ad62ed6ed0b223",
+      "correctIndex": 3,
+      "event": "Mueren soldados de la ONU en Siria",
+      "eventDate": "",
+      "explanation": "El incidente afecta a la misión de observación de la ONU UNDOF en los Altos del Golán y muestra lo peligrosas que siguen siendo esas regiones fronterizas para las fuerzas de paz. Este tipo de incidentes puede agravar aún más la situación, aunque Israel hable de un error.",
+      "id": "news_bdd8d878-6108-457b-83dc-dac920bd822f",
+      "locale": "es",
+      "published": "2026-12-17T00:08:28.159000+01:00",
+      "question": "¿Qué ocurrió, según datos de la ONU, en diciembre de 2026 durante un bombardeo israelí en Siria?",
+      "reviewHash": "2104622ea74baf827ac59f70c5fb4f3687a59f80787ce345fd04888220d27113",
+      "sourceHash": "659ec1f4244738eb67aafc209a79a0ba9b719858bfecf44d7ff540cb4f363945",
+      "sourceTitle": "UN-Soldaten bei israelischem Beschuss getötet",
+      "topic": "Conflicto de Oriente Próximo y fuerza de paz de la ONU",
+      "translationHash": "3f53986eb970c45132a35a639f2fff9366de714d0ce4a1dd59739744011638e8",
+      "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html"
+    },
+    {
+      "answerIds": [
+        "6198be497db002457e1137793d076b520043aedc61afa2b7d46a49cd642e0644",
+        "671213cacef8da0ddea3a8de4afff740ca429c04eb62b1d46bc4ced7ac4b3aa1",
+        "15212a6f55248083381f4271d568d97d8d09b7867e7a78a9f06e3f4ea8677e0b",
+        "89c7946d62eef1bf495b38492efb478c7bcbfa9d6bab4b025c0a2ceb070267a8"
+      ],
+      "answers": [
+        "Para la reconversión hacia una producción más respetuosa con el clima y con menores emisiones de CO₂.",
+        "Para la construcción de un nuevo puerto de cruceros en el Jadebusen.",
+        "Para la apertura de un departamento exclusivamente de software sin producción.",
+        "Para ampliar la quema de carbón en la fabricación de papel."
+      ],
+      "correctAnswerId": "6198be497db002457e1137793d076b520043aedc61afa2b7d46a49cd642e0644",
+      "correctIndex": 0,
+      "event": "Ayuda para una fábrica en Varel",
+      "eventDate": "",
+      "explanation": "La ayuda apoya inversiones en procesos más respetuosos con el clima, cuyos sobrecostes se prevé compensar durante años. Es un ejemplo de cómo la política industrial puede reducir emisiones y, al mismo tiempo, mantener centros de producción en Alemania.",
+      "id": "news_aad69dfa-969f-403f-ae3e-5e99be872e33",
+      "locale": "es",
+      "published": "2026-12-16T16:29:15.067000+01:00",
+      "question": "¿Para qué recibe la fábrica de papel y cartón de Varel una ayuda estatal en diciembre de 2026?",
+      "reviewHash": "16656fb8692c43b63625408a874c71cb547efbe91d4058a117aa04b51f57d0ab",
+      "sourceHash": "7c1f8808629062dba00a12246ee9523a77eee9fd749358d8e4b47b4b80e364c2",
+      "sourceTitle": "Klimafreundlichere Produktion: Fabrik in Varel bekommt Förderung",
+      "topic": "Industria y protección del clima",
+      "translationHash": "c5b340507018cd1c41764a0bcbe4452a36f65a6ca6744de58c109d4fba08bd35",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/oldenburg_ostfriesland/klimafreundlichere-produktion-fabrik-in-varel-bekommt-foerderung,aktuelloldenburg-5198.html"
+    }
+  ],
+  "locale": "es",
+  "sourceRelease": "d3624d4cea70cd50f75297f76a396e69c4eee010e965565571313281bf16bc53",
+  "validFrom": "2026-12-17T00:00:00+01:00",
+  "validUntil": "2026-12-18T00:00:00+01:00"
+}

@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "answerIds": [
+        "02e4461eac346a7a606e5b2ab3115fff4c7e89d7b94e584b548786232945bc55",
+        "4abddce9e0db585f64319c5a9d5a821257d82b36543014128c3a55515c6d748d",
+        "f110f3ed215e0c6008ff259de8f878ef969713657220ab35f8026d162253b782",
+        "960cd844bfc49e61b9fca3338e135116d396925c68a23edbfb34f093ffe38da4"
+      ],
+      "answers": [
+        "Ils obligent les deux parties à organiser des élections communes et à harmoniser les impôts.",
+        "Ils interdisent le commerce des biens industriels et favorisent uniquement les services.",
+        "Ils remplacent entièrement les lois nationales par un droit douanier commun.",
+        "Ils réduisent les obstacles au commerce et facilitent l’accès des entreprises aux marchés."
+      ],
+      "correctAnswerId": "960cd844bfc49e61b9fca3338e135116d396925c68a23edbfb34f093ffe38da4",
+      "correctIndex": 3,
+      "event": "Accord de libre-échange UE-Inde",
+      "eventDate": "",
+      "explanation": "Les accords de libre-échange visent avant tout à réduire les droits de douane et d’autres obstacles afin que les marchandises et, parfois, les services puissent être échangés plus facilement. Pour les entreprises, cela peut ouvrir de nouveaux marchés, et pour les consommateurs, offrir davantage de choix.",
+      "id": "news_76bb857a-262d-48d4-8a30-8fc44b1c88de",
+      "locale": "fr",
+      "published": "2026-12-16T17:07:31.919000+01:00",
+      "question": "En décembre 2026, l’UE et l’Inde ont signé un accord de libre-échange. Quel est l’effet économique central de tels accords ?",
+      "reviewHash": "8f87952e5de176de37138f4f6433d8d9e244a1e28757486fc12f1f5569cb6b25",
+      "sourceHash": "c73ca300eaf1d15626de1f88f62be5c5fa291af49de731522b4a36829b5338fd",
+      "sourceTitle": "Wie das Abkommen den EU-Handel mit Indien verändert",
+      "topic": "Politique commerciale",
+      "translationHash": "5c1316a4db2c720d5a7870f816187e59ca655cae92e5167a927ccda40d70fade",
+      "url": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html"
+    },
+    {
+      "answerIds": [
+        "bec3356e4f051e8342430a5a5680df184535eb6e486f264d3a7ad99d5877beff",
+        "f28780c2be50b866f9b4a13c865e773d5c1aab177e53cfcbb44ff07fe2ccea35",
+        "af42655705cf41999e41be5fa726e604b2ee75096aee52c4580f215e4f15db0d",
+        "e76684aa0b35051b1e704869359adf7ca1d4160696a3794f23778e4c12757595"
+      ],
+      "answers": [
+        "Elles doivent renforcer la protection de la propriété et des conditions d’investissement juridiquement sûres.",
+        "Elles doivent interdire totalement les entreprises privées de logement.",
+        "Elles doivent aligner automatiquement les loyers dans chaque Land.",
+        "Elles doivent privatiser les biens immobiliers communaux."
+      ],
+      "correctAnswerId": "bec3356e4f051e8342430a5a5680df184535eb6e486f264d3a7ad99d5877beff",
+      "correctIndex": 0,
+      "event": "Protection des investissements en cas de socialisations de logements",
+      "eventDate": "",
+      "explanation": "Ces points clés doivent fixer des limites et des procédures claires au cas où des Länder examineraient ou lanceraient des socialisations. Il s’agit de créer une sécurité juridique qui concerne à la fois l’État et les investisseurs privés.",
+      "id": "news_031e3199-685c-4dc6-b891-6d8ff56e1ad5",
+      "locale": "fr",
+      "published": "2026-12-16T15:02:51.032000+01:00",
+      "question": "Le 16 décembre 2026, le gouvernement fédéral a arrêté des points clés pour une loi sur d’éventuelles socialisations de logements. Quel est le but politique de telles règles ?",
+      "reviewHash": "c48082b3fa963fc1e0efb727b4a99ae99637190c9847c37bf2dfd246e25cbd3c",
+      "sourceHash": "1d7ff8731fd606188ab5c56df0da05b67ae54a07b6c21d1e4efb738a6327fc1c",
+      "sourceTitle": "Wohnungsbranche begrüßt Pläne gegen Vergesellschaftungen",
+      "topic": "Politique du logement",
+      "translationHash": "27a1219c665c5d2fe31492c3b8e2023aa7e11fa052ff146eb00131054dd6aabd",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html"
+    },
+    {
+      "answerIds": [
+        "6bb46d2975a3e51a9696ede27e52078a7d93ea5895b870ab20e08a1ebdf76e12",
+        "c969718c5f8f9cf5fecf248cab247ac1d1117450526621fa589bca8f4fded7e2",
+        "3de6b47f086b9eea31a9726a1d13e4fc9ab202e16ad603bcdf6eb581504e5ff8",
+        "83860753749f7ae091fb6db94acaf8c1c338a9a01ec5fc6b96f2dd7e2fd9749d"
+      ],
+      "answers": [
+        "Elles sont payées exclusivement à partir de contrats d’épargne privés.",
+        "Elles constituent une prestation pour d’anciens fonctionnaires et reposent sur des règles différentes de celles de l’assurance retraite légale.",
+        "Elles sont un versement bonus à court terme pour les personnes en activité.",
+        "Elles ne s’appliquent qu’aux indépendants et aux professions libérales."
+      ],
+      "correctAnswerId": "c969718c5f8f9cf5fecf248cab247ac1d1117450526621fa589bca8f4fded7e2",
+      "correctIndex": 1,
+      "event": "Hausse des pensions dans la fonction publique",
+      "eventDate": "",
+      "explanation": "Les pensions font partie du régime spécial de vieillesse destiné aux fonctionnaires et à d’autres agents du service public. Elles suivent donc d’autres bases légales que les retraites de l’assurance retraite légale.",
+      "id": "news_3cee2087-7b70-4677-aa9b-081c095b68e9",
+      "locale": "fr",
+      "published": "2026-12-16T13:21:52.140000+01:00",
+      "question": "En décembre 2026, l’Office fédéral de la statistique a signalé des pensions plus élevées dans la fonction publique. En quoi les pensions se distinguent-elles fondamentalement de la retraite légale ?",
+      "reviewHash": "3dc367c215b2095988ef157738cbea3a369928f7d0fa645ddd9aa0ff09ea643f",
+      "sourceHash": "f470199b31da63f58899ab71f513d7923ac0141ddb8bd4e31255016dba6fe3eb",
+      "sourceTitle": "Pensionen im Öffentlichen Dienst steigen weiter",
+      "topic": "Finances publiques et retraite",
+      "translationHash": "fdae3545dfb4e32a7e18a699bf71a53a6a15696d0a807290b5ae4d3e03e734e0",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html"
+    },
+    {
+      "answerIds": [
+        "ec88940667c0477476ad10f7e5b88c57057e70ee3fafa51bad8dcf522a254489",
+        "33bd26dff988f9455ffd0ab371d6c0eb573d1eb272c2dda1c288a7c916d2d210",
+        "74a5fcf6f8e0ceecc2c39971b302e4e2b43743d46565d23006778812a5f60360",
+        "72ab952d0a6cf5085e581d6b39d2f39087d4f6b9af63b69dd5c23c1c09578fa2"
+      ],
+      "answers": [
+        "Parce qu’en cas de crue seulement les transports routiers sont autorisés.",
+        "Parce que la cuve de mélange ne pouvait sinon pas entrer dans le port.",
+        "Parce qu’à cause de la basseseau, le transport ne pouvait auparavant pas continuer par bateau.",
+        "Parce qu’en raison de la glace, la commande n’était possible qu’avec des avions."
+      ],
+      "correctAnswerId": "74a5fcf6f8e0ceecc2c39971b302e4e2b43743d46565d23006778812a5f60360",
+      "correctIndex": 2,
+      "event": "Le niveau de l’Elbe permet un transport lourd au départ d’Aken",
+      "eventDate": "",
+      "explanation": "Le cas montre à quel point la navigation intérieure dépend des niveaux d’eau : si l’eau est trop basse, les marchandises lourdes sont arrêtées ou réorientées. Des niveaux d’eau plus élevés permettent alors de nouveau des transports sur le fleuve.",
+      "id": "news_5b958cb8-3e07-4639-9f0c-ec45bb6f7989",
+      "locale": "fr",
+      "published": "2026-12-16T15:45:26.990000+01:00",
+      "question": "Le 16 décembre 2026, un transport spécial de 61 tonnes a pu être à nouveau planifié au port d’Aken. Pourquoi le niveau d’eau de l’Elbe a-t-il joué un rôle clé ?",
+      "reviewHash": "12793b4dde8856b5cd3fa8fa5b060179f9db6ade9516e9f605c1f67f23b85746",
+      "sourceHash": "783ac0bf87bc1cb663b7f3f5494b44d1f674d3bbb4310491c083252ef08ac76a",
+      "sourceTitle": "Elbepegel gestiegen: 61-Tonnen-Schwertransport kann Aken wohl verlassen",
+      "topic": "Navigation intérieure",
+      "translationHash": "1a3183b49faa3a1ec7fd4f57ae4ba416dd3f042485158afaaf9676186180b917",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/dessau/anhalt/richtung-aken-elbe-weiterfahrt,schwer-transport-100.html"
+    },
+    {
+      "answerIds": [
+        "22e1e931c55e3a6dfc144845fb36d484af7abf1c5bbeb2759a52c7d805132d6f",
+        "f05156622d31c631eaa07ab30d06e6b20faff6befd45729859a88c6363d1ca33",
+        "8586749878e2af62e6a44d232f4b53193b7907746c9a2143ec95d6ffe35cc4f0",
+        "122fc73f31900103830579e0c4a074d1915ff72f56998644dfbec8ad6281eb61"
+      ],
+      "answers": [
+        "Doubler automatiquement les dépenses publiques.",
+        "Forcer le passage des espèces aux cryptomonnaies.",
+        "Dévaluer immédiatement toutes les économies déposées.",
+        "Freiner l’inflation et stabiliser l’évolution des prix."
+      ],
+      "correctAnswerId": "122fc73f31900103830579e0c4a074d1915ff72f56998644dfbec8ad6281eb61",
+      "correctIndex": 3,
+      "event": "La BCE avant une nouvelle hausse des taux",
+      "eventDate": "",
+      "explanation": "Des taux plus élevés rendent les crédits plus chers et freinent ainsi souvent la consommation et les investissements. Cela doit ralentir la hausse des prix et rapprocher l’inflation de l’objectif de la banque centrale.",
+      "id": "news_4f039c12-a0e1-45b7-9c4c-4e213e6c792f",
+      "locale": "fr",
+      "published": "2026-12-16T14:04:58.131000+01:00",
+      "question": "Pour le 17 décembre 2026, les acteurs du marché s’attendaient à une nouvelle hausse des taux de la BCE. Quel est l’objectif principal de telles hausses de taux en cas de forte inflation ?",
+      "reviewHash": "7458b94c266bbada0a3b6444722cd1ba778d237537a593df29f55de875c1c312",
+      "sourceHash": "e1316a70744fcf0c4b2df2d053f6b745fbe50317ddcfb5877a9069381e90aad6",
+      "sourceTitle": "EZB vor weiterer Zinserhöhung",
+      "topic": "Politique monétaire",
+      "translationHash": "6df949bc5e33a6498e61e5d6708df73c204db5dd06446e7db63b920e058a7906",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"
+    },
+    {
+      "answerIds": [
+        "4e5fc03a28b5577abdfc28495e8a4f956f5dd33a05490176996a9902964fedd5",
+        "f558f07127da21c9c3227803b3a239482d8c0d31403680d39d183ba9d4e0fb6b",
+        "06d7bd91d7cf7003669fa0ae711dda4efc45ad41166b63b9312ba684caa13deb",
+        "14c19db647d6ee5a900b8a4b26bc6e278d54fec9b0235ba746c2ca2343f1f1a7"
+      ],
+      "answers": [
+        "Pour que le séchage électrique remplace les brûleurs à gaz naturel existants et que les émissions directes de CO₂ puissent diminuer.",
+        "Pour que l’usine bascule entièrement vers le charbon et devienne moins dépendante des importations d’électricité.",
+        "Pour que l’usine finance de nouveaux forages pétroliers et développe son approvisionnement en matières premières.",
+        "Pour que le site augmente surtout ses exportations de produits chimiques vers d’autres États de l’UE."
+      ],
+      "correctAnswerId": "4e5fc03a28b5577abdfc28495e8a4f956f5dd33a05490176996a9902964fedd5",
+      "correctIndex": 0,
+      "event": "Aide pour Sasol à Brunsbüttel",
+      "eventDate": "",
+      "explanation": "L’État fédéral soutient la transformation parce que Sasol a besoin de moins de gaz naturel avec le séchage électrique et peut ainsi réduire ses émissions. De tels modèles de subvention aident à rendre progressivement les procédés industriels plus respectueux du climat, même si l’électricité peut d’abord coûter plus cher.",
+      "id": "news_7c3af6c6-d69c-4d22-80fa-2b3305faff34",
+      "locale": "fr",
+      "published": "2026-12-16T16:53:34.585000+01:00",
+      "question": "Pourquoi l’État fédéral soutient-il en décembre 2026 la transformation chez Sasol à Brunsbüttel ?",
+      "reviewHash": "c4876f39cbc05fe3955f67fb94e85fb5f6b7e53528f004a59b6a156da3ab9001",
+      "sourceHash": "1600b5aba90e2e09e9bbb4861cce5564b772ffa7ee2e5f42c0657ab78371126e",
+      "sourceTitle": "Sasol in Brunsbüttel erhält Förderung für Klimaschutz",
+      "topic": "Norme climatique industrielle",
+      "translationHash": "93c81345e5325bb3207b3df7738f189f8dd9ac6fa8bcec71451330d7cd007451",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/dithmarschen_steinburg/sasol-in-brunsbuettel-erhaelt-foerderung-fuer-klimaschutz,regionheidenews-4410.html"
+    },
+    {
+      "answerIds": [
+        "b84698e6efbabf2eba8e4fa57f749dcfa3e56cb9d5f1b941d75b89e285bee952",
+        "d8d529ec65537fd51008ad613d3f22ab5ac0fe6464f97be8e99bdd308c769ee6",
+        "66e35e1b7d48d8f37856fcde9a84a25948a273885e273f019fa3568ffd18d6e9",
+        "592109a65e099e2bf715c0e06e9c7dcc6d6fa210a9387e52469a4827fb08e059"
+      ],
+      "answers": [
+        "Par un modèle de dons purement volontaire, sans directives de l’État.",
+        "Par une contribution fixe par foyer, sur le modèle allemand, indépendamment de l’utilisation réelle.",
+        "Par les recettes publicitaires et le sponsoring au lieu de redevances ou de contributions.",
+        "Par une taxe uniquement pour les propriétaires de téléviseurs à l’étranger."
+      ],
+      "correctAnswerId": "d8d529ec65537fd51008ad613d3f22ab5ac0fe6464f97be8e99bdd308c769ee6",
+      "correctIndex": 1,
+      "event": "Financement de la BBC par une contribution des ménages",
+      "eventDate": "",
+      "explanation": "Le gouvernement veut remplacer le système actuel par une contribution forfaitaire au budget des ménages. Cela doit élargir le financement, car seules les personnes qui utilisent explicitement la BBC ou déclarent l’utiliser ne paieraient plus.",
+      "id": "news_8c955633-d441-4074-9d2e-f6e6013b6cb4",
+      "locale": "fr",
+      "published": "2026-12-16T12:59:54.894000+01:00",
+      "question": "Selon le gouvernement britannique, comment la BBC doit-elle être financée à l’avenir en décembre 2026 ?",
+      "reviewHash": "3cd563370d10c9ef97130cb504b2c803b222c882326dca59808530d88c1b5f80",
+      "sourceHash": "ae1bcae38b80c11b64f01c8148eef459db99c3337f1747a79b6f200341a63912",
+      "sourceTitle": "BBC soll nach deutschem Vorbild finanziert werden",
+      "topic": "Financement de l’audiovisuel",
+      "translationHash": "6b62623e184365a28c5f82db748fb71b0fa9b351615755bf30064f6f7a410a3a",
+      "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html"
+    },
+    {
+      "answerIds": [
+        "5823b2cd0b1f2b70e728167fc1fb96d10b304f04cc9b9a6ba846e320a4287c6f",
+        "36c1e8c811b7047b2456d02198f12e10739c1ca739a78c3a485cae0a948dbb06",
+        "c3c7695344195eac0dc0a18de414ece954eea83aa7441a91a3913e00a8270356",
+        "3e159146b8f225da3a58107e504ef14d336eb73a0942f045d0f0710b97870624"
+      ],
+      "answers": [
+        "Il a pris fin parce que tous les engagements ont été entièrement traités.",
+        "Il ne s’applique plus qu’aux étudiants dont les procédures de visa sont déjà achevées.",
+        "Il se poursuit, car plusieurs familles et une femme ont de nouveau pu entrer en Allemagne.",
+        "Il a été étendu aux personnes venant de Syrie et n’est plus utilisé pour l’Afghanistan."
+      ],
+      "correctAnswerId": "c3c7695344195eac0dc0a18de414ece954eea83aa7441a91a3913e00a8270356",
+      "correctIndex": 2,
+      "event": "Autres entrées depuis l’Afghanistan",
+      "eventDate": "",
+      "explanation": "La nouvelle montre que le programme d’accueil n’est pas encore achevé et que d’autres entrées restent possibles. Elle montre aussi que beaucoup de personnes attendent encore leur accueil malgré l’accord donné.",
+      "id": "news_a1f8ab09-1d43-4459-a657-d96cbaad4ef4",
+      "locale": "fr",
+      "published": "2026-12-16T18:25:32.194000+01:00",
+      "question": "Que montre l’information de décembre 2026 sur le programme allemand d’accueil des personnes menacées venant d’Afghanistan ?",
+      "reviewHash": "daba6d5575b34005c3532ae647601ae7c68a256e304e8f8d275e7fd098ca5b1e",
+      "sourceHash": "01358b66f266d3c9935684a7142267d30de5a5478334ea23503c763973ecef74",
+      "sourceTitle": "Weitere Familien durften einreisen",
+      "topic": "Programme d’accueil",
+      "translationHash": "8a4dfa7744f1d37b9fcd44b13e10e75fccdfb5be9a415b2660b5d7bdd6b08b7e",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afghanistan-aufnahmeprogramm-106.html"
+    },
+    {
+      "answerIds": [
+        "5532253adb4b825d88dbe970cb9b484ed3cfdb78e5e7a0afbb52dece2e7396ad",
+        "8b89f42a49ac07c269aeca69753f4f08f60a2bd7e28bdf3bab10b02c3b6a8dfe",
+        "18d0d1db197c9444b4f22acfc7dfea51728b41fe0d272578dac3c84dc809a689",
+        "7e18ea274ea019b71bd14e9426906e7d07eab0c16c71077524ad62ed6ed0b223"
+      ],
+      "answers": [
+        "Une mission complète d’observation de l’ONU a été entièrement retirée de Syrie.",
+        "Israël et la Syrie ont alors immédiatement conclu un traité de paix.",
+        "L’ONU a indiqué qu’il n’y avait eu que des dégâts matériels, sans blessés.",
+        "Quatre Casques bleus népalais ont été tués et d’autres membres de la force de paix ont été blessés."
+      ],
+      "correctAnswerId": "7e18ea274ea019b71bd14e9426906e7d07eab0c16c71077524ad62ed6ed0b223",
+      "correctIndex": 3,
+      "event": "Des soldats de l’ONU tués en Syrie",
+      "eventDate": "",
+      "explanation": "L’incident concerne la mission d’observation de l’ONU, l’UNDOF, sur le plateau du Golan, et montre à quel point ces régions frontalières restent dangereuses pour les forces de paix. De tels incidents peuvent encore aggraver la situation, même si Israël parle d’une erreur.",
+      "id": "news_bdd8d878-6108-457b-83dc-dac920bd822f",
+      "locale": "fr",
+      "published": "2026-12-17T00:08:28.159000+01:00",
+      "question": "Que s’est-il passé selon les indications de l’ONU en décembre 2026 lors d’un tir israélien en Syrie ?",
+      "reviewHash": "b02fa54a16ca3cd5e5a3c24608aaaef25b57f9449b6887daa58a99f5ec6cdaab",
+      "sourceHash": "659ec1f4244738eb67aafc209a79a0ba9b719858bfecf44d7ff540cb4f363945",
+      "sourceTitle": "UN-Soldaten bei israelischem Beschuss getötet",
+      "topic": "Conflit au Moyen-Orient et force de paix de l’ONU",
+      "translationHash": "f012422e89b58eb1bfe7e412c044b2ec55e1725609fba2a47e3a8f50747665eb",
+      "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html"
+    },
+    {
+      "answerIds": [
+        "6198be497db002457e1137793d076b520043aedc61afa2b7d46a49cd642e0644",
+        "671213cacef8da0ddea3a8de4afff740ca429c04eb62b1d46bc4ced7ac4b3aa1",
+        "15212a6f55248083381f4271d568d97d8d09b7867e7a78a9f06e3f4ea8677e0b",
+        "89c7946d62eef1bf495b38492efb478c7bcbfa9d6bab4b025c0a2ceb070267a8"
+      ],
+      "answers": [
+        "Pour sa transformation vers une production plus respectueuse du climat avec moins d’émissions de CO₂.",
+        "Pour la construction d’un nouveau port de croisière dans le Jadebusen.",
+        "Pour l’ouverture d’un service purement logiciel sans production.",
+        "Pour une augmentation de la combustion du charbon dans la fabrication du papier."
+      ],
+      "correctAnswerId": "6198be497db002457e1137793d076b520043aedc61afa2b7d46a49cd642e0644",
+      "correctIndex": 0,
+      "event": "Aide pour une usine à Varel",
+      "eventDate": "",
+      "explanation": "L’aide soutient des investissements dans des procédés plus respectueux du climat, dont les coûts supplémentaires doivent être compensés sur plusieurs années. C’est un exemple de la manière dont la politique industrielle peut réduire les émissions tout en maintenant des sites de production en Allemagne.",
+      "id": "news_aad69dfa-969f-403f-ae3e-5e99be872e33",
+      "locale": "fr",
+      "published": "2026-12-16T16:29:15.067000+01:00",
+      "question": "Pour quoi l’usine de papier et de carton de Varel reçoit-elle une aide publique en décembre 2026 ?",
+      "reviewHash": "fb69986529d1d0b9345ee7f54c2e5cc8902e76506a7e553b3a4dd2b94ec4c42b",
+      "sourceHash": "7c1f8808629062dba00a12246ee9523a77eee9fd749358d8e4b47b4b80e364c2",
+      "sourceTitle": "Klimafreundlichere Produktion: Fabrik in Varel bekommt Förderung",
+      "topic": "Industrie et protection du climat",
+      "translationHash": "d203fe9d2ffc6ee27d8d8343ead6597b4712e922f0dd816eb331c8fac02d556c",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/oldenburg_ostfriesland/klimafreundlichere-produktion-fabrik-in-varel-bekommt-foerderung,aktuelloldenburg-5198.html"
+    }
+  ],
+  "locale": "fr",
+  "sourceRelease": "d3624d4cea70cd50f75297f76a396e69c4eee010e965565571313281bf16bc53",
+  "validFrom": "2026-12-17T00:00:00+01:00",
+  "validUntil": "2026-12-18T00:00:00+01:00"
+}
