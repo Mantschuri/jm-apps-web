@@ -62,3 +62,21 @@ class Languages(unittest.TestCase):
                         self.assertIn('alt',img)
                         if '/locales/' in img['src']:
                             self.assertIn('/'+lang+'/',img['src'])
+
+    def test_native_app_galleries(self):
+        for app in ('knowi', 'talumi'):
+            seen = set()
+            for lang in LANGS:
+                with self.subTest(app=app, lang=lang):
+                    page = Markup(route(lang, app + '/'))
+                    shots = [img for img in page.get('img') if '/assets/locales/' in img['src']]
+                    self.assertEqual(len(shots), 3)
+                    for i, img in enumerate(shots, start=1):
+                        src = f'/assets/locales/{lang}/{app}-{i}.jpg'
+                        self.assertEqual(img['src'], src)
+                        self.assertEqual(len(page.get('a', href=src)), 1)
+                        self.assertEqual((img['width'], img['height']), ('1320', '2868'))
+                        self.assertTrue(img['alt'].startswith(app.upper() + ' · '))
+                        self.assertNotIn(img['alt'], seen)
+                        seen.add(img['alt'])
+                        self.assertTrue((ROOT / src.lstrip('/')).is_file())
