@@ -140,3 +140,17 @@ Die Android-Links sind in diesem Website-Release direkt gepflegt. Der frühere B
 ## Verbindliche Produktlogos
 
 Die vier freigegebenen PNG-Master stehen im Studio-Repository unter `assets/branding/`. Dort beschreiben `manifest.json` und `README.md` die verbindlichen Varianten und Prüfsummen. Die Produktseiten verwenden proportionale Ausgaben dieser Master. Der lokale Abgleich erfolgt im Studio-Checkout mit `scripts/sync-brand-exports.py --apps <App-Checkout> --web <Website-Checkout>`.
+
+## Sprachen und lokaler Test
+
+Die neutrale Startseite unter `/` wählt zuerst die manuell gesetzte Sprache aus `jm.site.locale`, danach die erste unterstützte Browsersprache und zuletzt Englisch. Ohne Skript bleibt die deutsche Seite mit vier normalen Sprachlinks verfügbar. Die deutsche Startseite hat die direkte URL `/de/`. Bestehende deutsche Unterseiten und App-Links bleiben direkt erreichbar. Die übrigen Seiten beginnen mit `/en/`, `/fr/` oder `/es/`. Die Website speichert allein die gewählte Sprache, keine Einladung und keine Nachricht.
+
+Beim Wechsel bleiben Suchparameter und Fragment derselben Seite erhalten. Für installierte Apps und die Zwischenablage werden die ursprünglichen, von den Apps erkannten Einladungswege verwendet. Einladungen gehören nicht ins öffentliche Inhaltsverzeichnis. Die übersetzten News-Beispiele laden ausschließlich die zum Datum und zur Sprache passende Ausgabe. Das Kontaktformular öffnet einen Entwurf im E-Mail-Programm. Die bestehenden direkten E-Mail-Links funktionieren auch ohne JavaScript.
+
+Beim Ändern einer Seite alle Entsprechungen, Sprachlinks, Canonicals, Bildalternativen und die Sitemap gemeinsam prüfen. Die Freigabe neuer App-Sprachen darf erst bei belegter öffentlicher Store-Verfügbarkeit angekündigt werden.
+
+```sh
+python3 scripts/check_site.py
+python3 -m unittest discover -s tests -q
+python3 scripts/predeploy_validate.py
+```
