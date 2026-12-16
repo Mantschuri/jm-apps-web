@@ -80,6 +80,33 @@
       "subtopic": "countries",
       "topic": "Krieg und Welthandel",
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-getreideexporte-100.html"
+    },
+    {
+      "answers": [
+        "Durch einen festen Beitrag pro Haushalt",
+        "Durch reine Spenden",
+        "Durch Werbeeinnahmen",
+        "Durch eine Steuer nur für Auslandsgeräte"
+      ],
+      "aspect": "household_contribution",
+      "canonicalId": "knowi_news_cee3f0f1_32ad_5b4b_b398_d3d2ac2c7edf",
+      "category": "geography",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-17",
+      "event": "BBC-Finanzierung nach Haushaltsbeitrag",
+      "eventDate": "",
+      "explanation": "Die Meldung sagt, dass die britische Regierung die BBC künftig nach deutschem Vorbild mit einem Beitrag pro Haushalt finanzieren will.",
+      "family": "country_locations",
+      "id": "news_cee3f0f1-32ad-5b4b-b398-d3d2ac2c7edf",
+      "newsOrigin": "news_8c955633-d441-4074-9d2e-f6e6013b6cb4",
+      "published": "2026-12-16T12:59:54.894000+01:00",
+      "question": "Wodurch soll die BBC künftig finanziert werden?",
+      "sourceTitle": "BBC soll nach deutschem Vorbild finanziert werden",
+      "subject": "bbc_financing_model",
+      "subtopic": "countries",
+      "topic": "Rundfunkfinanzierung",
+      "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html"
     }
   ]
 }

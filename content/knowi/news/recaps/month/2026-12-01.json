@@ -1,6 +1,6 @@
 {
-  "available": 160,
-  "editions": 16,
+  "available": 170,
+  "editions": 17,
   "items": [
     {
       "answers": [
@@ -137,6 +137,25 @@
     },
     {
       "answers": [
+        "Staatsausgaben automatisch zu verdoppeln.",
+        "Den Wechsel von Bargeld zu Kryptowährungen zu erzwingen.",
+        "Alle Sparguthaben unmittelbar zu entwerten.",
+        "Die Inflation zu bremsen und die Preisentwicklung zu stabilisieren."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-17",
+      "event": "EZB vor weiterer Zinserhöhung",
+      "eventDate": "",
+      "explanation": "Höhere Zinsen machen Kredite teurer und dämpfen so oft Konsum und Investitionen. Das soll den Preisanstieg verlangsamen und die Inflation näher an das Ziel der Notenbank bringen.",
+      "id": "news_4f039c12-a0e1-45b7-9c4c-4e213e6c792f",
+      "published": "2026-12-16T14:04:58.131000+01:00",
+      "question": "Für den 17. Dezember 2026 erwarteten Marktteilnehmer eine weitere Zinserhöhung der EZB. Was ist das Hauptziel solcher Zinserhöhungen bei hoher Inflation?",
+      "sourceTitle": "EZB vor weiterer Zinserhöhung",
+      "topic": "Geldpolitik",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"
+    },
+    {
+      "answers": [
         "Zum ersten Mal übernimmt dort eine Minderheitsregierung ohne Parlament und ohne Wahlen die Amtsgeschäfte.",
         "Zum ersten Mal wird ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft ist.",
         "Zum ersten Mal wird ein Bundesland direkt vom Bundestag verwaltet, weil die Landesregierung aufgehoben wurde.",
@@ -153,25 +172,6 @@
       "sourceTitle": "Was eine AfD-Regierung verändern könnte",
       "topic": "Verfassungsschutz und Landespolitik",
       "url": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html"
-    },
-    {
-      "answers": [
-        "Weil ein neuer Impfstoff die Krankheit versehentlich verstärkt hat.",
-        "Weil kalte Temperaturen die Übertragung durch Wasserleitungen erhöhen.",
-        "Weil die Krankheit ausschließlich in Hochgebirgsregionen ausbricht.",
-        "Weil Hitze und Regen durch El Niño die Mückenvermehrung fördern."
-      ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-14",
-      "event": "Dengue-Ausbreitung in Peru",
-      "eventDate": "",
-      "explanation": "El Niño bringt in Peru Hitze und starke Regenfälle, was ideale Bedingungen für die übertragenden Mücken schafft. Der Zusammenhang macht deutlich, wie Klimaereignisse Infektionskrankheiten beeinflussen können.",
-      "id": "news_71a86d0d-906b-4a36-abf3-7bd5e3088875",
-      "published": "2026-12-13T10:39:46.681000+01:00",
-      "question": "Warum breitet sich Dengue-Fieber in Peru laut Bericht Ende 2026 besonders stark aus?",
-      "sourceTitle": "Zahl der Dengue-Toten in Peru mehr als verdreifacht",
-      "topic": "Gesundheit und Klima",
-      "url": "https://www.tagesschau.de/ausland/amerika/dengue-fieber-todesopfer-peru-100.html"
     },
     {
       "answers": [
@@ -195,5 +195,5 @@
   ],
   "period": "month",
   "start": "2026-12-01",
-  "through": "2026-12-16"
+  "through": "2026-12-17"
 }

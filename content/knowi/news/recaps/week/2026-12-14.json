@@ -1,7 +1,26 @@
 {
-  "available": 30,
-  "editions": 3,
+  "available": 40,
+  "editions": 4,
   "items": [
+    {
+      "answers": [
+        "Staatsausgaben automatisch zu verdoppeln.",
+        "Den Wechsel von Bargeld zu Kryptowährungen zu erzwingen.",
+        "Alle Sparguthaben unmittelbar zu entwerten.",
+        "Die Inflation zu bremsen und die Preisentwicklung zu stabilisieren."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-17",
+      "event": "EZB vor weiterer Zinserhöhung",
+      "eventDate": "",
+      "explanation": "Höhere Zinsen machen Kredite teurer und dämpfen so oft Konsum und Investitionen. Das soll den Preisanstieg verlangsamen und die Inflation näher an das Ziel der Notenbank bringen.",
+      "id": "news_4f039c12-a0e1-45b7-9c4c-4e213e6c792f",
+      "published": "2026-12-16T14:04:58.131000+01:00",
+      "question": "Für den 17. Dezember 2026 erwarteten Marktteilnehmer eine weitere Zinserhöhung der EZB. Was ist das Hauptziel solcher Zinserhöhungen bei hoher Inflation?",
+      "sourceTitle": "EZB vor weiterer Zinserhöhung",
+      "topic": "Geldpolitik",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"
+    },
     {
       "answers": [
         "Die Pläne sind vollständig mit deutschem und europäischem Recht vereinbar.",
@@ -20,25 +39,6 @@
       "sourceTitle": "Sind Siegmunds Migrationspläne rechtlich zulässig?",
       "topic": "Recht und Migration",
       "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html"
-    },
-    {
-      "answers": [
-        "Der Gaspreis war unter 70 Euro je Megawattstunde gefallen.",
-        "Der Gaspreis war auf über 100 Euro je Megawattstunde gestiegen.",
-        "Die Gasimporte waren vollständig zum Erliegen gekommen.",
-        "Die Heizkosten waren für alle Haushalte automatisch gesunken."
-      ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-16",
-      "event": "Gaspreis fällt unter 70 Euro",
-      "eventDate": "",
-      "explanation": "Der Artikel beschreibt, dass der europäische Gaspreis zeitweise unter die Marke von 70 Euro gefallen ist. Das ist relevant, weil solche Großhandelspreise oft mit Verzögerung Einfluss auf Heizkosten und andere Energiepreise haben.",
-      "id": "news_2d5650c0-2254-40f4-b583-271a798a8899",
-      "published": "2026-12-15T16:18:13.547000+01:00",
-      "question": "Was war im Dezember 2026 am europäischen Gasmarkt erstmals seit mehr als zwei Monaten passiert?",
-      "sourceTitle": "Wird Heizen bald billiger?",
-      "topic": "Energiepreise und Verbraucherkosten",
-      "url": "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html"
     },
     {
       "answers": [
@@ -61,25 +61,6 @@
     },
     {
       "answers": [
-        "Russische Teams werden in der EU ausgeschlossen, Einzelsportler dürfen nur neutral starten.",
-        "Russische Teams erhalten automatisch Startplätze bei allen Europameisterschaften.",
-        "Russische Sportler dürfen nur noch bei Heimspielen im eigenen Land antreten.",
-        "Alle internationalen Sportwettbewerbe in der EU werden für ein Jahr ausgesetzt."
-      ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-15",
-      "event": "EU-Sanktionen gegen russischen Sport",
-      "eventDate": "",
-      "explanation": "Die EU greift mit dem Paket erstmals in größerem Maß in die Sportpolitik ein. Damit soll russischen Mannschaften der Start in der EU verwehrt und Einzelathleten nur noch unter neutraler Flagge erlaubt werden.",
-      "id": "news_ad6dac04-1c8c-4726-ab1e-fe0cb9c91c94",
-      "published": "2026-12-14T11:56:06.140000+01:00",
-      "question": "Welche neue Regelung enthält das EU-Sanktionspaket gegen Russland vom Dezember 2026 für den Sport?",
-      "sourceTitle": "EU einigt sich auf Sanktionen gegen russischen Sport",
-      "topic": "Sanktionspolitik",
-      "url": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html"
-    },
-    {
-      "answers": [
         "Ein zweijähriger Junge wurde von einem rückwärtsfahrenden Kleintransporter erfasst und starb.",
         "Ein Radfahrer wurde auf einer Kreuzung leicht verletzt und nach Hause entlassen.",
         "Ein Bus fuhr gegen eine Hauswand, ohne dass jemand verletzt wurde.",
@@ -96,6 +77,25 @@
       "sourceTitle": "Hamburg-Billstedt: Kleinkind wird von Transporter erfasst und stirbt",
       "topic": "Verkehrssicherheit",
       "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-billstedt-kleinkind-wird-von-transporter-erfasst-und-stirbt,unfall-2388.html"
+    },
+    {
+      "answers": [
+        "Russische Teams werden in der EU ausgeschlossen, Einzelsportler dürfen nur neutral starten.",
+        "Russische Teams erhalten automatisch Startplätze bei allen Europameisterschaften.",
+        "Russische Sportler dürfen nur noch bei Heimspielen im eigenen Land antreten.",
+        "Alle internationalen Sportwettbewerbe in der EU werden für ein Jahr ausgesetzt."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-15",
+      "event": "EU-Sanktionen gegen russischen Sport",
+      "eventDate": "",
+      "explanation": "Die EU greift mit dem Paket erstmals in größerem Maß in die Sportpolitik ein. Damit soll russischen Mannschaften der Start in der EU verwehrt und Einzelathleten nur noch unter neutraler Flagge erlaubt werden.",
+      "id": "news_ad6dac04-1c8c-4726-ab1e-fe0cb9c91c94",
+      "published": "2026-12-14T11:56:06.140000+01:00",
+      "question": "Welche neue Regelung enthält das EU-Sanktionspaket gegen Russland vom Dezember 2026 für den Sport?",
+      "sourceTitle": "EU einigt sich auf Sanktionen gegen russischen Sport",
+      "topic": "Sanktionspolitik",
+      "url": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html"
     },
     {
       "answers": [
@@ -118,6 +118,25 @@
     },
     {
       "answers": [
+        "Eine komplette UN-Beobachtermission wurde vollständig aus Syrien abgezogen.",
+        "Israel und Syrien schlossen daraufhin sofort einen Friedensvertrag.",
+        "Die UN teilten mit, es habe nur Sachschäden ohne Verletzte gegeben.",
+        "Vier nepalesische Blauhelmsoldaten wurden getötet und weitere Angehörige der Friedenstruppe verletzt."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-17",
+      "event": "UN-Soldaten in Syrien getötet",
+      "eventDate": "",
+      "explanation": "Der Vorfall betrifft die UN-Beobachtermission UNDOF auf den Golanhöhen und zeigt, wie gefährlich solche Grenzregionen für Friedenstruppen bleiben. Solche Zwischenfälle können die Lage zusätzlich eskalieren, auch wenn Israel von einem Versehen spricht.",
+      "id": "news_bdd8d878-6108-457b-83dc-dac920bd822f",
+      "published": "2026-12-17T00:08:28.159000+01:00",
+      "question": "Was geschah laut UN-Angaben im Dezember 2026 bei einem israelischen Beschuss in Syrien?",
+      "sourceTitle": "UN-Soldaten bei israelischem Beschuss getötet",
+      "topic": "Nahostkonflikt und UN-Friedenstruppe",
+      "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html"
+    },
+    {
+      "answers": [
         "Porträts ehemaliger europäischer Monarchen als Zeichen historischer Kontinuität.",
         "Verschiedene Vögel und Flüsse als Symbol für Freiheit und Naturbezug.",
         "Abbildungen nationaler Hauptstadtansichten aus allen EU-Mitgliedstaaten.",
@@ -134,25 +153,6 @@
       "sourceTitle": "Vögel zieren künftig Euro-Scheine",
       "topic": "Gestaltung von Euro-Banknoten",
       "url": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html"
-    },
-    {
-      "answers": [
-        "Auf die Wahl des AfD-Politikers Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt.",
-        "Auf den Rücktritt des Bundespräsidenten nach einer Vertrauenskrise.",
-        "Auf eine Koalition von Grünen und CDU im Bund.",
-        "Auf die Einführung einer neuen Wahlrechtsreform in Berlin."
-      ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-14",
-      "event": "Anti-AfD-Plan der Linken",
-      "eventDate": "",
-      "explanation": "Die Linke verbindet ihren Kurswechsel ausdrücklich mit dem Machtgewinn der AfD in Sachsen-Anhalt. Das zeigt, wie Wahlergebnisse andere Parteien zu strategischen und programmatischen Reaktionen zwingen können.",
-      "id": "news_a80c905e-546a-4398-88fc-6c8349af2a70",
-      "published": "2026-12-13T06:03:32.600000+01:00",
-      "question": "Worauf reagiert die Linke mit ihrem im Dezember 2026 beschlossenen Fünf-Punkte-Plan gegen Rechts?",
-      "sourceTitle": "Linke beschließt Anti-AfD-Plan",
-      "topic": "Parteipolitik in Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/linke-schwerdtner-pantisano-afd-siegmund-100.html"
     },
     {
       "answers": [
@@ -175,25 +175,25 @@
     },
     {
       "answers": [
-        "Um einen staatlichen Wettbewerb, bei dem Familien Weihnachtsgeld beantragen können.",
-        "Um ein Musikfestival für wohltätige Zwecke, das jedes Jahr in Warschau stattfindet.",
-        "Um eine vorweihnachtliche Spendenaktion, bei der Bedürftige Pakete mit wichtigen Dingen erhalten.",
-        "Um eine Kampagne, die nur alte Kleidung für Secondhand-Läden sammelt."
+        "Sie verpflichten beide Seiten zu gemeinsamen Wahlen und einheitlichen Steuern.",
+        "Sie verbieten den Handel mit Industriegütern und fördern nur Dienstleistungen.",
+        "Sie ersetzen nationale Gesetze vollständig durch ein gemeinsames Zollrecht.",
+        "Sie senken Handelshemmnisse und erleichtern Unternehmen den Marktzugang."
       ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-14",
-      "event": "Szlachetna Paczka",
+      "correctIndex": 3,
+      "editionDate": "2026-12-17",
+      "event": "EU-Indien-Freihandelsabkommen",
       "eventDate": "",
-      "explanation": "„Szlachetna Paczka“ ist eine große Hilfsaktion, bei der Freiwillige konkrete Bedürfnisse von Familien mit Geschenken und Alltagsdingen decken. Solche Formate zeigen, wie Spenden zielgerichtet dort ankommen können, wo sie besonders gebraucht werden.",
-      "id": "news_ea895c28-085e-4253-81f8-4d09f4effee8",
-      "published": "2026-12-13T09:38:31.074000+01:00",
-      "question": "Worum geht es bei der polnischen Aktion „Szlachetna Paczka“, über die im Dezember 2026 berichtet wurde?",
-      "sourceTitle": "Bedürftige Polen freuen sich über ein \"edles Paket\"",
-      "topic": "Soziales und Hilfsaktion",
-      "url": "https://www.tagesschau.de/ausland/europa/polen-weihnachsaktion-spende-edles-paket-100.html"
+      "explanation": "Freihandelsabkommen sollen vor allem Zölle und andere Hürden abbauen, damit Waren und teils auch Dienstleistungen leichter gehandelt werden können. Für Unternehmen kann das neue Absatzmärkte und für Verbraucher mehr Auswahl bedeuten.",
+      "id": "news_76bb857a-262d-48d4-8a30-8fc44b1c88de",
+      "published": "2026-12-16T17:07:31.919000+01:00",
+      "question": "Im Dezember 2026 unterzeichneten die EU und Indien ein Freihandelsabkommen. Was ist der zentrale wirtschaftliche Effekt solcher Abkommen?",
+      "sourceTitle": "Wie das Abkommen den EU-Handel mit Indien verändert",
+      "topic": "Handelspolitik",
+      "url": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html"
     }
   ],
   "period": "week",
   "start": "2026-12-14",
-  "through": "2026-12-16"
+  "through": "2026-12-17"
 }

@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "answers": [
+        "Sie verpflichten beide Seiten zu gemeinsamen Wahlen und einheitlichen Steuern.",
+        "Sie verbieten den Handel mit Industriegütern und fördern nur Dienstleistungen.",
+        "Sie ersetzen nationale Gesetze vollständig durch ein gemeinsames Zollrecht.",
+        "Sie senken Handelshemmnisse und erleichtern Unternehmen den Marktzugang."
+      ],
+      "correctIndex": 3,
+      "event": "EU-Indien-Freihandelsabkommen",
+      "eventDate": "",
+      "explanation": "Freihandelsabkommen sollen vor allem Zölle und andere Hürden abbauen, damit Waren und teils auch Dienstleistungen leichter gehandelt werden können. Für Unternehmen kann das neue Absatzmärkte und für Verbraucher mehr Auswahl bedeuten.",
+      "id": "news_76bb857a-262d-48d4-8a30-8fc44b1c88de",
+      "published": "2026-12-16T17:07:31.919000+01:00",
+      "question": "Im Dezember 2026 unterzeichneten die EU und Indien ein Freihandelsabkommen. Was ist der zentrale wirtschaftliche Effekt solcher Abkommen?",
+      "sourceTitle": "Wie das Abkommen den EU-Handel mit Indien verändert",
+      "topic": "Handelspolitik",
+      "url": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html"
+    },
+    {
+      "answers": [
+        "Sie sollen Eigentumsschutz und rechtssichere Investitionsbedingungen stärken.",
+        "Sie sollen private Wohnungsunternehmen vollständig verbieten.",
+        "Sie sollen Mieten automatisch in jedem Bundesland gleichsetzen.",
+        "Sie sollen kommunale Wohnungsbestände privatisieren."
+      ],
+      "correctIndex": 0,
+      "event": "Investitionsschutz bei Vergesellschaftungen von Wohnraum",
+      "eventDate": "",
+      "explanation": "Die Eckpunkte sollen klare Grenzen und Verfahren schaffen, falls Länder Vergesellschaftungen prüfen oder anstoßen. Damit soll Rechtssicherheit entstehen, die sowohl den Staat als auch private Investoren betrifft.",
+      "id": "news_031e3199-685c-4dc6-b891-6d8ff56e1ad5",
+      "published": "2026-12-16T15:02:51.032000+01:00",
+      "question": "Am 16. Dezember 2026 beschloss die Bundesregierung Eckpunkte für ein Gesetz zu möglichen Vergesellschaftungen von Wohnraum. Was ist der politische Zweck solcher Vorgaben?",
+      "sourceTitle": "Wohnungsbranche begrüßt Pläne gegen Vergesellschaftungen",
+      "topic": "Wohnungspolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html"
+    },
+    {
+      "answers": [
+        "Sie werden ausschließlich aus privaten Sparverträgen bezahlt.",
+        "Sie sind eine Versorgung für ehemalige Beamte und beruhen auf anderen Regeln als die gesetzliche Rentenversicherung.",
+        "Sie sind eine kurzfristige Bonuszahlung für aktive Beschäftigte.",
+        "Sie gelten nur für Selbstständige und Freiberufler."
+      ],
+      "correctIndex": 1,
+      "event": "Pensionen im Öffentlichen Dienst steigen",
+      "eventDate": "",
+      "explanation": "Pensionen sind Teil der besonderen Altersversorgung für Beamtinnen und Beamte sowie andere öffentlich Bedienstete. Deshalb folgen sie anderen gesetzlichen Grundlagen als die Renten der gesetzlichen Rentenversicherung.",
+      "id": "news_3cee2087-7b70-4677-aa9b-081c095b68e9",
+      "published": "2026-12-16T13:21:52.140000+01:00",
+      "question": "Im Dezember 2026 meldete das Statistische Bundesamt höhere Pensionen im Öffentlichen Dienst. Wodurch unterscheiden sich Pensionen grundsätzlich von der gesetzlichen Rente?",
+      "sourceTitle": "Pensionen im Öffentlichen Dienst steigen weiter",
+      "topic": "Staatsfinanzen und Altersversorgung",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html"
+    },
+    {
+      "answers": [
+        "Weil nur bei Hochwasser überhaupt Straßentransporte erlaubt sind.",
+        "Weil der Rührbehälter sonst in den Hafen nicht hineinpasst.",
+        "Weil der Transport wegen Niedrigwassers zuvor nicht per Schiff weiterfahren konnte.",
+        "Weil der Auftrag wegen Eisgangs ausschließlich mit Flugzeugen möglich war."
+      ],
+      "correctIndex": 2,
+      "event": "Elbepegel erlaubt Schwertransport ab Aken",
+      "eventDate": "",
+      "explanation": "Der Fall zeigt, wie stark Binnenschifffahrt von Pegelständen abhängt: Ist das Wasser zu niedrig, werden schwere Güter gestoppt oder umgeplant. Höhere Wasserstände ermöglichen dann wieder Transporte auf dem Fluss.",
+      "id": "news_5b958cb8-3e07-4639-9f0c-ec45bb6f7989",
+      "published": "2026-12-16T15:45:26.990000+01:00",
+      "question": "Am 16. Dezember 2026 konnte ein 61 Tonnen schwerer Spezialtransport im Hafen Aken wieder weitergeplant werden. Warum spielte der Wasserstand der Elbe dabei die Schlüsselrolle?",
+      "sourceTitle": "Elbepegel gestiegen: 61-Tonnen-Schwertransport kann Aken wohl verlassen",
+      "topic": "Binnenschifffahrt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/dessau/anhalt/richtung-aken-elbe-weiterfahrt,schwer-transport-100.html"
+    },
+    {
+      "answers": [
+        "Staatsausgaben automatisch zu verdoppeln.",
+        "Den Wechsel von Bargeld zu Kryptowährungen zu erzwingen.",
+        "Alle Sparguthaben unmittelbar zu entwerten.",
+        "Die Inflation zu bremsen und die Preisentwicklung zu stabilisieren."
+      ],
+      "correctIndex": 3,
+      "event": "EZB vor weiterer Zinserhöhung",
+      "eventDate": "",
+      "explanation": "Höhere Zinsen machen Kredite teurer und dämpfen so oft Konsum und Investitionen. Das soll den Preisanstieg verlangsamen und die Inflation näher an das Ziel der Notenbank bringen.",
+      "id": "news_4f039c12-a0e1-45b7-9c4c-4e213e6c792f",
+      "published": "2026-12-16T14:04:58.131000+01:00",
+      "question": "Für den 17. Dezember 2026 erwarteten Marktteilnehmer eine weitere Zinserhöhung der EZB. Was ist das Hauptziel solcher Zinserhöhungen bei hoher Inflation?",
+      "sourceTitle": "EZB vor weiterer Zinserhöhung",
+      "topic": "Geldpolitik",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"
+    },
+    {
+      "answers": [
+        "Damit elektrische Trocknung die bisherigen Erdgasbrenner ersetzt und die direkten CO₂-Emissionen sinken können.",
+        "Damit das Werk seine Produktion ganz auf Kohle umstellt und unabhängiger von Stromimporten wird.",
+        "Damit die Fabrik neue Ölbohrungen finanzieren und ihre Rohstoffversorgung ausbauen kann.",
+        "Damit der Standort vor allem den Export von Chemikalien in andere EU-Staaten erhöht."
+      ],
+      "correctIndex": 0,
+      "event": "Förderung für Sasol in Brunsbüttel",
+      "eventDate": "",
+      "explanation": "Der Bund unterstützt den Umbau, weil Sasol mit elektrischer Trocknung weniger Erdgas braucht und dadurch seine Emissionen senken kann. Solche Fördermodelle helfen, industrielle Prozesse schrittweise klimafreundlicher zu machen, obwohl Strom zunächst teurer sein kann.",
+      "id": "news_7c3af6c6-d69c-4d22-80fa-2b3305faff34",
+      "published": "2026-12-16T16:53:34.585000+01:00",
+      "question": "Warum fördert der Bund im Dezember 2026 den Umbau bei Sasol in Brunsbüttel?",
+      "sourceTitle": "Sasol in Brunsbüttel erhält Förderung für Klimaschutz",
+      "topic": "Industrieklimastandard",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/dithmarschen_steinburg/sasol-in-brunsbuettel-erhaelt-foerderung-fuer-klimaschutz,regionheidenews-4410.html"
+    },
+    {
+      "answers": [
+        "Über ein rein freiwilliges Spendenmodell ohne staatliche Vorgaben.",
+        "Über einen festen Beitrag pro Haushalt nach deutschem Vorbild, unabhängig von der tatsächlichen Nutzung.",
+        "Über Werbeeinnahmen und Sponsoring statt über Gebühren oder Beiträge.",
+        "Über eine Steuer nur für Besitzer von Fernsehgeräten im Ausland."
+      ],
+      "correctIndex": 1,
+      "event": "BBC-Finanzierung nach Haushaltsbeitrag",
+      "eventDate": "",
+      "explanation": "Die Regierung will das bisherige System durch einen pauschalen Haushaltsbeitrag ersetzen. Das soll die Finanzierung verbreitern, weil dann nicht nur Menschen zahlen, die die BBC ausdrücklich nutzen oder angeben, sie zu nutzen.",
+      "id": "news_8c955633-d441-4074-9d2e-f6e6013b6cb4",
+      "published": "2026-12-16T12:59:54.894000+01:00",
+      "question": "Wie soll die BBC laut der britischen Regierung im Dezember 2026 künftig finanziert werden?",
+      "sourceTitle": "BBC soll nach deutschem Vorbild finanziert werden",
+      "topic": "Rundfunkfinanzierung",
+      "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html"
+    },
+    {
+      "answers": [
+        "Es wurde beendet, weil alle Zusagen vollständig abgearbeitet sind.",
+        "Es gilt nur noch für Studierende mit bereits abgeschlossenen Visaverfahren.",
+        "Es läuft weiter, weil erneut mehrere Familien und eine Frau nach Deutschland einreisen durften.",
+        "Es wurde auf Menschen aus Syrien ausgeweitet und nicht mehr für Afghanistan genutzt."
+      ],
+      "correctIndex": 2,
+      "event": "Weitere Einreisen aus Afghanistan",
+      "eventDate": "",
+      "explanation": "Die Nachricht zeigt, dass das Aufnahmeprogramm noch nicht abgeschlossen ist und weitere Einreisen möglich sind. Zugleich wird deutlich, dass viele Menschen trotz Zusage noch auf ihre Aufnahme warten.",
+      "id": "news_a1f8ab09-1d43-4459-a657-d96cbaad4ef4",
+      "published": "2026-12-16T18:25:32.194000+01:00",
+      "question": "Was zeigt die Meldung vom Dezember 2026 über das deutsche Aufnahmeprogramm für gefährdete Menschen aus Afghanistan?",
+      "sourceTitle": "Weitere Familien durften einreisen",
+      "topic": "Aufnahmeprogramm",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afghanistan-aufnahmeprogramm-106.html"
+    },
+    {
+      "answers": [
+        "Eine komplette UN-Beobachtermission wurde vollständig aus Syrien abgezogen.",
+        "Israel und Syrien schlossen daraufhin sofort einen Friedensvertrag.",
+        "Die UN teilten mit, es habe nur Sachschäden ohne Verletzte gegeben.",
+        "Vier nepalesische Blauhelmsoldaten wurden getötet und weitere Angehörige der Friedenstruppe verletzt."
+      ],
+      "correctIndex": 3,
+      "event": "UN-Soldaten in Syrien getötet",
+      "eventDate": "",
+      "explanation": "Der Vorfall betrifft die UN-Beobachtermission UNDOF auf den Golanhöhen und zeigt, wie gefährlich solche Grenzregionen für Friedenstruppen bleiben. Solche Zwischenfälle können die Lage zusätzlich eskalieren, auch wenn Israel von einem Versehen spricht.",
+      "id": "news_bdd8d878-6108-457b-83dc-dac920bd822f",
+      "published": "2026-12-17T00:08:28.159000+01:00",
+      "question": "Was geschah laut UN-Angaben im Dezember 2026 bei einem israelischen Beschuss in Syrien?",
+      "sourceTitle": "UN-Soldaten bei israelischem Beschuss getötet",
+      "topic": "Nahostkonflikt und UN-Friedenstruppe",
+      "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html"
+    },
+    {
+      "answers": [
+        "Für den Umbau zu einer klimafreundlicheren Produktion mit niedrigeren CO₂-Emissionen.",
+        "Für den Bau eines neuen Kreuzfahrthafens am Jadebusen.",
+        "Für die Eröffnung einer reinen Softwareabteilung ohne Produktion.",
+        "Für eine Ausweitung der Kohleverbrennung in der Papierherstellung."
+      ],
+      "correctIndex": 0,
+      "event": "Förderung für Fabrik in Varel",
+      "eventDate": "",
+      "explanation": "Die Förderung unterstützt Investitionen in klimafreundlichere Verfahren, deren Mehrkosten über Jahre ausgeglichen werden sollen. Das ist ein Beispiel dafür, wie Industriepolitik Emissionen senken und zugleich Produktionsstandorte in Deutschland halten kann.",
+      "id": "news_aad69dfa-969f-403f-ae3e-5e99be872e33",
+      "published": "2026-12-16T16:29:15.067000+01:00",
+      "question": "Wofür bekommt die Papier- und Kartonfabrik in Varel im Dezember 2026 staatliche Förderung?",
+      "sourceTitle": "Klimafreundlichere Produktion: Fabrik in Varel bekommt Förderung",
+      "topic": "Industrie und Klimaschutz",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/oldenburg_ostfriesland/klimafreundlichere-produktion-fabrik-in-varel-bekommt-foerderung,aktuelloldenburg-5198.html"
+    }
+  ],
+  "validFrom": "2026-12-17T00:00:00+01:00",
+  "validUntil": "2026-12-18T00:00:00+01:00"
+}

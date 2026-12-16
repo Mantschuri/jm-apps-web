@@ -1,187 +1,187 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
     {
       "answers": [
-        "Um die Zulassung eines neuen Lehrplans für alle Grundschulen.",
-        "Um die Finanzierung einer privaten Sprachschule in Bratislava.",
-        "Um die Diskriminierung von Roma-Kindern im Schul- und Bildungssystem.",
-        "Um den Bau zusätzlicher Universitätsstandorte im Osten des Landes."
-      ],
-      "correctIndex": 2,
-      "event": "EuGH-Urteil zur Diskriminierung von Roma-Kindern in der Slowakei",
-      "eventDate": "",
-      "explanation": "Der Gerichtshof bestätigte, dass die Slowakei Roma-Kinder im Bildungssystem benachteiligt hatte. Das Urteil ist wichtig, weil es zeigt, dass EU-Recht auch gegen strukturelle Diskriminierung in nationalen Schulsystemen durchgesetzt werden kann.",
-      "id": "news_165a4239-b097-4e74-be07-667c4b112193",
-      "published": "2026-12-15T15:01:08.957000+01:00",
-      "question": "Worum ging es im Dezember 2026 in dem EuGH-Urteil zur Slowakei, das die EU-Kommission seit Jahren angefochten hatte?",
-      "sourceTitle": "Slowakei wegen Diskriminierung von Roma-Kindern verurteilt ",
-      "topic": "Europarecht und Bildungsgerechtigkeit",
-      "url": "https://www.tagesschau.de/ausland/europa/eugh-slowakei-roma-diskriminierung-100.html"
-    },
-    {
-      "answers": [
-        "Mit einem neuen Parteiprogramm, das die AfD selbst beim Gericht eingereicht hatte.",
-        "Mit einem Gutachten zur Wahlkampffinanzierung aller Bundestagsparteien.",
-        "Mit einer Einigung über eine freiwillige Beobachtung durch mehrere Landesämter.",
-        "Mit umfangreichem Material wie Daten, Videomaterial und Textseiten für die anstehende Verhandlung."
+        "Sie verpflichten beide Seiten zu gemeinsamen Wahlen und einheitlichen Steuern.",
+        "Sie verbieten den Handel mit Industriegütern und fördern nur Dienstleistungen.",
+        "Sie ersetzen nationale Gesetze vollständig durch ein gemeinsames Zollrecht.",
+        "Sie senken Handelshemmnisse und erleichtern Unternehmen den Marktzugang."
       ],
       "correctIndex": 3,
-      "event": "Neue Belege zur AfD-Einstufung",
+      "event": "EU-Indien-Freihandelsabkommen",
       "eventDate": "",
-      "explanation": "Das Bundesamt legte dem Gericht sehr umfangreiche Unterlagen vor, damit die Hochstufung der AfD rechtlich neu bewertet werden kann. Der Fall zeigt, wie Verwaltungsgerichte über die Einstufung verfassungsfeindlicher Bestrebungen entscheiden und welche Belege dafür nötig sind.",
-      "id": "news_18607501-b12d-4c51-8c9c-76534e774934",
-      "published": "2026-12-15T17:29:54.046000+01:00",
-      "question": "Womit begründete der Verfassungsschutz im Dezember 2026 seine neuen Unterlagen zur AfD vor dem Kölner Verwaltungsgericht?",
-      "sourceTitle": "Verfassungsschutz legt neue Belege zur AfD vor",
-      "topic": "Verfassungsschutz und Parteienrecht",
-      "url": "https://www.tagesschau.de/inland/afd-einstufung-104.html"
+      "explanation": "Freihandelsabkommen sollen vor allem Zölle und andere Hürden abbauen, damit Waren und teils auch Dienstleistungen leichter gehandelt werden können. Für Unternehmen kann das neue Absatzmärkte und für Verbraucher mehr Auswahl bedeuten.",
+      "id": "news_76bb857a-262d-48d4-8a30-8fc44b1c88de",
+      "published": "2026-12-16T17:07:31.919000+01:00",
+      "question": "Im Dezember 2026 unterzeichneten die EU und Indien ein Freihandelsabkommen. Was ist der zentrale wirtschaftliche Effekt solcher Abkommen?",
+      "sourceTitle": "Wie das Abkommen den EU-Handel mit Indien verändert",
+      "topic": "Handelspolitik",
+      "url": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html"
     },
     {
       "answers": [
-        "Der Gaspreis war unter 70 Euro je Megawattstunde gefallen.",
-        "Der Gaspreis war auf über 100 Euro je Megawattstunde gestiegen.",
-        "Die Gasimporte waren vollständig zum Erliegen gekommen.",
-        "Die Heizkosten waren für alle Haushalte automatisch gesunken."
+        "Sie sollen Eigentumsschutz und rechtssichere Investitionsbedingungen stärken.",
+        "Sie sollen private Wohnungsunternehmen vollständig verbieten.",
+        "Sie sollen Mieten automatisch in jedem Bundesland gleichsetzen.",
+        "Sie sollen kommunale Wohnungsbestände privatisieren."
       ],
       "correctIndex": 0,
-      "event": "Gaspreis fällt unter 70 Euro",
+      "event": "Investitionsschutz bei Vergesellschaftungen von Wohnraum",
       "eventDate": "",
-      "explanation": "Der Artikel beschreibt, dass der europäische Gaspreis zeitweise unter die Marke von 70 Euro gefallen ist. Das ist relevant, weil solche Großhandelspreise oft mit Verzögerung Einfluss auf Heizkosten und andere Energiepreise haben.",
-      "id": "news_2d5650c0-2254-40f4-b583-271a798a8899",
-      "published": "2026-12-15T16:18:13.547000+01:00",
-      "question": "Was war im Dezember 2026 am europäischen Gasmarkt erstmals seit mehr als zwei Monaten passiert?",
-      "sourceTitle": "Wird Heizen bald billiger?",
-      "topic": "Energiepreise und Verbraucherkosten",
-      "url": "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html"
+      "explanation": "Die Eckpunkte sollen klare Grenzen und Verfahren schaffen, falls Länder Vergesellschaftungen prüfen oder anstoßen. Damit soll Rechtssicherheit entstehen, die sowohl den Staat als auch private Investoren betrifft.",
+      "id": "news_031e3199-685c-4dc6-b891-6d8ff56e1ad5",
+      "published": "2026-12-16T15:02:51.032000+01:00",
+      "question": "Am 16. Dezember 2026 beschloss die Bundesregierung Eckpunkte für ein Gesetz zu möglichen Vergesellschaftungen von Wohnraum. Was ist der politische Zweck solcher Vorgaben?",
+      "sourceTitle": "Wohnungsbranche begrüßt Pläne gegen Vergesellschaftungen",
+      "topic": "Wohnungspolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html"
     },
     {
       "answers": [
-        "Der Anteil der Staatsbanken am weltweiten Finanzvermögen erreichte einen Rekordwert.",
-        "Der Anteil der Schattenbanken am weltweiten Finanzvermögen erreichte einen Rekordwert.",
-        "Der Anteil der Bargeldbestände am weltweiten Finanzvermögen erreichte einen Rekordwert.",
-        "Der Anteil der privaten Haushalte am weltweiten Finanzvermögen erreichte einen Rekordwert."
+        "Sie werden ausschließlich aus privaten Sparverträgen bezahlt.",
+        "Sie sind eine Versorgung für ehemalige Beamte und beruhen auf anderen Regeln als die gesetzliche Rentenversicherung.",
+        "Sie sind eine kurzfristige Bonuszahlung für aktive Beschäftigte.",
+        "Sie gelten nur für Selbstständige und Freiberufler."
       ],
       "correctIndex": 1,
-      "event": "Rekordanteil der Schattenbanken",
+      "event": "Pensionen im Öffentlichen Dienst steigen",
       "eventDate": "",
-      "explanation": "Der Bericht zeigt, dass Nichtbanken wie Fonds, Versicherer und Hedgefonds eine immer größere Rolle spielen. Das ist wichtig für die Finanzstabilität, weil Kreditvergabe und Risiko immer stärker außerhalb klassischer Banken organisiert werden.",
-      "id": "news_394da600-b12a-42a2-a53f-38204e9baca9",
-      "published": "2026-12-15T14:14:03.423000+01:00",
-      "question": "Welche Entwicklung meldete der Finanzstabilitätsrat im Bericht von Dezember 2026 für den weltweiten Finanzmarkt?",
-      "sourceTitle": "Der Kreditmarkt wird immer komplizierter",
-      "topic": "Finanzstabilität und Kreditmärkte",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-fsb-schattenbanken-100.html"
+      "explanation": "Pensionen sind Teil der besonderen Altersversorgung für Beamtinnen und Beamte sowie andere öffentlich Bedienstete. Deshalb folgen sie anderen gesetzlichen Grundlagen als die Renten der gesetzlichen Rentenversicherung.",
+      "id": "news_3cee2087-7b70-4677-aa9b-081c095b68e9",
+      "published": "2026-12-16T13:21:52.140000+01:00",
+      "question": "Im Dezember 2026 meldete das Statistische Bundesamt höhere Pensionen im Öffentlichen Dienst. Wodurch unterscheiden sich Pensionen grundsätzlich von der gesetzlichen Rente?",
+      "sourceTitle": "Pensionen im Öffentlichen Dienst steigen weiter",
+      "topic": "Staatsfinanzen und Altersversorgung",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html"
     },
     {
       "answers": [
-        "Ein vollständiges Mountainbike-Verbot für das gesamte Landschaftsschutzgebiet.",
-        "Den sofortigen Rückbau aller bestehenden Radwege ohne Ersatzangebot.",
-        "Ein naturverträgliches Aktionsprogramm mit neuen Trails und finanzieller Unterstützung.",
-        "Die Umwandlung des Deisters in ein reines Wandergebiet ohne Sportnutzung."
+        "Weil nur bei Hochwasser überhaupt Straßentransporte erlaubt sind.",
+        "Weil der Rührbehälter sonst in den Hafen nicht hineinpasst.",
+        "Weil der Transport wegen Niedrigwassers zuvor nicht per Schiff weiterfahren konnte.",
+        "Weil der Auftrag wegen Eisgangs ausschließlich mit Flugzeugen möglich war."
       ],
       "correctIndex": 2,
-      "event": "Aktionsprogramm Deister für Mountainbike-Trails",
+      "event": "Elbepegel erlaubt Schwertransport ab Aken",
       "eventDate": "",
-      "explanation": "Mit dem Programm sollen neue Strecken geschaffen werden, die besser mit dem Landschaftsschutz vereinbar sind. Der Fall zeigt, wie Naturschutz und organisierter Freizeitsport über neue Planungen miteinander in Einklang gebracht werden können.",
-      "id": "news_440c979b-6e42-4b7f-8156-45cffb68815c",
-      "published": "2026-12-15T19:56:03.177000+01:00",
-      "question": "Was hat die Regionsversammlung im Dezember 2026 im Deister beschlossen, um den Streit um Mountainbike-Strecken zu lösen?",
-      "sourceTitle": "Alles neu für Mountainbiker im Deister - Downhill-Sport vor dem Aus?",
-      "topic": "Natursport und Landschaftsschutz",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/alles-neu-fuer-mountainbiker-im-deister-downhill-sport-vor-dem-aus,trails-100.html"
+      "explanation": "Der Fall zeigt, wie stark Binnenschifffahrt von Pegelständen abhängt: Ist das Wasser zu niedrig, werden schwere Güter gestoppt oder umgeplant. Höhere Wasserstände ermöglichen dann wieder Transporte auf dem Fluss.",
+      "id": "news_5b958cb8-3e07-4639-9f0c-ec45bb6f7989",
+      "published": "2026-12-16T15:45:26.990000+01:00",
+      "question": "Am 16. Dezember 2026 konnte ein 61 Tonnen schwerer Spezialtransport im Hafen Aken wieder weitergeplant werden. Warum spielte der Wasserstand der Elbe dabei die Schlüsselrolle?",
+      "sourceTitle": "Elbepegel gestiegen: 61-Tonnen-Schwertransport kann Aken wohl verlassen",
+      "topic": "Binnenschifffahrt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/dessau/anhalt/richtung-aken-elbe-weiterfahrt,schwer-transport-100.html"
     },
     {
       "answers": [
-        "Die 30.000-Punkte-Marke als neue Gewinnschwelle.",
-        "Die 20.000-Punkte-Marke als untere Obergrenze.",
-        "Die 15.000-Punkte-Marke als automatische Kaufzone.",
-        "Die 25.000-Punkte-Marke als zentrale Bastion."
+        "Staatsausgaben automatisch zu verdoppeln.",
+        "Den Wechsel von Bargeld zu Kryptowährungen zu erzwingen.",
+        "Alle Sparguthaben unmittelbar zu entwerten.",
+        "Die Inflation zu bremsen und die Preisentwicklung zu stabilisieren."
       ],
       "correctIndex": 3,
-      "event": "DAX fällt wieder zurück",
+      "event": "EZB vor weiterer Zinserhöhung",
       "eventDate": "",
-      "explanation": "Im Bericht wird erklärt, dass der DAX die 25.000 Punkte halten muss, um eine größere Schwäche zu vermeiden. Solche Marken sind für Anleger wichtig, weil sie Erwartungen über die kurzfristige Marktstimmung bündeln.",
-      "id": "news_6c227010-0042-4701-ae16-33433db5308d",
-      "published": "2026-12-15T18:18:13.177000+01:00",
-      "question": "Welche Marke galt im Dezember 2026 im DAX-Bericht als wichtige technische Grenze?",
-      "sourceTitle": "Die Börse bleibt angeschlagen",
-      "topic": "Aktienmarkt und Konjunktursorgen",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html"
+      "explanation": "Höhere Zinsen machen Kredite teurer und dämpfen so oft Konsum und Investitionen. Das soll den Preisanstieg verlangsamen und die Inflation näher an das Ziel der Notenbank bringen.",
+      "id": "news_4f039c12-a0e1-45b7-9c4c-4e213e6c792f",
+      "published": "2026-12-16T14:04:58.131000+01:00",
+      "question": "Für den 17. Dezember 2026 erwarteten Marktteilnehmer eine weitere Zinserhöhung der EZB. Was ist das Hauptziel solcher Zinserhöhungen bei hoher Inflation?",
+      "sourceTitle": "EZB vor weiterer Zinserhöhung",
+      "topic": "Geldpolitik",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"
     },
     {
       "answers": [
-        "Ein zweijähriger Junge wurde von einem rückwärtsfahrenden Kleintransporter erfasst und starb.",
-        "Ein Radfahrer wurde auf einer Kreuzung leicht verletzt und nach Hause entlassen.",
-        "Ein Bus fuhr gegen eine Hauswand, ohne dass jemand verletzt wurde.",
-        "Ein Kind wurde in einer Schule vermisst, konnte aber schnell gefunden werden."
+        "Damit elektrische Trocknung die bisherigen Erdgasbrenner ersetzt und die direkten CO₂-Emissionen sinken können.",
+        "Damit das Werk seine Produktion ganz auf Kohle umstellt und unabhängiger von Stromimporten wird.",
+        "Damit die Fabrik neue Ölbohrungen finanzieren und ihre Rohstoffversorgung ausbauen kann.",
+        "Damit der Standort vor allem den Export von Chemikalien in andere EU-Staaten erhöht."
       ],
       "correctIndex": 0,
-      "event": "Tod eines Kleinkinds nach Unfall in Hamburg-Billstedt",
+      "event": "Förderung für Sasol in Brunsbüttel",
       "eventDate": "",
-      "explanation": "Der Bericht schildert einen tödlichen Unfall auf einer Grundstückseinfahrt, bei dem ein Transporter rückwärts fuhr. Solche Meldungen verdeutlichen, warum gerade bei Rangiermanövern im Wohnumfeld besondere Vorsicht nötig ist.",
-      "id": "news_14878e49-30cd-4642-90aa-740fb623132b",
-      "published": "2026-12-15T18:24:00+01:00",
-      "question": "Was geschah laut Meldung vom Dezember 2026 in Hamburg-Billstedt?",
-      "sourceTitle": "Hamburg-Billstedt: Kleinkind wird von Transporter erfasst und stirbt",
-      "topic": "Verkehrssicherheit",
-      "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-billstedt-kleinkind-wird-von-transporter-erfasst-und-stirbt,unfall-2388.html"
+      "explanation": "Der Bund unterstützt den Umbau, weil Sasol mit elektrischer Trocknung weniger Erdgas braucht und dadurch seine Emissionen senken kann. Solche Fördermodelle helfen, industrielle Prozesse schrittweise klimafreundlicher zu machen, obwohl Strom zunächst teurer sein kann.",
+      "id": "news_7c3af6c6-d69c-4d22-80fa-2b3305faff34",
+      "published": "2026-12-16T16:53:34.585000+01:00",
+      "question": "Warum fördert der Bund im Dezember 2026 den Umbau bei Sasol in Brunsbüttel?",
+      "sourceTitle": "Sasol in Brunsbüttel erhält Förderung für Klimaschutz",
+      "topic": "Industrieklimastandard",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/dithmarschen_steinburg/sasol-in-brunsbuettel-erhaelt-foerderung-fuer-klimaschutz,regionheidenews-4410.html"
     },
     {
       "answers": [
-        "Zur Bewerbung um die Ausrichtung der nächsten Olympischen Spiele.",
-        "Zur Online-Abstimmung über die Sportlerinnen, Sportler und Teams des Jahres.",
-        "Zur Gründung eines neuen Profi-Ligasystems im Land.",
-        "Zur Änderung der Trainingszeiten in allen Sportvereinen."
+        "Über ein rein freiwilliges Spendenmodell ohne staatliche Vorgaben.",
+        "Über einen festen Beitrag pro Haushalt nach deutschem Vorbild, unabhängig von der tatsächlichen Nutzung.",
+        "Über Werbeeinnahmen und Sponsoring statt über Gebühren oder Beiträge.",
+        "Über eine Steuer nur für Besitzer von Fernsehgeräten im Ausland."
       ],
       "correctIndex": 1,
-      "event": "Sportlerwahl Mecklenburg-Vorpommern 2026",
+      "event": "BBC-Finanzierung nach Haushaltsbeitrag",
       "eventDate": "",
-      "explanation": "Die Sportlerwahl ist eine öffentliche Abstimmung über die besten Athletinnen, Athleten und Teams des Jahres. Solche Auszeichnungen machen sportliche Leistungen sichtbar und binden das Publikum in die Ehrung ein.",
-      "id": "news_29f8ff52-5514-46ee-b213-53a8d4ae00a4",
-      "published": "2026-12-15T21:22:32.817000+01:00",
-      "question": "Wozu rief der Landessportbund Mecklenburg-Vorpommern im Dezember 2026 auf?",
-      "sourceTitle": "Jetzt abstimmen: Mecklenburg-Vorpommern wählt Sportler des Jahres",
-      "topic": "Landessport und Wahlverfahren",
-      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/jetzt-abstimmen-mecklenburg-vorpommern-waehlt-sportler-des-jahres,sportlerwahl-150.html"
+      "explanation": "Die Regierung will das bisherige System durch einen pauschalen Haushaltsbeitrag ersetzen. Das soll die Finanzierung verbreitern, weil dann nicht nur Menschen zahlen, die die BBC ausdrücklich nutzen oder angeben, sie zu nutzen.",
+      "id": "news_8c955633-d441-4074-9d2e-f6e6013b6cb4",
+      "published": "2026-12-16T12:59:54.894000+01:00",
+      "question": "Wie soll die BBC laut der britischen Regierung im Dezember 2026 künftig finanziert werden?",
+      "sourceTitle": "BBC soll nach deutschem Vorbild finanziert werden",
+      "topic": "Rundfunkfinanzierung",
+      "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html"
     },
     {
       "answers": [
-        "Nur die Ukraine hat Gefangene freigelassen, Russland hat den Austausch abgesagt.",
-        "Die beiden Staaten haben einen dauerhaften Waffenstillstand für die Ostukraine vereinbart.",
-        "Beide Seiten haben mit einem großen Austausch begonnen und jeweils Hunderte Gefangene freigelassen.",
-        "Der Austausch betraf ausschließlich Zivilisten und keine Kriegsgefangenen."
+        "Es wurde beendet, weil alle Zusagen vollständig abgearbeitet sind.",
+        "Es gilt nur noch für Studierende mit bereits abgeschlossenen Visaverfahren.",
+        "Es läuft weiter, weil erneut mehrere Familien und eine Frau nach Deutschland einreisen durften.",
+        "Es wurde auf Menschen aus Syrien ausgeweitet und nicht mehr für Afghanistan genutzt."
       ],
       "correctIndex": 2,
-      "event": "Großer Gefangenenaustausch zwischen Russland und der Ukraine",
+      "event": "Weitere Einreisen aus Afghanistan",
       "eventDate": "",
-      "explanation": "Der Austausch gilt als einer der größten seit Kriegsbeginn und zeigt, dass selbst im Krieg humanitäre Absprachen möglich bleiben. Solche Schritte sind politisch wichtig, weil sie oft auch über Verhandlungen und Vermittlerkanäle laufen.",
-      "id": "news_913bf6cc-1a60-483d-914c-da39745af1c6",
-      "published": "2026-12-15T17:06:33.139000+01:00",
-      "question": "Was ist im Dezember 2026 beim Gefangenenaustausch zwischen Russland und der Ukraine erstmals in dieser Größenordnung passiert?",
-      "sourceTitle": "Großer Gefangenenaustausch gestartet",
-      "topic": "Krieg in der Ukraine",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html"
+      "explanation": "Die Nachricht zeigt, dass das Aufnahmeprogramm noch nicht abgeschlossen ist und weitere Einreisen möglich sind. Zugleich wird deutlich, dass viele Menschen trotz Zusage noch auf ihre Aufnahme warten.",
+      "id": "news_a1f8ab09-1d43-4459-a657-d96cbaad4ef4",
+      "published": "2026-12-16T18:25:32.194000+01:00",
+      "question": "Was zeigt die Meldung vom Dezember 2026 über das deutsche Aufnahmeprogramm für gefährdete Menschen aus Afghanistan?",
+      "sourceTitle": "Weitere Familien durften einreisen",
+      "topic": "Aufnahmeprogramm",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afghanistan-aufnahmeprogramm-106.html"
     },
     {
       "answers": [
-        "Sie fordert die Abschaffung der gesetzlichen Krankenversicherung zugunsten von Privatversicherungen.",
-        "Sie will alle Arzttermine nur noch digital und ohne Praxen organisieren.",
-        "Sie empfiehlt, die Pflegeversicherung komplett aus dem Gesundheitssystem herauszulösen.",
-        "Sie schlägt unter anderem mehr Prävention und ein Primärversorgungssystem mit Hausarztvorrang vor."
+        "Eine komplette UN-Beobachtermission wurde vollständig aus Syrien abgezogen.",
+        "Israel und Syrien schlossen daraufhin sofort einen Friedensvertrag.",
+        "Die UN teilten mit, es habe nur Sachschäden ohne Verletzte gegeben.",
+        "Vier nepalesische Blauhelmsoldaten wurden getötet und weitere Angehörige der Friedenstruppe verletzt."
       ],
       "correctIndex": 3,
-      "event": "Vorschläge der Gesundheitsexpertenkommission",
+      "event": "UN-Soldaten in Syrien getötet",
       "eventDate": "",
-      "explanation": "Die Kommission will die Versorgung neu ordnen und dabei Prävention stärker machen. Das ist wichtig, weil ein solches Primärversorgungssystem unnötige Behandlungen vermeiden und die Finanzierung der gesetzlichen Krankenversicherung stabilisieren soll.",
-      "id": "news_8484d52f-a76e-4b0b-b4c0-9f9ebd938780",
-      "published": "2026-12-15T14:41:01.226000+01:00",
-      "question": "Was empfiehlt die von der Bundesregierung eingesetzte Expertenkommission im Dezember 2026 für das deutsche Gesundheitssystem?",
-      "sourceTitle": "76 Vorschläge für mehr Gesundheit und stabile Beiträge",
-      "topic": "Reform des Gesundheitssystems",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/expertenkommission-vorschlaege-reform-gesundheit-finanzierung-100.html"
+      "explanation": "Der Vorfall betrifft die UN-Beobachtermission UNDOF auf den Golanhöhen und zeigt, wie gefährlich solche Grenzregionen für Friedenstruppen bleiben. Solche Zwischenfälle können die Lage zusätzlich eskalieren, auch wenn Israel von einem Versehen spricht.",
+      "id": "news_bdd8d878-6108-457b-83dc-dac920bd822f",
+      "published": "2026-12-17T00:08:28.159000+01:00",
+      "question": "Was geschah laut UN-Angaben im Dezember 2026 bei einem israelischen Beschuss in Syrien?",
+      "sourceTitle": "UN-Soldaten bei israelischem Beschuss getötet",
+      "topic": "Nahostkonflikt und UN-Friedenstruppe",
+      "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html"
+    },
+    {
+      "answers": [
+        "Für den Umbau zu einer klimafreundlicheren Produktion mit niedrigeren CO₂-Emissionen.",
+        "Für den Bau eines neuen Kreuzfahrthafens am Jadebusen.",
+        "Für die Eröffnung einer reinen Softwareabteilung ohne Produktion.",
+        "Für eine Ausweitung der Kohleverbrennung in der Papierherstellung."
+      ],
+      "correctIndex": 0,
+      "event": "Förderung für Fabrik in Varel",
+      "eventDate": "",
+      "explanation": "Die Förderung unterstützt Investitionen in klimafreundlichere Verfahren, deren Mehrkosten über Jahre ausgeglichen werden sollen. Das ist ein Beispiel dafür, wie Industriepolitik Emissionen senken und zugleich Produktionsstandorte in Deutschland halten kann.",
+      "id": "news_aad69dfa-969f-403f-ae3e-5e99be872e33",
+      "published": "2026-12-16T16:29:15.067000+01:00",
+      "question": "Wofür bekommt die Papier- und Kartonfabrik in Varel im Dezember 2026 staatliche Förderung?",
+      "sourceTitle": "Klimafreundlichere Produktion: Fabrik in Varel bekommt Förderung",
+      "topic": "Industrie und Klimaschutz",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/oldenburg_ostfriesland/klimafreundlichere-produktion-fabrik-in-varel-bekommt-foerderung,aktuelloldenburg-5198.html"
     }
   ],
-  "validFrom": "2026-12-16T00:00:00+01:00",
-  "validUntil": "2026-12-17T00:00:00+01:00"
+  "validFrom": "2026-12-17T00:00:00+01:00",
+  "validUntil": "2026-12-18T00:00:00+01:00"
 }

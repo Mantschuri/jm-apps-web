@@ -134,6 +134,87 @@
       "subtopic": "astronomy",
       "topic": "Astronomie",
       "url": "https://www.tagesschau.de/wissen/weltraum/sternschnuppen-geminiden-norddeutschland-100.html"
+    },
+    {
+      "answers": [
+        "Weil der Pegel zu niedrig war",
+        "Weil der Hafen geschlossen wurde",
+        "Weil die Ladung zu leicht war",
+        "Weil es dort keinen Kai gab"
+      ],
+      "aspect": "water_level_dependence",
+      "canonicalId": "knowi_news_bb81caf5_ae5d_5da7_89ab_ac8d1620791a",
+      "category": "science",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-17",
+      "event": "Elbepegel erlaubt Schwertransport ab Aken",
+      "eventDate": "",
+      "explanation": "Im Text steht, dass wegen Niedrigwassers auf der Elbe ein Transport auf dem Fluss zunächst nicht möglich war; erst der gestiegene Pegel machte die Weiterfahrt wieder möglich.",
+      "family": "earth_processes",
+      "id": "news_bb81caf5-ae5d-5da7-89ab-ac8d1620791a",
+      "newsOrigin": "news_5b958cb8-3e07-4639-9f0c-ec45bb6f7989",
+      "published": "2026-12-16T15:45:26.990000+01:00",
+      "question": "Warum konnte der Schwertransport in Aken wegen der Elbe nicht weiterfahren?",
+      "sourceTitle": "Elbepegel gestiegen: 61-Tonnen-Schwertransport kann Aken wohl verlassen",
+      "subject": "river_transport",
+      "subtopic": "earth_science",
+      "topic": "Binnenschifffahrt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/dessau/anhalt/richtung-aken-elbe-weiterfahrt,schwer-transport-100.html"
+    },
+    {
+      "answers": [
+        "Um die Inflation zu bremsen",
+        "Um Sparguthaben zu entwerten",
+        "Um Bargeld abzuschaffen",
+        "Um Staatsausgaben zu verdoppeln"
+      ],
+      "aspect": "interest_rate_effect",
+      "canonicalId": "knowi_news_80c22128_2c61_53fa_9425_de3f4a579707",
+      "category": "science",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-17",
+      "event": "EZB vor weiterer Zinserhöhung",
+      "eventDate": "",
+      "explanation": "Laut Text ist der Grund für die Zinserhöhung die hohe Inflation. Höhere Zinsen sollen den Preisanstieg verlangsamen und die Inflation näher an das Ziel der Notenbank bringen.",
+      "family": "physical_principles",
+      "id": "news_80c22128-2c61-53fa-9425-de3f4a579707",
+      "newsOrigin": "news_4f039c12-a0e1-45b7-9c4c-4e213e6c792f",
+      "published": "2026-12-16T14:04:58.131000+01:00",
+      "question": "Wozu erhöhen Notenbanken bei hoher Inflation meist die Zinsen?",
+      "sourceTitle": "EZB vor weiterer Zinserhöhung",
+      "subject": "monetary_policy",
+      "subtopic": "technology",
+      "topic": "Geldpolitik",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"
+    },
+    {
+      "answers": [
+        "Damit elektrische Trocknung Erdgas ersetzt und CO₂ sinkt",
+        "Damit das Werk auf Kohle umstellt",
+        "Damit neue Ölbohrungen bezahlt werden",
+        "Damit mehr Chemikalien exportiert werden"
+      ],
+      "aspect": "electrification",
+      "canonicalId": "knowi_news_b39d425b_247a_5b5a_8d6f_0b19f2fec206",
+      "category": "science",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-17",
+      "event": "Förderung für Sasol in Brunsbüttel",
+      "eventDate": "",
+      "explanation": "Der Text nennt als Ziel elektrische Trocknung statt Erdgasbrenner. Dadurch sollen die direkten CO₂-Emissionen des Werks um rund zehn Prozent sinken.",
+      "family": "chemical_processes",
+      "id": "news_b39d425b-247a-5b5a-8d6f-0b19f2fec206",
+      "newsOrigin": "news_7c3af6c6-d69c-4d22-80fa-2b3305faff34",
+      "published": "2026-12-16T16:53:34.585000+01:00",
+      "question": "Warum fördert der Bund den Umbau bei Sasol in Brunsbüttel?",
+      "sourceTitle": "Sasol in Brunsbüttel erhält Förderung für Klimaschutz",
+      "subject": "industrial_decarbonization",
+      "subtopic": "chemistry",
+      "topic": "Industrieklimastandard",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/dithmarschen_steinburg/sasol-in-brunsbuettel-erhaelt-foerderung-fuer-klimaschutz,regionheidenews-4410.html"
     }
   ]
 }
