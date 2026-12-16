@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "answerIds": [
+        "9bbfabf4cc7e475159311f2bbc178497bbcec255134925ed0ef7e39e50a9b59e",
+        "d7ae41b33c9a9cfa3e8c386e8923217212dbc741cf806539b4595739e024b80c",
+        "09f1e05ac0dfdde6ad4e62a05a4b7805a8b003e65725aaadaed87a818bc1c604",
+        "c4f6b0baf6530c6bfe74ff7ea694ce86db6f9abf33dfe532ddd1c582b99b1dc9"
+      ],
+      "answers": [
+        "La aprobación de un nuevo plan de estudios para todas las escuelas de primaria.",
+        "La financiación de una escuela privada de idiomas en Bratislava.",
+        "La discriminación de los niños romaníes en el sistema educativo.",
+        "La construcción de nuevos campus universitarios en el este del país."
+      ],
+      "correctAnswerId": "09f1e05ac0dfdde6ad4e62a05a4b7805a8b003e65725aaadaed87a818bc1c604",
+      "correctIndex": 2,
+      "event": "Sentencia del TJUE sobre la discriminación de niños romaníes en Eslovaquia",
+      "eventDate": "",
+      "explanation": "El Tribunal confirmó que Eslovaquia había discriminado a niños romaníes en el sistema educativo. La sentencia es importante porque muestra que el Derecho de la UE también puede hacerse cumplir contra la discriminación estructural en los sistemas escolares nacionales.",
+      "id": "news_165a4239-b097-4e74-be07-667c4b112193",
+      "locale": "es",
+      "published": "2026-12-15T15:01:08.957000+01:00",
+      "question": "¿Qué cuestión abordó el Tribunal de Justicia de la Unión Europea en su sentencia de diciembre de 2026 sobre Eslovaquia?",
+      "reviewHash": "112c72228c78c3caf2e51b88f978b24023c97b277f10f2a85b2b6e7de18901d9",
+      "sourceHash": "c87945f3f37bc725420586855e3d92a3bf346321910299f7449c611b718f713c",
+      "sourceTitle": "Slowakei wegen Diskriminierung von Roma-Kindern verurteilt ",
+      "topic": "Derecho europeo y equidad educativa",
+      "translationHash": "f67a77aca458db5f884e2004701404922db152f71aedb892de9b1eb18cef6905",
+      "url": "https://www.tagesschau.de/ausland/europa/eugh-slowakei-roma-diskriminierung-100.html"
+    },
+    {
+      "answerIds": [
+        "37deeeb50a11f52ddc2ef15c50c968c252924b8744feebd6aab167ac6b06ab51",
+        "dbd7d6eee2ef93cbdff1d4a3e35632e409b3c55412d05ad8007d38629efb6c8f",
+        "cceefe8d166725515c776ccdd05d9ed1119a284c538d296a6930094b361cb8d5",
+        "3d8736a5aeae180671f5c11fba1e6b88268e3546ea6ef103ae8fb12ec5fb4c82"
+      ],
+      "answers": [
+        "Con un nuevo programa del partido que la propia AfD había presentado ante el tribunal.",
+        "Con un informe sobre la financiación de campaña de todos los partidos del Bundestag.",
+        "Con un acuerdo sobre una vigilancia voluntaria por parte de varias oficinas regionales.",
+        "Con abundante material, como datos, material de vídeo y páginas de texto, para la vista que se avecina."
+      ],
+      "correctAnswerId": "3d8736a5aeae180671f5c11fba1e6b88268e3546ea6ef103ae8fb12ec5fb4c82",
+      "correctIndex": 3,
+      "event": "Nuevas pruebas sobre la clasificación de la AfD",
+      "eventDate": "",
+      "explanation": "La Oficina Federal aportó al tribunal documentación muy extensa para que la reclasificación de la AfD pueda volver a evaluarse jurídicamente. El caso muestra cómo los tribunales administrativos deciden sobre la clasificación de actividades contrarias a la Constitución y qué pruebas hacen falta para ello.",
+      "id": "news_18607501-b12d-4c51-8c9c-76534e774934",
+      "locale": "es",
+      "published": "2026-12-15T17:29:54.046000+01:00",
+      "question": "¿En qué basó el Verfassungsschutz en diciembre de 2026 su nueva documentación sobre la AfD ante el tribunal administrativo de Colonia?",
+      "reviewHash": "162832c29b455d8cb1140969dfb970b3a6cce8f107555164bf65a9b774b25674",
+      "sourceHash": "f4205f35e0be2ee370a9b446d44230665fc343bba87d5bcb10d87f4a8098d070",
+      "sourceTitle": "Verfassungsschutz legt neue Belege zur AfD vor",
+      "topic": "Servicio para la protección de la Constitución y derecho de partidos",
+      "translationHash": "d6aa08fd07135d0652a1e39a412bed316b55d7acd68fcb384cdd686028d48341",
+      "url": "https://www.tagesschau.de/inland/afd-einstufung-104.html"
+    },
+    {
+      "answerIds": [
+        "2883d6b09bacd2331d8af8e59695c660ef98efb684b9678acd5870c1886ec872",
+        "f183782d60e8229797914009891c5111de5249c8732bfaede5c879e1655b64ed",
+        "c225f3f69dd9c2d49ffea1a443c223d763d31d9585b959201ef45329c92ad970",
+        "b81dade13e253917c6f37707fadb1e976c6e015534c8ead9781df4f8da15ac7c"
+      ],
+      "answers": [
+        "El precio del gas había caído por debajo de 70 euros por megavatio hora.",
+        "El precio del gas había subido a más de 100 euros por megavatio hora.",
+        "Las importaciones de gas se habían paralizado por completo.",
+        "Los costes de calefacción habían bajado automáticamente para todos los hogares."
+      ],
+      "correctAnswerId": "2883d6b09bacd2331d8af8e59695c660ef98efb684b9678acd5870c1886ec872",
+      "correctIndex": 0,
+      "event": "Caída del precio del gas por debajo de 70 euros",
+      "eventDate": "",
+      "explanation": "El artículo describe que el precio europeo del gas cayó temporalmente por debajo de los 70 euros. Esto es relevante porque esos precios mayoristas suelen influir con retraso en los costes de calefacción y en otros precios de la energía.",
+      "id": "news_2d5650c0-2254-40f4-b583-271a798a8899",
+      "locale": "es",
+      "published": "2026-12-15T16:18:13.547000+01:00",
+      "question": "¿Qué había pasado por primera vez en más de dos meses en diciembre de 2026 en el mercado europeo del gas?",
+      "reviewHash": "b85e34936c7a723fee61163784dac58678aa1b6b3a5542b04636d5f9d344626a",
+      "sourceHash": "795996e148df9a535aaa56f7b254dadbb2380769873cfc049f3de8ff59906e80",
+      "sourceTitle": "Wird Heizen bald billiger?",
+      "topic": "Precios de la energía y costes para los consumidores",
+      "translationHash": "c0a75feb32746488fc30b33e911e7dad5fbaa8fe7c1063638f28ef2255e13784",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html"
+    },
+    {
+      "answerIds": [
+        "7e8783485a0d0d9be20ed4bc62452007a6d67e5818a958b5d28e886a1dd88d82",
+        "93a3437f1dad5ba8cd510c279e4526469b46a5557410be15163953fc18c15330",
+        "88246a3089de0a638c240a1889eae9e58abbc4963315b48e55edb2d8661f4c8a",
+        "56fb241e9cd94d49258f9751d2af1a8d07e3ca7e328dd45535122b2f64337f91"
+      ],
+      "answers": [
+        "La parte de la banca pública en el patrimonio financiero mundial alcanzó un récord.",
+        "La parte de la banca en la sombra en el patrimonio financiero mundial alcanzó un récord.",
+        "La parte de los saldos en efectivo en el patrimonio financiero mundial alcanzó un récord.",
+        "La parte de los hogares particulares en el patrimonio financiero mundial alcanzó un récord."
+      ],
+      "correctAnswerId": "93a3437f1dad5ba8cd510c279e4526469b46a5557410be15163953fc18c15330",
+      "correctIndex": 1,
+      "event": "Récord de peso de la banca en la sombra",
+      "eventDate": "",
+      "explanation": "El informe muestra que las entidades no bancarias, como fondos, aseguradoras y fondos de cobertura, desempeñan un papel cada vez mayor. Eso es importante para la estabilidad financiera, porque la concesión de crédito y el riesgo se organizan cada vez más fuera de los bancos tradicionales.",
+      "id": "news_394da600-b12a-42a2-a53f-38204e9baca9",
+      "locale": "es",
+      "published": "2026-12-15T14:14:03.423000+01:00",
+      "question": "¿Qué evolución informó el Consejo de Estabilidad Financiera en el informe de diciembre de 2026 para el mercado financiero mundial?",
+      "reviewHash": "e1ec0d33d327badfb283d238d7c89b690d003b386776500142c90d6c862786f4",
+      "sourceHash": "13a6d044ea929ff9a4c9d6b2e9ba0a489ccaf1935dafe6edd7bcc4a342559b00",
+      "sourceTitle": "Der Kreditmarkt wird immer komplizierter",
+      "topic": "Estabilidad financiera y mercados de crédito",
+      "translationHash": "0f4e62bddde2bb7b5fa49e5002d0c3c2c042d9bd990224b49cbf170e2bdab852",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-fsb-schattenbanken-100.html"
+    },
+    {
+      "answerIds": [
+        "e5a1d1c19a962a1f49dde83c4243e5e9fc95a9ae225877602da15ff1aad40227",
+        "dfaa8bb8248e09d62b65de50d067bf0ddba2e887b94751ff35658f35610b418e",
+        "da476e6bb32d791e17ce8be577fdc2e1f8c71cdf58712692e3b5545dcddd8f21",
+        "8a85ad07005ec9662bda6fbe1289c5f5d5645b6728b7c9ec6106254fae9a89a8"
+      ],
+      "answers": [
+        "Una prohibición total de la bicicleta de montaña en toda la zona protegida del paisaje.",
+        "La retirada inmediata de todos los caminos para bicicletas existentes sin ofrecer alternativa.",
+        "Un programa de acción respetuoso con la naturaleza con nuevos senderos y apoyo financiero.",
+        "La transformación del Deister en una zona solo de senderismo, sin uso deportivo."
+      ],
+      "correctAnswerId": "da476e6bb32d791e17ce8be577fdc2e1f8c71cdf58712692e3b5545dcddd8f21",
+      "correctIndex": 2,
+      "event": "Programa de acción del Deister para rutas de mountain bike",
+      "eventDate": "",
+      "explanation": "Con el programa se crearán nuevos recorridos que sean más compatibles con la protección del paisaje. El caso muestra cómo se pueden conciliar la protección de la naturaleza y el deporte recreativo organizado mediante nuevas planificaciones.",
+      "id": "news_440c979b-6e42-4b7f-8156-45cffb68815c",
+      "locale": "es",
+      "published": "2026-12-15T19:56:03.177000+01:00",
+      "question": "¿Qué decidió la asamblea de la región en diciembre de 2026 en el Deister para resolver la disputa sobre los recorridos de mountain bike?",
+      "reviewHash": "41daba5555fe8911f62c998868a8467a4ea69b583d78e514b43ccfaa06e1a0ee",
+      "sourceHash": "3af42467bc1462853842727aa21dee89b2d5810441420721e3bd4cd67981b7f0",
+      "sourceTitle": "Alles neu für Mountainbiker im Deister - Downhill-Sport vor dem Aus?",
+      "topic": "Deporte al aire libre y protección del paisaje",
+      "translationHash": "52b864f825505d0ba423d7b2ea818fd1e0716d8ea8d27bf77f83f46298970b97",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/alles-neu-fuer-mountainbiker-im-deister-downhill-sport-vor-dem-aus,trails-100.html"
+    },
+    {
+      "answerIds": [
+        "5c73f168ab761ac567814f2477e9c62600160f051d7dd20c6f52e3e5be0eced0",
+        "bdf8c44511bdcc201b9c04524a7450dfbbe0dd3f3f7d6a7c64cac565297a6acb",
+        "a38d21c22b2243d0bdfbb3dd043ad3f5102176a4fb30def3a321e0d8cc0a0eda",
+        "ef81d9c3db93e794f98a59e05374b6cd66dc474d6b39e4b05370f308c807055f"
+      ],
+      "answers": [
+        "30 000 puntos",
+        "20 000 puntos",
+        "15 000 puntos",
+        "25 000 puntos"
+      ],
+      "correctAnswerId": "ef81d9c3db93e794f98a59e05374b6cd66dc474d6b39e4b05370f308c807055f",
+      "correctIndex": 3,
+      "event": "DAX vuelve a retroceder",
+      "eventDate": "",
+      "explanation": "En el informe se explica que el DAX debe mantenerse por encima de 25.000 puntos para evitar una debilidad mayor. Estas marcas son importantes para los inversores porque condensan las expectativas sobre el sentimiento del mercado a corto plazo.",
+      "id": "news_6c227010-0042-4701-ae16-33433db5308d",
+      "locale": "es",
+      "published": "2026-12-15T18:18:13.177000+01:00",
+      "question": "¿Qué nivel señaló el informe bursátil de diciembre de 2026 como un soporte clave para el DAX, el índice alemán?",
+      "reviewHash": "e00190ba3e0359e9912f9ae067a2ad1c1753f96b2ba6ac565df79b61a408f5ed",
+      "sourceHash": "696d13bb1006ff15687e99a9029e06e348ab5c2074acf4505851705c7875b0be",
+      "sourceTitle": "Die Börse bleibt angeschlagen",
+      "topic": "Mercado bursátil y temores sobre la coyuntura",
+      "translationHash": "275c407ae2b146643c0a5bfe6790ed77a34437592e895b0ee319590b7480f78a",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html"
+    },
+    {
+      "answerIds": [
+        "7e6dcb3266d5c95d21bbe2f74a53f117cd9834c8b0ae6c6a3c40b124ede838b6",
+        "0e7aeeef7fa40e18903b1e7000543bbf3a19ed52532c1793b11cc11ea49889c1",
+        "41dd21d492790ccc208737a3fc43b8d6ea8cc2cb5370eac549ede9c44cbe75e7",
+        "933574794c15fb9d4c9c844deb30ef12217f497f25a95a5145e43d811b8df435"
+      ],
+      "answers": [
+        "Un niño de dos años fue atropellado por un furgón que iba marcha atrás y murió.",
+        "Un ciclista resultó levemente herido en un cruce y fue dado de alta para irse a casa.",
+        "Un autobús chocó contra la pared de una casa sin que nadie resultara herido.",
+        "Un niño desapareció en una escuela, pero pudo ser encontrado rápidamente."
+      ],
+      "correctAnswerId": "7e6dcb3266d5c95d21bbe2f74a53f117cd9834c8b0ae6c6a3c40b124ede838b6",
+      "correctIndex": 0,
+      "event": "Muerte de un niño pequeño tras un accidente en Hamburgo-Billstedt",
+      "eventDate": "",
+      "explanation": "El informe relata un accidente mortal en la entrada de una propiedad, en el que un furgón dio marcha atrás. Este tipo de noticias muestra por qué hace falta especial prudencia en maniobras en entornos residenciales.",
+      "id": "news_14878e49-30cd-4642-90aa-740fb623132b",
+      "locale": "es",
+      "published": "2026-12-15T18:24:00+01:00",
+      "question": "¿Qué ocurrió según la noticia de diciembre de 2026 en Hamburgo-Billstedt?",
+      "reviewHash": "4cfcd5753dce4b224eca8475fbec00b78ed99ff84e560cfeda73f2077eac7cb6",
+      "sourceHash": "86c0dfe9fd268b5c37bfe7d5300c56251aabd35511f780c0d586a6ed9e8313bf",
+      "sourceTitle": "Hamburg-Billstedt: Kleinkind wird von Transporter erfasst und stirbt",
+      "topic": "Seguridad vial",
+      "translationHash": "35a706ae590399d59bb085818886bc20907d30cb13f24992aa026322b6af1457",
+      "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-billstedt-kleinkind-wird-von-transporter-erfasst-und-stirbt,unfall-2388.html"
+    },
+    {
+      "answerIds": [
+        "116ac5173f19eefd6a5f07dc9616b833e3471759300db2a4843c95f28e180179",
+        "acec40c9aa6e0578c15edb94fab62aca1a8559636f574d04d54847bc3113b751",
+        "64535cd80bdae060bd40d6bafd73d51af1c9deea39d033b81bf331c6a3779ce6",
+        "667fe40e28349c21d01c741c4ff806f97a492f4a73b4eaec40811edec5a3601b"
+      ],
+      "answers": [
+        "A presentarse para acoger los próximos Juegos Olímpicos.",
+        "A votar en línea por las deportistas, los deportistas y los equipos del año.",
+        "A fundar un nuevo sistema de ligas profesionales en el estado.",
+        "A cambiar los horarios de entrenamiento en todos los clubes deportivos."
+      ],
+      "correctAnswerId": "acec40c9aa6e0578c15edb94fab62aca1a8559636f574d04d54847bc3113b751",
+      "correctIndex": 1,
+      "event": "Elección de deportistas de Mecklemburgo-Pomerania Occidental 2026",
+      "eventDate": "",
+      "explanation": "La elección de deportistas es una votación pública sobre las mejores atletas, los mejores atletas y los mejores equipos del año. Estos reconocimientos hacen visibles los logros deportivos e implican al público en el homenaje.",
+      "id": "news_29f8ff52-5514-46ee-b213-53a8d4ae00a4",
+      "locale": "es",
+      "published": "2026-12-15T21:22:32.817000+01:00",
+      "question": "¿A qué llamó la Federación Deportiva Regional de Mecklemburgo-Pomerania Occidental en diciembre de 2026?",
+      "reviewHash": "d8ec98d148c6972954395518e6d239c4dd9a061b56089f78a78f260300661299",
+      "sourceHash": "c83629ad0ccb835c29cc87a0216f32838dde4ab59b63be0a7c2d09ef0a07268d",
+      "sourceTitle": "Jetzt abstimmen: Mecklenburg-Vorpommern wählt Sportler des Jahres",
+      "topic": "Deporte regional y sistema de votación",
+      "translationHash": "fa51a7b17673673b1621ca31f067c8033fa0b76843d79d901f4f513ce5abfdd8",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/jetzt-abstimmen-mecklenburg-vorpommern-waehlt-sportler-des-jahres,sportlerwahl-150.html"
+    },
+    {
+      "answerIds": [
+        "c81a869a5dff3b66f3d29dd0fbc95f240d6924516c2f0af7b231a4224f85dca6",
+        "6b8eb4e23a6b51dc8c6368f54a8b26e812693a25c72837b146d784ba42f078bc",
+        "6abd7ab47e56cac9367f85674bfaf49cfc0a8c724230da7396a3e4a4c6826b76",
+        "de03eddc7ba16fb6f348433c291e16f2746eb6a17f647e57b1f188c21f64cb52"
+      ],
+      "answers": [
+        "Solo Ucrania liberó prisioneros y Rusia canceló el intercambio.",
+        "Los dos Estados acordaron un alto el fuego permanente para el este de Ucrania.",
+        "Ambas partes iniciaron un gran intercambio y liberaron cada una a cientos de prisioneros.",
+        "El intercambio afectó solo a civiles y no a prisioneros de guerra."
+      ],
+      "correctAnswerId": "6abd7ab47e56cac9367f85674bfaf49cfc0a8c724230da7396a3e4a4c6826b76",
+      "correctIndex": 2,
+      "event": "Gran intercambio de prisioneros entre Rusia y Ucrania",
+      "eventDate": "",
+      "explanation": "El intercambio se considera uno de los mayores desde el inicio de la guerra y muestra que incluso en la guerra siguen siendo posibles los acuerdos humanitarios. Este tipo de pasos son importantes políticamente porque a menudo también pasan por negociaciones y canales de mediación.",
+      "id": "news_913bf6cc-1a60-483d-914c-da39745af1c6",
+      "locale": "es",
+      "published": "2026-12-15T17:06:33.139000+01:00",
+      "question": "¿Qué ocurrió en diciembre de 2026 por primera vez a esta escala en el intercambio de prisioneros entre Rusia y Ucrania?",
+      "reviewHash": "d872a71310030e8209fcc2075719442128d2cb8fb6d6f6552144836e1113f084",
+      "sourceHash": "54deaf590ae789c93c54a94fbce05ae51162bd515c5dc598e0d0fceaa795a187",
+      "sourceTitle": "Großer Gefangenenaustausch gestartet",
+      "topic": "Guerra en Ucrania",
+      "translationHash": "c8f527608ba54a2692d7cf54dbb499b8a3833d9ea30ffeee3f9e0297a082769d",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html"
+    },
+    {
+      "answerIds": [
+        "c2b8612d64f89c8fa169135467ef1c6cf8722d5cdac47353e644803fab24be6c",
+        "7f0d608b3cffd8eb36247d22ce1548edb12532c6c74aa33b9d0a1f0f047987c1",
+        "b608f0b3b69f7a317e7145043c87837c7a56d16de003017172329c5db5c86344",
+        "295d246f97dc9e0e667fcf6d60a7d7cead8528cda329e070aa6b1ccdbec2e3f4"
+      ],
+      "answers": [
+        "Pide suprimir el seguro médico público en favor de los seguros privados.",
+        "Quiere organizar todas las citas médicas solo de forma digital y sin consultas.",
+        "Recomienda separar por completo el seguro de dependencia del sistema sanitario.",
+        "Propone, entre otras cosas, más prevención y un sistema de atención primaria con prioridad para el médico de cabecera."
+      ],
+      "correctAnswerId": "295d246f97dc9e0e667fcf6d60a7d7cead8528cda329e070aa6b1ccdbec2e3f4",
+      "correctIndex": 3,
+      "event": "Propuestas de la comisión de expertos en salud",
+      "eventDate": "",
+      "explanation": "La comisión quiere reorganizar la asistencia y dar más peso a la prevención. Eso es importante porque un sistema de atención primaria así puede evitar tratamientos innecesarios y estabilizar la financiación del seguro médico obligatorio.",
+      "id": "news_8484d52f-a76e-4b0b-b4c0-9f9ebd938780",
+      "locale": "es",
+      "published": "2026-12-15T14:41:01.226000+01:00",
+      "question": "¿Qué recomienda la comisión de expertos nombrada por el Gobierno federal en diciembre de 2026 para el sistema sanitario alemán?",
+      "reviewHash": "e5d88ed98f3ac7beb40b3077179f5bbd6bbe1b47d6737158fa3715465d23a046",
+      "sourceHash": "30926f9af19d0df1a4ba1552852a2d86ac1ab0af7b627cc69585c414aefbd648",
+      "sourceTitle": "76 Vorschläge für mehr Gesundheit und stabile Beiträge",
+      "topic": "Reforma del sistema sanitario",
+      "translationHash": "8357a8e2553f3350d26c7a2280bbfa8f96f68dbf3c3ed54410e557997b379e78",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/expertenkommission-vorschlaege-reform-gesundheit-finanzierung-100.html"
+    }
+  ],
+  "locale": "es",
+  "sourceRelease": "111e74440004dab428a581497e842278e1b3607e6408f42ba4eee07ee5494081",
+  "validFrom": "2026-12-16T00:00:00+01:00",
+  "validUntil": "2026-12-17T00:00:00+01:00"
+}

@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "answerIds": [
+        "9bbfabf4cc7e475159311f2bbc178497bbcec255134925ed0ef7e39e50a9b59e",
+        "d7ae41b33c9a9cfa3e8c386e8923217212dbc741cf806539b4595739e024b80c",
+        "09f1e05ac0dfdde6ad4e62a05a4b7805a8b003e65725aaadaed87a818bc1c604",
+        "c4f6b0baf6530c6bfe74ff7ea694ce86db6f9abf33dfe532ddd1c582b99b1dc9"
+      ],
+      "answers": [
+        "L’adoption d’un nouveau programme pour toutes les écoles primaires.",
+        "Le financement d’une école de langues privée à Bratislava.",
+        "La discrimination à l’égard des enfants roms dans le système éducatif.",
+        "La construction de nouveaux campus universitaires dans l’est du pays."
+      ],
+      "correctAnswerId": "09f1e05ac0dfdde6ad4e62a05a4b7805a8b003e65725aaadaed87a818bc1c604",
+      "correctIndex": 2,
+      "event": "Arrêt de la CJUE sur la discrimination des enfants roms en Slovaquie",
+      "eventDate": "",
+      "explanation": "La Cour a confirmé que la Slovaquie avait désavantagé des enfants roms dans le système éducatif. Cet arrêt est important, car il montre que le droit de l’UE peut aussi être appliqué contre des discriminations structurelles dans les systèmes scolaires nationaux.",
+      "id": "news_165a4239-b097-4e74-be07-667c4b112193",
+      "locale": "fr",
+      "published": "2026-12-15T15:01:08.957000+01:00",
+      "question": "Sur quoi portait l’arrêt de la Cour de justice de l’Union européenne concernant la Slovaquie en décembre 2026 ?",
+      "reviewHash": "87ff8df4d182cf051a170e975e5d45385e1b3ee17be2ae622277a268d8816e1e",
+      "sourceHash": "c87945f3f37bc725420586855e3d92a3bf346321910299f7449c611b718f713c",
+      "sourceTitle": "Slowakei wegen Diskriminierung von Roma-Kindern verurteilt ",
+      "topic": "Droit européen et égalité dans l’éducation",
+      "translationHash": "84463bc2543608c02cc08296dd0d2caa6fa846f8ec84d2396963a4b1b70a7694",
+      "url": "https://www.tagesschau.de/ausland/europa/eugh-slowakei-roma-diskriminierung-100.html"
+    },
+    {
+      "answerIds": [
+        "37deeeb50a11f52ddc2ef15c50c968c252924b8744feebd6aab167ac6b06ab51",
+        "dbd7d6eee2ef93cbdff1d4a3e35632e409b3c55412d05ad8007d38629efb6c8f",
+        "cceefe8d166725515c776ccdd05d9ed1119a284c538d296a6930094b361cb8d5",
+        "3d8736a5aeae180671f5c11fba1e6b88268e3546ea6ef103ae8fb12ec5fb4c82"
+      ],
+      "answers": [
+        "Sur un nouveau programme du parti que l’AfD avait elle-même déposé auprès du tribunal.",
+        "Sur un rapport concernant le financement de campagne de tous les partis du Bundestag.",
+        "Sur un accord portant sur une surveillance volontaire par plusieurs offices régionaux.",
+        "Sur un vaste ensemble de documents, comme des données, des vidéos et des pages de texte, pour l’audience à venir."
+      ],
+      "correctAnswerId": "3d8736a5aeae180671f5c11fba1e6b88268e3546ea6ef103ae8fb12ec5fb4c82",
+      "correctIndex": 3,
+      "event": "Nouvelles preuves concernant la classification de l’AfD",
+      "eventDate": "",
+      "explanation": "L’Office fédéral a présenté au tribunal des documents très volumineux afin que la classification de l’AfD puisse être réévaluée juridiquement. L’affaire montre comment les tribunaux administratifs statuent sur la classification d’objectifs hostiles à la Constitution et quelles preuves sont nécessaires pour cela.",
+      "id": "news_18607501-b12d-4c51-8c9c-76534e774934",
+      "locale": "fr",
+      "published": "2026-12-15T17:29:54.046000+01:00",
+      "question": "Sur quoi la protection de la Constitution a-t-elle fondé en décembre 2026 ses nouveaux documents sur l’AfD devant le tribunal administratif de Cologne ?",
+      "reviewHash": "cfe5e74ceff6d397a2bfa7e0cfeafcca9e8b221e30d27c136ec1f8c077a7ed50",
+      "sourceHash": "f4205f35e0be2ee370a9b446d44230665fc343bba87d5bcb10d87f4a8098d070",
+      "sourceTitle": "Verfassungsschutz legt neue Belege zur AfD vor",
+      "topic": "Protection de la Constitution et droit des partis",
+      "translationHash": "9bee6e8e41d9f51cc6f853dfceaff39dc2f4c094a35ed4e3236368b22dc651f0",
+      "url": "https://www.tagesschau.de/inland/afd-einstufung-104.html"
+    },
+    {
+      "answerIds": [
+        "2883d6b09bacd2331d8af8e59695c660ef98efb684b9678acd5870c1886ec872",
+        "f183782d60e8229797914009891c5111de5249c8732bfaede5c879e1655b64ed",
+        "c225f3f69dd9c2d49ffea1a443c223d763d31d9585b959201ef45329c92ad970",
+        "b81dade13e253917c6f37707fadb1e976c6e015534c8ead9781df4f8da15ac7c"
+      ],
+      "answers": [
+        "Le prix du gaz était passé sous 70 euros par mégawattheure.",
+        "Le prix du gaz était monté à plus de 100 euros par mégawattheure.",
+        "Les importations de gaz étaient complètement à l’arrêt.",
+        "Les coûts de chauffage avaient automatiquement baissé pour tous les ménages."
+      ],
+      "correctAnswerId": "2883d6b09bacd2331d8af8e59695c660ef98efb684b9678acd5870c1886ec872",
+      "correctIndex": 0,
+      "event": "Le prix du gaz passe sous 70 euros",
+      "eventDate": "",
+      "explanation": "L’article décrit que le prix européen du gaz est temporairement passé sous la barre des 70 euros. C’est important, car ces prix de gros ont souvent, avec un certain délai, une influence sur les coûts de chauffage et sur d’autres prix de l’énergie.",
+      "id": "news_2d5650c0-2254-40f4-b583-271a798a8899",
+      "locale": "fr",
+      "published": "2026-12-15T16:18:13.547000+01:00",
+      "question": "Qu’est-il arrivé pour la première fois depuis plus de deux mois sur le marché européen du gaz en décembre 2026 ?",
+      "reviewHash": "8ebbf47b43f96b47fcec368ec7b9623555f1837ba841a2f3801928477ecda532",
+      "sourceHash": "795996e148df9a535aaa56f7b254dadbb2380769873cfc049f3de8ff59906e80",
+      "sourceTitle": "Wird Heizen bald billiger?",
+      "topic": "Prix de l’énergie et coûts pour les consommateurs",
+      "translationHash": "ef6237fdbde6e0db09bd9d26c719e5dc5936c97029c1d183e0b1c7ec5fa0a40e",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html"
+    },
+    {
+      "answerIds": [
+        "7e8783485a0d0d9be20ed4bc62452007a6d67e5818a958b5d28e886a1dd88d82",
+        "93a3437f1dad5ba8cd510c279e4526469b46a5557410be15163953fc18c15330",
+        "88246a3089de0a638c240a1889eae9e58abbc4963315b48e55edb2d8661f4c8a",
+        "56fb241e9cd94d49258f9751d2af1a8d07e3ca7e328dd45535122b2f64337f91"
+      ],
+      "answers": [
+        "La part des banques publiques dans les actifs financiers mondiaux a atteint un niveau record.",
+        "La part des banques de l’ombre dans les actifs financiers mondiaux a atteint un niveau record.",
+        "La part des réserves de liquidités dans les actifs financiers mondiaux a atteint un niveau record.",
+        "La part des ménages privés dans les actifs financiers mondiaux a atteint un niveau record."
+      ],
+      "correctAnswerId": "93a3437f1dad5ba8cd510c279e4526469b46a5557410be15163953fc18c15330",
+      "correctIndex": 1,
+      "event": "Part record des banques de l’ombre",
+      "eventDate": "",
+      "explanation": "Le rapport montre que les acteurs non bancaires, comme les fonds, les assureurs et les hedge funds, jouent un rôle de plus en plus important. C’est important pour la stabilité financière, car l’octroi de crédit et la prise de risque sont de plus en plus organisés en dehors des banques classiques.",
+      "id": "news_394da600-b12a-42a2-a53f-38204e9baca9",
+      "locale": "fr",
+      "published": "2026-12-15T14:14:03.423000+01:00",
+      "question": "Quelle évolution le Conseil de stabilité financière a-t-il signalée dans son rapport de décembre 2026 pour le marché financier mondial ?",
+      "reviewHash": "10569c76b3a12c294ddd40a2f58e81eac970c14ed16e4a499cac03f61483e96a",
+      "sourceHash": "13a6d044ea929ff9a4c9d6b2e9ba0a489ccaf1935dafe6edd7bcc4a342559b00",
+      "sourceTitle": "Der Kreditmarkt wird immer komplizierter",
+      "topic": "Stabilité financière et marchés du crédit",
+      "translationHash": "9116f2c84777145077322ab9ec37d60789d59a36a392f0d42fc8108a09ae19e9",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-fsb-schattenbanken-100.html"
+    },
+    {
+      "answerIds": [
+        "e5a1d1c19a962a1f49dde83c4243e5e9fc95a9ae225877602da15ff1aad40227",
+        "dfaa8bb8248e09d62b65de50d067bf0ddba2e887b94751ff35658f35610b418e",
+        "da476e6bb32d791e17ce8be577fdc2e1f8c71cdf58712692e3b5545dcddd8f21",
+        "8a85ad07005ec9662bda6fbe1289c5f5d5645b6728b7c9ec6106254fae9a89a8"
+      ],
+      "answers": [
+        "Une interdiction totale du VTT dans l’ensemble de la zone protégée du paysage.",
+        "Le démantèlement immédiat de toutes les pistes cyclables existantes sans solution de remplacement.",
+        "Un programme d’action respectueux de la nature avec de nouveaux sentiers et un soutien financier.",
+        "La transformation du Deister en une zone réservée à la randonnée, sans usage sportif."
+      ],
+      "correctAnswerId": "da476e6bb32d791e17ce8be577fdc2e1f8c71cdf58712692e3b5545dcddd8f21",
+      "correctIndex": 2,
+      "event": "Programme d’action pour le Deister concernant les sentiers de VTT",
+      "eventDate": "",
+      "explanation": "Le programme doit permettre de créer de nouvelles pistes mieux compatibles avec la protection du paysage. Cette affaire montre comment la protection de la nature et le sport de loisir organisé peuvent être conciliés par de nouvelles planifications.",
+      "id": "news_440c979b-6e42-4b7f-8156-45cffb68815c",
+      "locale": "fr",
+      "published": "2026-12-15T19:56:03.177000+01:00",
+      "question": "Qu’a décidé l’assemblée régionale en décembre 2026 dans le Deister pour résoudre le conflit autour des pistes de VTT ?",
+      "reviewHash": "673b21273481e7dc3148f10598e4b7346cfa32cf47b7122ba82666ab49d1c159",
+      "sourceHash": "3af42467bc1462853842727aa21dee89b2d5810441420721e3bd4cd67981b7f0",
+      "sourceTitle": "Alles neu für Mountainbiker im Deister - Downhill-Sport vor dem Aus?",
+      "topic": "Sport de nature et protection du paysage",
+      "translationHash": "3640332192408f4b2bcf1a2ec6ce4e02a6af18ea7b6ba357d363d9a60d8f04fb",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/alles-neu-fuer-mountainbiker-im-deister-downhill-sport-vor-dem-aus,trails-100.html"
+    },
+    {
+      "answerIds": [
+        "5c73f168ab761ac567814f2477e9c62600160f051d7dd20c6f52e3e5be0eced0",
+        "bdf8c44511bdcc201b9c04524a7450dfbbe0dd3f3f7d6a7c64cac565297a6acb",
+        "a38d21c22b2243d0bdfbb3dd043ad3f5102176a4fb30def3a321e0d8cc0a0eda",
+        "ef81d9c3db93e794f98a59e05374b6cd66dc474d6b39e4b05370f308c807055f"
+      ],
+      "answers": [
+        "30 000 points",
+        "20 000 points",
+        "15 000 points",
+        "25 000 points"
+      ],
+      "correctAnswerId": "ef81d9c3db93e794f98a59e05374b6cd66dc474d6b39e4b05370f308c807055f",
+      "correctIndex": 3,
+      "event": "Le DAX rechute",
+      "eventDate": "",
+      "explanation": "Le rapport explique que le DAX doit conserver les 25 000 points afin d’éviter une faiblesse plus marquée. De telles barres sont importantes pour les investisseurs, car elles résument les attentes sur le sentiment de marché à court terme.",
+      "id": "news_6c227010-0042-4701-ae16-33433db5308d",
+      "locale": "fr",
+      "published": "2026-12-15T18:18:13.177000+01:00",
+      "question": "Quel niveau le rapport boursier de décembre 2026 présentait-il comme un support important pour le DAX, l’indice allemand ?",
+      "reviewHash": "9b9376144f5811a11bec16db2ff2a75e5e063de30f1e253d42c7e42c6847c0b1",
+      "sourceHash": "696d13bb1006ff15687e99a9029e06e348ab5c2074acf4505851705c7875b0be",
+      "sourceTitle": "Die Börse bleibt angeschlagen",
+      "topic": "Marché boursier et inquiétudes conjoncturelles",
+      "translationHash": "4bfc463469a6bc5945404d5eb1c5ad62f047b89c6bb295bdd852f1f560da5f5c",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html"
+    },
+    {
+      "answerIds": [
+        "7e6dcb3266d5c95d21bbe2f74a53f117cd9834c8b0ae6c6a3c40b124ede838b6",
+        "0e7aeeef7fa40e18903b1e7000543bbf3a19ed52532c1793b11cc11ea49889c1",
+        "41dd21d492790ccc208737a3fc43b8d6ea8cc2cb5370eac549ede9c44cbe75e7",
+        "933574794c15fb9d4c9c844deb30ef12217f497f25a95a5145e43d811b8df435"
+      ],
+      "answers": [
+        "Un garçon de deux ans a été percuté par un petit utilitaire en marche arrière et est mort.",
+        "Un cycliste a été légèrement blessé à un carrefour et a pu rentrer chez lui.",
+        "Un bus a heurté un mur de maison, sans que personne ne soit blessé.",
+        "Un enfant a disparu dans une école, mais a pu être retrouvé rapidement."
+      ],
+      "correctAnswerId": "7e6dcb3266d5c95d21bbe2f74a53f117cd9834c8b0ae6c6a3c40b124ede838b6",
+      "correctIndex": 0,
+      "event": "Mort d’un jeune enfant après un accident à Hambourg-Billstedt",
+      "eventDate": "",
+      "explanation": "Le reportage décrit un accident mortel sur une entrée de propriété, au cours duquel une camionnette reculait. Ce type d’information montre pourquoi il faut être particulièrement prudent lors des manœuvres dans les zones résidentielles.",
+      "id": "news_14878e49-30cd-4642-90aa-740fb623132b",
+      "locale": "fr",
+      "published": "2026-12-15T18:24:00+01:00",
+      "question": "Que s’est-il passé selon une information de décembre 2026 à Hambourg-Billstedt ?",
+      "reviewHash": "1dba0a1fbfe58507712b54cee9e04d6faf5e65a1fa2f1ba3dea89bb945438595",
+      "sourceHash": "86c0dfe9fd268b5c37bfe7d5300c56251aabd35511f780c0d586a6ed9e8313bf",
+      "sourceTitle": "Hamburg-Billstedt: Kleinkind wird von Transporter erfasst und stirbt",
+      "topic": "Sécurité routière",
+      "translationHash": "91aa64d4c1f06ce04b4e4da052b1130af8a2034615d5a188d03aa4134f14da32",
+      "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-billstedt-kleinkind-wird-von-transporter-erfasst-und-stirbt,unfall-2388.html"
+    },
+    {
+      "answerIds": [
+        "116ac5173f19eefd6a5f07dc9616b833e3471759300db2a4843c95f28e180179",
+        "acec40c9aa6e0578c15edb94fab62aca1a8559636f574d04d54847bc3113b751",
+        "64535cd80bdae060bd40d6bafd73d51af1c9deea39d033b81bf331c6a3779ce6",
+        "667fe40e28349c21d01c741c4ff806f97a492f4a73b4eaec40811edec5a3601b"
+      ],
+      "answers": [
+        "À poser sa candidature pour accueillir les prochains Jeux olympiques.",
+        "Au vote en ligne pour les sportives, sportifs et équipes de l’année.",
+        "À la création d’un nouveau système de ligue professionnelle dans le Land.",
+        "À la modification des horaires d’entraînement dans tous les clubs sportifs."
+      ],
+      "correctAnswerId": "acec40c9aa6e0578c15edb94fab62aca1a8559636f574d04d54847bc3113b751",
+      "correctIndex": 1,
+      "event": "Élection des sportifs de Mecklembourg-Poméranie-Occidentale 2026",
+      "eventDate": "",
+      "explanation": "L’élection des sportifs est un vote public sur les meilleurs athlètes et équipes de l’année. Ce genre de distinction met en valeur les performances sportives et associe le public à la cérémonie d’honneur.",
+      "id": "news_29f8ff52-5514-46ee-b213-53a8d4ae00a4",
+      "locale": "fr",
+      "published": "2026-12-15T21:22:32.817000+01:00",
+      "question": "À quoi le Landessportbund de Mecklembourg-Poméranie-Occidentale a-t-il appelé en décembre 2026 ?",
+      "reviewHash": "bd21a3f87179210e90d0f250900fe65658a2d299e67523c00509d37223528ad6",
+      "sourceHash": "c83629ad0ccb835c29cc87a0216f32838dde4ab59b63be0a7c2d09ef0a07268d",
+      "sourceTitle": "Jetzt abstimmen: Mecklenburg-Vorpommern wählt Sportler des Jahres",
+      "topic": "Sport régional et procédure électorale",
+      "translationHash": "bdefe0a650ebfd3e9f6fda69618c6cfef9dab1115fc556fbcfa92b4899280e72",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/jetzt-abstimmen-mecklenburg-vorpommern-waehlt-sportler-des-jahres,sportlerwahl-150.html"
+    },
+    {
+      "answerIds": [
+        "c81a869a5dff3b66f3d29dd0fbc95f240d6924516c2f0af7b231a4224f85dca6",
+        "6b8eb4e23a6b51dc8c6368f54a8b26e812693a25c72837b146d784ba42f078bc",
+        "6abd7ab47e56cac9367f85674bfaf49cfc0a8c724230da7396a3e4a4c6826b76",
+        "de03eddc7ba16fb6f348433c291e16f2746eb6a17f647e57b1f188c21f64cb52"
+      ],
+      "answers": [
+        "Seule l’Ukraine a libéré des prisonniers, la Russie a annulé l’échange.",
+        "Les deux États ont convenu d’un cessez-le-feu durable pour l’est de l’Ukraine.",
+        "Les deux camps ont commencé un vaste échange et ont chacun libéré des centaines de prisonniers.",
+        "L’échange ne concernait que des civils et aucun prisonnier de guerre."
+      ],
+      "correctAnswerId": "6abd7ab47e56cac9367f85674bfaf49cfc0a8c724230da7396a3e4a4c6826b76",
+      "correctIndex": 2,
+      "event": "Grand échange de prisonniers entre la Russie et l’Ukraine",
+      "eventDate": "",
+      "explanation": "L’échange est considéré comme l’un des plus importants depuis le début de la guerre et montre que même en temps de guerre, des accords humanitaires restent possibles. De telles démarches sont politiquement importantes, car elles passent souvent aussi par des négociations et des canaux de médiation.",
+      "id": "news_913bf6cc-1a60-483d-914c-da39745af1c6",
+      "locale": "fr",
+      "published": "2026-12-15T17:06:33.139000+01:00",
+      "question": "Que s’est-il passé pour la première fois à cette échelle lors de l’échange de prisonniers entre la Russie et l’Ukraine en décembre 2026 ?",
+      "reviewHash": "0d344501527017504b3ecacb6a5d0a4d807b6ebeb259862190704578ac0ea25b",
+      "sourceHash": "54deaf590ae789c93c54a94fbce05ae51162bd515c5dc598e0d0fceaa795a187",
+      "sourceTitle": "Großer Gefangenenaustausch gestartet",
+      "topic": "Guerre en Ukraine",
+      "translationHash": "9e436363afce0cf03c3a4914eef579967e02d71a5adba30e154d514a792d26ec",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html"
+    },
+    {
+      "answerIds": [
+        "c2b8612d64f89c8fa169135467ef1c6cf8722d5cdac47353e644803fab24be6c",
+        "7f0d608b3cffd8eb36247d22ce1548edb12532c6c74aa33b9d0a1f0f047987c1",
+        "b608f0b3b69f7a317e7145043c87837c7a56d16de003017172329c5db5c86344",
+        "295d246f97dc9e0e667fcf6d60a7d7cead8528cda329e070aa6b1ccdbec2e3f4"
+      ],
+      "answers": [
+        "Elle demande la suppression de l’assurance maladie obligatoire au profit d’assurances privées.",
+        "Elle veut organiser tous les rendez-vous médicaux uniquement en numérique et sans cabinets.",
+        "Elle recommande de sortir complètement l’assurance dépendance du système de santé.",
+        "Elle propose notamment davantage de prévention et un système de soins primaires avec priorité au médecin généraliste."
+      ],
+      "correctAnswerId": "295d246f97dc9e0e667fcf6d60a7d7cead8528cda329e070aa6b1ccdbec2e3f4",
+      "correctIndex": 3,
+      "event": "Propositions de la commission d’experts sur la santé",
+      "eventDate": "",
+      "explanation": "La commission veut réorganiser les soins et renforcer la prévention. C’est important, car un tel système de soins primaires peut éviter des traitements inutiles et stabiliser le financement de l’assurance maladie obligatoire.",
+      "id": "news_8484d52f-a76e-4b0b-b4c0-9f9ebd938780",
+      "locale": "fr",
+      "published": "2026-12-15T14:41:01.226000+01:00",
+      "question": "Que recommande en décembre 2026 la commission d’experts mise en place par le gouvernement fédéral pour le système de santé allemand ?",
+      "reviewHash": "55c090745a50b8fe7f565ae98bacdbb89776549e053b0c493e7a135359173094",
+      "sourceHash": "30926f9af19d0df1a4ba1552852a2d86ac1ab0af7b627cc69585c414aefbd648",
+      "sourceTitle": "76 Vorschläge für mehr Gesundheit und stabile Beiträge",
+      "topic": "Réforme du système de santé",
+      "translationHash": "bcb591ef78310daea04228344019d118d13a9f8fa09ae304e24e0d42dfec3820",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/expertenkommission-vorschlaege-reform-gesundheit-finanzierung-100.html"
+    }
+  ],
+  "locale": "fr",
+  "sourceRelease": "111e74440004dab428a581497e842278e1b3607e6408f42ba4eee07ee5494081",
+  "validFrom": "2026-12-16T00:00:00+01:00",
+  "validUntil": "2026-12-17T00:00:00+01:00"
+}
