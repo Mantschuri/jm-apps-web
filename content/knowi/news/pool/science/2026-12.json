@@ -215,6 +215,33 @@
       "subtopic": "chemistry",
       "topic": "Industrieklimastandard",
       "url": "https://www.ndr.de/nachrichten/schleswig-holstein/dithmarschen_steinburg/sasol-in-brunsbuettel-erhaelt-foerderung-fuer-klimaschutz,regionheidenews-4410.html"
+    },
+    {
+      "answers": [
+        "Wie Häfen klimafreundlicher arbeiten können",
+        "Wie Häfen nur noch Passagiere befördern",
+        "Wie Häfen ohne Schiffe funktionieren",
+        "Wie Häfen neue Kreuzfahrtterminals bauen"
+      ],
+      "aspect": "port_research_goal",
+      "canonicalId": "knowi_news_9578a6ba_2726_51c8_b06e_422732501067",
+      "category": "science",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-18",
+      "event": "Forschung zu umweltfreundlicheren Binnenhäfen",
+      "eventDate": "",
+      "explanation": "Die Forschenden wollen untersuchen, wie Binnenhäfen umweltfreundlicher arbeiten, Abfälle vermeiden und Rohstoffe besser wiederverwenden können.",
+      "family": "science_in_context",
+      "id": "news_9578a6ba-2726-51c8-b06e-422732501067",
+      "newsOrigin": "news_8e5414b7-66a7-4390-939d-ad584c357809",
+      "published": "2026-12-17T14:30:45.397000+01:00",
+      "question": "Woran forscht das EU-Projekt zu Binnenhäfen vor allem?",
+      "sourceTitle": "Hochschulen Osnabrück und Emden/Leer forschen zu Binnenhäfen",
+      "subject": "sustainable_logistics",
+      "subtopic": "technology",
+      "topic": "Hafenforschung und Logistik",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/hochschule-osnabrueck-forscht-zu-umweltfreundlicheren-binnenhaefen,aktuellosnabrueck-3372.html"
     }
   ]
 }

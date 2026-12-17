@@ -1,6 +1,6 @@
 {
-  "available": 170,
-  "editions": 17,
+  "available": 180,
+  "editions": 18,
   "items": [
     {
       "answers": [
@@ -195,5 +195,5 @@
   ],
   "period": "month",
   "start": "2026-12-01",
-  "through": "2026-12-17"
+  "through": "2026-12-18"
 }

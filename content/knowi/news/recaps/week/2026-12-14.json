@@ -1,6 +1,6 @@
 {
-  "available": 40,
-  "editions": 4,
+  "available": 50,
+  "editions": 5,
   "items": [
     {
       "answers": [
@@ -80,6 +80,25 @@
     },
     {
       "answers": [
+        "Weil der Konzern einen Hafen in Peru gebaut haben soll.",
+        "Weil RWE ihnen Solarmodule geliefert hat, die zu teuer waren.",
+        "Weil sie Schutz vor einer möglichen Gletscherflut durch den Klimawandel verlangen.",
+        "Weil sie Entschädigung für einen Stromausfall in Lima fordern."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-18",
+      "event": "Neue Klimaklage aus Peru gegen RWE",
+      "eventDate": "",
+      "explanation": "Die Kläger argumentieren, dass der Konzern durch seine Emissionen zur Gefahr einer Gletscherflut beitrage. Der Fall ist relevant, weil er zeigt, wie Klimarisiken juristisch mit Verursacherfragen verknüpft werden.",
+      "id": "news_6188fa61-e3ce-406f-b509-9c260c56d3e8",
+      "published": "2026-12-17T16:12:55.585000+01:00",
+      "question": "Weshalb klagen vier Menschen aus Peru Ende 2026 erneut gegen RWE?",
+      "sourceTitle": "Neue Klimaklage aus Peru gegen Energieriesen RWE ",
+      "topic": "Klimarecht",
+      "url": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html"
+    },
+    {
+      "answers": [
         "Russische Teams werden in der EU ausgeschlossen, Einzelsportler dürfen nur neutral starten.",
         "Russische Teams erhalten automatisch Startplätze bei allen Europameisterschaften.",
         "Russische Sportler dürfen nur noch bei Heimspielen im eigenen Land antreten.",
@@ -99,25 +118,6 @@
     },
     {
       "answers": [
-        "Weil ein neuer Impfstoff die Krankheit versehentlich verstärkt hat.",
-        "Weil kalte Temperaturen die Übertragung durch Wasserleitungen erhöhen.",
-        "Weil die Krankheit ausschließlich in Hochgebirgsregionen ausbricht.",
-        "Weil Hitze und Regen durch El Niño die Mückenvermehrung fördern."
-      ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-14",
-      "event": "Dengue-Ausbreitung in Peru",
-      "eventDate": "",
-      "explanation": "El Niño bringt in Peru Hitze und starke Regenfälle, was ideale Bedingungen für die übertragenden Mücken schafft. Der Zusammenhang macht deutlich, wie Klimaereignisse Infektionskrankheiten beeinflussen können.",
-      "id": "news_71a86d0d-906b-4a36-abf3-7bd5e3088875",
-      "published": "2026-12-13T10:39:46.681000+01:00",
-      "question": "Warum breitet sich Dengue-Fieber in Peru laut Bericht Ende 2026 besonders stark aus?",
-      "sourceTitle": "Zahl der Dengue-Toten in Peru mehr als verdreifacht",
-      "topic": "Gesundheit und Klima",
-      "url": "https://www.tagesschau.de/ausland/amerika/dengue-fieber-todesopfer-peru-100.html"
-    },
-    {
-      "answers": [
         "Eine komplette UN-Beobachtermission wurde vollständig aus Syrien abgezogen.",
         "Israel und Syrien schlossen daraufhin sofort einen Friedensvertrag.",
         "Die UN teilten mit, es habe nur Sachschäden ohne Verletzte gegeben.",
@@ -134,6 +134,25 @@
       "sourceTitle": "UN-Soldaten bei israelischem Beschuss getötet",
       "topic": "Nahostkonflikt und UN-Friedenstruppe",
       "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html"
+    },
+    {
+      "answers": [
+        "Um einen staatlichen Wettbewerb, bei dem Familien Weihnachtsgeld beantragen können.",
+        "Um ein Musikfestival für wohltätige Zwecke, das jedes Jahr in Warschau stattfindet.",
+        "Um eine vorweihnachtliche Spendenaktion, bei der Bedürftige Pakete mit wichtigen Dingen erhalten.",
+        "Um eine Kampagne, die nur alte Kleidung für Secondhand-Läden sammelt."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-14",
+      "event": "Szlachetna Paczka",
+      "eventDate": "",
+      "explanation": "„Szlachetna Paczka“ ist eine große Hilfsaktion, bei der Freiwillige konkrete Bedürfnisse von Familien mit Geschenken und Alltagsdingen decken. Solche Formate zeigen, wie Spenden zielgerichtet dort ankommen können, wo sie besonders gebraucht werden.",
+      "id": "news_ea895c28-085e-4253-81f8-4d09f4effee8",
+      "published": "2026-12-13T09:38:31.074000+01:00",
+      "question": "Worum geht es bei der polnischen Aktion „Szlachetna Paczka“, über die im Dezember 2026 berichtet wurde?",
+      "sourceTitle": "Bedürftige Polen freuen sich über ein \"edles Paket\"",
+      "topic": "Soziales und Hilfsaktion",
+      "url": "https://www.tagesschau.de/ausland/europa/polen-weihnachsaktion-spende-edles-paket-100.html"
     },
     {
       "answers": [
@@ -172,28 +191,9 @@
       "sourceTitle": "Alles neu für Mountainbiker im Deister - Downhill-Sport vor dem Aus?",
       "topic": "Natursport und Landschaftsschutz",
       "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/alles-neu-fuer-mountainbiker-im-deister-downhill-sport-vor-dem-aus,trails-100.html"
-    },
-    {
-      "answers": [
-        "Sie verpflichten beide Seiten zu gemeinsamen Wahlen und einheitlichen Steuern.",
-        "Sie verbieten den Handel mit Industriegütern und fördern nur Dienstleistungen.",
-        "Sie ersetzen nationale Gesetze vollständig durch ein gemeinsames Zollrecht.",
-        "Sie senken Handelshemmnisse und erleichtern Unternehmen den Marktzugang."
-      ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-17",
-      "event": "EU-Indien-Freihandelsabkommen",
-      "eventDate": "",
-      "explanation": "Freihandelsabkommen sollen vor allem Zölle und andere Hürden abbauen, damit Waren und teils auch Dienstleistungen leichter gehandelt werden können. Für Unternehmen kann das neue Absatzmärkte und für Verbraucher mehr Auswahl bedeuten.",
-      "id": "news_76bb857a-262d-48d4-8a30-8fc44b1c88de",
-      "published": "2026-12-16T17:07:31.919000+01:00",
-      "question": "Im Dezember 2026 unterzeichneten die EU und Indien ein Freihandelsabkommen. Was ist der zentrale wirtschaftliche Effekt solcher Abkommen?",
-      "sourceTitle": "Wie das Abkommen den EU-Handel mit Indien verändert",
-      "topic": "Handelspolitik",
-      "url": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html"
     }
   ],
   "period": "week",
   "start": "2026-12-14",
-  "through": "2026-12-17"
+  "through": "2026-12-18"
 }
