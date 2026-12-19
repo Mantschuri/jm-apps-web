@@ -1,6 +1,6 @@
 {
-  "available": 50,
-  "editions": 5,
+  "available": 60,
+  "editions": 6,
   "items": [
     {
       "answers": [
@@ -80,6 +80,25 @@
     },
     {
       "answers": [
+        "Ausschließlich historische Fotografien aus der DDR-Zeit.",
+        "Nur Installationen aus Stahl und Beton ohne Malerei.",
+        "Eine Sammlung moderner Pop-Art von internationalen Gästen.",
+        "Bunt gestaltete Wandteppiche, Ölgemälde, Aquarelle und Grafiken."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-20",
+      "event": "Retrospektive zu Rosemarie Rataiczyk",
+      "eventDate": "",
+      "explanation": "Die Ausstellung würdigt Rataiczyk als vielseitige Künstlerin zwischen Textilkunst und Malerei. So wird nachvollziehbar, wie Kunstwerk und Handwerk in ihrer Arbeit zusammenkommen.",
+      "id": "news_6bcd9eb4-194c-45d2-9af4-d19301f95ba4",
+      "published": "2026-12-19T03:30:00.025000+01:00",
+      "question": "Was zeigt die Kunsthalle Talstraße in Halle ab Dezember 2026 in einer Retrospektive zu Rosemarie Rataiczyk?",
+      "sourceTitle": "Halle: Neue Ausstellung zwischen bunten Textilien und surrealen Gemälden",
+      "topic": "Kunst und Ausstellung",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/halle/halle/ausstellung-kunsthalle-talstrasse-bildteppiche-ddr-moderne-kunst,rosemarie-rataiczyk-kultur-news-100.html"
+    },
+    {
+      "answers": [
         "Weil der Konzern einen Hafen in Peru gebaut haben soll.",
         "Weil RWE ihnen Solarmodule geliefert hat, die zu teuer waren.",
         "Weil sie Schutz vor einer möglichen Gletscherflut durch den Klimawandel verlangen.",
@@ -156,44 +175,25 @@
     },
     {
       "answers": [
-        "Porträts ehemaliger europäischer Monarchen als Zeichen historischer Kontinuität.",
-        "Verschiedene Vögel und Flüsse als Symbol für Freiheit und Naturbezug.",
-        "Abbildungen nationaler Hauptstadtansichten aus allen EU-Mitgliedstaaten.",
-        "Technische Zeichnungen von Euro-Münzen und Banknotenpressen."
+        "Ein Passagierschiff sei nach einem Sturm auf Grund gelaufen, ohne dass andere Staaten beteiligt waren.",
+        "Eine Ölplattform sei wegen technischer Defekte evakuiert worden, nachdem ein Feuer ausgebrochen war.",
+        "Ein U-Boot habe eine Übung der rumänischen Marine gestört, ohne dass Schäden entstanden wären.",
+        "Mehrere Handelsschiffe seien von Drohnen angegriffen worden, und Rumänien machte Russland dafür verantwortlich."
       ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-15",
-      "event": "Euro-Banknoten mit Vogelmotiv",
+      "correctIndex": 3,
+      "editionDate": "2026-12-20",
+      "event": "Drohnenangriff auf Handelsschiffe vor Rumänien",
       "eventDate": "",
-      "explanation": "Die EZB will die Banknotenserie modernisieren und zugleich ein gemeinsames europäisches Motiv etablieren. Vögel und Flüsse sollen dabei Freiheit und Verbundenheit mit der Natur ausdrücken; auf der Rückseite erscheinen EU-Institutionen.",
-      "id": "news_521ee2fc-7e41-4fc8-b010-e0235c502b29",
-      "published": "2026-12-14T20:15:41.361000+01:00",
-      "question": "Im Dezember 2026 hat die EZB entschieden, welches Motiv künftig auf neuen Euro-Banknoten zu sehen sein soll. Was wird auf der künftigen Serie laut der Meldung als zentrales Bildmotiv verwendet?",
-      "sourceTitle": "Vögel zieren künftig Euro-Scheine",
-      "topic": "Gestaltung von Euro-Banknoten",
-      "url": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html"
-    },
-    {
-      "answers": [
-        "Ein vollständiges Mountainbike-Verbot für das gesamte Landschaftsschutzgebiet.",
-        "Den sofortigen Rückbau aller bestehenden Radwege ohne Ersatzangebot.",
-        "Ein naturverträgliches Aktionsprogramm mit neuen Trails und finanzieller Unterstützung.",
-        "Die Umwandlung des Deisters in ein reines Wandergebiet ohne Sportnutzung."
-      ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-16",
-      "event": "Aktionsprogramm Deister für Mountainbike-Trails",
-      "eventDate": "",
-      "explanation": "Mit dem Programm sollen neue Strecken geschaffen werden, die besser mit dem Landschaftsschutz vereinbar sind. Der Fall zeigt, wie Naturschutz und organisierter Freizeitsport über neue Planungen miteinander in Einklang gebracht werden können.",
-      "id": "news_440c979b-6e42-4b7f-8156-45cffb68815c",
-      "published": "2026-12-15T19:56:03.177000+01:00",
-      "question": "Was hat die Regionsversammlung im Dezember 2026 im Deister beschlossen, um den Streit um Mountainbike-Strecken zu lösen?",
-      "sourceTitle": "Alles neu für Mountainbiker im Deister - Downhill-Sport vor dem Aus?",
-      "topic": "Natursport und Landschaftsschutz",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/alles-neu-fuer-mountainbiker-im-deister-downhill-sport-vor-dem-aus,trails-100.html"
+      "explanation": "Die Meldung berichtet von Angriffen auf Handelsschiffe und der rumänischen Zuschreibung an Russland. Solche Zwischenfälle sind relevant, weil sie zeigen, wie stark der Krieg auch die Schifffahrt und die Sicherheit in der Region belastet.",
+      "id": "news_d8ad6421-791f-44b5-9305-bf3808fa77ba",
+      "published": "2026-12-19T13:25:03.145000+01:00",
+      "question": "Was meldete Rumänien am 19. Dezember 2026 nach den Vorfällen im Schwarzen Meer vor seiner Küste?",
+      "sourceTitle": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+      "topic": "Sicherheit im Schwarzen Meer",
+      "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
     }
   ],
   "period": "week",
   "start": "2026-12-14",
-  "through": "2026-12-18"
+  "through": "2026-12-20"
 }

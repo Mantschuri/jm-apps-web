@@ -1,187 +1,187 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-20",
   "items": [
     {
       "answers": [
-        "Den Zinsertrag nach Abzug der Inflation.",
-        "Die Gebühr, die Banken für Sparbücher verlangen.",
-        "Den Betrag, den man am Jahresende maximal abheben darf.",
-        "Die staatlich festgelegte Höhe des Einlagenschutzes."
-      ],
-      "correctIndex": 0,
-      "event": "Realzins im Geldanlagevergleich",
-      "eventDate": "",
-      "explanation": "Der Realzins setzt Zinsen und Inflation ins Verhältnis. Erst dadurch wird sichtbar, ob Geldvermögen real an Kaufkraft gewinnt oder verliert.",
-      "id": "news_04e61a55-e64a-4099-a410-206a1086e7bf",
-      "published": "2026-12-17T14:36:49.041000+01:00",
-      "question": "Im Dezember 2026 wird erklärt, warum beim Sparen nicht nur der Nominalzins zählt. Was beschreibt der Realzins am besten?",
-      "sourceTitle": "So schlagen Tages- und Festgeld die Inflation",
-      "topic": "Tages- und Festgeld",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/tagesgeld-zinsen-100.html"
-    },
-    {
-      "answers": [
-        "Cookies sind grundsätzlich immer erlaubt, solange sie Werbung ermöglichen.",
-        "Auch Drittanbieter können haften, wenn sie Cookies ohne Einwilligung speichern.",
-        "Webseitenbetreiber dürfen Cookies nur nachts setzen.",
-        "Einwilligung ist nur bei besonders großen Websites nötig."
-      ],
-      "correctIndex": 1,
-      "event": "BGH-Urteil zu Cookie-Drittanbietern",
-      "eventDate": "",
-      "explanation": "Der Beitrag macht deutlich, dass nicht nur der Website-Betreiber, sondern auch ein externer Anbieter rechtlich verantwortlich sein kann. Das stärkt den Datenschutz, weil Haftung nicht einfach ausgelagert werden kann.",
-      "id": "news_1e9581ea-f5a0-4d01-8cee-2b949b8823aa",
-      "published": "2026-12-17T18:52:20.594000+01:00",
-      "question": "Welche Aussage zum Umgang mit Cookies wird in dem BGH-Beitrag vom Dezember 2026 hervorgehoben?",
-      "sourceTitle": "Auch Cookie-Drittanbieter können haften",
-      "topic": "Datenschutz im Internet",
-      "url": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html"
-    },
-    {
-      "answers": [
-        "Etwa 290.000 fertiggestellte Wohnungen.",
-        "Mehr als 500.000 fertiggestellte Wohnungen.",
-        "Etwa 190.000 fertiggestellte Wohnungen.",
-        "Deutlich unter 100.000 fertiggestellte Wohnungen."
+        "Weil Wasserstofffahrzeuge ohne jede Infrastruktur auskommen und gar keine Tankstellen brauchen.",
+        "Weil die Fahrzeuge deutlich schneller sind als Elektrobusse und deshalb den Fahrplan verdichten sollen.",
+        "Weil die Fahrzeuge lokal emissionsärmer fahren und der Landkreis so klimafreundlicheren Nahverkehr testen will.",
+        "Weil der Landkreis damit ausschließlich Fernverkehr zwischen Brandenburg und Polen übernehmen möchte."
       ],
       "correctIndex": 2,
-      "event": "Rückgang beim Wohnungsneubau 2026",
+      "event": "Wasserstoffbusse in Spree-Neiße",
       "eventDate": "",
-      "explanation": "Die Studie zeigt, dass trotz mehr Baugenehmigungen die Fertigstellungen hinterherhinken. Lange Bauzeiten und Projektabbrüche bremsen die Entlastung auf dem Wohnungsmarkt.",
-      "id": "news_2209894c-802f-4718-9521-634ef81127a9",
-      "published": "2026-12-17T14:01:17.795000+01:00",
-      "question": "Was erwartet das IW Köln für die Zahl der in Deutschland neu gebauten Wohnungen im Jahr 2026?",
-      "sourceTitle": "Zahl der neu gebauten Wohnungen sinkt",
-      "topic": "Wohnungsmarkt in Deutschland",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-wohnungen-bauen-zinsen-100.html"
+      "explanation": "Der Landkreis will mit Wasserstofffahrzeugen Erfahrungen mit einer klimafreundlicheren Antriebstechnik sammeln. Zugleich zeigt der Bericht, dass dafür noch eine aufwendige Tank- und Versorgungsstruktur aufgebaut werden muss.",
+      "id": "news_87238cce-74b8-4998-b1c4-a38d95d38161",
+      "published": "2026-12-19T20:27:47.816000+01:00",
+      "question": "Warum setzt der Landkreis Spree-Neiße im Dezember 2026 bei neuen Bussen und Müllfahrzeugen auf Wasserstoff statt auf Diesel?",
+      "sourceTitle": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
+      "topic": "ÖPNV und Energiewende",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html"
     },
     {
       "answers": [
-        "Weil sie für eine neue Plantage in Durban gebraucht wurden.",
-        "Weil sie in einem Zoo in Europa ausgestellt werden sollten.",
-        "Weil sie nach einer Überschwemmung umgesiedelt werden mussten.",
-        "Weil ein geplanter Schmuggel nach Georgien gestoppt wurde."
+        "Er ist in die Werksleitung von Volkswagen aufgestiegen und plant den Personalabbau.",
+        "Er wechselt in die Forschung an Elektroautos und entwickelt dort neue Akkus.",
+        "Er hat den Betrieb verlassen und studiert jetzt ausschließlich Vollzeit Jura.",
+        "Er arbeitet nun als Fachkraft im Fahrdienst bei den Braunschweiger Verkehrsbetrieben."
       ],
       "correctIndex": 3,
-      "event": "Rücktransport geretteter Baobabs",
+      "event": "Jobwechsel aus dem VW-Werk",
       "eventDate": "",
-      "explanation": "Die Bäume waren für einen illegalen Export vorgesehen und wurden vom Zoll gestoppt. Der Fall zeigt, wie streng geschützte Arten durch internationale Kontrollen vor illegalem Handel bewahrt werden können.",
-      "id": "news_31aa0f3b-ae87-42b9-8000-f99f6f44a2a4",
-      "published": "2026-12-17T16:08:29.706000+01:00",
-      "question": "Warum wurden fünf jahrhundertealte Baobabs Ende 2026 nach Südafrika zurückgebracht?",
-      "sourceTitle": "Fünf gestohlene Baobabs wieder eingepflanzt",
-      "topic": "Naturschutz in Südafrika",
-      "url": "https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html"
+      "explanation": "Die Meldung zeigt, wie der Stellenabbau in der Autoindustrie neue berufliche Wege eröffnet. Der Wechsel in den Fahrdienst ist ein Beispiel dafür, wie Beschäftigte ihre Erfahrung in andere Bereiche übertragen können.",
+      "id": "news_12fb2a2f-a16c-47a4-b5b2-8563928995dc",
+      "published": "2026-12-19T10:53:39.836000+01:00",
+      "question": "Was macht ein früherer Volkswagen-Mitarbeiter aus Braunschweig im Dezember 2026 nach seinem Berufswechsel?",
+      "sourceTitle": "Busfahrer statt Bandarbeiter",
+      "topic": "Arbeitsmarkt und Strukturwandel",
+      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html"
     },
     {
       "answers": [
-        "Um Klimabildung an Grundschulen auszubauen und eigene Projekte zu entwickeln.",
-        "Um neue Schulgebäude im ganzen Landkreis zu bauen.",
-        "Um den Sportunterricht durch digitale Prüfungen zu ersetzen.",
-        "Um nur Lehrerfortbildungen ohne Kinderbeteiligung zu finanzieren."
+        "Eine gut vorbereitete Kommission aus Bund und Ländern als Grundlage für ein mögliches Verbotsverfahren.",
+        "Einen sofortigen Parteitag der AfD mit anschließendem Regierungsauftrag.",
+        "Ein Ende aller Länderzuständigkeiten, damit nur noch der Bund entscheidet.",
+        "Eine Auflösung des Bundesrats, weil er politische Konflikte nicht lösen könne."
       ],
       "correctIndex": 0,
-      "event": "Projektstart für Klimabildung an Grundschulen",
+      "event": "Bund-Länder-Debatte über AfD-Verbot",
       "eventDate": "",
-      "explanation": "Das Projekt verbindet Unterricht mit praktischen Klimaschutzideen von Kindern. Solche Formate machen Klimawissen handlungsnah und stärken früh das Verständnis für Umweltfragen.",
-      "id": "news_3854f24a-4d1e-4540-8c4b-9439827011c3",
-      "published": "2026-12-17T12:41:25.438000+01:00",
-      "question": "Wofür wird das Projekt „Klima macht Schule“ im Landkreis Göttingen Ende 2026 vor allem genutzt?",
-      "sourceTitle": "Klimaschutz für Grundschüler: Auftakt in Gerblingerode",
-      "topic": "Klimabildung",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/klimaschutz-fuer-grundschueler-auftakt-in-gerblingerode,aktuellbraunschweig-4584.html"
+      "explanation": "Tschentscher sieht das Votum als Auftrag, die Prüfung eines möglichen Verbotsverfahrens sorgfältig vorzubereiten. Die Meldung macht deutlich, dass bei einem solchen Schritt verfassungsrechtliche und politische Fragen eng zusammenhängen.",
+      "id": "news_60146a18-a4b4-4430-bba3-45f3ab85275f",
+      "published": "2026-12-19T00:02:23.306000+01:00",
+      "question": "Was fordert Hamburgs Bürgermeister Peter Tschentscher im Dezember 2026 nach dem Bundesrats-Votum zur AfD?",
+      "sourceTitle": "\"Ein starkes Signal an Dobrindt und die Regierung\"",
+      "topic": "Parteien und Verfassungsschutz",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html"
     },
     {
       "answers": [
-        "Um eine Klage gegen europäische Autohersteller wegen Emissionen.",
-        "Um Vorwürfe zu illegalen Chip-Exporten nach China bei Nvidias Partnerfirma Megaspeed.",
-        "Um die Zulassung eines neuen US-Zollsystems für Agrarimporte.",
-        "Um ein Verbot von sozialen Netzwerken für Regierungsmitarbeiter."
+        "Eine Geldstrafe ohne Freiheitsentzug, weil das Verfahren eingestellt wurde.",
+        "Mehr als 35 Jahre Haft wegen Stalkings mit Todesfolge.",
+        "Lebenslange Haft ohne jede Möglichkeit auf Berufung.",
+        "Nur eine Bewährungsstrafe, weil er die Tat eingeräumt hatte."
       ],
       "correctIndex": 1,
-      "event": "Nvidia-Skandal um Exportkontrollen",
+      "event": "Urteil gegen Luigi Mangione",
       "eventDate": "",
-      "explanation": "Der Streit dreht sich um mögliche Umgehung von Exportbeschränkungen bei KI-Chips. Solche Kontrollen sind geopolitisch wichtig, weil sie den Zugang zu sensibler Hochtechnologie begrenzen sollen.",
-      "id": "news_4cf41bd6-45a1-4248-a13c-e9cda82aa4e7",
-      "published": "2026-12-17T22:27:17.793000+01:00",
-      "question": "Worum ging es in der Kongressanhörung in den USA Ende 2026?",
-      "sourceTitle": "US-Handelsminister Lutnick streitet Vorwürfe ab",
-      "topic": "US-Handelspolitik",
-      "url": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html"
+      "explanation": "Das Gericht setzte eine lange Freiheitsstrafe fest, blieb aber unter der von der Anklage geforderten lebenslangen Haft. Die Entscheidung zeigt, wie US-Gerichte zwischen Schuldeingeständnis, Tatfolgen und Strafmaß abwägen.",
+      "id": "news_61630ce0-7770-4641-87a0-be6e2fbfa1cc",
+      "published": "2026-12-19T02:06:33.319000+01:00",
+      "question": "Welche Strafe verhängte ein Bundesgericht in New York im Dezember 2026 gegen Luigi Mangione?",
+      "sourceTitle": "Mehr als 35 Jahre Haft für Luigi Mangione",
+      "topic": "US-Justiz",
+      "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html"
     },
     {
       "answers": [
-        "Weil der Konzern einen Hafen in Peru gebaut haben soll.",
-        "Weil RWE ihnen Solarmodule geliefert hat, die zu teuer waren.",
-        "Weil sie Schutz vor einer möglichen Gletscherflut durch den Klimawandel verlangen.",
-        "Weil sie Entschädigung für einen Stromausfall in Lima fordern."
+        "An einen Brand in einer Berliner Markthalle ohne Verletzte.",
+        "An eine Polizeikontrolle, die wegen Verkehrschaos in die Kritik geriet.",
+        "An den islamistischen Terroranschlag, bei dem 13 Menschen starben.",
+        "An den Beginn des ersten Berliner Weihnachtsmarktes nach der Wende."
       ],
       "correctIndex": 2,
-      "event": "Neue Klimaklage aus Peru gegen RWE",
+      "event": "Zehn Jahre Breitscheidplatz-Anschlag",
       "eventDate": "",
-      "explanation": "Die Kläger argumentieren, dass der Konzern durch seine Emissionen zur Gefahr einer Gletscherflut beitrage. Der Fall ist relevant, weil er zeigt, wie Klimarisiken juristisch mit Verursacherfragen verknüpft werden.",
-      "id": "news_6188fa61-e3ce-406f-b509-9c260c56d3e8",
-      "published": "2026-12-17T16:12:55.585000+01:00",
-      "question": "Weshalb klagen vier Menschen aus Peru Ende 2026 erneut gegen RWE?",
-      "sourceTitle": "Neue Klimaklage aus Peru gegen Energieriesen RWE ",
-      "topic": "Klimarecht",
-      "url": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html"
+      "explanation": "Der Text ordnet den Jahrestag des Anschlags ein und beschreibt, wie Hinterbliebene und Einsatzkräfte den Ort noch immer mit dem Geschehen verbinden. Das zeigt, dass Terrorereignisse auch lange nachwirken und Erinnerungskultur prägen.",
+      "id": "news_6d4917dd-87e5-487c-9d8d-3bebaff59ca7",
+      "published": "2026-12-19T05:00:25.412000+01:00",
+      "question": "Woran erinnert die Meldung im Dezember 2026 zehn Jahre nach dem Anschlag auf den Berliner Weihnachtsmarkt am Breitscheidplatz?",
+      "sourceTitle": "Zwischen Trauer und Wut",
+      "topic": "Erinnerungskultur und Terroranschlag",
+      "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html"
     },
     {
       "answers": [
-        "Auf einen privaten Sponsor aus dem Profisport.",
-        "Auf den sofortigen Abriss und Neubau ohne Fördermittel.",
-        "Auf eine Finanzierung ausschließlich durch Eintrittsgelder.",
-        "Auf eine 75-prozentige Förderung aus dem Bundesprogramm für kommunale Sportstätten."
+        "Ausschließlich historische Fotografien aus der DDR-Zeit.",
+        "Nur Installationen aus Stahl und Beton ohne Malerei.",
+        "Eine Sammlung moderner Pop-Art von internationalen Gästen.",
+        "Bunt gestaltete Wandteppiche, Ölgemälde, Aquarelle und Grafiken."
       ],
       "correctIndex": 3,
-      "event": "Förderantrag für Sporthalle in Malchin",
+      "event": "Retrospektive zu Rosemarie Rataiczyk",
       "eventDate": "",
-      "explanation": "Die Stadt kann den Eigenanteil allein nicht tragen und hofft deshalb auf Bundesmittel. Solche Förderprogramme sind wichtig, damit Kommunen größere Infrastrukturprojekte trotz knapper Kassen angehen können.",
-      "id": "news_6d665873-2669-4dad-81c6-4b89bea19dfe",
-      "published": "2026-12-17T14:04:41.546000+01:00",
-      "question": "Worauf setzt Malchin bei der Sanierung der Sporthalle am Zachow im Dezember 2026?",
-      "sourceTitle": "Malchin hofft auf Förderung vom Bund für Sporthalle",
-      "topic": "Kommunale Infrastruktur",
-      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/haff-mueritz/malchin-hofft-auf-foerderung-vom-bund-fuer-sporthalle,mvregioneubrandenburg-6182.html"
+      "explanation": "Die Ausstellung würdigt Rataiczyk als vielseitige Künstlerin zwischen Textilkunst und Malerei. So wird nachvollziehbar, wie Kunstwerk und Handwerk in ihrer Arbeit zusammenkommen.",
+      "id": "news_6bcd9eb4-194c-45d2-9af4-d19301f95ba4",
+      "published": "2026-12-19T03:30:00.025000+01:00",
+      "question": "Was zeigt die Kunsthalle Talstraße in Halle ab Dezember 2026 in einer Retrospektive zu Rosemarie Rataiczyk?",
+      "sourceTitle": "Halle: Neue Ausstellung zwischen bunten Textilien und surrealen Gemälden",
+      "topic": "Kunst und Ausstellung",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/halle/halle/ausstellung-kunsthalle-talstrasse-bildteppiche-ddr-moderne-kunst,rosemarie-rataiczyk-kultur-news-100.html"
     },
     {
       "answers": [
-        "Die Häfen sollen ihre Abläufe klimafreundlicher und ressourcenschonender gestalten.",
-        "Die Häfen sollen nur noch digitale Frachtbriefe ohne Schiffe nutzen.",
-        "Die Häfen sollen zu reinen Passagierhäfen ohne Güterverkehr werden.",
-        "Die Häfen sollen vor allem neue Kreuzfahrtterminals für Touristen bauen."
+        "Mehrere Weihnachtsmärkte mit Musik, Kunstbummel und Mitmachangeboten in Orten wie Barth, Sellin und Anklam.",
+        "Ein landesweites Verbot aller Weihnachtsmärkte wegen Energiemangels.",
+        "Ein einziges zentrales Festival nur in Schwerin ohne regionale Beteiligung.",
+        "Ein Sportturnier mit Wintermarktständen ausschließlich in Sassnitz."
       ],
       "correctIndex": 0,
-      "event": "Forschung zu umweltfreundlicheren Binnenhäfen",
+      "event": "Weihnachtsmärkte in Vorpommern",
       "eventDate": "",
-      "explanation": "Das Projekt untersucht, wie Binnenhäfen Abfälle vermeiden und Rohstoffe besser wiederverwenden können. Ziel ist ein langfristig umweltfreundlicherer Warenverkehr entlang der Logistikketten.",
-      "id": "news_8e5414b7-66a7-4390-939d-ad584c357809",
-      "published": "2026-12-17T14:30:45.397000+01:00",
-      "question": "Worum geht es bei dem von der EU geförderten Forschungsprojekt der Hochschule Osnabrück zu Binnenhäfen im Dezember 2026?",
-      "sourceTitle": "Hochschulen Osnabrück und Emden/Leer forschen zu Binnenhäfen",
-      "topic": "Hafenforschung und Logistik",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/hochschule-osnabrueck-forscht-zu-umweltfreundlicheren-binnenhaefen,aktuellosnabrueck-3372.html"
+      "explanation": "Die Meldung bündelt verschiedene Adventsangebote in mehreren Orten und zeigt, wie regionales Kulturleben im Winter organisiert wird. Solche Veranstaltungen verbinden Handel, Ehrenamt und lokale Identität.",
+      "id": "news_7e2b6102-64a9-49a1-8bc0-9b52232de6c8",
+      "published": "2026-12-19T09:50:09.069000+01:00",
+      "question": "Was war für das vierte Adventswochenende im Dezember 2026 in Vorpommern unter anderem geplant?",
+      "sourceTitle": "Von Anklam bis Sassnitz: Weihnachtsmärkte, Konzerte und eine Ausstellung",
+      "topic": "Regionaler Adventsbetrieb",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/weihnachtsmaerkte-konzerte-und-eine-ausstellung-von-anklam-bis-sassnitz,mvregiogreifswald-6944.html"
     },
     {
       "answers": [
-        "Die Flügel wurden wegen Sturmwarnung vollständig per Bahn umgeleitet.",
-        "Die Schwerlaster gerieten mehrfach auf enge Strecken und blieben stecken.",
-        "Der Transport wurde wegen eines Streiks im Hafen komplett abgebrochen.",
-        "Die Windradteile mussten wegen eines Brückenbrands per Schiff reisen."
+        "Gegen eine geplante Abschaffung des französischen Parlaments.",
+        "Gegen hohe Lebenshaltungskosten, soziale Ungleichheit und den Sozialabbau.",
+        "Gegen ein Verbot von Gewerkschaften und Streiks.",
+        "Gegen die Einführung einer neuen Hauptstadt im Süden des Landes."
       ],
       "correctIndex": 1,
-      "event": "Windradtransport bleibt stecken",
+      "event": "Proteste in Frankreich",
       "eventDate": "",
-      "explanation": "Die Transporte hatten mit engen Fahrbahnen, aufgeweichtem Untergrund und einer problematischen Kurve zu kämpfen. Solche Logistikdetails zeigen, wie aufwendig der Transport großer Energietechnik ist.",
-      "id": "news_86e3a034-ec61-4cbf-86c0-a2af87192a2e",
-      "published": "2026-12-17T16:30:32.719000+01:00",
-      "question": "Was war im Landkreis Gifhorn im Dezember 2026 das wiederholte Problem bei einem Windradtransport?",
-      "sourceTitle": "Erst Ummern dann Müden: Windradtransport bleibt zwei Mal stecken",
-      "topic": "Infrastruktur und Schwertransporte",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/erst-ummern-dann-mueden-windradtransport-bleibt-zwei-mal-stecken,aktuellbraunschweig-4554.html"
+      "explanation": "Die Proteste zeigen, wie stark Preissteigerungen und soziale Ungleichheit gesellschaftliche Spannungen auslösen können. Der Bericht macht auch deutlich, dass die Behörden mit einem großen Polizeiaufgebot reagierten.",
+      "id": "news_09b96f76-f261-420b-b24b-4a6db30eb7b2",
+      "published": "2026-12-19T21:11:20.041000+01:00",
+      "question": "Wogegen richteten sich die Proteste in Frankreich im Dezember 2026 vor allem?",
+      "sourceTitle": "Hunderte Festnahmen bei Protesten in Frankreich",
+      "topic": "Gesellschaft und Protest",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html"
+    },
+    {
+      "answers": [
+        "Davor, dass KI künftig keine medizinischen Daten mehr auswerten dürfe.",
+        "Davor, dass alle afrikanischen Staaten ihre Forschung sofort einstellen müssten.",
+        "Davor, dass mithilfe von KI Biowaffen bestellt oder neue gefährliche Substanzen entwickelt werden könnten.",
+        "Davor, dass KI nur noch in Europa genutzt werden dürfe und sonst verboten sei."
+      ],
+      "correctIndex": 2,
+      "event": "Warnung vor KI-Biowaffen",
+      "eventDate": "",
+      "explanation": "Der Bericht beschreibt ein reales Sicherheitsrisiko: KI kann auch missbraucht werden, um schädliche Stoffe zu entwickeln. Deshalb wird Regulierung bei KI in Medizin und Biotechnologie immer wichtiger.",
+      "id": "news_55468c7d-bcde-432e-93a0-9b72732953af",
+      "published": "2026-12-19T13:09:38.987000+01:00",
+      "question": "Wovor warnt das KI-Unternehmen in Ghana im Dezember 2026 im Zusammenhang mit Künstlicher Intelligenz?",
+      "sourceTitle": "KI-Biowaffen auf Bestellung?",
+      "topic": "Künstliche Intelligenz und Sicherheit",
+      "url": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html"
+    },
+    {
+      "answers": [
+        "Ein Passagierschiff sei nach einem Sturm auf Grund gelaufen, ohne dass andere Staaten beteiligt waren.",
+        "Eine Ölplattform sei wegen technischer Defekte evakuiert worden, nachdem ein Feuer ausgebrochen war.",
+        "Ein U-Boot habe eine Übung der rumänischen Marine gestört, ohne dass Schäden entstanden wären.",
+        "Mehrere Handelsschiffe seien von Drohnen angegriffen worden, und Rumänien machte Russland dafür verantwortlich."
+      ],
+      "correctIndex": 3,
+      "event": "Drohnenangriff auf Handelsschiffe vor Rumänien",
+      "eventDate": "",
+      "explanation": "Die Meldung berichtet von Angriffen auf Handelsschiffe und der rumänischen Zuschreibung an Russland. Solche Zwischenfälle sind relevant, weil sie zeigen, wie stark der Krieg auch die Schifffahrt und die Sicherheit in der Region belastet.",
+      "id": "news_d8ad6421-791f-44b5-9305-bf3808fa77ba",
+      "published": "2026-12-19T13:25:03.145000+01:00",
+      "question": "Was meldete Rumänien am 19. Dezember 2026 nach den Vorfällen im Schwarzen Meer vor seiner Küste?",
+      "sourceTitle": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+      "topic": "Sicherheit im Schwarzen Meer",
+      "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
     }
   ],
-  "validFrom": "2026-12-18T00:00:00+01:00",
-  "validUntil": "2026-12-19T00:00:00+01:00"
+  "validFrom": "2026-12-20T00:00:00+01:00",
+  "validUntil": "2026-12-21T00:00:00+01:00"
 }

@@ -53,6 +53,87 @@
       "subtopic": "twentieth_century",
       "topic": "Bildungssystem",
       "url": "https://www.tagesschau.de/inland/gesellschaft/pisa-studie-schule-100.html"
+    },
+    {
+      "answers": [
+        "Mehr als 35 Jahre Haft",
+        "Eine Geldstrafe ohne Haft",
+        "Lebenslange Haft ohne Berufung",
+        "Nur Bewährung"
+      ],
+      "aspect": "sentence_outcome",
+      "canonicalId": "knowi_news_cc74dc33_5ed4_5383_9657_296e6b1f645b",
+      "category": "history",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-20",
+      "event": "Urteil gegen Luigi Mangione",
+      "eventDate": "",
+      "explanation": "Das Bundesgericht in New York verhängte gegen Luigi Mangione 35 Jahre und fünf Monate Haft, also mehr als 35 Jahre.",
+      "family": "historical_connections",
+      "id": "news_cc74dc33-5ed4-5383-9657-296e6b1f645b",
+      "newsOrigin": "news_61630ce0-7770-4641-87a0-be6e2fbfa1cc",
+      "published": "2026-12-19T02:06:33.319000+01:00",
+      "question": "Welche Strafe erhielt Luigi Mangione in New York?",
+      "sourceTitle": "Mehr als 35 Jahre Haft für Luigi Mangione",
+      "subject": "us_justice",
+      "subtopic": "contemporary",
+      "topic": "US-Justiz",
+      "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html"
+    },
+    {
+      "answers": [
+        "An den islamistischen Terroranschlag",
+        "An eine Polizeikontrolle",
+        "An einen Brand in einer Markthalle",
+        "An den ersten Weihnachtsmarkt nach der Wende"
+      ],
+      "aspect": "anniversary_reference",
+      "canonicalId": "knowi_news_596154be_8fb1_557c_9666_f25bac39581a",
+      "category": "history",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-20",
+      "event": "Zehn Jahre Breitscheidplatz-Anschlag",
+      "eventDate": "",
+      "explanation": "Die Meldung erinnert an den islamistischen Terroranschlag auf den Berliner Weihnachtsmarkt am Breitscheidplatz, bei dem 13 Menschen starben.",
+      "family": "historical_connections",
+      "id": "news_596154be-8fb1-557c-9666-f25bac39581a",
+      "newsOrigin": "news_6d4917dd-87e5-487c-9d8d-3bebaff59ca7",
+      "published": "2026-12-19T05:00:25.412000+01:00",
+      "question": "Woran erinnert die Meldung zum zehnten Jahrestag am Breitscheidplatz?",
+      "sourceTitle": "Zwischen Trauer und Wut",
+      "subject": "berlin_terror_attack",
+      "subtopic": "contemporary",
+      "topic": "Erinnerungskultur und Terroranschlag",
+      "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html"
+    },
+    {
+      "answers": [
+        "Gegen hohe Lebenshaltungskosten und soziale Ungleichheit",
+        "Gegen eine geplante Abschaffung des Parlaments",
+        "Gegen ein Verbot von Gewerkschaften",
+        "Gegen die Einführung einer neuen Hauptstadt"
+      ],
+      "aspect": "cause",
+      "canonicalId": "knowi_news_e67d6323_7a56_5ef2_99dc_449e5490e2e4",
+      "category": "history",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-20",
+      "event": "Proteste in Frankreich",
+      "eventDate": "",
+      "explanation": "Die Meldung nennt ausdrücklich hohe Lebenshaltungskosten, soziale Ungleichheit und Sozialabbau als Anlass der Proteste. Das ist ein klarer, dauerhaft verständlicher Kern der Nachricht.",
+      "family": "political_revolutions",
+      "id": "news_e67d6323-7a56-5ef2-99dc-449e5490e2e4",
+      "newsOrigin": "news_09b96f76-f261-420b-b24b-4a6db30eb7b2",
+      "published": "2026-12-19T21:11:20.041000+01:00",
+      "question": "Wogegen richteten sich die Proteste in Frankreich im Dezember 2026 vor allem?",
+      "sourceTitle": "Hunderte Festnahmen bei Protesten in Frankreich",
+      "subject": "social_protest",
+      "subtopic": "contemporary",
+      "topic": "Gesellschaft und Protest",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html"
     }
   ]
 }
