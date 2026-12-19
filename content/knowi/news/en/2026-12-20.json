@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "answerIds": [
+        "e6fc6f2401ff96d5eaa198768a71f02a88b8f1b8cc906f1238729763ccf9fd17",
+        "72903b5f2eafff4c1664203fe2f2a64fcdd8bfcb9f49a10037dded115ad98e62",
+        "903be3b1dc1922760a7f52232f6603103cee1a79699a3b54d2ba34bacff37954",
+        "4d6b1b4917ee1ad31991b8900fe4c32d3fbc60184c1734f5eddb9e8c0c56bc33"
+      ],
+      "answers": [
+        "Because hydrogen vehicles manage without any infrastructure at all and do not need any refuelling stations.",
+        "Because the vehicles are much faster than electric buses and are therefore meant to improve the timetable.",
+        "Because the vehicles produce fewer local emissions and the district wants to test more climate-friendly local transport.",
+        "Because the district wants to take over exclusively long-distance transport between Brandenburg and Poland with them."
+      ],
+      "correctAnswerId": "903be3b1dc1922760a7f52232f6603103cee1a79699a3b54d2ba34bacff37954",
+      "correctIndex": 2,
+      "event": "Hydrogen buses in Spree-Neiße",
+      "eventDate": "",
+      "explanation": "The district wants to gain experience with hydrogen vehicles as a more climate-friendly drive technology. The report also shows that a complex refuelling and supply structure still has to be built for this.",
+      "id": "news_87238cce-74b8-4998-b1c4-a38d95d38161",
+      "locale": "en",
+      "published": "2026-12-19T20:27:47.816000+01:00",
+      "question": "Why is the Spree-Neiße district in December 2026 relying on hydrogen rather than diesel for new buses and refuse lorries?",
+      "reviewHash": "ed2b1b62a51e714c9ea899dd7456b92fc03c5d914403ff5135034c7fbde6e83e",
+      "sourceHash": "0de50f1155e19c58e0bab84b8c9f4b5639cb3f6ca5d3e8444fc4ff0ba51fbf8d",
+      "sourceTitle": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
+      "topic": "Local public transport and the energy transition",
+      "translationHash": "1f2a608616dc1fda70054900090f3bb4cb830f0b56b156b8f47808e6eebaf139",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html"
+    },
+    {
+      "answerIds": [
+        "24e6f9b0c606ffe8923b3b98f31e1506cffb2256b4d5b838f5222eaaf2b3a48a",
+        "12ed59ed1138ef193a637be890ea0f35c9df55bac9d703128ce0327654387732",
+        "daf3a1433261adf527eb3e3757e259e155dd572f3884a29dd05dc3d3b4eaf3a8",
+        "405389f4d02c1eaddb5ead9a95b01ec84cc3ad3c50149cf295d4ba82ed696663"
+      ],
+      "answers": [
+        "He has risen to Volkswagen management and is planning the job cuts.",
+        "He is moving into research on electric cars and developing new batteries there.",
+        "He has left the company and is now studying law full-time.",
+        "He is now working as a specialist in passenger services for Braunschweig public transport."
+      ],
+      "correctAnswerId": "405389f4d02c1eaddb5ead9a95b01ec84cc3ad3c50149cf295d4ba82ed696663",
+      "correctIndex": 3,
+      "event": "Career change from the VW plant",
+      "eventDate": "",
+      "explanation": "The report shows how job cuts in the car industry open up new career paths. Moving into passenger services is one example of how employees can transfer their experience to other fields.",
+      "id": "news_12fb2a2f-a16c-47a4-b5b2-8563928995dc",
+      "locale": "en",
+      "published": "2026-12-19T10:53:39.836000+01:00",
+      "question": "What is a former Volkswagen employee from Braunschweig doing in December 2026 after changing careers?",
+      "reviewHash": "cd2ef6c6065cc90598237dd70c02a80a02c6fbec42ba87b1b418ef0e1329f294",
+      "sourceHash": "f0b9ae6cb5963c9c31b5005ac427e4b0bf3d00b2fd4d9d7c66b6c6c275042271",
+      "sourceTitle": "Busfahrer statt Bandarbeiter",
+      "topic": "Labour market and structural change",
+      "translationHash": "c531030d7472099d4071045d4f8e94965693efd2392488c3076153a7880bf079",
+      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html"
+    },
+    {
+      "answerIds": [
+        "67171d496ebb230204b645f56eaaf9415e240d8fc35543d651a2849bcbd6d09d",
+        "79cb7b55f2726c52020246159380ae2cc52918237b40165100478648b16ab591",
+        "38e26283967a1d40a516356410dc95a1ca0087417f1d26334a54c43efa277238",
+        "87fdc65fbb7758729b8803f118a2a05f3572fb73216641e4f8a0ca3e298d2c6a"
+      ],
+      "answers": [
+        "A well-prepared commission from the federal government and the states as the basis for a possible ban procedure.",
+        "An immediate party congress of the AfD followed by a mandate to govern.",
+        "An end to all state-level responsibilities so that only the federal government decides.",
+        "The abolition of the Bundesrat because it cannot resolve political conflicts."
+      ],
+      "correctAnswerId": "67171d496ebb230204b645f56eaaf9415e240d8fc35543d651a2849bcbd6d09d",
+      "correctIndex": 0,
+      "event": "Federal-state debate over an AfD ban",
+      "eventDate": "",
+      "explanation": "Tschentscher sees the vote as a mandate to prepare carefully for the examination of a possible ban procedure. The report makes clear that constitutional and political questions are closely linked in such a step.",
+      "id": "news_60146a18-a4b4-4430-bba3-45f3ab85275f",
+      "locale": "en",
+      "published": "2026-12-19T00:02:23.306000+01:00",
+      "question": "What is Hamburg’s Mayor Peter Tschentscher calling for in December 2026 after the Bundesrat vote on the AfD?",
+      "reviewHash": "bb2e4c1da9d427824212066fd8dec12b3bf85c610fe5ea1dd70720d0e6a3b323",
+      "sourceHash": "27654d867b268f52ae2729732c5b1dae1406c668977ac739fb98cbaeccf34bbf",
+      "sourceTitle": "\"Ein starkes Signal an Dobrindt und die Regierung\"",
+      "topic": "Political parties and the constitutional protection authorities",
+      "translationHash": "bd33324b622ab7979dc1a8962f4784ce54051414a6d8774f0e9636a3a0e0b6f1",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html"
+    },
+    {
+      "answerIds": [
+        "225151926e2dd7bc3648928b31cd4fadb59a2c927d27a0b9e6fbff19b708fbb5",
+        "8c3273c6cad6ee97573a869feaa713a7eb3ed17fcb2368516616bffda5bc1d9b",
+        "29f4204846fc07052f3e85420063b6ba421014608bf945ed4d0d53a6b7c6c82d",
+        "2a6a52513f88b5b49ea87b9363454fecce32b8bd1b30826522a628ad5a037419"
+      ],
+      "answers": [
+        "A fine without imprisonment, because the case was dropped.",
+        "More than 35 years in prison for stalking with death as a result.",
+        "Life imprisonment with no possibility of appeal.",
+        "Only a suspended sentence, because he admitted the offence."
+      ],
+      "correctAnswerId": "8c3273c6cad6ee97573a869feaa713a7eb3ed17fcb2368516616bffda5bc1d9b",
+      "correctIndex": 1,
+      "event": "Verdict against Luigi Mangione",
+      "eventDate": "",
+      "explanation": "The court imposed a long prison sentence, but it remained below the life sentence sought by the prosecution. The decision shows how US courts weigh up a guilty plea, the consequences of the crime and the length of the sentence.",
+      "id": "news_61630ce0-7770-4641-87a0-be6e2fbfa1cc",
+      "locale": "en",
+      "published": "2026-12-19T02:06:33.319000+01:00",
+      "question": "What sentence did a federal court in New York hand down against Luigi Mangione in December 2026?",
+      "reviewHash": "a498ed8c457460d81b786dd7de9435a05cdc221b7b1fdf0b64e2e97c27e2bb62",
+      "sourceHash": "1bbbb455c4179cad4d668529a2f5f20de80fb0b3a0aed40e3d8c38a318c2eafe",
+      "sourceTitle": "Mehr als 35 Jahre Haft für Luigi Mangione",
+      "topic": "US justice",
+      "translationHash": "1ffd7674fc98edc63323f4de2ddb7f9a12b2198b359eea67d03bc3ecfd735afb",
+      "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html"
+    },
+    {
+      "answerIds": [
+        "48943baabd1a68904b4905b39c0e43c0943cb847ecd51c3bd9147ac7df1ac87c",
+        "6aa4db5f5bcc2a48af9b6c98bea2420e2d083c5cf9b9a00969b62c1db4145660",
+        "9ae1d7b0e80bdebed8b7ec88512707d68de24e5aabf85c1ead42b5714ee059e0",
+        "34454c5679079244aa4b70b3c6a523a5bfc01c57b4b75898c8ab8d65fb5d5f68"
+      ],
+      "answers": [
+        "A fire in a Berlin market hall without any injuries.",
+        "A police check that came under criticism because of traffic chaos.",
+        "The Islamist terrorist attack in which 13 people died.",
+        "The beginning of Berlin’s first Christmas market after reunification."
+      ],
+      "correctAnswerId": "9ae1d7b0e80bdebed8b7ec88512707d68de24e5aabf85c1ead42b5714ee059e0",
+      "correctIndex": 2,
+      "event": "Ten years since the Breitscheidplatz attack",
+      "eventDate": "",
+      "explanation": "The text places the anniversary of the attack in context and describes how bereaved relatives and emergency workers still associate the site with what happened. This shows that terrorist incidents continue to have an impact long afterwards and shape remembrance culture.",
+      "id": "news_6d4917dd-87e5-487c-9d8d-3bebaff59ca7",
+      "locale": "en",
+      "published": "2026-12-19T05:00:25.412000+01:00",
+      "question": "What does the report in December 2026 recall ten years after the attack on the Berlin Christmas market at Breitscheidplatz?",
+      "reviewHash": "6573424a9a123139e4371d54fafdf89657df63c0cf89945ed6b626c7a5852ff8",
+      "sourceHash": "c392246cb527c8c5d53944d644c5d3ae01bae20edf95d1f7e5f4689b171f431f",
+      "sourceTitle": "Zwischen Trauer und Wut",
+      "topic": "Culture of remembrance and terrorist attack",
+      "translationHash": "098048c2b5e1a5435fde59295e8d7f820bf089d28334ac1cd6bce8e8ee8e31d7",
+      "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html"
+    },
+    {
+      "answerIds": [
+        "db5a04021b2ff63555811a1f0d958d3c7a285608c6efa2c98763f9376e1b308a",
+        "e8b3a08f06a37b6557c8bb896e638a516c693f8a74f0278a0b1359efffae705b",
+        "952e41d423865cc920b3015d88540955b4eba7ea41dae303018f2898d433b0c6",
+        "7b2b1acaa968a5f950ee19baa51bf7deff359b452aa14cbbd8749f0aa4254679"
+      ],
+      "answers": [
+        "Exclusively historical photographs from the GDR era.",
+        "Only installations made of steel and concrete, with no painting.",
+        "A collection of modern pop art by international guests.",
+        "Colourfully designed wall hangings, oil paintings, watercolours and graphic works."
+      ],
+      "correctAnswerId": "7b2b1acaa968a5f950ee19baa51bf7deff359b452aa14cbbd8749f0aa4254679",
+      "correctIndex": 3,
+      "event": "Retrospective on Rosemarie Rataiczyk",
+      "eventDate": "",
+      "explanation": "The exhibition honours Rataiczyk as a versatile artist working between textile art and painting. It therefore becomes clear how artwork and craft come together in her work.",
+      "id": "news_6bcd9eb4-194c-45d2-9af4-d19301f95ba4",
+      "locale": "en",
+      "published": "2026-12-19T03:30:00.025000+01:00",
+      "question": "What is the Kunsthalle Talstraße in Halle showing from December 2026 in a retrospective on Rosemarie Rataiczyk?",
+      "reviewHash": "95018822fea4169701298a4c7312e2c1b177c1cf36df87b9f69b6a34102ebed4",
+      "sourceHash": "c681322eef666fa8e288d9953ec65eddea55e13d53a1f0ee17f322607f7d3ca4",
+      "sourceTitle": "Halle: Neue Ausstellung zwischen bunten Textilien und surrealen Gemälden",
+      "topic": "Art and exhibition",
+      "translationHash": "31b79a148953012da8ea81b8e8e76450b90122718c88a3017520ff9cd7c63c5c",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/halle/halle/ausstellung-kunsthalle-talstrasse-bildteppiche-ddr-moderne-kunst,rosemarie-rataiczyk-kultur-news-100.html"
+    },
+    {
+      "answerIds": [
+        "8445c26da4470d76f84c5db92fa36a367ec4c7dc3323a65f5967a06785b63d4c",
+        "bd828626f0218e67098fe7ecc5b3f55b57fbf3d82dd9a6fa5666f655e6312237",
+        "a68f3b7fa7821414df56126c37d1f737c3d69cbada2fe2ec09276ef85a2c2f07",
+        "7ee2f5249031a3bb06f6374f922843c2fce927b45acbf228de7d4f75ac83c3e2"
+      ],
+      "answers": [
+        "Several Christmas markets with music, browsing around arts and crafts, and hands-on activities in places such as Barth, Sellin and Anklam.",
+        "A nationwide ban on all Christmas markets because of a shortage of energy.",
+        "A single central festival only in Schwerin without regional involvement.",
+        "A sports tournament with winter market stalls exclusively in Sassnitz."
+      ],
+      "correctAnswerId": "8445c26da4470d76f84c5db92fa36a367ec4c7dc3323a65f5967a06785b63d4c",
+      "correctIndex": 0,
+      "event": "Christmas markets in Western Pomerania",
+      "eventDate": "",
+      "explanation": "The report brings together several Advent events in different places and shows how regional cultural life is organised in winter. Such events connect commerce, volunteer work and local identity.",
+      "id": "news_7e2b6102-64a9-49a1-8bc0-9b52232de6c8",
+      "locale": "en",
+      "published": "2026-12-19T09:50:09.069000+01:00",
+      "question": "What was planned, among other things, for the fourth Advent weekend in December 2026 in Western Pomerania?",
+      "reviewHash": "804ff6f3fa3106911e98be2a5370b7eaa177dc4f20585e4dd252707111659514",
+      "sourceHash": "b0516584ae6ca4667da93930b91343a5810742c85c9f5ffd2159a9cb75ed6704",
+      "sourceTitle": "Von Anklam bis Sassnitz: Weihnachtsmärkte, Konzerte und eine Ausstellung",
+      "topic": "Regional Advent activity",
+      "translationHash": "ee486e7c9e63e45c3b5cc93c22dbaa7da9a9e3dbd5324ec2df208354f45e5da7",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/weihnachtsmaerkte-konzerte-und-eine-ausstellung-von-anklam-bis-sassnitz,mvregiogreifswald-6944.html"
+    },
+    {
+      "answerIds": [
+        "0d18aecd726497869bd188865e5f73819686bb3e8b5e19551b1bf1884e1e62b6",
+        "b966b17fbb21e0b77e0bbd50610b20d62aa53a710379705d42e8cc2bc827996e",
+        "e55c50dcdb153d83964e0debd53f3a03d57b5cf68e83ffb1178d4bd3b8d78aa2",
+        "e222764ce5b7f8e95ce992ca4bac7ad6390d2276bc95c9804ede1cb7ef6045cf"
+      ],
+      "answers": [
+        "A planned abolition of the French parliament.",
+        "High living costs, social inequality and the erosion of the welfare state.",
+        "A ban on trade unions and strikes.",
+        "The introduction of a new capital city in the south of the country."
+      ],
+      "correctAnswerId": "b966b17fbb21e0b77e0bbd50610b20d62aa53a710379705d42e8cc2bc827996e",
+      "correctIndex": 1,
+      "event": "Protests in France",
+      "eventDate": "",
+      "explanation": "The protests show how strongly rising prices and social inequality can trigger social tensions. The report also makes clear that the authorities responded with a large police deployment.",
+      "id": "news_09b96f76-f261-420b-b24b-4a6db30eb7b2",
+      "locale": "en",
+      "published": "2026-12-19T21:11:20.041000+01:00",
+      "question": "What were the protests in France in December 2026 mainly directed against?",
+      "reviewHash": "7e0aadf8039332577ab3525dc955f9f995dcda9965e363f5b8ee0afae80d1684",
+      "sourceHash": "5dc996f0afc266f43e3e821de5d41f59859f9d032943e193ec44da723ca24243",
+      "sourceTitle": "Hunderte Festnahmen bei Protesten in Frankreich",
+      "topic": "Society and protest",
+      "translationHash": "6f40f7410585b94ea389194fc85f68c41ab53680a4802a09bdb0d3915076cd0c",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html"
+    },
+    {
+      "answerIds": [
+        "322188171a77066fdda0a3c8ebf8b117a4537b107c818f189fbc0f46d569ac96",
+        "a6ee658ec94ace8646cb02597c2ba829a4b2626a05fd0f2c60fb96373564781c",
+        "7eb43c8465ccef01633ef884bdf5cb7a30effa0b90f02a9f5bcd5bda9aae75fe",
+        "4b950e3b1d962829aaf5b2cc45dac811f6adbe56c3615441436f97ba80584af7"
+      ],
+      "answers": [
+        "That AI must in future no longer be allowed to analyse medical data.",
+        "That all African states would have to stop their research immediately.",
+        "That AI could be used to order bioweapons or develop new dangerous substances.",
+        "That AI may only be used in Europe and must otherwise be banned."
+      ],
+      "correctAnswerId": "7eb43c8465ccef01633ef884bdf5cb7a30effa0b90f02a9f5bcd5bda9aae75fe",
+      "correctIndex": 2,
+      "event": "Warning about AI bioweapons",
+      "eventDate": "",
+      "explanation": "The report describes a real security risk: AI can also be misused to develop harmful substances. That is why regulation of AI in medicine and biotechnology is becoming increasingly important.",
+      "id": "news_55468c7d-bcde-432e-93a0-9b72732953af",
+      "locale": "en",
+      "published": "2026-12-19T13:09:38.987000+01:00",
+      "question": "What is the AI company in Ghana warning about in December 2026 in connection with artificial intelligence?",
+      "reviewHash": "14331380744ed736ee2113d6aee6b4eeb13ad8284974360a7d93d2280e36ddba",
+      "sourceHash": "b610082ab73497deca03174bb33d690d29fe0b36b4d8a5fd94b3c23c025436df",
+      "sourceTitle": "KI-Biowaffen auf Bestellung?",
+      "topic": "Artificial intelligence and security",
+      "translationHash": "5da4733c5d36220c57b63b5c363b25418f102f140e6417d6783042dcd67ed2d1",
+      "url": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html"
+    },
+    {
+      "answerIds": [
+        "e9bf9a4d32f1ef512fa34e2030e17c7f9fa53127b793d20f71ef01cc38c7fc77",
+        "88f99848cddf447a0440beae5abfb663e447d95a53193b1173afb3f6e27ac6d2",
+        "c761c9c4f82863cdced413dd7eda119007aeb8c681299b7a2b0c823c2ab0b58f",
+        "5ee4c4db2376a143e2acaf321fa9ef15e14219ef15bb477a33832f4fa8c3b4a2"
+      ],
+      "answers": [
+        "A passenger ship had run aground after a storm, with no other states involved.",
+        "An oil platform had to be evacuated because of technical faults after a fire broke out.",
+        "A submarine had disrupted an exercise by the Romanian navy, without any damage occurring.",
+        "Several merchant ships had been attacked by drones, and Romania blamed Russia for this."
+      ],
+      "correctAnswerId": "5ee4c4db2376a143e2acaf321fa9ef15e14219ef15bb477a33832f4fa8c3b4a2",
+      "correctIndex": 3,
+      "event": "Drone attack on merchant ships off Romania",
+      "eventDate": "",
+      "explanation": "The report covers attacks on merchant ships and Romania’s attribution of them to Russia. Such incidents are relevant because they show how heavily the war is also affecting shipping and security in the region.",
+      "id": "news_d8ad6421-791f-44b5-9305-bf3808fa77ba",
+      "locale": "en",
+      "published": "2026-12-19T13:25:03.145000+01:00",
+      "question": "What did Romania report on 19 December 2026 after the incidents in the Black Sea off its coast?",
+      "reviewHash": "9f6585750816881166a25eebe7d1f4b7185a0e6add23e181e5b7cad039a6d945",
+      "sourceHash": "f50e2e73321be384294457be02ee85bd18a8b1977d2d118b709cbec26a1f804e",
+      "sourceTitle": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+      "topic": "Security in the Black Sea",
+      "translationHash": "867b533c6a59217f6f7d240574d84c2a4f1746c2af455eb06d102f547a534922",
+      "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
+    }
+  ],
+  "locale": "en",
+  "sourceRelease": "5a06d57052bd7db0237cc3c942512a82e79f8612d1a9f1aa231a8ec511e423b3",
+  "validFrom": "2026-12-20T00:00:00+01:00",
+  "validUntil": "2026-12-21T00:00:00+01:00"
+}
