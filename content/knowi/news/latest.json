@@ -1,187 +1,187 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
     {
       "answers": [
-        "Weil Wasserstofffahrzeuge ohne jede Infrastruktur auskommen und gar keine Tankstellen brauchen.",
-        "Weil die Fahrzeuge deutlich schneller sind als Elektrobusse und deshalb den Fahrplan verdichten sollen.",
-        "Weil die Fahrzeuge lokal emissionsärmer fahren und der Landkreis so klimafreundlicheren Nahverkehr testen will.",
-        "Weil der Landkreis damit ausschließlich Fernverkehr zwischen Brandenburg und Polen übernehmen möchte."
-      ],
-      "correctIndex": 2,
-      "event": "Wasserstoffbusse in Spree-Neiße",
-      "eventDate": "",
-      "explanation": "Der Landkreis will mit Wasserstofffahrzeugen Erfahrungen mit einer klimafreundlicheren Antriebstechnik sammeln. Zugleich zeigt der Bericht, dass dafür noch eine aufwendige Tank- und Versorgungsstruktur aufgebaut werden muss.",
-      "id": "news_87238cce-74b8-4998-b1c4-a38d95d38161",
-      "published": "2026-12-19T20:27:47.816000+01:00",
-      "question": "Warum setzt der Landkreis Spree-Neiße im Dezember 2026 bei neuen Bussen und Müllfahrzeugen auf Wasserstoff statt auf Diesel?",
-      "sourceTitle": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
-      "topic": "ÖPNV und Energiewende",
-      "url": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html"
-    },
-    {
-      "answers": [
-        "Er ist in die Werksleitung von Volkswagen aufgestiegen und plant den Personalabbau.",
-        "Er wechselt in die Forschung an Elektroautos und entwickelt dort neue Akkus.",
-        "Er hat den Betrieb verlassen und studiert jetzt ausschließlich Vollzeit Jura.",
-        "Er arbeitet nun als Fachkraft im Fahrdienst bei den Braunschweiger Verkehrsbetrieben."
+        "Die Regierung hat angekündigt, die Hauptstadt von Tel Aviv nach Haifa zu verlegen, was viele ablehnen.",
+        "Die Regierung plant, alle Direktwahlen im Parlament durch ein reines Losverfahren zu ersetzen.",
+        "Die Regierung hat die Grenzen zu Jordanien geschlossen und damit den Außenhandel gestoppt.",
+        "Die Regierung ist auf arabische Parteien im Parlament angewiesen und wird deshalb von Gegnern als zu abhängig kritisiert."
       ],
       "correctIndex": 3,
-      "event": "Jobwechsel aus dem VW-Werk",
+      "event": "Proteste gegen Eisenkot-Regierung in Tel Aviv",
       "eventDate": "",
-      "explanation": "Die Meldung zeigt, wie der Stellenabbau in der Autoindustrie neue berufliche Wege eröffnet. Der Wechsel in den Fahrdienst ist ein Beispiel dafür, wie Beschäftigte ihre Erfahrung in andere Bereiche übertragen können.",
-      "id": "news_12fb2a2f-a16c-47a4-b5b2-8563928995dc",
-      "published": "2026-12-19T10:53:39.836000+01:00",
-      "question": "Was macht ein früherer Volkswagen-Mitarbeiter aus Braunschweig im Dezember 2026 nach seinem Berufswechsel?",
-      "sourceTitle": "Busfahrer statt Bandarbeiter",
-      "topic": "Arbeitsmarkt und Strukturwandel",
-      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html"
+      "explanation": "Die Proteste richteten sich vor allem gegen die politische Abhängigkeit der Minderheitsregierung von arabischen Parteien. Das zeigt, wie fragil Mehrheiten in parlamentarischen Systemen sein können und wie schnell daraus politische Mobilisierung entsteht.",
+      "id": "news_45508149-dcdf-48e7-a0b4-941ef052f9bd",
+      "published": "2026-12-20T03:36:21.143000+01:00",
+      "question": "Im Dezember 2026 protestierten in Tel Aviv Tausende gegen die neue Regierung von Gadi Eisenkot. Was war der zentrale Grund für den Widerstand gegen diese Minderheitsregierung?",
+      "sourceTitle": "Proteste gegen Regierung von Eisenkot in Tel Aviv",
+      "topic": "Israelische Politik",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
     },
     {
       "answers": [
-        "Eine gut vorbereitete Kommission aus Bund und Ländern als Grundlage für ein mögliches Verbotsverfahren.",
-        "Einen sofortigen Parteitag der AfD mit anschließendem Regierungsauftrag.",
-        "Ein Ende aller Länderzuständigkeiten, damit nur noch der Bund entscheidet.",
-        "Eine Auflösung des Bundesrats, weil er politische Konflikte nicht lösen könne."
+        "Ob ein Antrag auf ein Verbot der AfD vor dem Bundesverfassungsgericht Erfolgschancen hätte.",
+        "Ob die AfD bei der nächsten Bundestagswahl automatisch von der Sitzverteilung ausgeschlossen werden kann.",
+        "Ob die Partei schon vorab aus allen Landtagen ausgeschlossen werden muss.",
+        "Ob die AfD künftig nur noch mit Zweidrittelmehrheit zu Wahlen zugelassen werden darf."
       ],
       "correctIndex": 0,
-      "event": "Bund-Länder-Debatte über AfD-Verbot",
+      "event": "AfD-Verbotsprüfung im Bundesrat",
       "eventDate": "",
-      "explanation": "Tschentscher sieht das Votum als Auftrag, die Prüfung eines möglichen Verbotsverfahrens sorgfältig vorzubereiten. Die Meldung macht deutlich, dass bei einem solchen Schritt verfassungsrechtliche und politische Fragen eng zusammenhängen.",
-      "id": "news_60146a18-a4b4-4430-bba3-45f3ab85275f",
-      "published": "2026-12-19T00:02:23.306000+01:00",
-      "question": "Was fordert Hamburgs Bürgermeister Peter Tschentscher im Dezember 2026 nach dem Bundesrats-Votum zur AfD?",
-      "sourceTitle": "\"Ein starkes Signal an Dobrindt und die Regierung\"",
-      "topic": "Parteien und Verfassungsschutz",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html"
+      "explanation": "Die Arbeitsgruppe soll rechtlich klären, ob ein Verbotsantrag überhaupt Aussicht auf Erfolg hätte. Das ist relevant, weil ein Parteiverbot in Deutschland hohe verfassungsrechtliche Hürden hat und deshalb sorgfältig vorbereitet werden muss.",
+      "id": "news_550e5337-818f-40d8-9def-788774e105c5",
+      "published": "2026-12-20T12:36:08.421000+01:00",
+      "question": "Im Dezember 2026 forderte Baden-Württembergs Ministerpräsident Cem Özdemir Kompromissbereitschaft bei der Prüfung eines möglichen AfD-Verbotsverfahrens. Worum soll die neu vorgesehene Arbeitsgruppe bis zum 1. November 2027 vor allem prüfen?",
+      "sourceTitle": "Özdemir drängt auf Bund-Länder-Kooperation",
+      "topic": "Bund-Länder-Verfahren",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
     },
     {
       "answers": [
-        "Eine Geldstrafe ohne Freiheitsentzug, weil das Verfahren eingestellt wurde.",
-        "Mehr als 35 Jahre Haft wegen Stalkings mit Todesfolge.",
-        "Lebenslange Haft ohne jede Möglichkeit auf Berufung.",
-        "Nur eine Bewährungsstrafe, weil er die Tat eingeräumt hatte."
+        "Es ist eine Pipeline, die Erdgas direkt von der Krim nach Odessa transportiert.",
+        "Es verbindet das russische Festland mit der von Russland annektierten Krim und ist auch für den Eisenbahnverkehr wichtig.",
+        "Es ist eine Autofähre zwischen Kiew und Sewastopol, die nur im Sommer fährt.",
+        "Es ist ein Tunnel unter dem Schwarzen Meer, der die Krim mit der Türkei verbindet."
       ],
       "correctIndex": 1,
-      "event": "Urteil gegen Luigi Mangione",
+      "event": "Neuer ukrainischer Angriff auf die Krim-Brücke",
       "eventDate": "",
-      "explanation": "Das Gericht setzte eine lange Freiheitsstrafe fest, blieb aber unter der von der Anklage geforderten lebenslangen Haft. Die Entscheidung zeigt, wie US-Gerichte zwischen Schuldeingeständnis, Tatfolgen und Strafmaß abwägen.",
-      "id": "news_61630ce0-7770-4641-87a0-be6e2fbfa1cc",
-      "published": "2026-12-19T02:06:33.319000+01:00",
-      "question": "Welche Strafe verhängte ein Bundesgericht in New York im Dezember 2026 gegen Luigi Mangione?",
-      "sourceTitle": "Mehr als 35 Jahre Haft für Luigi Mangione",
-      "topic": "US-Justiz",
-      "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html"
+      "explanation": "Die Brücke ist eine zentrale Verbindung zwischen Russland und der annektierten Krim, deshalb hat sie große militärische und symbolische Bedeutung. Angriffe darauf zielen nicht nur auf Infrastruktur, sondern auch auf die Logistik und das Prestige Moskaus.",
+      "id": "news_052b9907-3bfb-4c9f-9fc6-402054a443f8",
+      "published": "2026-12-20T18:56:12.306000+01:00",
+      "question": "Bei einem ukrainischen Angriff im Dezember 2026 wurde erneut die Krim-Brücke getroffen. Welche Funktion hat dieses Bauwerk, das seit Jahren als Prestigeprojekt gilt?",
+      "sourceTitle": "Neuer ukrainischer Angriff auf Krim-Brücke",
+      "topic": "Krieg in der Ukraine",
+      "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
     },
     {
       "answers": [
-        "An einen Brand in einer Berliner Markthalle ohne Verletzte.",
-        "An eine Polizeikontrolle, die wegen Verkehrschaos in die Kritik geriet.",
-        "An den islamistischen Terroranschlag, bei dem 13 Menschen starben.",
-        "An den Beginn des ersten Berliner Weihnachtsmarktes nach der Wende."
+        "Sie fordert den Austritt des Libanon aus der Arabischen Liga.",
+        "Sie verlangt die sofortige Auflösung aller libanesischen Kommunen.",
+        "Sie will die Regierung von Präsident Joseph Aoun unter Druck setzen.",
+        "Sie möchte die Hauptstadt des Landes nach Tripolis verlegen."
       ],
       "correctIndex": 2,
-      "event": "Zehn Jahre Breitscheidplatz-Anschlag",
+      "event": "Hisbollah-Großprotest in Beirut",
       "eventDate": "",
-      "explanation": "Der Text ordnet den Jahrestag des Anschlags ein und beschreibt, wie Hinterbliebene und Einsatzkräfte den Ort noch immer mit dem Geschehen verbinden. Das zeigt, dass Terrorereignisse auch lange nachwirken und Erinnerungskultur prägen.",
-      "id": "news_6d4917dd-87e5-487c-9d8d-3bebaff59ca7",
-      "published": "2026-12-19T05:00:25.412000+01:00",
-      "question": "Woran erinnert die Meldung im Dezember 2026 zehn Jahre nach dem Anschlag auf den Berliner Weihnachtsmarkt am Breitscheidplatz?",
-      "sourceTitle": "Zwischen Trauer und Wut",
-      "topic": "Erinnerungskultur und Terroranschlag",
-      "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html"
+      "explanation": "Die Hisbollah nutzt die Proteste, um politischen Druck auf die Regierung auszuüben. Solche Demonstrationen zeigen, wie eng Sicherheitsfragen, Machtansprüche und innerlibanesische Konflikte miteinander verbunden sind.",
+      "id": "news_720dd212-26b8-4464-b00d-8307d0dbe858",
+      "published": "2026-12-20T21:43:17.551000+01:00",
+      "question": "Bei einer Großkundgebung der Hisbollah im Dezember 2026 in Beirut ging es der Miliz vor allem um welches politische Ziel?",
+      "sourceTitle": "Wofür die Hisbollah im Libanon protestiert",
+      "topic": "Libanon",
+      "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"
     },
     {
       "answers": [
-        "Ausschließlich historische Fotografien aus der DDR-Zeit.",
-        "Nur Installationen aus Stahl und Beton ohne Malerei.",
-        "Eine Sammlung moderner Pop-Art von internationalen Gästen.",
-        "Bunt gestaltete Wandteppiche, Ölgemälde, Aquarelle und Grafiken."
+        "Schon am 27. Dezember 2026.",
+        "Erst zu Ostern 2027.",
+        "Nach der Sommersonnenwende 2027.",
+        "Am 4. Januar 2027."
       ],
       "correctIndex": 3,
-      "event": "Retrospektive zu Rosemarie Rataiczyk",
+      "event": "Winterpause im Stadtmuseum Bergen",
       "eventDate": "",
-      "explanation": "Die Ausstellung würdigt Rataiczyk als vielseitige Künstlerin zwischen Textilkunst und Malerei. So wird nachvollziehbar, wie Kunstwerk und Handwerk in ihrer Arbeit zusammenkommen.",
-      "id": "news_6bcd9eb4-194c-45d2-9af4-d19301f95ba4",
-      "published": "2026-12-19T03:30:00.025000+01:00",
-      "question": "Was zeigt die Kunsthalle Talstraße in Halle ab Dezember 2026 in einer Retrospektive zu Rosemarie Rataiczyk?",
-      "sourceTitle": "Halle: Neue Ausstellung zwischen bunten Textilien und surrealen Gemälden",
-      "topic": "Kunst und Ausstellung",
-      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/halle/halle/ausstellung-kunsthalle-talstrasse-bildteppiche-ddr-moderne-kunst,rosemarie-rataiczyk-kultur-news-100.html"
+      "explanation": "Das Museum schließt über die Feiertage und nimmt im neuen Jahr wieder den Betrieb auf. Solche Pausen sind für Kultureinrichtungen üblich, weil sie Personal, Ausstellungen und Öffnungszeiten an die Saison anpassen.",
+      "id": "news_1f3cad38-7356-4855-baef-2f48f720c37f",
+      "published": "2026-12-20T09:42:58.366000+01:00",
+      "question": "Ende Dezember 2026 gingen mehrere Einrichtungen auf Rügen in die Winterpause. Wann öffnet das Stadtmuseum Bergen laut Meldung wieder?",
+      "sourceTitle": "Von Anklam bis Sellin: Weihnachtsmärkte und Ausstellungen",
+      "topic": "Museumsbetrieb",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/von-anklam-bis-sellin-weihnachtsmaerkte-und-ausstellungen,mvregiogreifswald-6946.html"
     },
     {
       "answers": [
-        "Mehrere Weihnachtsmärkte mit Musik, Kunstbummel und Mitmachangeboten in Orten wie Barth, Sellin und Anklam.",
-        "Ein landesweites Verbot aller Weihnachtsmärkte wegen Energiemangels.",
-        "Ein einziges zentrales Festival nur in Schwerin ohne regionale Beteiligung.",
-        "Ein Sportturnier mit Wintermarktständen ausschließlich in Sassnitz."
+        "Die Gewinne schrumpfen, weil viele Besucherinnen und Besucher vorsichtiger ausgeben.",
+        "Die Stände profitieren von drastisch gesunkenen Einkaufspreisen für Glühwein und Lebkuchen.",
+        "Weihnachtsmärkte werden nun vollständig staatlich finanziert und sind daher kostenlos.",
+        "Die Branche erzielt höhere Gewinne, weil das Wetter jede Ausgabe ersetzt."
       ],
       "correctIndex": 0,
-      "event": "Weihnachtsmärkte in Vorpommern",
+      "event": "Wirtschaftlichkeit von Weihnachtsmarktständen",
       "eventDate": "",
-      "explanation": "Die Meldung bündelt verschiedene Adventsangebote in mehreren Orten und zeigt, wie regionales Kulturleben im Winter organisiert wird. Solche Veranstaltungen verbinden Handel, Ehrenamt und lokale Identität.",
-      "id": "news_7e2b6102-64a9-49a1-8bc0-9b52232de6c8",
-      "published": "2026-12-19T09:50:09.069000+01:00",
-      "question": "Was war für das vierte Adventswochenende im Dezember 2026 in Vorpommern unter anderem geplant?",
-      "sourceTitle": "Von Anklam bis Sassnitz: Weihnachtsmärkte, Konzerte und eine Ausstellung",
-      "topic": "Regionaler Adventsbetrieb",
-      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/weihnachtsmaerkte-konzerte-und-eine-ausstellung-von-anklam-bis-sassnitz,mvregiogreifswald-6944.html"
+      "explanation": "Die Meldung beschreibt sinkende Margen und verändertes Kaufverhalten. Das ist relevant, weil solche saisonalen Märkte stark von Konsumlaune, Wetter und Kosten abhängig sind.",
+      "id": "news_4558758f-27d3-4295-b3ca-ab445f7b75c2",
+      "published": "2026-12-20T11:42:44.235000+01:00",
+      "question": "Im Dezember 2026 wurde über die Wirtschaftlichkeit von Weihnachtsmarktständen berichtet. Welche Entwicklung beschreibt die Meldung am treffendsten?",
+      "sourceTitle": "Lohnt sich der Weihnachtsmarkt-Stand noch?",
+      "topic": "Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html"
     },
     {
       "answers": [
-        "Gegen eine geplante Abschaffung des französischen Parlaments.",
-        "Gegen hohe Lebenshaltungskosten, soziale Ungleichheit und den Sozialabbau.",
-        "Gegen ein Verbot von Gewerkschaften und Streiks.",
-        "Gegen die Einführung einer neuen Hauptstadt im Süden des Landes."
+        "Wie man Geschenke per Drohne auf Dächer abwirft.",
+        "Wie das typische fröhliche „Ho, Ho, Ho“ überzeugend klingt.",
+        "Wie man Rentierschlitten mit Solarstrom antreibt.",
+        "Wie man Weihnachtsmänner ausschließlich im Fernsehen spielt."
       ],
       "correctIndex": 1,
-      "event": "Proteste in Frankreich",
+      "event": "Weihnachtsmann-Schule in Michigan",
       "eventDate": "",
-      "explanation": "Die Proteste zeigen, wie stark Preissteigerungen und soziale Ungleichheit gesellschaftliche Spannungen auslösen können. Der Bericht macht auch deutlich, dass die Behörden mit einem großen Polizeiaufgebot reagierten.",
-      "id": "news_09b96f76-f261-420b-b24b-4a6db30eb7b2",
-      "published": "2026-12-19T21:11:20.041000+01:00",
-      "question": "Wogegen richteten sich die Proteste in Frankreich im Dezember 2026 vor allem?",
-      "sourceTitle": "Hunderte Festnahmen bei Protesten in Frankreich",
-      "topic": "Gesellschaft und Protest",
-      "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html"
+      "explanation": "Die Schule vermittelt nicht nur Kostümwissen, sondern auch Auftreten und Stimme, damit die Figur glaubwürdig wirkt. Das zeigt, wie stark Popkultur und kommerzielle Traditionen professionalisiert werden können.",
+      "id": "news_4e113bdd-2ad5-4230-bf11-ccbb0fdd92f5",
+      "published": "2026-12-20T13:38:56.771000+01:00",
+      "question": "In einer Meldung aus den USA wurde im Dezember 2026 über eine Schule für Weihnachtsmänner berichtet. Was wird dort nach Angaben der Schule unter anderem gelehrt?",
+      "sourceTitle": "Die Schule der Weihnachtsmänner",
+      "topic": "USA",
+      "url": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html"
     },
     {
       "answers": [
-        "Davor, dass KI künftig keine medizinischen Daten mehr auswerten dürfe.",
-        "Davor, dass alle afrikanischen Staaten ihre Forschung sofort einstellen müssten.",
-        "Davor, dass mithilfe von KI Biowaffen bestellt oder neue gefährliche Substanzen entwickelt werden könnten.",
-        "Davor, dass KI nur noch in Europa genutzt werden dürfe und sonst verboten sei."
+        "Dass ein Erdbeben die Explosionen ausgelöst hat.",
+        "Dass die Fabrik versehentlich mit Trinkwasser geflutet wurde.",
+        "Dass Russland hinter dem Vorfall stehen könnte.",
+        "Dass ein lokaler Wetterumschwung die Lagerhallen kollabieren ließ."
       ],
       "correctIndex": 2,
-      "event": "Warnung vor KI-Biowaffen",
+      "event": "Explosionen in Serbien",
       "eventDate": "",
-      "explanation": "Der Bericht beschreibt ein reales Sicherheitsrisiko: KI kann auch missbraucht werden, um schädliche Stoffe zu entwickeln. Deshalb wird Regulierung bei KI in Medizin und Biotechnologie immer wichtiger.",
-      "id": "news_55468c7d-bcde-432e-93a0-9b72732953af",
-      "published": "2026-12-19T13:09:38.987000+01:00",
-      "question": "Wovor warnt das KI-Unternehmen in Ghana im Dezember 2026 im Zusammenhang mit Künstlicher Intelligenz?",
-      "sourceTitle": "KI-Biowaffen auf Bestellung?",
-      "topic": "Künstliche Intelligenz und Sicherheit",
-      "url": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html"
+      "explanation": "Die Meldung beschreibt einen möglichen Sabotageverdacht gegen Russland. Solche Hinweise sind politisch brisant, weil sie industrielle Unfälle in einen sicherheitspolitischen Kontext rücken können.",
+      "id": "news_561c14d9-4084-4e90-a636-e3db1aa936ec",
+      "published": "2026-12-20T02:08:18.383000+01:00",
+      "question": "Nach Explosionen in einer Sprengstofffabrik in Serbien berichteten US-Geheimdienste im Dezember 2026 über einen möglichen Hintergrund. Was vermuteten sie laut Meldung?",
+      "sourceTitle": "Verdacht fällt auf Russland nach Explosionen in Serbien",
+      "topic": "Sicherheitslage in Serbien",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
     },
     {
       "answers": [
-        "Ein Passagierschiff sei nach einem Sturm auf Grund gelaufen, ohne dass andere Staaten beteiligt waren.",
-        "Eine Ölplattform sei wegen technischer Defekte evakuiert worden, nachdem ein Feuer ausgebrochen war.",
-        "Ein U-Boot habe eine Übung der rumänischen Marine gestört, ohne dass Schäden entstanden wären.",
-        "Mehrere Handelsschiffe seien von Drohnen angegriffen worden, und Rumänien machte Russland dafür verantwortlich."
+        "Kostenlose Bahnsteigeingänge ohne jede Kontrolle.",
+        "Neue Hochgeschwindigkeitszüge ausschließlich für Nachtfahrten.",
+        "Eine Pflicht zum Vorzeigen von Ausweisen am Bahnsteig.",
+        "Zugangsschranken, die nur mit gültigem Ticket passieren lassen."
       ],
       "correctIndex": 3,
-      "event": "Drohnenangriff auf Handelsschiffe vor Rumänien",
+      "event": "Ticketschranken-Test an Bahnhöfen",
       "eventDate": "",
-      "explanation": "Die Meldung berichtet von Angriffen auf Handelsschiffe und der rumänischen Zuschreibung an Russland. Solche Zwischenfälle sind relevant, weil sie zeigen, wie stark der Krieg auch die Schifffahrt und die Sicherheit in der Region belastet.",
-      "id": "news_d8ad6421-791f-44b5-9305-bf3808fa77ba",
-      "published": "2026-12-19T13:25:03.145000+01:00",
-      "question": "Was meldete Rumänien am 19. Dezember 2026 nach den Vorfällen im Schwarzen Meer vor seiner Küste?",
-      "sourceTitle": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
-      "topic": "Sicherheit im Schwarzen Meer",
-      "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
+      "explanation": "Bilger will prüfen, ob Zugangsbeschränkungen wie in anderen europäischen Ländern die Sicherheit verbessern können. Die Idee ist relevant, weil sie den bisherigen deutschen Standard der Kontrolle erst im Zug verändern könnte.",
+      "id": "news_ac395fb0-b8cc-4773-9e5d-b32e250f9157",
+      "published": "2026-12-20T10:57:16.014000+01:00",
+      "question": "Im Dezember 2026 kündigte der Bundesverkehrsminister Tests an deutschen Bahnhöfen an. Was soll dabei ausprobiert werden?",
+      "sourceTitle": "Zugang zur Bahn mit Ticketschranke?",
+      "topic": "Bahnverkehr in Deutschland",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
+    },
+    {
+      "answers": [
+        "Eine mögliche Verantwortung des russischen Militärgeheimdiensts.",
+        "Eine technische Panne beim Export von Solarzellen.",
+        "Ein Streit zwischen zwei kommunalen Energieversorgern.",
+        "Ein Unfall während eines Feuerwerksfestivals."
+      ],
+      "correctIndex": 0,
+      "event": "Ermittlungen nach Explosion in Baric",
+      "eventDate": "",
+      "explanation": "Der Bericht verweist auf Hinweise, nach denen der russische Militärgeheimdienst hinter der Explosion stehen könnte. Zugleich betonen serbische Ermittler, dass sie die Ursache noch offen prüfen und andere Möglichkeiten nicht ausschließen.",
+      "id": "news_d5f8d712-cecf-4c9a-a646-7e1f38e2fe2b",
+      "published": "2026-12-20T18:01:32.792000+01:00",
+      "question": "Im Dezember 2026 geriet eine Explosion in einer serbischen Sprengstofffabrik in den Fokus internationaler Ermittlungen. Welche Rolle wird dabei nach US-Geheimdienthinweisen diskutiert?",
+      "sourceTitle": "Serbische Ermittler schweigen zur Rolle Russlands ",
+      "topic": "Russland und Sabotagevorwürfe",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html"
     }
   ],
-  "validFrom": "2026-12-20T00:00:00+01:00",
-  "validUntil": "2026-12-21T00:00:00+01:00"
+  "validFrom": "2026-12-21T00:00:00+01:00",
+  "validUntil": "2026-12-22T00:00:00+01:00"
 }

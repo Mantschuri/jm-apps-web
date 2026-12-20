@@ -1,6 +1,6 @@
 {
-  "available": 190,
-  "editions": 19,
+  "available": 200,
+  "editions": 20,
   "items": [
     {
       "answers": [
@@ -61,22 +61,22 @@
     },
     {
       "answers": [
-        "Er reiste zunächst nach Madrid.",
-        "Er reiste zunächst nach Barcelona.",
-        "Er reiste zunächst nach Valencia.",
-        "Er reiste zunächst nach Sevilla."
+        "Es ist eine Pipeline, die Erdgas direkt von der Krim nach Odessa transportiert.",
+        "Es verbindet das russische Festland mit der von Russland annektierten Krim und ist auch für den Eisenbahnverkehr wichtig.",
+        "Es ist eine Autofähre zwischen Kiew und Sewastopol, die nur im Sommer fährt.",
+        "Es ist ein Tunnel unter dem Schwarzen Meer, der die Krim mit der Türkei verbindet."
       ],
       "correctIndex": 1,
-      "editionDate": "2026-12-13",
-      "event": "Puigdemont-Rückkehr",
+      "editionDate": "2026-12-21",
+      "event": "Neuer ukrainischer Angriff auf die Krim-Brücke",
       "eventDate": "",
-      "explanation": "Puigdemont war nach dem katalanischen Unabhängigkeitskonflikt lange im Exil in Belgien. Seine Rückkehr nach Barcelona war politisch relevant, weil sie die Frage nach seiner rechtlichen und symbolischen Rolle in Katalonien neu aufwarf.",
-      "id": "news_9829e752-b44c-422c-b439-6855a952dc2e",
-      "published": "2026-12-12T11:31:56.324000+01:00",
-      "question": "Im Dezember 2026 kehrte Carles Puigdemont nach Jahren im Exil nach Spanien zurück. In welche Stadt reiste er bei seiner Rückkehr zunächst?",
-      "sourceTitle": "Puigdemont zurück in Spanien",
-      "topic": "Spanien und Katalonien",
-      "url": "https://www.tagesschau.de/ausland/europa/puigdemont-rueckkehr-barcelona-100.html"
+      "explanation": "Die Brücke ist eine zentrale Verbindung zwischen Russland und der annektierten Krim, deshalb hat sie große militärische und symbolische Bedeutung. Angriffe darauf zielen nicht nur auf Infrastruktur, sondern auch auf die Logistik und das Prestige Moskaus.",
+      "id": "news_052b9907-3bfb-4c9f-9fc6-402054a443f8",
+      "published": "2026-12-20T18:56:12.306000+01:00",
+      "question": "Bei einem ukrainischen Angriff im Dezember 2026 wurde erneut die Krim-Brücke getroffen. Welche Funktion hat dieses Bauwerk, das seit Jahren als Prestigeprojekt gilt?",
+      "sourceTitle": "Neuer ukrainischer Angriff auf Krim-Brücke",
+      "topic": "Krieg in der Ukraine",
+      "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
     },
     {
       "answers": [
@@ -118,22 +118,41 @@
     },
     {
       "answers": [
-        "Sie erlaubt Forschung nur mit direktem Bezug zur Landesverteidigung.",
-        "Sie verpflichtet zu Forschung, Lehre und Studium ausschließlich für friedliche Zwecke.",
-        "Sie schreibt vor, dass alle Hochschulen nur noch online lehren dürfen.",
-        "Sie verbietet die Zusammenarbeit mit ausländischen Universitäten grundsätzlich."
+        "Es war das Kleid ihrer Krönung als Prinzessin von Wales.",
+        "Sie trug es bei ihrer Hochzeit mit Prinz Charles.",
+        "Es war ein Sportoutfit, das sie bei einem Wohltätigkeitslauf trug.",
+        "Diana trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand."
       ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-03",
-      "event": "Streit um Bremer Zivilklausel",
-      "eventDate": "2026-12-03",
-      "explanation": "Die Zivilklausel ist eine Regelung im Bremer Hochschulgesetz, die Forschung und Lehre auf friedliche Zwecke festlegt. Der Streit zeigt, wie stark Wissenschaftsfreiheit und politische Vorgaben bei Militärforschung aufeinandertreffen.",
-      "id": "news_tagesschau_fm-story-id-3abefb80-e337-4500-b4f0-ff9da9da3855-nimex",
-      "published": "2026-12-03T07:47:00+01:00",
-      "question": "Im Dezember 2026 wollen CDU und FDP in Bremen gegen die sogenannte Zivilklausel klagen. Was regelt diese Klausel an den Hochschulen bisher?",
-      "sourceTitle": "Streit um Militärforschung: Opposition klagt gegen Bremer Zivilklausel",
-      "topic": "Hochschulpolitik",
-      "url": "https://www.tagesschau.de/inland/regional/bremen/rb-cdu-und-fdp-klagen-gegen-militaer-foschungsverbot-an-bremer-hochschulen-100.html"
+      "correctIndex": 3,
+      "editionDate": "2026-12-10",
+      "event": "Diana-Kleid erzielt Rekordpreis",
+      "eventDate": "",
+      "explanation": "Das sogenannte „Rachekleid“ wurde berühmt, weil Diana es trug, nachdem Charles' Untreue öffentlich geworden war. Der Fall zeigt, wie Mode zu einem politischen und medialen Symbol werden kann.",
+      "id": "news_a6e436cb-c632-41ac-b7fa-e9efd24f246e",
+      "published": "2026-12-09T18:51:57.283000+01:00",
+      "question": "Im Dezember 2026 wurde ein berühmtes Kleid von Prinzessin Diana versteigert. Wodurch wurde dieses Kleid vor allem bekannt?",
+      "sourceTitle": "7,2 Millionen für Kleid von Prinzessin Diana",
+      "topic": "Prinzessin Diana",
+      "url": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html"
+    },
+    {
+      "answers": [
+        "Sie fordert den Austritt des Libanon aus der Arabischen Liga.",
+        "Sie verlangt die sofortige Auflösung aller libanesischen Kommunen.",
+        "Sie will die Regierung von Präsident Joseph Aoun unter Druck setzen.",
+        "Sie möchte die Hauptstadt des Landes nach Tripolis verlegen."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-21",
+      "event": "Hisbollah-Großprotest in Beirut",
+      "eventDate": "",
+      "explanation": "Die Hisbollah nutzt die Proteste, um politischen Druck auf die Regierung auszuüben. Solche Demonstrationen zeigen, wie eng Sicherheitsfragen, Machtansprüche und innerlibanesische Konflikte miteinander verbunden sind.",
+      "id": "news_720dd212-26b8-4464-b00d-8307d0dbe858",
+      "published": "2026-12-20T21:43:17.551000+01:00",
+      "question": "Bei einer Großkundgebung der Hisbollah im Dezember 2026 in Beirut ging es der Miliz vor allem um welches politische Ziel?",
+      "sourceTitle": "Wofür die Hisbollah im Libanon protestiert",
+      "topic": "Libanon",
+      "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"
     },
     {
       "answers": [
@@ -172,28 +191,9 @@
       "sourceTitle": "Was eine AfD-Regierung verändern könnte",
       "topic": "Verfassungsschutz und Landespolitik",
       "url": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html"
-    },
-    {
-      "answers": [
-        "Er wurde nach einem Notausstieg vor der Küste Omans geborgen.",
-        "Er landete sicher auf einer US-Basis in Katar.",
-        "Er wurde von iranischen Rettungskräften in eine Klinik gebracht.",
-        "Er sprang mit dem Fallschirm an Land und wurde dort festgenommen."
-      ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-06",
-      "event": "Absturz eines US-F-16 bei Hormus",
-      "eventDate": "",
-      "explanation": "Der Fall zeigt, wie schnell militärische Zwischenfälle in einer ohnehin angespannten Region internationale Aufmerksamkeit erzeugen. Zugleich macht er deutlich, dass die Ursache zunächst unklar blieb und deshalb eine Untersuchung eingeleitet wurde.",
-      "id": "news_8ce8ec7b-00cd-4725-b091-9a3f67219e6f",
-      "published": "2026-12-05T16:57:47.184000+01:00",
-      "question": "Anfang Dezember 2026 stürzte über der Straße von Hormus ein US-Kampfflugzeug ab. Wie wurde der Pilot nach Angaben des US-Zentralkommandos gerettet?",
-      "sourceTitle": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
-      "topic": "Militärischer Zwischenfall",
-      "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"
     }
   ],
   "period": "month",
   "start": "2026-12-01",
-  "through": "2026-12-20"
+  "through": "2026-12-21"
 }

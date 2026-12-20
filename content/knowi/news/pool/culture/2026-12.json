@@ -80,6 +80,33 @@
       "subtopic": "visual_arts",
       "topic": "Kunst und Fernsehen",
       "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html"
+    },
+    {
+      "answers": [
+        "Das typische fröhliche „Ho, Ho, Ho“",
+        "Das Reparieren von Rentierschlitten",
+        "Das Verpacken von Geschenken per Drohne",
+        "Das Spielen von Weihnachtsmännern im Fernsehen"
+      ],
+      "aspect": "performance_training",
+      "canonicalId": "knowi_news_a5698c68_d2e4_563b_af1a_3116d92837ed",
+      "category": "culture",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-21",
+      "event": "Weihnachtsmann-Schule in Michigan",
+      "eventDate": "",
+      "explanation": "Die Meldung nennt ausdrücklich, dass an der Schule das richtige Lachen und das typische „Ho, Ho, Ho“ gelehrt werden.",
+      "family": "cultural_customs",
+      "id": "news_a5698c68-d2e4-563b-af1a-3116d92837ed",
+      "newsOrigin": "news_4e113bdd-2ad5-4230-bf11-ccbb0fdd92f5",
+      "published": "2026-12-20T13:38:56.771000+01:00",
+      "question": "Was wird an der Santa Claus School in Michigan unter anderem geübt?",
+      "sourceTitle": "Die Schule der Weihnachtsmänner",
+      "subject": "cultural_customs",
+      "subtopic": "everyday_culture",
+      "topic": "USA",
+      "url": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html"
     }
   ]
 }

@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-21",
+  "items": [
+    {
+      "answers": [
+        "Die Regierung hat angekündigt, die Hauptstadt von Tel Aviv nach Haifa zu verlegen, was viele ablehnen.",
+        "Die Regierung plant, alle Direktwahlen im Parlament durch ein reines Losverfahren zu ersetzen.",
+        "Die Regierung hat die Grenzen zu Jordanien geschlossen und damit den Außenhandel gestoppt.",
+        "Die Regierung ist auf arabische Parteien im Parlament angewiesen und wird deshalb von Gegnern als zu abhängig kritisiert."
+      ],
+      "correctIndex": 3,
+      "event": "Proteste gegen Eisenkot-Regierung in Tel Aviv",
+      "eventDate": "",
+      "explanation": "Die Proteste richteten sich vor allem gegen die politische Abhängigkeit der Minderheitsregierung von arabischen Parteien. Das zeigt, wie fragil Mehrheiten in parlamentarischen Systemen sein können und wie schnell daraus politische Mobilisierung entsteht.",
+      "id": "news_45508149-dcdf-48e7-a0b4-941ef052f9bd",
+      "published": "2026-12-20T03:36:21.143000+01:00",
+      "question": "Im Dezember 2026 protestierten in Tel Aviv Tausende gegen die neue Regierung von Gadi Eisenkot. Was war der zentrale Grund für den Widerstand gegen diese Minderheitsregierung?",
+      "sourceTitle": "Proteste gegen Regierung von Eisenkot in Tel Aviv",
+      "topic": "Israelische Politik",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
+    },
+    {
+      "answers": [
+        "Ob ein Antrag auf ein Verbot der AfD vor dem Bundesverfassungsgericht Erfolgschancen hätte.",
+        "Ob die AfD bei der nächsten Bundestagswahl automatisch von der Sitzverteilung ausgeschlossen werden kann.",
+        "Ob die Partei schon vorab aus allen Landtagen ausgeschlossen werden muss.",
+        "Ob die AfD künftig nur noch mit Zweidrittelmehrheit zu Wahlen zugelassen werden darf."
+      ],
+      "correctIndex": 0,
+      "event": "AfD-Verbotsprüfung im Bundesrat",
+      "eventDate": "",
+      "explanation": "Die Arbeitsgruppe soll rechtlich klären, ob ein Verbotsantrag überhaupt Aussicht auf Erfolg hätte. Das ist relevant, weil ein Parteiverbot in Deutschland hohe verfassungsrechtliche Hürden hat und deshalb sorgfältig vorbereitet werden muss.",
+      "id": "news_550e5337-818f-40d8-9def-788774e105c5",
+      "published": "2026-12-20T12:36:08.421000+01:00",
+      "question": "Im Dezember 2026 forderte Baden-Württembergs Ministerpräsident Cem Özdemir Kompromissbereitschaft bei der Prüfung eines möglichen AfD-Verbotsverfahrens. Worum soll die neu vorgesehene Arbeitsgruppe bis zum 1. November 2027 vor allem prüfen?",
+      "sourceTitle": "Özdemir drängt auf Bund-Länder-Kooperation",
+      "topic": "Bund-Länder-Verfahren",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
+    },
+    {
+      "answers": [
+        "Es ist eine Pipeline, die Erdgas direkt von der Krim nach Odessa transportiert.",
+        "Es verbindet das russische Festland mit der von Russland annektierten Krim und ist auch für den Eisenbahnverkehr wichtig.",
+        "Es ist eine Autofähre zwischen Kiew und Sewastopol, die nur im Sommer fährt.",
+        "Es ist ein Tunnel unter dem Schwarzen Meer, der die Krim mit der Türkei verbindet."
+      ],
+      "correctIndex": 1,
+      "event": "Neuer ukrainischer Angriff auf die Krim-Brücke",
+      "eventDate": "",
+      "explanation": "Die Brücke ist eine zentrale Verbindung zwischen Russland und der annektierten Krim, deshalb hat sie große militärische und symbolische Bedeutung. Angriffe darauf zielen nicht nur auf Infrastruktur, sondern auch auf die Logistik und das Prestige Moskaus.",
+      "id": "news_052b9907-3bfb-4c9f-9fc6-402054a443f8",
+      "published": "2026-12-20T18:56:12.306000+01:00",
+      "question": "Bei einem ukrainischen Angriff im Dezember 2026 wurde erneut die Krim-Brücke getroffen. Welche Funktion hat dieses Bauwerk, das seit Jahren als Prestigeprojekt gilt?",
+      "sourceTitle": "Neuer ukrainischer Angriff auf Krim-Brücke",
+      "topic": "Krieg in der Ukraine",
+      "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
+    },
+    {
+      "answers": [
+        "Sie fordert den Austritt des Libanon aus der Arabischen Liga.",
+        "Sie verlangt die sofortige Auflösung aller libanesischen Kommunen.",
+        "Sie will die Regierung von Präsident Joseph Aoun unter Druck setzen.",
+        "Sie möchte die Hauptstadt des Landes nach Tripolis verlegen."
+      ],
+      "correctIndex": 2,
+      "event": "Hisbollah-Großprotest in Beirut",
+      "eventDate": "",
+      "explanation": "Die Hisbollah nutzt die Proteste, um politischen Druck auf die Regierung auszuüben. Solche Demonstrationen zeigen, wie eng Sicherheitsfragen, Machtansprüche und innerlibanesische Konflikte miteinander verbunden sind.",
+      "id": "news_720dd212-26b8-4464-b00d-8307d0dbe858",
+      "published": "2026-12-20T21:43:17.551000+01:00",
+      "question": "Bei einer Großkundgebung der Hisbollah im Dezember 2026 in Beirut ging es der Miliz vor allem um welches politische Ziel?",
+      "sourceTitle": "Wofür die Hisbollah im Libanon protestiert",
+      "topic": "Libanon",
+      "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"
+    },
+    {
+      "answers": [
+        "Schon am 27. Dezember 2026.",
+        "Erst zu Ostern 2027.",
+        "Nach der Sommersonnenwende 2027.",
+        "Am 4. Januar 2027."
+      ],
+      "correctIndex": 3,
+      "event": "Winterpause im Stadtmuseum Bergen",
+      "eventDate": "",
+      "explanation": "Das Museum schließt über die Feiertage und nimmt im neuen Jahr wieder den Betrieb auf. Solche Pausen sind für Kultureinrichtungen üblich, weil sie Personal, Ausstellungen und Öffnungszeiten an die Saison anpassen.",
+      "id": "news_1f3cad38-7356-4855-baef-2f48f720c37f",
+      "published": "2026-12-20T09:42:58.366000+01:00",
+      "question": "Ende Dezember 2026 gingen mehrere Einrichtungen auf Rügen in die Winterpause. Wann öffnet das Stadtmuseum Bergen laut Meldung wieder?",
+      "sourceTitle": "Von Anklam bis Sellin: Weihnachtsmärkte und Ausstellungen",
+      "topic": "Museumsbetrieb",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/von-anklam-bis-sellin-weihnachtsmaerkte-und-ausstellungen,mvregiogreifswald-6946.html"
+    },
+    {
+      "answers": [
+        "Die Gewinne schrumpfen, weil viele Besucherinnen und Besucher vorsichtiger ausgeben.",
+        "Die Stände profitieren von drastisch gesunkenen Einkaufspreisen für Glühwein und Lebkuchen.",
+        "Weihnachtsmärkte werden nun vollständig staatlich finanziert und sind daher kostenlos.",
+        "Die Branche erzielt höhere Gewinne, weil das Wetter jede Ausgabe ersetzt."
+      ],
+      "correctIndex": 0,
+      "event": "Wirtschaftlichkeit von Weihnachtsmarktständen",
+      "eventDate": "",
+      "explanation": "Die Meldung beschreibt sinkende Margen und verändertes Kaufverhalten. Das ist relevant, weil solche saisonalen Märkte stark von Konsumlaune, Wetter und Kosten abhängig sind.",
+      "id": "news_4558758f-27d3-4295-b3ca-ab445f7b75c2",
+      "published": "2026-12-20T11:42:44.235000+01:00",
+      "question": "Im Dezember 2026 wurde über die Wirtschaftlichkeit von Weihnachtsmarktständen berichtet. Welche Entwicklung beschreibt die Meldung am treffendsten?",
+      "sourceTitle": "Lohnt sich der Weihnachtsmarkt-Stand noch?",
+      "topic": "Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html"
+    },
+    {
+      "answers": [
+        "Wie man Geschenke per Drohne auf Dächer abwirft.",
+        "Wie das typische fröhliche „Ho, Ho, Ho“ überzeugend klingt.",
+        "Wie man Rentierschlitten mit Solarstrom antreibt.",
+        "Wie man Weihnachtsmänner ausschließlich im Fernsehen spielt."
+      ],
+      "correctIndex": 1,
+      "event": "Weihnachtsmann-Schule in Michigan",
+      "eventDate": "",
+      "explanation": "Die Schule vermittelt nicht nur Kostümwissen, sondern auch Auftreten und Stimme, damit die Figur glaubwürdig wirkt. Das zeigt, wie stark Popkultur und kommerzielle Traditionen professionalisiert werden können.",
+      "id": "news_4e113bdd-2ad5-4230-bf11-ccbb0fdd92f5",
+      "published": "2026-12-20T13:38:56.771000+01:00",
+      "question": "In einer Meldung aus den USA wurde im Dezember 2026 über eine Schule für Weihnachtsmänner berichtet. Was wird dort nach Angaben der Schule unter anderem gelehrt?",
+      "sourceTitle": "Die Schule der Weihnachtsmänner",
+      "topic": "USA",
+      "url": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html"
+    },
+    {
+      "answers": [
+        "Dass ein Erdbeben die Explosionen ausgelöst hat.",
+        "Dass die Fabrik versehentlich mit Trinkwasser geflutet wurde.",
+        "Dass Russland hinter dem Vorfall stehen könnte.",
+        "Dass ein lokaler Wetterumschwung die Lagerhallen kollabieren ließ."
+      ],
+      "correctIndex": 2,
+      "event": "Explosionen in Serbien",
+      "eventDate": "",
+      "explanation": "Die Meldung beschreibt einen möglichen Sabotageverdacht gegen Russland. Solche Hinweise sind politisch brisant, weil sie industrielle Unfälle in einen sicherheitspolitischen Kontext rücken können.",
+      "id": "news_561c14d9-4084-4e90-a636-e3db1aa936ec",
+      "published": "2026-12-20T02:08:18.383000+01:00",
+      "question": "Nach Explosionen in einer Sprengstofffabrik in Serbien berichteten US-Geheimdienste im Dezember 2026 über einen möglichen Hintergrund. Was vermuteten sie laut Meldung?",
+      "sourceTitle": "Verdacht fällt auf Russland nach Explosionen in Serbien",
+      "topic": "Sicherheitslage in Serbien",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
+    },
+    {
+      "answers": [
+        "Kostenlose Bahnsteigeingänge ohne jede Kontrolle.",
+        "Neue Hochgeschwindigkeitszüge ausschließlich für Nachtfahrten.",
+        "Eine Pflicht zum Vorzeigen von Ausweisen am Bahnsteig.",
+        "Zugangsschranken, die nur mit gültigem Ticket passieren lassen."
+      ],
+      "correctIndex": 3,
+      "event": "Ticketschranken-Test an Bahnhöfen",
+      "eventDate": "",
+      "explanation": "Bilger will prüfen, ob Zugangsbeschränkungen wie in anderen europäischen Ländern die Sicherheit verbessern können. Die Idee ist relevant, weil sie den bisherigen deutschen Standard der Kontrolle erst im Zug verändern könnte.",
+      "id": "news_ac395fb0-b8cc-4773-9e5d-b32e250f9157",
+      "published": "2026-12-20T10:57:16.014000+01:00",
+      "question": "Im Dezember 2026 kündigte der Bundesverkehrsminister Tests an deutschen Bahnhöfen an. Was soll dabei ausprobiert werden?",
+      "sourceTitle": "Zugang zur Bahn mit Ticketschranke?",
+      "topic": "Bahnverkehr in Deutschland",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
+    },
+    {
+      "answers": [
+        "Eine mögliche Verantwortung des russischen Militärgeheimdiensts.",
+        "Eine technische Panne beim Export von Solarzellen.",
+        "Ein Streit zwischen zwei kommunalen Energieversorgern.",
+        "Ein Unfall während eines Feuerwerksfestivals."
+      ],
+      "correctIndex": 0,
+      "event": "Ermittlungen nach Explosion in Baric",
+      "eventDate": "",
+      "explanation": "Der Bericht verweist auf Hinweise, nach denen der russische Militärgeheimdienst hinter der Explosion stehen könnte. Zugleich betonen serbische Ermittler, dass sie die Ursache noch offen prüfen und andere Möglichkeiten nicht ausschließen.",
+      "id": "news_d5f8d712-cecf-4c9a-a646-7e1f38e2fe2b",
+      "published": "2026-12-20T18:01:32.792000+01:00",
+      "question": "Im Dezember 2026 geriet eine Explosion in einer serbischen Sprengstofffabrik in den Fokus internationaler Ermittlungen. Welche Rolle wird dabei nach US-Geheimdienthinweisen diskutiert?",
+      "sourceTitle": "Serbische Ermittler schweigen zur Rolle Russlands ",
+      "topic": "Russland und Sabotagevorwürfe",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html"
+    }
+  ],
+  "validFrom": "2026-12-21T00:00:00+01:00",
+  "validUntil": "2026-12-22T00:00:00+01:00"
+}
