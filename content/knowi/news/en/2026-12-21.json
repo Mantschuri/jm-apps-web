@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-21",
+  "items": [
+    {
+      "answerIds": [
+        "6012607b569243092ba7d02a838c2fce4c3c749eb631ecf8003fe5466a81ea28",
+        "47c25b47d4a90898f36866f4d6846a735abcae5bf729a074a67abbc2ec2f47ca",
+        "dacbcbb5ae72bf198b4f14df243d94696f02d3f4c1a3cb118751ea3aee119941",
+        "3d44ff8da9911cd61b235b7781bf060c86ba2772892df790cb2369e23676afa6"
+      ],
+      "answers": [
+        "The government announced it would move the capital from Tel Aviv to Haifa, which many opposed.",
+        "The government plans to replace all direct elections in parliament with a pure lottery system.",
+        "The government has closed the border with Jordan and thereby stopped foreign trade.",
+        "The government depends on Arab parties in parliament and is therefore criticised by opponents as too dependent."
+      ],
+      "correctAnswerId": "3d44ff8da9911cd61b235b7781bf060c86ba2772892df790cb2369e23676afa6",
+      "correctIndex": 3,
+      "event": "Protests against the Eisenkot government in Tel Aviv",
+      "eventDate": "",
+      "explanation": "The protests were aimed mainly at the political dependence of the minority government on Arab parties. This shows how fragile majorities can be in parliamentary systems and how quickly that can lead to political mobilisation.",
+      "id": "news_45508149-dcdf-48e7-a0b4-941ef052f9bd",
+      "locale": "en",
+      "published": "2026-12-20T03:36:21.143000+01:00",
+      "question": "In December 2026, thousands protested in Tel Aviv against Gadi Eisenkot’s new government. What was the main reason for the resistance to this minority government?",
+      "reviewHash": "576e246c8214037c72aad77e9d8a0977da71ea1d29f17ca666a1f931522a2ae7",
+      "sourceHash": "c478226ff0bcfcb8fd73200e51c7b528d40d6f96250f8c31c300e77815a20358",
+      "sourceTitle": "Proteste gegen Regierung von Eisenkot in Tel Aviv",
+      "topic": "Israeli politics",
+      "translationHash": "06386d4636cc38b05b1852c6dce287de7039ffd7795faa0f8a453e36999e9482",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
+    },
+    {
+      "answerIds": [
+        "6a7a948d7c14607dcb91235e5b6905f39ed9ee772dc5210680ae6d7b90cba681",
+        "9e4eec6e766c89477121e0efc9d50cacf1c6d1aab7418ec01938ade8197e70b2",
+        "57ef16955a75036d6f182eb5296c0e5910630ccf048f2096ad3ad3ff396de5a0",
+        "c0bc6aa670667d68568cde460db01624fa4150f6eb128d4b18691c280775f07d"
+      ],
+      "answers": [
+        "Whether an application to ban the AfD would have a chance of success before the Federal Constitutional Court.",
+        "Whether the AfD can automatically be excluded from seat allocation at the next Bundestag election.",
+        "Whether the party must be excluded from all state parliaments in advance.",
+        "Whether the AfD should in future be allowed to stand for elections only with a two-thirds majority."
+      ],
+      "correctAnswerId": "6a7a948d7c14607dcb91235e5b6905f39ed9ee772dc5210680ae6d7b90cba681",
+      "correctIndex": 0,
+      "event": "AfD ban review in the Bundesrat",
+      "eventDate": "",
+      "explanation": "The working group is to clarify in legal terms whether an application for a ban would have any prospect of success at all. This matters because banning a party in Germany faces high constitutional hurdles and must therefore be prepared carefully.",
+      "id": "news_550e5337-818f-40d8-9def-788774e105c5",
+      "locale": "en",
+      "published": "2026-12-20T12:36:08.421000+01:00",
+      "question": "In December 2026, Baden-Württemberg’s Minister-President Cem Özdemir called for a willingness to compromise when examining a possible AfD ban procedure. What is the newly planned working group supposed to examine in particular by 1 November 2027?",
+      "reviewHash": "26a35ff12591734326c6c507b9d81715186d27e7420446af050b0308984e832b",
+      "sourceHash": "6b8e41c31846bbcda69ff4cde3362d95653c9670eaa48dd1eb24b95a267ae375",
+      "sourceTitle": "Özdemir drängt auf Bund-Länder-Kooperation",
+      "topic": "Federal-state procedure",
+      "translationHash": "0d0a55c24fdbb8102b9870504230fe822b41bce55de916c934bc7c46898ad1b8",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
+    },
+    {
+      "answerIds": [
+        "c42bc844a503464cc01fefaeef3191106164a00cc754cd87b61f1e7a18e9f04f",
+        "73f197c1dca5302a53d3a79c0cb6220487e9e59446ca0e17afeff7c454a34ec3",
+        "975fe8467705dd5f924e3bb1da5739f52bb5972264b72422d621ddafd527cc7b",
+        "14834bb692f4eaf1891a8dd610e14db8bcc97c2d28c349efd9a3bf9ccb31b227"
+      ],
+      "answers": [
+        "It is a pipeline that transports natural gas directly from Crimea to Odesa.",
+        "It connects the Russian mainland with Crimea, which Russia annexed, and is also important for rail traffic.",
+        "It is a car ferry between Kyiv and Sevastopol that runs only in summer.",
+        "It is a tunnel under the Black Sea that connects Crimea with Turkey."
+      ],
+      "correctAnswerId": "73f197c1dca5302a53d3a79c0cb6220487e9e59446ca0e17afeff7c454a34ec3",
+      "correctIndex": 1,
+      "event": "New Ukrainian attack on the Crimean Bridge",
+      "eventDate": "",
+      "explanation": "The bridge is a central link between Russia and the annexed Crimea, so it has great military and symbolic importance. Attacks on it target not only infrastructure, but also Moscow’s logistics and prestige.",
+      "id": "news_052b9907-3bfb-4c9f-9fc6-402054a443f8",
+      "locale": "en",
+      "published": "2026-12-20T18:56:12.306000+01:00",
+      "question": "During a Ukrainian attack in December 2026, the Crimean Bridge was hit again. What function does this structure have, which has long been regarded as a prestige project?",
+      "reviewHash": "2954ba5579324f0608564e1b7c3d133ce5d03942cbf56172923f5e56e2ce2bcb",
+      "sourceHash": "e8144ff53166e5eaca454195b98db66d5218f32b0992bd7d38a21fe5874ecfbf",
+      "sourceTitle": "Neuer ukrainischer Angriff auf Krim-Brücke",
+      "topic": "War in Ukraine",
+      "translationHash": "61c7bdbb3f77558d525a52ae3c5681ca000ec3021be092d259b69d81bf7b5a42",
+      "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
+    },
+    {
+      "answerIds": [
+        "e245b7843a1edfa2f6cd9802486b27b630fc5eb5d06e92b2dd1c9e4ca73e3e4a",
+        "78adec24f286b5c359e4bc8bd8f387e3376035a2f13f60db817f79065f33c5c8",
+        "1f5b3a69b6adcc1f210404e9f528215b87b363e7099ed8f8b2ede9859cbdb6df",
+        "7fb6f8c29f312c6d677d2d3b26be5b6a7d80e5622cf610dfc3dbdfe9601a2c97"
+      ],
+      "answers": [
+        "It is demanding that Lebanon withdraw from the Arab League.",
+        "It is calling for the immediate dissolution of all Lebanese municipalities.",
+        "It wants to put pressure on the government of President Joseph Aoun.",
+        "It wants to move the country’s capital to Tripoli."
+      ],
+      "correctAnswerId": "1f5b3a69b6adcc1f210404e9f528215b87b363e7099ed8f8b2ede9859cbdb6df",
+      "correctIndex": 2,
+      "event": "Large Hezbollah protest in Beirut",
+      "eventDate": "",
+      "explanation": "Hezbollah uses the protests to put political pressure on the government. Such demonstrations show how closely security issues, claims to power and internal Lebanese conflicts are intertwined.",
+      "id": "news_720dd212-26b8-4464-b00d-8307d0dbe858",
+      "locale": "en",
+      "published": "2026-12-20T21:43:17.551000+01:00",
+      "question": "At a large Hezbollah rally in Beirut in December 2026, what political aim was the militia chiefly pursuing?",
+      "reviewHash": "46a8be8847ccc3ae609d96cd45123eb77ed4ef9eaf2d0ad5de8f61970cc79096",
+      "sourceHash": "b85d9e96a244772ee0d10029cf27b70642fb0a0f60ec7de6dee3df0853270e8c",
+      "sourceTitle": "Wofür die Hisbollah im Libanon protestiert",
+      "topic": "Lebanon",
+      "translationHash": "8a54d12ff24f6dbcc449395858ebd569d2ede63ed724adbd6128c92d72597977",
+      "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"
+    },
+    {
+      "answerIds": [
+        "d25c467c5963d688b213eb1b28d111d81b239782a2e1c8e63d4dd7d68eed0593",
+        "9e3abfad85fce13c8cfc95e38b1dc0f1daeacc1e8d961d95f8b89758a3047647",
+        "63d9b5e8c51f59af3e7ab4cfda6f20b71e325871975e7b3d8ef49017adb8ecba",
+        "e22716c74c316d7279abf5c10229a92b9facca840a68498e142ba3c83daac255"
+      ],
+      "answers": [
+        "As early as 27 December 2026.",
+        "Only at Easter 2027.",
+        "After the summer solstice in 2027.",
+        "On 4 January 2027."
+      ],
+      "correctAnswerId": "e22716c74c316d7279abf5c10229a92b9facca840a68498e142ba3c83daac255",
+      "correctIndex": 3,
+      "event": "Winter break at the Bergen town museum",
+      "eventDate": "",
+      "explanation": "The museum closes over the holidays and resumes operations in the new year. Such breaks are common for cultural institutions because they adjust staff, exhibitions and opening hours to the season.",
+      "id": "news_1f3cad38-7356-4855-baef-2f48f720c37f",
+      "locale": "en",
+      "published": "2026-12-20T09:42:58.366000+01:00",
+      "question": "At the end of December 2026, several institutions on Rügen went into their winter break. When will the Bergen town museum reopen, according to the report?",
+      "reviewHash": "0d881b26330d2936b1e4387224d9dd97ca51fe4f4b2c85a81ea436430163be0a",
+      "sourceHash": "0cbd87933c912d2e79328c07a0b445c0e1fdf62811898a8b63aa1c1a5bd8dda3",
+      "sourceTitle": "Von Anklam bis Sellin: Weihnachtsmärkte und Ausstellungen",
+      "topic": "Museum operations",
+      "translationHash": "68eddd05dec430d0cb3432408d8e2fb2d87ed7867976dca9ef54deebb3f83f48",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/von-anklam-bis-sellin-weihnachtsmaerkte-und-ausstellungen,mvregiogreifswald-6946.html"
+    },
+    {
+      "answerIds": [
+        "be845f8fda61226cd1ca42ac9d424b3c17a6e47abbbf648511c54fd6cb67ca7d",
+        "1e1e01af0fd08e0ea329c1199deda93cf4a9ed2c6521837e37d674518fcba678",
+        "c2b09c3b6b6908b21975ffad5eb4fe2b0466aabb691cdb2a4638c95f3898b957",
+        "cba3a92f438bf8f9ff0b31c552005cc1689b372e08a0fdc9db46c0552fe41bd2"
+      ],
+      "answers": [
+        "Profits are shrinking because many visitors are spending more cautiously.",
+        "The stalls are benefiting from dramatically lower purchase prices for mulled wine and gingerbread.",
+        "Christmas markets are now fully state-funded and therefore free of charge.",
+        "The sector is making higher profits because the weather replaces every expense."
+      ],
+      "correctAnswerId": "be845f8fda61226cd1ca42ac9d424b3c17a6e47abbbf648511c54fd6cb67ca7d",
+      "correctIndex": 0,
+      "event": "Profitability of Christmas market stalls",
+      "eventDate": "",
+      "explanation": "The report describes shrinking margins and changing buying habits. That matters because such seasonal markets depend heavily on consumer mood, weather and costs.",
+      "id": "news_4558758f-27d3-4295-b3ca-ab445f7b75c2",
+      "locale": "en",
+      "published": "2026-12-20T11:42:44.235000+01:00",
+      "question": "In December 2026, a report was published on the profitability of Christmas market stalls. Which development does the report describe most accurately?",
+      "reviewHash": "1b9d5ac2ab086ccfc1f79f71e17360fc3f690e6fc49886ec1408ae61f4c4bd19",
+      "sourceHash": "4d5b1080d8c8b5e07e28a9f4b9ff92815aa18734038cbec2d9b78d220f1509fe",
+      "sourceTitle": "Lohnt sich der Weihnachtsmarkt-Stand noch?",
+      "topic": "Economy",
+      "translationHash": "ad0916a36acd924458b26315ca2ff72d5eec984575cf882214d8892a7b939d29",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html"
+    },
+    {
+      "answerIds": [
+        "7ca261ab08f464ca552fa21b2a2967eff0a400d58c8e3b8545c02117d264ce43",
+        "3383a0e9037c453c0ec6f73f719feaaf99de734d53ea2a09506ec4fe950fe209",
+        "cdf82106b59a5c00742346a1b341569dd4cf814c95e08743e926ca70bd77ecc3",
+        "47a07ff59125430c42aa9b71f3aa9db03482de3399852c3d5436beb2d5b4fd9b"
+      ],
+      "answers": [
+        "How to drop presents onto roofs by drone.",
+        "How to make the typical cheerful “Ho, Ho, Ho” sound convincing.",
+        "How to power reindeer sleighs with solar energy.",
+        "How to play Santa Clauses only on television."
+      ],
+      "correctAnswerId": "3383a0e9037c453c0ec6f73f719feaaf99de734d53ea2a09506ec4fe950fe209",
+      "correctIndex": 1,
+      "event": "Santa Claus school in Michigan",
+      "eventDate": "",
+      "explanation": "The school teaches not only costume knowledge, but also presence and voice so that the character comes across convincingly. This shows how strongly pop culture and commercial tradition can be professionalised.",
+      "id": "news_4e113bdd-2ad5-4230-bf11-ccbb0fdd92f5",
+      "locale": "en",
+      "published": "2026-12-20T13:38:56.771000+01:00",
+      "question": "In a report from the United States in December 2026, a school for Santas was mentioned. What, according to the school, is taught there among other things?",
+      "reviewHash": "4dbd6c2974bfea2048112fc23951a0b79acb10152ae521e9f325e3ed6f12c684",
+      "sourceHash": "4508fff1a4d86982f2f3b23ebbaa027b76d398dfcf49011f065e7cab21697ba4",
+      "sourceTitle": "Die Schule der Weihnachtsmänner",
+      "topic": "USA",
+      "translationHash": "1eb83fd7fd32c7f4e0dd041b475c030e80a8c88ec8e5d21714da2a007e21f61b",
+      "url": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html"
+    },
+    {
+      "answerIds": [
+        "712b076a478a54c5578b6202205507f4203a4004e9d7aa480b987c9fc901dd2c",
+        "7c4c59170994c9c7405430e87caa9d02bdb89a2970c452d57111aa0a55d96e32",
+        "fdffce931485c9613ab89e8c507ea1d66e59543504844f52027947807c8bfa80",
+        "f02f52d809954bf3a0e3c51156b342faa1be4b269074b617c02fd61c1808db92"
+      ],
+      "answers": [
+        "That an earthquake triggered the explosions.",
+        "That the factory was accidentally flooded with drinking water.",
+        "That Russia could be behind the incident.",
+        "That a local change in weather caused the warehouses to collapse."
+      ],
+      "correctAnswerId": "fdffce931485c9613ab89e8c507ea1d66e59543504844f52027947807c8bfa80",
+      "correctIndex": 2,
+      "event": "Explosions in Serbia",
+      "eventDate": "",
+      "explanation": "The report describes a possible suspicion of sabotage by Russia. Such hints are politically sensitive because they can place industrial accidents in a security-policy context.",
+      "id": "news_561c14d9-4084-4e90-a636-e3db1aa936ec",
+      "locale": "en",
+      "published": "2026-12-20T02:08:18.383000+01:00",
+      "question": "After explosions at an explosives factory in Serbia, US intelligence services reported in December 2026 about a possible background. What did they suspect, according to the report?",
+      "reviewHash": "505f40e4b2f24c50c2820e4bade56e9db8a245bbddf5471a71af42da7b455849",
+      "sourceHash": "f2c42b9c693bb2f31cb24cc47d7676d50d4889f70e333e27c4255c94f9bc1dce",
+      "sourceTitle": "Verdacht fällt auf Russland nach Explosionen in Serbien",
+      "topic": "Security situation in Serbia",
+      "translationHash": "ae2ee5ddca3d194774a40ccef92afc689fb6385ca58da272bf3d2a3c67049b9a",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
+    },
+    {
+      "answerIds": [
+        "26ec530a080838c5645bcfbcd13646fc82c9495fdde02df37a8521f1726efe60",
+        "24e61c55d63021c5694a50b9f1c2478a4217eb91077783ea3bd05bda1c7d583d",
+        "41bb34e0ed728fa4fd179058a7cc12d0b307fba27fd5160a9b1b36816fd53659",
+        "f87208788d1161c0c38772ad6082a17f870163b7b0f541d94396c0317b4ab4f3"
+      ],
+      "answers": [
+        "Free platform access with no checks at all.",
+        "New high-speed trains exclusively for night journeys.",
+        "A requirement to show ID on the platform.",
+        "Access barriers that only allow entry with a valid ticket."
+      ],
+      "correctAnswerId": "f87208788d1161c0c38772ad6082a17f870163b7b0f541d94396c0317b4ab4f3",
+      "correctIndex": 3,
+      "event": "Ticket barrier test at railway stations",
+      "eventDate": "",
+      "explanation": "Bilger wants to test whether access restrictions like those in other European countries can improve security. The idea is relevant because it could change the current German standard of checking only on the train.",
+      "id": "news_ac395fb0-b8cc-4773-9e5d-b32e250f9157",
+      "locale": "en",
+      "published": "2026-12-20T10:57:16.014000+01:00",
+      "question": "In December 2026, the Federal Transport Minister announced tests at German railway stations. What is to be tried there?",
+      "reviewHash": "84242632bcba64218c741aa43eff10631a5699840ad2035fb15b38f718565cfd",
+      "sourceHash": "7a3da0909e4bf38d60b36e52ec2070cfb23c5ff23a8eae235e65eef38781cc40",
+      "sourceTitle": "Zugang zur Bahn mit Ticketschranke?",
+      "topic": "Rail transport in Germany",
+      "translationHash": "05070f2450423349d39be18d611d0db1aac9b4df6267b293880f7d232bbc5794",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
+    },
+    {
+      "answerIds": [
+        "194c298a29f815365668f83d32603f3986f892ca12c69f1af46460b777a9a0e6",
+        "c6ceaa732f06001341055a1617b54fa468c679bf233f46dfdaad859383c60a9c",
+        "11fb541d066ea2b3f5946bede9476c8b1df50f2b6f0758c6ceb0e45ef034ce55",
+        "b077a10711891fc935d5b628e5009f8813859ec56d63f8c2628ede50bf382555"
+      ],
+      "answers": [
+        "A possible responsibility of the Russian military intelligence service.",
+        "A technical fault during the export of solar cells.",
+        "A dispute between two municipal energy suppliers.",
+        "An accident during a fireworks festival."
+      ],
+      "correctAnswerId": "194c298a29f815365668f83d32603f3986f892ca12c69f1af46460b777a9a0e6",
+      "correctIndex": 0,
+      "event": "Investigation after explosion in Baric",
+      "eventDate": "",
+      "explanation": "The report refers to indications that the Russian military intelligence service could be behind the explosion. At the same time, Serbian investigators stress that they are still openly examining the cause and are not ruling out other possibilities.",
+      "id": "news_d5f8d712-cecf-4c9a-a646-7e1f38e2fe2b",
+      "locale": "en",
+      "published": "2026-12-20T18:01:32.792000+01:00",
+      "question": "In December 2026, an explosion at a Serbian explosives factory came into the focus of international investigations. What role is being discussed on the basis of US intelligence hints?",
+      "reviewHash": "eba94d378d8fb37cb92c71e4e9e515c17c3acc78c27f63a0ca1e93b96bc0e2aa",
+      "sourceHash": "05e4d2bc84f057ad090d7105017841398ce011ab737e33c556adfa72d53f1b04",
+      "sourceTitle": "Serbische Ermittler schweigen zur Rolle Russlands ",
+      "topic": "Russia and sabotage allegations",
+      "translationHash": "0db6a2620eed1792880b3423c21aa5384d87b2127ba018c083e6a9ff9729711e",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html"
+    }
+  ],
+  "locale": "en",
+  "sourceRelease": "cd4243d6ce7be4e05548602160d400dbb5ec3013824872643d6a4da2b6d108a6",
+  "validFrom": "2026-12-21T00:00:00+01:00",
+  "validUntil": "2026-12-22T00:00:00+01:00"
+}
