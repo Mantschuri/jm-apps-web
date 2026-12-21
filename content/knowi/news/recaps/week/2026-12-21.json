@@ -1,7 +1,26 @@
 {
-  "available": 10,
-  "editions": 1,
+  "available": 20,
+  "editions": 2,
   "items": [
+    {
+      "answers": [
+        "Kakaobäume werden durch wärmere Temperaturen grundsätzlich ertragreicher und widerstandsfähiger.",
+        "Kakaobäume in Plantagen sind nur begrenzt an den Klimawandel anpassbar und werden dadurch anfälliger für Krankheiten.",
+        "Der Klimawandel verbessert vor allem in Plantagen die genetische Vielfalt der Kakaopflanzen.",
+        "Die Schokoladenproduktion ist unabhängig von Wetterveränderungen, weil Kakao überall gleich wächst."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-22",
+      "event": "Kakaostudie aus Göttingen",
+      "eventDate": "",
+      "explanation": "Die Studie ordnet ein, warum Kakaoanbau in Plantagen unter veränderten Wetterbedingungen besonders verwundbar ist. Relevant ist das, weil die Anpassungsfähigkeit von Nutzpflanzen über Ernten, Preise und die Versorgung mit Schokolade mitentscheidet.",
+      "id": "news_7b5ae63a-6a7f-4ca5-9292-a8922ed70693",
+      "published": "2026-12-21T14:40:25.669000+01:00",
+      "question": "Was zeigte die internationale Studie der Universität Göttingen vom Dezember 2026 zur Zukunft der Schokoladenproduktion?",
+      "sourceTitle": "Studie aus Göttingen: Klimawandel gefährdet Schokoladenproduktion",
+      "topic": "Klimawandel und Landwirtschaft",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/studie-aus-goettingen-klimawandel-gefaehrdet-schokoladenproduktion,aktuellbraunschweig-4610.html"
+    },
     {
       "answers": [
         "Sie fordert den Austritt des Libanon aus der Arabischen Liga.",
@@ -20,6 +39,25 @@
       "sourceTitle": "Wofür die Hisbollah im Libanon protestiert",
       "topic": "Libanon",
       "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"
+    },
+    {
+      "answers": [
+        "Eine gemeinsame Bund-Länder-Arbeitsgruppe soll die Erfolgschancen eines Verbotsverfahrens ausloten.",
+        "Die AfD wurde sofort verboten und aus allen Parlamenten ausgeschlossen.",
+        "Der Bundesrat erklärte das Thema für erledigt und lehnte jede Prüfung ab.",
+        "Eine Volksabstimmung über die Parteizulassung wurde angesetzt."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-22",
+      "event": "Bundesrat will AfD-Verbotsprüfung prüfen",
+      "eventDate": "",
+      "explanation": "Der Bundesrat will zunächst juristisch prüfen lassen, ob ein Verbotsverfahren Aussicht auf Erfolg hätte. Das ist wichtig, weil ein Parteiverbot in Deutschland sehr hohe rechtliche Hürden hat.",
+      "id": "news_0a0c27ed-2578-4ea1-93b3-d82218d67293",
+      "published": "2026-12-21T17:53:50.528000+01:00",
+      "question": "Was hat der Bundesrat im Dezember 2026 im Umgang mit der AfD beschlossen?",
+      "sourceTitle": "Dobrindt bremst Länderinitiative aus - und jetzt?",
+      "topic": "Parteien und Verfassungsrecht",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html"
     },
     {
       "answers": [
@@ -42,22 +80,22 @@
     },
     {
       "answers": [
-        "Dass ein Erdbeben die Explosionen ausgelöst hat.",
-        "Dass die Fabrik versehentlich mit Trinkwasser geflutet wurde.",
-        "Dass Russland hinter dem Vorfall stehen könnte.",
-        "Dass ein lokaler Wetterumschwung die Lagerhallen kollabieren ließ."
+        "Papst Franziskus hielt dort persönlich eine internationale Weihnachtsmesse ab.",
+        "Christliche Gemeinden mussten Gaza wegen eines Evakuierungsbefehls vollständig verlassen.",
+        "Der Lateinische Patriarch von Jerusalem besuchte die christliche Gemeinde in Gaza-Stadt.",
+        "Der Besuch fand in einer neuen Pilgerstätte außerhalb des Gazastreifens statt."
       ],
       "correctIndex": 2,
-      "editionDate": "2026-12-21",
-      "event": "Explosionen in Serbien",
+      "editionDate": "2026-12-22",
+      "event": "Weihnachten in Gaza",
       "eventDate": "",
-      "explanation": "Die Meldung beschreibt einen möglichen Sabotageverdacht gegen Russland. Solche Hinweise sind politisch brisant, weil sie industrielle Unfälle in einen sicherheitspolitischen Kontext rücken können.",
-      "id": "news_561c14d9-4084-4e90-a636-e3db1aa936ec",
-      "published": "2026-12-20T02:08:18.383000+01:00",
-      "question": "Nach Explosionen in einer Sprengstofffabrik in Serbien berichteten US-Geheimdienste im Dezember 2026 über einen möglichen Hintergrund. Was vermuteten sie laut Meldung?",
-      "sourceTitle": "Verdacht fällt auf Russland nach Explosionen in Serbien",
-      "topic": "Sicherheitslage in Serbien",
-      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
+      "explanation": "Der Besuch des höchsten katholischen Vertreters im Heiligen Land sollte der kleinen christlichen Gemeinde in Gaza unter Kriegsbedingungen Nähe und Rückhalt zeigen. Das ist relevant, weil religiöse Besuche in Konfliktgebieten oft auch ein politisches und humanitäres Signal senden.",
+      "id": "news_7bb1e647-90fe-45b6-9022-d6783e595b76",
+      "published": "2026-12-21T20:20:02.379000+01:00",
+      "question": "Welches Zeichen der Solidarität prägte den Weihnachtsbesuch im Gazastreifen im Dezember 2026?",
+      "sourceTitle": "Ein Fest zwischen Trauer und Würde",
+      "topic": "Religion und Krieg",
+      "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html"
     },
     {
       "answers": [
@@ -80,6 +118,63 @@
     },
     {
       "answers": [
+        "Ein Forschungszentrum für die Rückkehr klassischer Telefonleitungen in den ganzen Freistaat.",
+        "Ein großes neues Rechenzentrum für Künstliche Intelligenz mit dem Ziel einer KI-Gigafactory.",
+        "Ein europaweites Museum für die Geschichte des Internets mit Standort Schweinfurt.",
+        "Ein Logistikzentrum für den Versand von Smartphones an deutsche Haushalte."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-22",
+      "event": "Telekom plant KI-Gigafactory",
+      "eventDate": "",
+      "explanation": "Die Telekom will in Bayern ein besonders großes Rechenzentrum für KI aufbauen. Solche Anlagen sind wichtig, weil sie die Rechenleistung für moderne Anwendungen bereitstellen und als Teil der digitalen Infrastruktur gelten.",
+      "id": "news_c4b39bd8-c1ed-4bb1-af0e-a22c573ea842",
+      "published": "2026-12-21T14:45:06.330000+01:00",
+      "question": "Was ist im Dezember 2026 in Schweinfurt von der Deutschen Telekom gemeinsam mit Bayern angekündigt worden?",
+      "sourceTitle": "Telekom plant riesiges KI-Rechenzentrum",
+      "topic": "Digitale Infrastruktur",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html"
+    },
+    {
+      "answers": [
+        "Dass ein Erdbeben die Explosionen ausgelöst hat.",
+        "Dass die Fabrik versehentlich mit Trinkwasser geflutet wurde.",
+        "Dass Russland hinter dem Vorfall stehen könnte.",
+        "Dass ein lokaler Wetterumschwung die Lagerhallen kollabieren ließ."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-21",
+      "event": "Explosionen in Serbien",
+      "eventDate": "",
+      "explanation": "Die Meldung beschreibt einen möglichen Sabotageverdacht gegen Russland. Solche Hinweise sind politisch brisant, weil sie industrielle Unfälle in einen sicherheitspolitischen Kontext rücken können.",
+      "id": "news_561c14d9-4084-4e90-a636-e3db1aa936ec",
+      "published": "2026-12-20T02:08:18.383000+01:00",
+      "question": "Nach Explosionen in einer Sprengstofffabrik in Serbien berichteten US-Geheimdienste im Dezember 2026 über einen möglichen Hintergrund. Was vermuteten sie laut Meldung?",
+      "sourceTitle": "Verdacht fällt auf Russland nach Explosionen in Serbien",
+      "topic": "Sicherheitslage in Serbien",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
+    },
+    {
+      "answers": [
+        "Für eine Hilfsorganisation zur Versorgung ukrainischer Flüchtlinge.",
+        "Für die Sicherung polnischer Eisenbahnstrecken vor Sabotage.",
+        "Für ein internationales Austauschprogramm der EU.",
+        "Für geplante Brandanschläge im Auftrag des russischen Militärs."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-22",
+      "event": "Mehrere mutmaßliche Agenten in Polen gefasst",
+      "eventDate": "",
+      "explanation": "Laut den Ermittlern sollten die Verdächtigen Anschläge und Brandstiftungen im Umfeld des Kriegs gegen die Ukraine vorbereiten. Der Fall zeigt, wie wichtig Nachrichtendienste und Strafverfolgung bei verdeckter Sabotage sind.",
+      "id": "news_07843027-35ce-460e-81ec-8c109c054266",
+      "published": "2026-12-21T14:45:29.620000+01:00",
+      "question": "Wofür sollen die in Polen festgenommenen mutmaßlichen Agenten Ende 2026 gearbeitet haben?",
+      "sourceTitle": "Mehrere mutmaßliche Agenten in Polen gefasst",
+      "topic": "Spionage und Sabotage",
+      "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html"
+    },
+    {
+      "answers": [
         "Kostenlose Bahnsteigeingänge ohne jede Kontrolle.",
         "Neue Hochgeschwindigkeitszüge ausschließlich für Nachtfahrten.",
         "Eine Pflicht zum Vorzeigen von Ausweisen am Bahnsteig.",
@@ -96,28 +191,9 @@
       "sourceTitle": "Zugang zur Bahn mit Ticketschranke?",
       "topic": "Bahnverkehr in Deutschland",
       "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
-    },
-    {
-      "answers": [
-        "Ob ein Antrag auf ein Verbot der AfD vor dem Bundesverfassungsgericht Erfolgschancen hätte.",
-        "Ob die AfD bei der nächsten Bundestagswahl automatisch von der Sitzverteilung ausgeschlossen werden kann.",
-        "Ob die Partei schon vorab aus allen Landtagen ausgeschlossen werden muss.",
-        "Ob die AfD künftig nur noch mit Zweidrittelmehrheit zu Wahlen zugelassen werden darf."
-      ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-21",
-      "event": "AfD-Verbotsprüfung im Bundesrat",
-      "eventDate": "",
-      "explanation": "Die Arbeitsgruppe soll rechtlich klären, ob ein Verbotsantrag überhaupt Aussicht auf Erfolg hätte. Das ist relevant, weil ein Parteiverbot in Deutschland hohe verfassungsrechtliche Hürden hat und deshalb sorgfältig vorbereitet werden muss.",
-      "id": "news_550e5337-818f-40d8-9def-788774e105c5",
-      "published": "2026-12-20T12:36:08.421000+01:00",
-      "question": "Im Dezember 2026 forderte Baden-Württembergs Ministerpräsident Cem Özdemir Kompromissbereitschaft bei der Prüfung eines möglichen AfD-Verbotsverfahrens. Worum soll die neu vorgesehene Arbeitsgruppe bis zum 1. November 2027 vor allem prüfen?",
-      "sourceTitle": "Özdemir drängt auf Bund-Länder-Kooperation",
-      "topic": "Bund-Länder-Verfahren",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
     }
   ],
   "period": "week",
   "start": "2026-12-21",
-  "through": "2026-12-21"
+  "through": "2026-12-22"
 }

@@ -107,6 +107,33 @@
       "subtopic": "everyday_culture",
       "topic": "USA",
       "url": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html"
+    },
+    {
+      "answers": [
+        "Papst Franziskus",
+        "Der Lateinische Patriarch von Jerusalem",
+        "Der griechisch-orthodoxe Patriarch von Jerusalem",
+        "Der Emir von Katar"
+      ],
+      "aspect": "solidarity_visit",
+      "canonicalId": "knowi_news_7eed2fe3_7d5b_529c_b444_d0f857b3a5f4",
+      "category": "culture",
+      "correctIndex": 1,
+      "difficulty": "easy",
+      "editionDate": "2026-12-22",
+      "event": "Weihnachten in Gaza",
+      "eventDate": "",
+      "explanation": "Im Text heißt es, dass der Lateinische Patriarch von Jerusalem, Kardinal Pierbattista Pizzaballa, kurz vor Weihnachten die Gemeinde in Gaza-Stadt besuchte. Das war als Zeichen der Solidarität gemeint.",
+      "family": "religious_traditions",
+      "id": "news_7eed2fe3-7d5b-529c-b444-d0f857b3a5f4",
+      "newsOrigin": "news_7bb1e647-90fe-45b6-9022-d6783e595b76",
+      "published": "2026-12-21T20:20:02.379000+01:00",
+      "question": "Wer besuchte zu Weihnachten 2026 die christliche Gemeinde in Gaza-Stadt?",
+      "sourceTitle": "Ein Fest zwischen Trauer und Würde",
+      "subject": "latin_patriarch_of_jerusalem",
+      "subtopic": "religion_mythology",
+      "topic": "Religion und Krieg",
+      "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html"
     }
   ]
 }

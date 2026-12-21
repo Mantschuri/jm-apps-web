@@ -134,6 +134,60 @@
       "subtopic": "contemporary",
       "topic": "Gesellschaft und Protest",
       "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html"
+    },
+    {
+      "answers": [
+        "Weil neue Gutachten Zweifel am alleinigen Schützen weckten",
+        "Weil Dink 2026 erneut öffentlich auftrat",
+        "Weil das Gericht den Täter freisprach",
+        "Weil ein neues Mediengesetz den Fall neu verhandeln ließ"
+      ],
+      "aspect": "reason_for_new_investigation",
+      "canonicalId": "knowi_news_64250a78_2298_524b_b579_13bc139bfcad",
+      "category": "history",
+      "correctIndex": 0,
+      "difficulty": "medium",
+      "editionDate": "2026-12-22",
+      "event": "Neue Ermittlungen im Fall Hrant Dink",
+      "eventDate": "2007-01-19",
+      "explanation": "Laut Text führten zwei neue Gutachten dazu, dass Zweifel aufkamen, ob der verurteilte Mörder der alleinige Schütze war.",
+      "family": "historical_connections",
+      "id": "news_64250a78-2298-524b-b579-13bc139bfcad",
+      "newsOrigin": "news_6790e09d-2db2-4d58-9216-4986afa3a390",
+      "published": "2026-12-21T16:01:49.790000+01:00",
+      "question": "Warum nahm die Istanbuler Staatsanwaltschaft 2026 neue Ermittlungen im Fall Hrant Dink auf?",
+      "sourceTitle": "Neue Ermittlungen zu Mord an Journalist Hrant Dink",
+      "subject": "hrant_dink_case",
+      "subtopic": "contemporary",
+      "topic": "Justiz und Aufarbeitung",
+      "url": "https://www.tagesschau.de/ausland/europa/mord-dink-ermittlungen-100.html"
+    },
+    {
+      "answers": [
+        "Die Erfolgschancen eines Verbotsverfahrens",
+        "Ein sofortiges Verbot der AfD",
+        "Eine Volksabstimmung über die AfD",
+        "Den Austritt der AfD aus allen Parlamenten"
+      ],
+      "aspect": "federal_council_review",
+      "canonicalId": "knowi_news_1462edd8_ecc3_5dd9_a708_4a89c1e3e808",
+      "category": "history",
+      "correctIndex": 0,
+      "difficulty": "medium",
+      "editionDate": "2026-12-22",
+      "event": "Bundesrat will AfD-Verbotsprüfung prüfen",
+      "eventDate": "",
+      "explanation": "Der Bundesrat wollte zunächst juristisch prüfen lassen, ob ein AfD-Verbotsverfahren Aussicht auf Erfolg hätte. Ein sofortiges Verbot oder eine Volksabstimmung wurde nicht beschlossen.",
+      "family": "political_revolutions",
+      "id": "news_1462edd8-ecc3-5dd9-a708-4a89c1e3e808",
+      "newsOrigin": "news_0a0c27ed-2578-4ea1-93b3-d82218d67293",
+      "published": "2026-12-21T17:53:50.528000+01:00",
+      "question": "Was ließ der Bundesrat zur AfD-Verbotsfrage prüfen?",
+      "sourceTitle": "Dobrindt bremst Länderinitiative aus - und jetzt?",
+      "subject": "party_ban_procedure",
+      "subtopic": "contemporary",
+      "topic": "Parteien und Verfassungsrecht",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html"
     }
   ]
 }

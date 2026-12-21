@@ -1,187 +1,187 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
     {
       "answers": [
-        "Die Regierung hat angekündigt, die Hauptstadt von Tel Aviv nach Haifa zu verlegen, was viele ablehnen.",
-        "Die Regierung plant, alle Direktwahlen im Parlament durch ein reines Losverfahren zu ersetzen.",
-        "Die Regierung hat die Grenzen zu Jordanien geschlossen und damit den Außenhandel gestoppt.",
-        "Die Regierung ist auf arabische Parteien im Parlament angewiesen und wird deshalb von Gegnern als zu abhängig kritisiert."
-      ],
-      "correctIndex": 3,
-      "event": "Proteste gegen Eisenkot-Regierung in Tel Aviv",
-      "eventDate": "",
-      "explanation": "Die Proteste richteten sich vor allem gegen die politische Abhängigkeit der Minderheitsregierung von arabischen Parteien. Das zeigt, wie fragil Mehrheiten in parlamentarischen Systemen sein können und wie schnell daraus politische Mobilisierung entsteht.",
-      "id": "news_45508149-dcdf-48e7-a0b4-941ef052f9bd",
-      "published": "2026-12-20T03:36:21.143000+01:00",
-      "question": "Im Dezember 2026 protestierten in Tel Aviv Tausende gegen die neue Regierung von Gadi Eisenkot. Was war der zentrale Grund für den Widerstand gegen diese Minderheitsregierung?",
-      "sourceTitle": "Proteste gegen Regierung von Eisenkot in Tel Aviv",
-      "topic": "Israelische Politik",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
-    },
-    {
-      "answers": [
-        "Ob ein Antrag auf ein Verbot der AfD vor dem Bundesverfassungsgericht Erfolgschancen hätte.",
-        "Ob die AfD bei der nächsten Bundestagswahl automatisch von der Sitzverteilung ausgeschlossen werden kann.",
-        "Ob die Partei schon vorab aus allen Landtagen ausgeschlossen werden muss.",
-        "Ob die AfD künftig nur noch mit Zweidrittelmehrheit zu Wahlen zugelassen werden darf."
+        "E-Busse im öffentlichen Nahverkehr bei der Förderung bevorzugen.",
+        "Vor allem neue Dieselbusse günstiger finanzieren als andere Fahrzeuge.",
+        "Den Verkehr aus den Klimazielen ausklammern und später behandeln.",
+        "Nur den Fernverkehr fördern, während der Nahverkehr unverändert bleibt."
       ],
       "correctIndex": 0,
-      "event": "AfD-Verbotsprüfung im Bundesrat",
+      "event": "Klimarat Niedersachsen legt Empfehlungen vor",
       "eventDate": "",
-      "explanation": "Die Arbeitsgruppe soll rechtlich klären, ob ein Verbotsantrag überhaupt Aussicht auf Erfolg hätte. Das ist relevant, weil ein Parteiverbot in Deutschland hohe verfassungsrechtliche Hürden hat und deshalb sorgfältig vorbereitet werden muss.",
-      "id": "news_550e5337-818f-40d8-9def-788774e105c5",
-      "published": "2026-12-20T12:36:08.421000+01:00",
-      "question": "Im Dezember 2026 forderte Baden-Württembergs Ministerpräsident Cem Özdemir Kompromissbereitschaft bei der Prüfung eines möglichen AfD-Verbotsverfahrens. Worum soll die neu vorgesehene Arbeitsgruppe bis zum 1. November 2027 vor allem prüfen?",
-      "sourceTitle": "Özdemir drängt auf Bund-Länder-Kooperation",
-      "topic": "Bund-Länder-Verfahren",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
+      "explanation": "Der Klimarat sieht im ÖPNV mit E-Bussen einen Hebel für weniger Emissionen. Solche Empfehlungen sind relevant, weil sie zeigen, wo Landespolitik konkrete CO2-Einsparungen organisieren kann.",
+      "id": "news_20d298f6-b34c-41a4-a0e7-3af49a2e8dba",
+      "published": "2026-12-21T21:23:19.419000+01:00",
+      "question": "Was empfiehlt der niedersächsische Klimarat im Dezember 2026 für den Verkehr besonders, um die Klimaziele bis 2030 besser zu erreichen?",
+      "sourceTitle": "Mehr E-Busse und Solar im Moor: Klimarat stellt erste Ergebnisse vor",
+      "topic": "Klimaschutzstrategie",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/mehr-e-busse-und-solar-im-moor-klimarat-stellt-erste-ergebnisse-vor,klimarat-104.html"
     },
     {
       "answers": [
-        "Es ist eine Pipeline, die Erdgas direkt von der Krim nach Odessa transportiert.",
-        "Es verbindet das russische Festland mit der von Russland annektierten Krim und ist auch für den Eisenbahnverkehr wichtig.",
-        "Es ist eine Autofähre zwischen Kiew und Sewastopol, die nur im Sommer fährt.",
-        "Es ist ein Tunnel unter dem Schwarzen Meer, der die Krim mit der Türkei verbindet."
+        "Weil der Journalist 2026 erneut öffentlich aufgetreten sein soll.",
+        "Weil neue Gutachten Zweifel an der Rolle des verurteilten Schützen wecken.",
+        "Weil das Gericht die Tat komplett aufgehoben und freigesprochen hat.",
+        "Weil der Fall nach einem neuen Mediengesetz automatisch neu verhandelt werden musste."
       ],
       "correctIndex": 1,
-      "event": "Neuer ukrainischer Angriff auf die Krim-Brücke",
-      "eventDate": "",
-      "explanation": "Die Brücke ist eine zentrale Verbindung zwischen Russland und der annektierten Krim, deshalb hat sie große militärische und symbolische Bedeutung. Angriffe darauf zielen nicht nur auf Infrastruktur, sondern auch auf die Logistik und das Prestige Moskaus.",
-      "id": "news_052b9907-3bfb-4c9f-9fc6-402054a443f8",
-      "published": "2026-12-20T18:56:12.306000+01:00",
-      "question": "Bei einem ukrainischen Angriff im Dezember 2026 wurde erneut die Krim-Brücke getroffen. Welche Funktion hat dieses Bauwerk, das seit Jahren als Prestigeprojekt gilt?",
-      "sourceTitle": "Neuer ukrainischer Angriff auf Krim-Brücke",
-      "topic": "Krieg in der Ukraine",
-      "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
+      "event": "Neue Ermittlungen im Fall Hrant Dink",
+      "eventDate": "2007-01-19",
+      "explanation": "Neue fachliche Gutachten können alte Strafurteile infrage stellen, wenn sie Zweifel an der bisherigen Täterschaft wecken. Der Fall bleibt wichtig, weil er auch die Aufarbeitung politisch motivierter Gewalt in der Türkei berührt.",
+      "id": "news_6790e09d-2db2-4d58-9216-4986afa3a390",
+      "published": "2026-12-21T16:01:49.790000+01:00",
+      "question": "Warum hat die Istanbuler Staatsanwaltschaft im Dezember 2026 neue Ermittlungen zum Mord an Hrant Dink aufgenommen?",
+      "sourceTitle": "Neue Ermittlungen zu Mord an Journalist Hrant Dink",
+      "topic": "Justiz und Aufarbeitung",
+      "url": "https://www.tagesschau.de/ausland/europa/mord-dink-ermittlungen-100.html"
     },
     {
       "answers": [
-        "Sie fordert den Austritt des Libanon aus der Arabischen Liga.",
-        "Sie verlangt die sofortige Auflösung aller libanesischen Kommunen.",
-        "Sie will die Regierung von Präsident Joseph Aoun unter Druck setzen.",
-        "Sie möchte die Hauptstadt des Landes nach Tripolis verlegen."
+        "Dass Weidel damals bereits offiziell für die Bundesregierung nach Peking reiste.",
+        "Dass der Austausch nur ein privater Urlaubsplan ohne politische Bezüge war.",
+        "Dass es sich um eine langfristig angelegte chinesische Geheimdienstaktion handeln könnte.",
+        "Dass chinesische Behörden die Reise aus Sicherheitsgründen abgesagt hatten."
       ],
       "correctIndex": 2,
-      "event": "Hisbollah-Großprotest in Beirut",
-      "eventDate": "",
-      "explanation": "Die Hisbollah nutzt die Proteste, um politischen Druck auf die Regierung auszuüben. Solche Demonstrationen zeigen, wie eng Sicherheitsfragen, Machtansprüche und innerlibanesische Konflikte miteinander verbunden sind.",
-      "id": "news_720dd212-26b8-4464-b00d-8307d0dbe858",
-      "published": "2026-12-20T21:43:17.551000+01:00",
-      "question": "Bei einer Großkundgebung der Hisbollah im Dezember 2026 in Beirut ging es der Miliz vor allem um welches politische Ziel?",
-      "sourceTitle": "Wofür die Hisbollah im Libanon protestiert",
-      "topic": "Libanon",
-      "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"
+      "event": "BR-Recherche zu Alice Weidels China-Kontakt",
+      "eventDate": "2016-02-01",
+      "explanation": "Die Recherchen deuten darauf hin, dass die Kontaktaufnahme nicht nur höflicher politischer Austausch war, sondern Teil einer länger angelegten Einflussoperation sein könnte. Solche Fälle sind relevant, weil sie zeigen, wie Staaten versucht sein können, politische Netzwerke im Ausland aufzubauen.",
+      "id": "news_649f44b1-485c-4dcc-a6f3-10c8385243ad",
+      "published": "2026-12-21T16:33:07.869000+01:00",
+      "question": "Was legen die BR-Recherchen zu Alice Weidels Kontaktanbahnung nach China im Jahr 2016 nahe?",
+      "sourceTitle": "Alice Weidels dubioser Kontakt nach China",
+      "topic": "Auslandseinfluss und Politik",
+      "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html"
     },
     {
       "answers": [
-        "Schon am 27. Dezember 2026.",
-        "Erst zu Ostern 2027.",
-        "Nach der Sommersonnenwende 2027.",
-        "Am 4. Januar 2027."
+        "Für eine Hilfsorganisation zur Versorgung ukrainischer Flüchtlinge.",
+        "Für die Sicherung polnischer Eisenbahnstrecken vor Sabotage.",
+        "Für ein internationales Austauschprogramm der EU.",
+        "Für geplante Brandanschläge im Auftrag des russischen Militärs."
       ],
       "correctIndex": 3,
-      "event": "Winterpause im Stadtmuseum Bergen",
+      "event": "Mehrere mutmaßliche Agenten in Polen gefasst",
       "eventDate": "",
-      "explanation": "Das Museum schließt über die Feiertage und nimmt im neuen Jahr wieder den Betrieb auf. Solche Pausen sind für Kultureinrichtungen üblich, weil sie Personal, Ausstellungen und Öffnungszeiten an die Saison anpassen.",
-      "id": "news_1f3cad38-7356-4855-baef-2f48f720c37f",
-      "published": "2026-12-20T09:42:58.366000+01:00",
-      "question": "Ende Dezember 2026 gingen mehrere Einrichtungen auf Rügen in die Winterpause. Wann öffnet das Stadtmuseum Bergen laut Meldung wieder?",
-      "sourceTitle": "Von Anklam bis Sellin: Weihnachtsmärkte und Ausstellungen",
-      "topic": "Museumsbetrieb",
-      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/von-anklam-bis-sellin-weihnachtsmaerkte-und-ausstellungen,mvregiogreifswald-6946.html"
+      "explanation": "Laut den Ermittlern sollten die Verdächtigen Anschläge und Brandstiftungen im Umfeld des Kriegs gegen die Ukraine vorbereiten. Der Fall zeigt, wie wichtig Nachrichtendienste und Strafverfolgung bei verdeckter Sabotage sind.",
+      "id": "news_07843027-35ce-460e-81ec-8c109c054266",
+      "published": "2026-12-21T14:45:29.620000+01:00",
+      "question": "Wofür sollen die in Polen festgenommenen mutmaßlichen Agenten Ende 2026 gearbeitet haben?",
+      "sourceTitle": "Mehrere mutmaßliche Agenten in Polen gefasst",
+      "topic": "Spionage und Sabotage",
+      "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html"
     },
     {
       "answers": [
-        "Die Gewinne schrumpfen, weil viele Besucherinnen und Besucher vorsichtiger ausgeben.",
-        "Die Stände profitieren von drastisch gesunkenen Einkaufspreisen für Glühwein und Lebkuchen.",
-        "Weihnachtsmärkte werden nun vollständig staatlich finanziert und sind daher kostenlos.",
-        "Die Branche erzielt höhere Gewinne, weil das Wetter jede Ausgabe ersetzt."
+        "Eine gemeinsame Bund-Länder-Arbeitsgruppe soll die Erfolgschancen eines Verbotsverfahrens ausloten.",
+        "Die AfD wurde sofort verboten und aus allen Parlamenten ausgeschlossen.",
+        "Der Bundesrat erklärte das Thema für erledigt und lehnte jede Prüfung ab.",
+        "Eine Volksabstimmung über die Parteizulassung wurde angesetzt."
       ],
       "correctIndex": 0,
-      "event": "Wirtschaftlichkeit von Weihnachtsmarktständen",
+      "event": "Bundesrat will AfD-Verbotsprüfung prüfen",
       "eventDate": "",
-      "explanation": "Die Meldung beschreibt sinkende Margen und verändertes Kaufverhalten. Das ist relevant, weil solche saisonalen Märkte stark von Konsumlaune, Wetter und Kosten abhängig sind.",
-      "id": "news_4558758f-27d3-4295-b3ca-ab445f7b75c2",
-      "published": "2026-12-20T11:42:44.235000+01:00",
-      "question": "Im Dezember 2026 wurde über die Wirtschaftlichkeit von Weihnachtsmarktständen berichtet. Welche Entwicklung beschreibt die Meldung am treffendsten?",
-      "sourceTitle": "Lohnt sich der Weihnachtsmarkt-Stand noch?",
-      "topic": "Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html"
+      "explanation": "Der Bundesrat will zunächst juristisch prüfen lassen, ob ein Verbotsverfahren Aussicht auf Erfolg hätte. Das ist wichtig, weil ein Parteiverbot in Deutschland sehr hohe rechtliche Hürden hat.",
+      "id": "news_0a0c27ed-2578-4ea1-93b3-d82218d67293",
+      "published": "2026-12-21T17:53:50.528000+01:00",
+      "question": "Was hat der Bundesrat im Dezember 2026 im Umgang mit der AfD beschlossen?",
+      "sourceTitle": "Dobrindt bremst Länderinitiative aus - und jetzt?",
+      "topic": "Parteien und Verfassungsrecht",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html"
     },
     {
       "answers": [
-        "Wie man Geschenke per Drohne auf Dächer abwirft.",
-        "Wie das typische fröhliche „Ho, Ho, Ho“ überzeugend klingt.",
-        "Wie man Rentierschlitten mit Solarstrom antreibt.",
-        "Wie man Weihnachtsmänner ausschließlich im Fernsehen spielt."
+        "Kakaobäume werden durch wärmere Temperaturen grundsätzlich ertragreicher und widerstandsfähiger.",
+        "Kakaobäume in Plantagen sind nur begrenzt an den Klimawandel anpassbar und werden dadurch anfälliger für Krankheiten.",
+        "Der Klimawandel verbessert vor allem in Plantagen die genetische Vielfalt der Kakaopflanzen.",
+        "Die Schokoladenproduktion ist unabhängig von Wetterveränderungen, weil Kakao überall gleich wächst."
       ],
       "correctIndex": 1,
-      "event": "Weihnachtsmann-Schule in Michigan",
+      "event": "Kakaostudie aus Göttingen",
       "eventDate": "",
-      "explanation": "Die Schule vermittelt nicht nur Kostümwissen, sondern auch Auftreten und Stimme, damit die Figur glaubwürdig wirkt. Das zeigt, wie stark Popkultur und kommerzielle Traditionen professionalisiert werden können.",
-      "id": "news_4e113bdd-2ad5-4230-bf11-ccbb0fdd92f5",
-      "published": "2026-12-20T13:38:56.771000+01:00",
-      "question": "In einer Meldung aus den USA wurde im Dezember 2026 über eine Schule für Weihnachtsmänner berichtet. Was wird dort nach Angaben der Schule unter anderem gelehrt?",
-      "sourceTitle": "Die Schule der Weihnachtsmänner",
-      "topic": "USA",
-      "url": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html"
+      "explanation": "Die Studie ordnet ein, warum Kakaoanbau in Plantagen unter veränderten Wetterbedingungen besonders verwundbar ist. Relevant ist das, weil die Anpassungsfähigkeit von Nutzpflanzen über Ernten, Preise und die Versorgung mit Schokolade mitentscheidet.",
+      "id": "news_7b5ae63a-6a7f-4ca5-9292-a8922ed70693",
+      "published": "2026-12-21T14:40:25.669000+01:00",
+      "question": "Was zeigte die internationale Studie der Universität Göttingen vom Dezember 2026 zur Zukunft der Schokoladenproduktion?",
+      "sourceTitle": "Studie aus Göttingen: Klimawandel gefährdet Schokoladenproduktion",
+      "topic": "Klimawandel und Landwirtschaft",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/studie-aus-goettingen-klimawandel-gefaehrdet-schokoladenproduktion,aktuellbraunschweig-4610.html"
     },
     {
       "answers": [
-        "Dass ein Erdbeben die Explosionen ausgelöst hat.",
-        "Dass die Fabrik versehentlich mit Trinkwasser geflutet wurde.",
-        "Dass Russland hinter dem Vorfall stehen könnte.",
-        "Dass ein lokaler Wetterumschwung die Lagerhallen kollabieren ließ."
+        "Papst Franziskus hielt dort persönlich eine internationale Weihnachtsmesse ab.",
+        "Christliche Gemeinden mussten Gaza wegen eines Evakuierungsbefehls vollständig verlassen.",
+        "Der Lateinische Patriarch von Jerusalem besuchte die christliche Gemeinde in Gaza-Stadt.",
+        "Der Besuch fand in einer neuen Pilgerstätte außerhalb des Gazastreifens statt."
       ],
       "correctIndex": 2,
-      "event": "Explosionen in Serbien",
+      "event": "Weihnachten in Gaza",
       "eventDate": "",
-      "explanation": "Die Meldung beschreibt einen möglichen Sabotageverdacht gegen Russland. Solche Hinweise sind politisch brisant, weil sie industrielle Unfälle in einen sicherheitspolitischen Kontext rücken können.",
-      "id": "news_561c14d9-4084-4e90-a636-e3db1aa936ec",
-      "published": "2026-12-20T02:08:18.383000+01:00",
-      "question": "Nach Explosionen in einer Sprengstofffabrik in Serbien berichteten US-Geheimdienste im Dezember 2026 über einen möglichen Hintergrund. Was vermuteten sie laut Meldung?",
-      "sourceTitle": "Verdacht fällt auf Russland nach Explosionen in Serbien",
-      "topic": "Sicherheitslage in Serbien",
-      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
+      "explanation": "Der Besuch des höchsten katholischen Vertreters im Heiligen Land sollte der kleinen christlichen Gemeinde in Gaza unter Kriegsbedingungen Nähe und Rückhalt zeigen. Das ist relevant, weil religiöse Besuche in Konfliktgebieten oft auch ein politisches und humanitäres Signal senden.",
+      "id": "news_7bb1e647-90fe-45b6-9022-d6783e595b76",
+      "published": "2026-12-21T20:20:02.379000+01:00",
+      "question": "Welches Zeichen der Solidarität prägte den Weihnachtsbesuch im Gazastreifen im Dezember 2026?",
+      "sourceTitle": "Ein Fest zwischen Trauer und Würde",
+      "topic": "Religion und Krieg",
+      "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html"
     },
     {
       "answers": [
-        "Kostenlose Bahnsteigeingänge ohne jede Kontrolle.",
-        "Neue Hochgeschwindigkeitszüge ausschließlich für Nachtfahrten.",
-        "Eine Pflicht zum Vorzeigen von Ausweisen am Bahnsteig.",
-        "Zugangsschranken, die nur mit gültigem Ticket passieren lassen."
+        "Die Notenbank hatte überraschend den Leitzins gesenkt und damit einen Kurssprung ausgelöst.",
+        "Der DAX profitierte vor allem von einem unerwarteten Einbruch der US-Technologiewerte.",
+        "Anleger zogen sich aus Aktien zurück, was den Index künstlich nach oben trieb.",
+        "Neue Nachrichten deutscher Unternehmen und wieder mehr KI-Fantasie stärkten die Stimmung am Markt."
       ],
       "correctIndex": 3,
-      "event": "Ticketschranken-Test an Bahnhöfen",
+      "event": "DAX-Erholung vor Weihnachten",
       "eventDate": "",
-      "explanation": "Bilger will prüfen, ob Zugangsbeschränkungen wie in anderen europäischen Ländern die Sicherheit verbessern können. Die Idee ist relevant, weil sie den bisherigen deutschen Standard der Kontrolle erst im Zug verändern könnte.",
-      "id": "news_ac395fb0-b8cc-4773-9e5d-b32e250f9157",
-      "published": "2026-12-20T10:57:16.014000+01:00",
-      "question": "Im Dezember 2026 kündigte der Bundesverkehrsminister Tests an deutschen Bahnhöfen an. Was soll dabei ausprobiert werden?",
-      "sourceTitle": "Zugang zur Bahn mit Ticketschranke?",
-      "topic": "Bahnverkehr in Deutschland",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
+      "explanation": "Der Marktbericht verbindet den Anstieg des DAX mit neuen Unternehmensnachrichten und wachsendem Vertrauen in den KI-Sektor. Das ist wichtig, weil Börsen oft nicht nur auf Daten, sondern auch auf Erwartungen reagieren.",
+      "id": "news_8af38db9-d5e1-4d22-a931-e029159898e8",
+      "published": "2026-12-21T18:33:03.929000+01:00",
+      "question": "Warum legte der DAX in der Weihnachtswoche 2026 wieder zu?",
+      "sourceTitle": "Klares Plus zum Wochenstart",
+      "topic": "Börse und Konjunktur",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html"
     },
     {
       "answers": [
-        "Eine mögliche Verantwortung des russischen Militärgeheimdiensts.",
-        "Eine technische Panne beim Export von Solarzellen.",
-        "Ein Streit zwischen zwei kommunalen Energieversorgern.",
-        "Ein Unfall während eines Feuerwerksfestivals."
+        "Bewohnerinnen und Bewohner müssen für einen Heimplatz im ersten Jahr deutlich mehr aus eigener Tasche zahlen als noch zwei Jahre zuvor.",
+        "Die Pflegeversicherung übernimmt inzwischen fast alle Kosten eines Heimplatzes vollständig.",
+        "Die Eigenbeteiligung ist bundesweit gesunken, weil die Länder die Heime komplett finanzieren.",
+        "Pflegeheime sind nur in Westdeutschland teurer geworden, nicht aber im Osten."
       ],
       "correctIndex": 0,
-      "event": "Ermittlungen nach Explosion in Baric",
+      "event": "Pflegeheimkosten steigen",
       "eventDate": "",
-      "explanation": "Der Bericht verweist auf Hinweise, nach denen der russische Militärgeheimdienst hinter der Explosion stehen könnte. Zugleich betonen serbische Ermittler, dass sie die Ursache noch offen prüfen und andere Möglichkeiten nicht ausschließen.",
-      "id": "news_d5f8d712-cecf-4c9a-a646-7e1f38e2fe2b",
-      "published": "2026-12-20T18:01:32.792000+01:00",
-      "question": "Im Dezember 2026 geriet eine Explosion in einer serbischen Sprengstofffabrik in den Fokus internationaler Ermittlungen. Welche Rolle wird dabei nach US-Geheimdienthinweisen diskutiert?",
-      "sourceTitle": "Serbische Ermittler schweigen zur Rolle Russlands ",
-      "topic": "Russland und Sabotagevorwürfe",
-      "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html"
+      "explanation": "Die Analyse macht sichtbar, dass die Eigenanteile in Pflegeheimen weiter steigen und für viele Menschen zur finanziellen Belastung werden. Das ist relevant, weil die Finanzierung der Langzeitpflege direkt beeinflusst, ob sich professionelle Versorgung leisten lässt.",
+      "id": "news_92b0cdbc-351a-448e-8370-207c7d1d1a14",
+      "published": "2026-12-21T18:26:02.409000+01:00",
+      "question": "Was zeigt die Analyse des IW aus dem Dezember 2026 zu den Kosten in Pflegeheimen?",
+      "sourceTitle": "Kosten für Pflegeheime deutlich gestiegen",
+      "topic": "Pflege und Sozialkosten",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html"
+    },
+    {
+      "answers": [
+        "Ein Forschungszentrum für die Rückkehr klassischer Telefonleitungen in den ganzen Freistaat.",
+        "Ein großes neues Rechenzentrum für Künstliche Intelligenz mit dem Ziel einer KI-Gigafactory.",
+        "Ein europaweites Museum für die Geschichte des Internets mit Standort Schweinfurt.",
+        "Ein Logistikzentrum für den Versand von Smartphones an deutsche Haushalte."
+      ],
+      "correctIndex": 1,
+      "event": "Telekom plant KI-Gigafactory",
+      "eventDate": "",
+      "explanation": "Die Telekom will in Bayern ein besonders großes Rechenzentrum für KI aufbauen. Solche Anlagen sind wichtig, weil sie die Rechenleistung für moderne Anwendungen bereitstellen und als Teil der digitalen Infrastruktur gelten.",
+      "id": "news_c4b39bd8-c1ed-4bb1-af0e-a22c573ea842",
+      "published": "2026-12-21T14:45:06.330000+01:00",
+      "question": "Was ist im Dezember 2026 in Schweinfurt von der Deutschen Telekom gemeinsam mit Bayern angekündigt worden?",
+      "sourceTitle": "Telekom plant riesiges KI-Rechenzentrum",
+      "topic": "Digitale Infrastruktur",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html"
     }
   ],
-  "validFrom": "2026-12-21T00:00:00+01:00",
-  "validUntil": "2026-12-22T00:00:00+01:00"
+  "validFrom": "2026-12-22T00:00:00+01:00",
+  "validUntil": "2026-12-23T00:00:00+01:00"
 }

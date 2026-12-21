@@ -1,6 +1,6 @@
 {
-  "available": 200,
-  "editions": 20,
+  "available": 210,
+  "editions": 21,
   "items": [
     {
       "answers": [
@@ -137,41 +137,22 @@
     },
     {
       "answers": [
-        "Sie fordert den Austritt des Libanon aus der Arabischen Liga.",
-        "Sie verlangt die sofortige Auflösung aller libanesischen Kommunen.",
-        "Sie will die Regierung von Präsident Joseph Aoun unter Druck setzen.",
-        "Sie möchte die Hauptstadt des Landes nach Tripolis verlegen."
+        "Kakaobäume werden durch wärmere Temperaturen grundsätzlich ertragreicher und widerstandsfähiger.",
+        "Kakaobäume in Plantagen sind nur begrenzt an den Klimawandel anpassbar und werden dadurch anfälliger für Krankheiten.",
+        "Der Klimawandel verbessert vor allem in Plantagen die genetische Vielfalt der Kakaopflanzen.",
+        "Die Schokoladenproduktion ist unabhängig von Wetterveränderungen, weil Kakao überall gleich wächst."
       ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-21",
-      "event": "Hisbollah-Großprotest in Beirut",
+      "correctIndex": 1,
+      "editionDate": "2026-12-22",
+      "event": "Kakaostudie aus Göttingen",
       "eventDate": "",
-      "explanation": "Die Hisbollah nutzt die Proteste, um politischen Druck auf die Regierung auszuüben. Solche Demonstrationen zeigen, wie eng Sicherheitsfragen, Machtansprüche und innerlibanesische Konflikte miteinander verbunden sind.",
-      "id": "news_720dd212-26b8-4464-b00d-8307d0dbe858",
-      "published": "2026-12-20T21:43:17.551000+01:00",
-      "question": "Bei einer Großkundgebung der Hisbollah im Dezember 2026 in Beirut ging es der Miliz vor allem um welches politische Ziel?",
-      "sourceTitle": "Wofür die Hisbollah im Libanon protestiert",
-      "topic": "Libanon",
-      "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"
-    },
-    {
-      "answers": [
-        "Staatsausgaben automatisch zu verdoppeln.",
-        "Den Wechsel von Bargeld zu Kryptowährungen zu erzwingen.",
-        "Alle Sparguthaben unmittelbar zu entwerten.",
-        "Die Inflation zu bremsen und die Preisentwicklung zu stabilisieren."
-      ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-17",
-      "event": "EZB vor weiterer Zinserhöhung",
-      "eventDate": "",
-      "explanation": "Höhere Zinsen machen Kredite teurer und dämpfen so oft Konsum und Investitionen. Das soll den Preisanstieg verlangsamen und die Inflation näher an das Ziel der Notenbank bringen.",
-      "id": "news_4f039c12-a0e1-45b7-9c4c-4e213e6c792f",
-      "published": "2026-12-16T14:04:58.131000+01:00",
-      "question": "Für den 17. Dezember 2026 erwarteten Marktteilnehmer eine weitere Zinserhöhung der EZB. Was ist das Hauptziel solcher Zinserhöhungen bei hoher Inflation?",
-      "sourceTitle": "EZB vor weiterer Zinserhöhung",
-      "topic": "Geldpolitik",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"
+      "explanation": "Die Studie ordnet ein, warum Kakaoanbau in Plantagen unter veränderten Wetterbedingungen besonders verwundbar ist. Relevant ist das, weil die Anpassungsfähigkeit von Nutzpflanzen über Ernten, Preise und die Versorgung mit Schokolade mitentscheidet.",
+      "id": "news_7b5ae63a-6a7f-4ca5-9292-a8922ed70693",
+      "published": "2026-12-21T14:40:25.669000+01:00",
+      "question": "Was zeigte die internationale Studie der Universität Göttingen vom Dezember 2026 zur Zukunft der Schokoladenproduktion?",
+      "sourceTitle": "Studie aus Göttingen: Klimawandel gefährdet Schokoladenproduktion",
+      "topic": "Klimawandel und Landwirtschaft",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/studie-aus-goettingen-klimawandel-gefaehrdet-schokoladenproduktion,aktuellbraunschweig-4610.html"
     },
     {
       "answers": [
@@ -191,9 +172,28 @@
       "sourceTitle": "Was eine AfD-Regierung verändern könnte",
       "topic": "Verfassungsschutz und Landespolitik",
       "url": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html"
+    },
+    {
+      "answers": [
+        "Er wurde nach einem Notausstieg vor der Küste Omans geborgen.",
+        "Er landete sicher auf einer US-Basis in Katar.",
+        "Er wurde von iranischen Rettungskräften in eine Klinik gebracht.",
+        "Er sprang mit dem Fallschirm an Land und wurde dort festgenommen."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-06",
+      "event": "Absturz eines US-F-16 bei Hormus",
+      "eventDate": "",
+      "explanation": "Der Fall zeigt, wie schnell militärische Zwischenfälle in einer ohnehin angespannten Region internationale Aufmerksamkeit erzeugen. Zugleich macht er deutlich, dass die Ursache zunächst unklar blieb und deshalb eine Untersuchung eingeleitet wurde.",
+      "id": "news_8ce8ec7b-00cd-4725-b091-9a3f67219e6f",
+      "published": "2026-12-05T16:57:47.184000+01:00",
+      "question": "Anfang Dezember 2026 stürzte über der Straße von Hormus ein US-Kampfflugzeug ab. Wie wurde der Pilot nach Angaben des US-Zentralkommandos gerettet?",
+      "sourceTitle": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
+      "topic": "Militärischer Zwischenfall",
+      "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"
     }
   ],
   "period": "month",
   "start": "2026-12-01",
-  "through": "2026-12-21"
+  "through": "2026-12-22"
 }
