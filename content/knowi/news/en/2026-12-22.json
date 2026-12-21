@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "answerIds": [
+        "096839f5f8daaebba8a23724d91ffcb8d02e7d1abd9c5bb35e98db3d14a9e3c6",
+        "1331fe53653801c9d4ac7aa3f4aef8426568ad2dfeea4c8e8862c2a9cc85a4a7",
+        "4dc26e5f82980b62d020dc299188156fa0a375fe8647da2f13a52d71d06f448d",
+        "a6722a7fa97130f4708a2147f2516deb31d8a9d57c20966e2cc5027274ac4892"
+      ],
+      "answers": [
+        "Give preference to electric buses in local public transport when providing funding.",
+        "Primarily finance new diesel buses more cheaply than other vehicles.",
+        "Leave transport out of the climate targets and deal with it later.",
+        "Promote only long-distance transport while local transport remains unchanged."
+      ],
+      "correctAnswerId": "096839f5f8daaebba8a23724d91ffcb8d02e7d1abd9c5bb35e98db3d14a9e3c6",
+      "correctIndex": 0,
+      "event": "Lower Saxony Climate Council presents recommendations",
+      "eventDate": "",
+      "explanation": "The Climate Council sees local public transport with electric buses as a lever for cutting emissions. Such recommendations matter because they show where state policy can organise concrete CO2 savings.",
+      "id": "news_20d298f6-b34c-41a4-a0e7-3af49a2e8dba",
+      "locale": "en",
+      "published": "2026-12-21T21:23:19.419000+01:00",
+      "question": "What does the Lower Saxony Climate Council recommend in December 2026 for transport in particular, in order to reach the climate targets by 2030 more effectively?",
+      "reviewHash": "64e6cc73609bff4d1671235938cf9e09e44ea193452f4ef2be58af821497e12b",
+      "sourceHash": "2ebbece0e0636151649c475bcf21bbb65686beb4840a726879b9345b699b9cdd",
+      "sourceTitle": "Mehr E-Busse und Solar im Moor: Klimarat stellt erste Ergebnisse vor",
+      "topic": "Climate protection strategy",
+      "translationHash": "026dfea700df695a7cf69b3317a878240173a5b9551a90a72f95d26b5be7ff78",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/mehr-e-busse-und-solar-im-moor-klimarat-stellt-erste-ergebnisse-vor,klimarat-104.html"
+    },
+    {
+      "answerIds": [
+        "6c7528ad0fac8ad51ac2d877ec7a697b8365fe30d206d950443a3637ce274ec5",
+        "c4bd07b950007b68cb11fd3fdeba75669851c1be1970ac2d319d0420da557ad5",
+        "5eed8f86164519525c43f1bc22c78755114e2b402503c0cb5a5766639c9acc96",
+        "e3ecf27b16681f6bd0bd937a1d58abb48804463c0441dff64a2ef708e964202c"
+      ],
+      "answers": [
+        "Because the journalist is said to have appeared in public again in 2026.",
+        "Because new expert reports raise doubts about the role of the convicted gunman.",
+        "Because the court completely overturned the offence and acquitted everyone.",
+        "Because the case had to be retried automatically after a new media law."
+      ],
+      "correctAnswerId": "c4bd07b950007b68cb11fd3fdeba75669851c1be1970ac2d319d0420da557ad5",
+      "correctIndex": 1,
+      "event": "New investigations in the Hrant Dink case",
+      "eventDate": "2007-01-19",
+      "explanation": "New expert reports can call old criminal judgments into question if they raise doubts about who was responsible. The case remains important because it also concerns the reckoning with politically motivated violence in Turkey.",
+      "id": "news_6790e09d-2db2-4d58-9216-4986afa3a390",
+      "locale": "en",
+      "published": "2026-12-21T16:01:49.790000+01:00",
+      "question": "Why did the Istanbul public prosecutor's office launch new investigations in December 2026 into the murder of Hrant Dink?",
+      "reviewHash": "b918aa1d5c24f255fa0c24df971c9f550326626ed8a7fc8fccfdd9c75e94ce60",
+      "sourceHash": "07a276e6961c5e984a11fed9b9ad0b9f6e6d76cacd739853180321d881e3aeae",
+      "sourceTitle": "Neue Ermittlungen zu Mord an Journalist Hrant Dink",
+      "topic": "Justice and reckoning",
+      "translationHash": "e1aaf49392ea255a09c50af6091569775b1d096882b9726d646e9ad224b4144a",
+      "url": "https://www.tagesschau.de/ausland/europa/mord-dink-ermittlungen-100.html"
+    },
+    {
+      "answerIds": [
+        "68c231bd301c49e87d000f4bb0f8f92099a52345665f890e219608cb7f0a0454",
+        "f2a2e5a2ef9c093491f010dc617ed029ab9adfd5a37c960705fd10d9b7d89efc",
+        "30a58e0aa899b8a839f8e92d7deb354b8c137c0ebca7aeae0ff8d30e27715e98",
+        "4ceb13a1e99cf90ee722657b8c97c43b4eb69d5beb29ef61c3966f90f1869c14"
+      ],
+      "answers": [
+        "That Weidel was already travelling to Beijing officially on behalf of the federal government at the time.",
+        "That the exchange was only a private holiday plan with no political links.",
+        "That it could have been a long-term Chinese intelligence operation.",
+        "That Chinese authorities cancelled the trip for security reasons."
+      ],
+      "correctAnswerId": "30a58e0aa899b8a839f8e92d7deb354b8c137c0ebca7aeae0ff8d30e27715e98",
+      "correctIndex": 2,
+      "event": "BR investigation into Alice Weidel's China contact",
+      "eventDate": "2016-02-01",
+      "explanation": "The investigations suggest that the approach may not have been mere polite political exchange, but part of a longer-term influence operation. Such cases matter because they show how states may try to build political networks abroad.",
+      "id": "news_649f44b1-485c-4dcc-a6f3-10c8385243ad",
+      "locale": "en",
+      "published": "2026-12-21T16:33:07.869000+01:00",
+      "question": "What do the BR investigations into Alice Weidel's approach to contacts in China in 2016 suggest?",
+      "reviewHash": "756cda4f51fe39ce3cd99ffa0d4f4484dffe72729ba875b8c93ca1b690c9875d",
+      "sourceHash": "c35572ac1923fde83e84d90e953fe0360513e5ab30a1b11fb8784becf12d0fc9",
+      "sourceTitle": "Alice Weidels dubioser Kontakt nach China",
+      "topic": "Foreign influence and politics",
+      "translationHash": "3a4561455c1783f8489591e957f46dfbfb2af81a89120235aa1a692439735150",
+      "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html"
+    },
+    {
+      "answerIds": [
+        "9946da946e71d74ba304b03ab3069f0d4387816899eae91cc010fbb57094df68",
+        "4b68d90372da50ca0e2af5edf3337b5ccb28ce998779f681cf6371d4be7bab0c",
+        "e37223f36ab0672905f4c5b16fc3072735b64ee21b8c4e0676e8a49c795ed46f",
+        "e5349bcf736ad09edc73c9c0d49cf674722ed7667a5e885fcf74d0081455405f"
+      ],
+      "answers": [
+        "For a humanitarian organisation supplying Ukrainian refugees.",
+        "For securing Polish railway lines against sabotage.",
+        "For an EU international exchange programme.",
+        "For planned arson attacks on behalf of the Russian military."
+      ],
+      "correctAnswerId": "e5349bcf736ad09edc73c9c0d49cf674722ed7667a5e885fcf74d0081455405f",
+      "correctIndex": 3,
+      "event": "Several alleged agents arrested in Poland",
+      "eventDate": "",
+      "explanation": "According to the investigators, the suspects were meant to prepare attacks and arson in the context of the war against Ukraine. The case shows how important intelligence services and law enforcement are in dealing with covert sabotage.",
+      "id": "news_07843027-35ce-460e-81ec-8c109c054266",
+      "locale": "en",
+      "published": "2026-12-21T14:45:29.620000+01:00",
+      "question": "What were the alleged agents arrested in Poland at the end of 2026 supposed to be working for?",
+      "reviewHash": "e0a4dbc900c0281a9da5be95a9deb16a0ba6b30c8446ca74269ceebb9a4dc13f",
+      "sourceHash": "c5902737349ae3e1ffce74a6c531e5137d05eb9c50ec115faccbe4cd3f93dd70",
+      "sourceTitle": "Mehrere mutmaßliche Agenten in Polen gefasst",
+      "topic": "Espionage and sabotage",
+      "translationHash": "94c3adb086fb7ea35fa5f3bfb96221ef981597540e3091003853da5b36047375",
+      "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html"
+    },
+    {
+      "answerIds": [
+        "89facea0220d6d01320e3b6445cd8a932e39664acb644408cfc20601d08309f6",
+        "83b9f02be656a03d8eaa814d77563bc26e4bb39dc6e953cd7c156a0a3ac3b562",
+        "d79e094b8d96e9e39cfc7d896c62cd6f446c45efd097251e68944e3d6d16d110",
+        "80f1745eecfaf22e3b970f06114c8211cd91627b781592f4052c8a67e88bb6b3"
+      ],
+      "answers": [
+        "A joint federal-state working group is to assess the chances of success of a ban procedure.",
+        "The AfD was banned immediately and excluded from all parliaments.",
+        "The Bundesrat declared the matter closed and rejected any review.",
+        "A referendum on the party's legal status was scheduled."
+      ],
+      "correctAnswerId": "89facea0220d6d01320e3b6445cd8a932e39664acb644408cfc20601d08309f6",
+      "correctIndex": 0,
+      "event": "Bundesrat wants review of AfD ban procedure",
+      "eventDate": "",
+      "explanation": "The Bundesrat wants a legal review first to see whether a ban procedure would have a realistic chance of success. This matters because banning a party in Germany faces very high legal hurdles.",
+      "id": "news_0a0c27ed-2578-4ea1-93b3-d82218d67293",
+      "locale": "en",
+      "published": "2026-12-21T17:53:50.528000+01:00",
+      "question": "What did the Bundesrat decide in December 2026 regarding the AfD?",
+      "reviewHash": "224eb2c913396b89bea88967996866ae39faeb63688f826fff7f7cac461f0f1a",
+      "sourceHash": "3aea3cc4f8617d3cb4d4806567be6f492686bc75583d8dc1a9ca37119f6c3a9b",
+      "sourceTitle": "Dobrindt bremst Länderinitiative aus - und jetzt?",
+      "topic": "Political parties and constitutional law",
+      "translationHash": "eed67153bf9509c31a05ada2d698225ae8b6c42f2aae9d33ab3e14ad1823bf13",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html"
+    },
+    {
+      "answerIds": [
+        "5c851dfafd5fe56c04d54a88ff1ddc7f7c0a18e5ada094d3118fcc4eecaf5fd3",
+        "1fe905f9c2ccee4b9b2d17a2c722e71ab236d4f64aad4081fa5b4e2ee997ea7b",
+        "bbd1328cb8097750223a38ce6d7be082aa94348bb2b9afc61f1296d46e0176a2",
+        "12b1fe0f2dfd5371b36c204a35fe6759aad4cc96630672e5bace293dd8f1ab33"
+      ],
+      "answers": [
+        "Cocoa trees are generally more productive and more resilient in warmer temperatures.",
+        "Cocoa trees on plantations are only limitedly adaptable to climate change and therefore become more susceptible to disease.",
+        "Climate change improves the genetic diversity of cocoa plants, especially on plantations.",
+        "Chocolate production is independent of weather changes because cocoa grows the same everywhere."
+      ],
+      "correctAnswerId": "1fe905f9c2ccee4b9b2d17a2c722e71ab236d4f64aad4081fa5b4e2ee997ea7b",
+      "correctIndex": 1,
+      "event": "Cocoa study from Göttingen",
+      "eventDate": "",
+      "explanation": "The study sets out why cocoa cultivation on plantations is especially vulnerable under changing weather conditions. This is relevant because the adaptability of crops helps determine harvests, prices and the supply of chocolate.",
+      "id": "news_7b5ae63a-6a7f-4ca5-9292-a8922ed70693",
+      "locale": "en",
+      "published": "2026-12-21T14:40:25.669000+01:00",
+      "question": "What did the international study by the University of Göttingen in December 2026 show about the future of chocolate production?",
+      "reviewHash": "7a97eb2af508c1f86e92853150cf8b9727101c8def9ece0bf1891aed59b76424",
+      "sourceHash": "4c025e8cd956156814d8581e9e0a5d04f1b66f9bcf8cef0577b5c82e4270a1b9",
+      "sourceTitle": "Studie aus Göttingen: Klimawandel gefährdet Schokoladenproduktion",
+      "topic": "Climate change and agriculture",
+      "translationHash": "7e9616e76c83314c51ef0957b7db0d2402925b4d45dc26d04b8dea403bb0e7d4",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/studie-aus-goettingen-klimawandel-gefaehrdet-schokoladenproduktion,aktuellbraunschweig-4610.html"
+    },
+    {
+      "answerIds": [
+        "5bb70716f072e7bf2334e65008fe7117f4685e02b9b28bf649890ac77a377ded",
+        "cad173f61396d8b6344a421b5fda0eadfd02698f96219ef494763df96cb9287d",
+        "c40358f2dd93b80b70f619329f189d65b75c961e1a3a82ed4348b420a1c2f105",
+        "d921c5fdde292c7f16fb6e8e31cceaa9e6bbe11fe5b1f09ac4a7af05d8a8e325"
+      ],
+      "answers": [
+        "Pope Francis personally held an international Christmas mass there.",
+        "Christian communities had to leave Gaza completely because of an evacuation order.",
+        "The Latin Patriarch of Jerusalem visited the Christian community in Gaza City.",
+        "The visit took place at a new pilgrimage site outside the Gaza Strip."
+      ],
+      "correctAnswerId": "c40358f2dd93b80b70f619329f189d65b75c961e1a3a82ed4348b420a1c2f105",
+      "correctIndex": 2,
+      "event": "Christmas in Gaza",
+      "eventDate": "",
+      "explanation": "The visit by the highest Catholic representative in the Holy Land was intended to show the small Christian community in Gaza closeness and support under wartime conditions. This is relevant because religious visits to conflict zones often also send a political and humanitarian signal.",
+      "id": "news_7bb1e647-90fe-45b6-9022-d6783e595b76",
+      "locale": "en",
+      "published": "2026-12-21T20:20:02.379000+01:00",
+      "question": "What sign of solidarity shaped the Christmas visit in the Gaza Strip in December 2026?",
+      "reviewHash": "3b14c8bd10a9e65c013af84dfed2d7e73e6b513401d68199e2376f896f0b923e",
+      "sourceHash": "997040de020176dba7b9fa3c557db592ac53e710f01b800cff8cf4eb39b37f84",
+      "sourceTitle": "Ein Fest zwischen Trauer und Würde",
+      "topic": "Religion and war",
+      "translationHash": "f18abc6262b0ad180af6447d6766a0166a02495ea5b870d0cfd79a3cde753948",
+      "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html"
+    },
+    {
+      "answerIds": [
+        "ea5fc9ef23053ea46c176207156d1655d67109643a9da1fc632092ed3a216124",
+        "eb33c9d160944102310dd0a9cac5af4310b57768cfb34faf0d14481f1926273f",
+        "012532eaaf30190a42be2913f9b33ee730d64417bc78e8266c3feeafe5c9d161",
+        "53ab38ae9926cd06fe4e16dee09795169868c8fb52b42b0fe9d80fa237fe37b9"
+      ],
+      "answers": [
+        "The central bank had unexpectedly cut the key interest rate, triggering a sharp rise in prices.",
+        "The DAX benefited mainly from an unexpected slump in US technology shares.",
+        "Investors pulled out of shares, which pushed the index up artificially.",
+        "New news from German companies and renewed AI optimism strengthened market sentiment."
+      ],
+      "correctAnswerId": "53ab38ae9926cd06fe4e16dee09795169868c8fb52b42b0fe9d80fa237fe37b9",
+      "correctIndex": 3,
+      "event": "DAX recovery before Christmas",
+      "eventDate": "",
+      "explanation": "The market report links the rise in the DAX to new company news and growing confidence in the AI sector. This is important because stock markets often react not only to data, but also to expectations.",
+      "id": "news_8af38db9-d5e1-4d22-a931-e029159898e8",
+      "locale": "en",
+      "published": "2026-12-21T18:33:03.929000+01:00",
+      "question": "Why did the DAX rise again in the Christmas week of 2026?",
+      "reviewHash": "8269bfff091c5283868f3676029092cf42636d3969d4d71a92dc5ab64928ca7b",
+      "sourceHash": "4735a26ea16df6602de0ac13e2f42637886eb629656b67c1f7fa5852f56b1197",
+      "sourceTitle": "Klares Plus zum Wochenstart",
+      "topic": "Stock market and economy",
+      "translationHash": "4ccf128f1d4e200199e5c6b1a78c6480c111f1413b56ee4287287d19a192171a",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html"
+    },
+    {
+      "answerIds": [
+        "ab4f65f6b6355ee3e9fcd42fcb3e99c94ff09660ff689a9bf9f32417ef3229ec",
+        "f2c0e56560911fe59ccc3b4e1d008fff594cb4959141328f3efd09a97ea8cc9d",
+        "67d9d77aa460ac29852d60d662adf257ea4b69ef14d4013356f1fcb23dad5c4b",
+        "42a5f06d7d3da73440b8e77c1a28ec0c0333012ac838f2706c8fa9dca965cb59"
+      ],
+      "answers": [
+        "Residents have to pay significantly more out of their own pocket for a care home place in the first year than they did two years earlier.",
+        "The care insurance now covers almost all the costs of a care home place in full.",
+        "Out-of-pocket contributions have fallen nationwide because the Länder finance the homes completely.",
+        "Care homes have become more expensive only in western Germany, not in the east."
+      ],
+      "correctAnswerId": "ab4f65f6b6355ee3e9fcd42fcb3e99c94ff09660ff689a9bf9f32417ef3229ec",
+      "correctIndex": 0,
+      "event": "Care home costs rise",
+      "eventDate": "",
+      "explanation": "The analysis makes it clear that personal contributions in care homes continue to rise and are becoming a financial burden for many people. This is relevant because the financing of long-term care directly affects whether professional care is affordable.",
+      "id": "news_92b0cdbc-351a-448e-8370-207c7d1d1a14",
+      "locale": "en",
+      "published": "2026-12-21T18:26:02.409000+01:00",
+      "question": "What does the IW analysis from December 2026 show about costs in care homes?",
+      "reviewHash": "f49ac046057f35e2d52f0811bc5bff06e8862671529ab4b50961ea4b839d2f9d",
+      "sourceHash": "5792e6da5b825e29941d031708a30733bb7e108787a1b64cb5f73638fe802b9b",
+      "sourceTitle": "Kosten für Pflegeheime deutlich gestiegen",
+      "topic": "Care and social costs",
+      "translationHash": "bd2a4976b445372c5b17ff65664e1a313412f24c331fedcedea7e4b73c049391",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html"
+    },
+    {
+      "answerIds": [
+        "74ff3806211f6037fdfd1f9acf98c2b135449a953c343b21c6ec93e526579698",
+        "0a48c98c4fd9c10873f78af24d8aac97921548130f22d2339e4b4c35e9992828",
+        "3c4499d5c08b8e767c533cf712b24de3efc84d1d5efc17ff38f7a28df63244cd",
+        "84e46f77644fc2f5bc3de65b8d1fc60c817a4e6f67f981de05c3ebe3e4e583fb"
+      ],
+      "answers": [
+        "A research centre for bringing back classic telephone lines across the whole Free State.",
+        "A large new data centre for artificial intelligence with the aim of creating an AI gigafactory.",
+        "A Europe-wide museum on the history of the internet located in Schweinfurt.",
+        "A logistics centre for shipping smartphones to German households."
+      ],
+      "correctAnswerId": "0a48c98c4fd9c10873f78af24d8aac97921548130f22d2339e4b4c35e9992828",
+      "correctIndex": 1,
+      "event": "Telekom plans AI gigafactory",
+      "eventDate": "",
+      "explanation": "Telekom wants to build a particularly large data centre for AI in Bavaria. Such facilities are important because they provide computing power for modern applications and count as part of digital infrastructure.",
+      "id": "news_c4b39bd8-c1ed-4bb1-af0e-a22c573ea842",
+      "locale": "en",
+      "published": "2026-12-21T14:45:06.330000+01:00",
+      "question": "What was announced in Schweinfurt in December 2026 by Deutsche Telekom together with Bavaria?",
+      "reviewHash": "e8e48b428e69fd70e8218669604525707291ad614a949e8e2cc3f0978dc404ac",
+      "sourceHash": "8d642b88c607875426231b58e4a1dd561764735afc1b321b68846cc5cb099452",
+      "sourceTitle": "Telekom plant riesiges KI-Rechenzentrum",
+      "topic": "Digital infrastructure",
+      "translationHash": "53a7e5539795c52c13064d8f7a51120b5e0a2cb0365b64a5e842a1566b1ce2c9",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html"
+    }
+  ],
+  "locale": "en",
+  "sourceRelease": "7ca129c165485c82f7d8f3e9c66b4e7a29e9c6ad3cd18dd7dbbadf89e4da6bb5",
+  "validFrom": "2026-12-22T00:00:00+01:00",
+  "validUntil": "2026-12-23T00:00:00+01:00"
+}
