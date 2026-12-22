@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "answerIds": [
+        "3e1f9484eff70fdc209bf636a353a27db0ed34f33ee3171551ef89be0f6cab6d",
+        "7542b6e6ceb0ca7068e3738186a3ec488e2d761673a4b36f1fcff83a02254123",
+        "e5a5ec5a9cec9972071d13da06fa3f1f313bdd44cc288108fc2b2e10d22e11cb",
+        "dcfcf597a89d0c96b310ece485819397b6725d0f168e9b6615fd2a47041c979a"
+      ],
+      "answers": [
+        "Parce qu’une vague de chaleur a rendu le fonctionnement normal des écoles impossible à l’échelle nationale.",
+        "Parce que le gouvernement voulait économiser l’électricité et le gaz en raison de pénuries persistantes dans l’approvisionnement en énergie.",
+        "Parce qu’une grève nationale dans l’enseignement a paralysé à court terme tous les établissements.",
+        "Parce que les bâtiments ont été fermés comme prévu dans tout le pays à l’occasion d’un jour férié."
+      ],
+      "correctAnswerId": "7542b6e6ceb0ca7068e3738186a3ec488e2d761673a4b36f1fcff83a02254123",
+      "correctIndex": 1,
+      "event": "Fermeture en raison de pénuries d’énergie en Iran",
+      "eventDate": "",
+      "explanation": "Le gouvernement a réagi par une fermeture d’une journée face aux pénuries d’énergie persistantes. De telles mesures montrent à quel point les problèmes d’approvisionnement peuvent influencer fortement le quotidien et le fonctionnement de l’État.",
+      "id": "news_00d201fb-c991-42b0-9d68-3e2a5a0f3b87",
+      "locale": "fr",
+      "published": "2026-12-22T11:20:33.261000+01:00",
+      "question": "Pourquoi, en Iran, en décembre 2026, les écoles, les administrations et d’autres établissements publics sont-ils restés fermés pendant une journée ?",
+      "reviewHash": "dcef0ac8b26cef45d4613390e454795b73211a114b147f453464d485ff933ebb",
+      "sourceHash": "b2838de10ccd5347cd5403993ee1ffeb011dee87da7f6699869e067cd4800c73",
+      "sourceTitle": "Iran schließt Schulen und Behörden für einen Tag",
+      "topic": "Crise énergétique et mesures de l’État",
+      "translationHash": "770b72b0d8bd256a618f87a5767d9fa8c79ada82cefe39c2e96591d7b2cfb493",
+      "url": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html"
+    },
+    {
+      "answerIds": [
+        "cf4b94d2703084d3221cb6a11e76f1e01d84ebebf8a9f30abe7746f60ebbd2db",
+        "639a95dde4600c32982bd4cd9bd585d1684a164849efb8ff680c9e727811cc2f",
+        "30397d49b08e3e33466c89d014af3e91b374dddaabc57deaee98ed90b88fbfb9",
+        "dfd4aba7887b5df86882ea52060c372a37d24736840af4f14f3c456dbf1819ca"
+      ],
+      "answers": [
+        "Le tirage a eu lieu pour la première fois entièrement en numérique et a remplacé l’événement traditionnel à Madrid.",
+        "La loterie a été annulée en raison de soupçons de manipulation, puis tirée de nouveau.",
+        "Une grande partie des principaux gains est allée à une seule ville et y a déclenché de grandes fêtes.",
+        "Le gros lot a été versé exclusivement à des participants étrangers."
+      ],
+      "correctAnswerId": "30397d49b08e3e33466c89d014af3e91b374dddaabc57deaee98ed90b88fbfb9",
+      "correctIndex": 2,
+      "event": "El Gordo à Aranda de Duero",
+      "eventDate": "",
+      "explanation": "El Gordo est en Espagne un grand événement annuel, et en 2026 une part particulièrement importante des principaux gains est allée à Aranda de Duero. Cela montre à quel point les gains de loterie peuvent marquer brièvement une localité entière.",
+      "id": "news_10d93a3a-cb68-4fa2-a8f7-4e6c592ef2f6",
+      "locale": "fr",
+      "published": "2026-12-22T14:29:00.379000+01:00",
+      "question": "Qu’est-ce qui a rendu la loterie de Noël El Gordo particulièrement remarquable en décembre 2026 à Aranda de Duero ?",
+      "reviewHash": "1ca87e4aecdbadcf57139ec740c05910da00d4ad2d56712f57f5b567f4dfe294",
+      "sourceHash": "ebd9053ad212b8e24a154e7cc992bd565be159182481602b4df6dcfcde7d3b5e",
+      "sourceTitle": "Mega-Lotterie geknackt - eine Stadt im Freudentaumel",
+      "topic": "Loterie de Noël espagnole",
+      "translationHash": "e26e4ab23661ccef0aa993fb21bc5c859188a92e8cf0fdc7b717b34d2bdd3399",
+      "url": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html"
+    },
+    {
+      "answerIds": [
+        "dbf4b34dac4ac47c779d2d93592e607ebd020ffedb2af1d328ff78cb38fa986e",
+        "1b5dda0fb07c28c80086c6eb2eba2f69d0d3cce5d13c4698709942ea9852e658",
+        "44f6fa07742f83e2e07297fd3d8fa8fba0f960d0a77c42f32d809914cef12f9a",
+        "be6716298a1321baac3f3278cd89e6cc4db25b2283f166809ad6d7d32aa46f7c"
+      ],
+      "answers": [
+        "Il a annoncé qu’il mettrait en place le groupe de travail avant la fin de l’année.",
+        "Il a exigé de laisser le sujet uniquement aux parlements régionaux.",
+        "Il a renvoyé la décision à la Cour de justice de l’Union européenne.",
+        "Il a clairement rejeté la création d’un tel groupe de travail."
+      ],
+      "correctAnswerId": "be6716298a1321baac3f3278cd89e6cc4db25b2283f166809ad6d7d32aa46f7c",
+      "correctIndex": 3,
+      "event": "Merz rejette le groupe de travail sur l’AfD",
+      "eventDate": "",
+      "explanation": "Merz a déclaré explicitement qu’il n’y aurait pas un tel groupe de travail entre le Bund et les Länder. Le débat montre à quel point la manière de traiter une éventuelle procédure d’interdiction d’un parti reste politiquement controversée.",
+      "id": "news_1c71ce34-38cd-43ac-8938-e5bd23f47b1e",
+      "locale": "fr",
+      "published": "2026-12-22T10:14:24.833000+01:00",
+      "question": "Comment le chancelier fédéral Friedrich Merz s’est-il positionné en décembre 2026 face au groupe de travail demandé par le Bundesrat entre le Bund et les Länder pour une éventuelle procédure d’interdiction de l’AfD ?",
+      "reviewHash": "9553601021ba9fa2c2d852ebb772ec91d12e65d350d10485327ec3704431e2fb",
+      "sourceHash": "15fb74abcfee1bec866879dfeb77e112b5e29f68b0749b1f952188cc26a8b220",
+      "sourceTitle": "Merz stellt sich gegen Bund-Länder-Arbeitsgruppe",
+      "topic": "Débat sur l’interdiction de l’AfD",
+      "translationHash": "6e84cd41d4c1e4593c3bc193081ffb0e7d6e675dd3b86519f7332e0768b64628",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
+    },
+    {
+      "answerIds": [
+        "abb734d38fb34d7e8f660c7c1f6698bb26a29c08431475931aacad1f956ea97b",
+        "8855b364f3953805f155f2f70ddffec12081bfa73b173e232e8a568ef3876462",
+        "971483a94abb1c2aaad9e3dee786c0bd2022f20bf5ada9c0a9bd87624af18b2f",
+        "8ac452978b490812c84319c0833a7ee0fe25b2633528a057472c79a113557bc0"
+      ],
+      "answers": [
+        "Il a interdit les mises sur les guerres, le terrorisme et la mort de personnes.",
+        "Il a expressément autorisé de nouveaux paris sur les guerres et les décès.",
+        "Il a rendu toutes les plateformes de prédiction totalement illégales aux États-Unis.",
+        "Il a transféré la régulation de tels paris aux États sans restriction."
+      ],
+      "correctAnswerId": "abb734d38fb34d7e8f660c7c1f6698bb26a29c08431475931aacad1f956ea97b",
+      "correctIndex": 0,
+      "event": "Interdiction américaine des paris sur les décès et les guerres",
+      "eventDate": "",
+      "explanation": "Le Congrès a interdit certains paris sur les plateformes de prédiction, par exemple sur les guerres et les décès. C’est important, car ces marchés déplacent les limites éthiques entre produit financier et spéculation.",
+      "id": "news_40bb8431-40ac-4343-b367-db68f7a9b5f1",
+      "locale": "fr",
+      "published": "2026-12-22T09:59:05.041000+01:00",
+      "question": "Qu’a décidé le Congrès américain en décembre 2026 au sujet des marchés dits de prédiction ?",
+      "reviewHash": "f33f827b3c5af1b17d39d62c0c8862f1e6d319736a3527b8153c391bf0c03b0b",
+      "sourceHash": "efd73bb7fb2eb720ca17abfb9bb2334f5aa4f2b23218326515f189899ee290e0",
+      "sourceTitle": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+      "topic": "Régulation des plateformes de prédiction",
+      "translationHash": "aeff0986cd249cde55277bc7d33be5b04fb52235fa0e5e94608550aad62691f4",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html"
+    },
+    {
+      "answerIds": [
+        "d20401b4b877d93b35e21665231512d869f877ed27a48d2012fd28d044e4461c",
+        "a44fa6d19e4c407304893b97936a61fbcd4c50941292feff464d4ff5c3a1ce1e",
+        "8ccd92f7244c4ef1d5caaaa03386aa608fff885f9f975e18dd1cb489cce06b75",
+        "eaf209187626528eff557fd62944ae0db43ad0cb232d5c1f09c6a447c4c033d7"
+      ],
+      "answers": [
+        "Stefan Rahde, de Stralsund.",
+        "Susanne Papenfuß, de Greifswald.",
+        "Martin Schröter, de Wolgast.",
+        "Une spécialiste externe encore non nommée, de Berlin."
+      ],
+      "correctAnswerId": "a44fa6d19e4c407304893b97936a61fbcd4c50941292feff464d4ff5c3a1ce1e",
+      "correctIndex": 1,
+      "event": "Nouvelle direction du musée à Wolgast",
+      "eventDate": "",
+      "explanation": "L’historienne de l’art de Greifswald, Susanne Papenfuß, prendra la direction. Pour un musée, une telle décision de personnel est importante, car elle façonne les priorités scientifiques et les projets à venir.",
+      "id": "news_69005945-8a49-4a55-a3f3-d31e3ef477c5",
+      "locale": "fr",
+      "published": "2026-12-22T18:46:27.701000+01:00",
+      "question": "Qui prendra la direction du musée d’histoire de la ville de Wolgast à partir d’avril 2027 ?",
+      "reviewHash": "16049a12accd35c15a4dddc4401da932f26bccf62e0b5eb265ccea626daeca1f",
+      "sourceHash": "603e980400017276b7fac34f64e84634efeb8557d14b1643f933c9492abe17ae",
+      "sourceTitle": "Wolgast: Susanne Papenfuß wird neue Leiterin des Stadtgeschichtlichen Museums ",
+      "topic": "Culture et musées régionaux",
+      "translationHash": "d63992d757dfe60a4c46c9af65b60890e6641f758f4a4087da2b50644db7b673",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/wolgast-susanne-papenfuss-wird-neue-leiterin-des-stadtgeschichtlichen-museums,mvregiogreifswald-6998.html"
+    },
+    {
+      "answerIds": [
+        "ad53e329e1122d37484b5193d17e5c291446a97d1899afb46afd8f8a8325d86a",
+        "b1f6924d41852b0d31242687d67bc4c4aed35a02301a3087f7190d8d53c1017e",
+        "9d357530ede408ff9242e57e1c11b7b7c5d0642c09547780db312e0bb0b9c7cd",
+        "4edff3d10f311305402e2e5aeada70894ec2cfeb85834875f64f0b58a8c2de4e"
+      ],
+      "answers": [
+        "Il avait déjà été introduit de manière permanente pour tous les cabinets de spécialistes.",
+        "Il ne s’appliquait plus qu’aux enfants et devait disparaître immédiatement pour les adultes.",
+        "Il devait prendre fin le 1er janvier 2027, mais la nouvelle règle n’avait pas encore été adoptée.",
+        "Il avait été entièrement remplacé par une réglementation uniforme à l’échelle de l’UE."
+      ],
+      "correctAnswerId": "9d357530ede408ff9242e57e1c11b7b7c5d0642c09547780db312e0bb0b9c7cd",
+      "correctIndex": 2,
+      "event": "Avenir incertain de l’arrêt maladie par téléphone",
+      "eventDate": "",
+      "explanation": "La suppression était prévue politiquement, mais n’avait pas encore été mise en œuvre définitivement à temps avant le changement d’année. C’est pertinent pour les cabinets médicaux et les patients, car de telles transitions influencent l’accès au certificat d’incapacité de travail.",
+      "id": "news_8a784a68-ac4b-4998-b46a-868ed135583e",
+      "locale": "fr",
+      "published": "2026-12-22T12:14:52.606000+01:00",
+      "question": "Qu’est-ce qui n’était pas clair en décembre 2026 à propos de l’arrêt maladie par téléphone en Allemagne ?",
+      "reviewHash": "9d7cc85ac2bcf0a109dd679a0a6985624567ab929d8eb64cbe3b352c4881efbf",
+      "sourceHash": "36efdea24a2b8e411bc48622cd53e69b562af0050cf2913da75c1db5375e8bb0",
+      "sourceTitle": "Aus für telefonische Krankschreibung - oder nicht?",
+      "topic": "Politique de santé et déroulement des consultations",
+      "translationHash": "910c0fb42ca05d7ed8c62e2a351a88a5c8b799f25c156536d1a62731d0c66660",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html"
+    },
+    {
+      "answerIds": [
+        "30945700ce386c0a790e47c06291c24fb23c82d18cfd6422274cc9ff035d2de5",
+        "415e748c5d2d82d72cd714728fadec6e6f3768d7e47950ad53099ab77cb99a6f",
+        "ce81693b7c6537b374ce4089d7e01fc1fd6c9cd104bba64e02af34185459ed20",
+        "29adf3c813d9cf5062fb96bff1cff07f8857a943e89da5f7d008dd799be5709c"
+      ],
+      "answers": [
+        "Un large soutien de tous les partis, sans aucune opposition.",
+        "Uniquement des critiques de la part du FDP, tandis que le SPD a salué le refus.",
+        "L’annonce immédiate de la démission de plusieurs ministres-présidents.",
+        "De l’incompréhension et de nettes critiques, surtout de la part du SPD."
+      ],
+      "correctAnswerId": "29adf3c813d9cf5062fb96bff1cff07f8857a943e89da5f7d008dd799be5709c",
+      "correctIndex": 3,
+      "event": "Critiques contre Merz après le refus concernant l’AfD",
+      "eventDate": "",
+      "explanation": "Plusieurs partis ont réagi avec irritation ou critique, en particulier le SPD. Cela montre que la question d’une interdiction de l’AfD reste non seulement juridique, mais aussi hautement controversée sur le plan stratégique.",
+      "id": "news_8eb046bc-a980-4329-8588-0d9609b016a6",
+      "locale": "fr",
+      "published": "2026-12-22T18:55:17.216000+01:00",
+      "question": "Quelle réaction le refus de Friedrich Merz de créer le groupe d’examen de l’AfD a-t-il surtout suscité en décembre 2026 ?",
+      "reviewHash": "abb41cc4e1845e2b84fd42c84c077297bfdee23037b3e61ff5d0ec3d528d3602",
+      "sourceHash": "5fbffa2bebb28798d8d04ffc6f0dfbd9babda986a86a70f30fa493567574dea1",
+      "sourceTitle": "Unverständnis nach Absage von Merz",
+      "topic": "Réactions au débat sur l’interdiction de l’AfD",
+      "translationHash": "8c2e6c884f89b308aa13f6b4e7fe5fc2ab99c2831609a948e7463afebdd2ba04",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
+    },
+    {
+      "answerIds": [
+        "e495d2256ac346b099b6cda5d0c20a1a47ebf3ae7bc5a6f6cf608a9f8d58f41a",
+        "4a31b34f34282e4b49f5a14327693c706a736c7b626550b7430168cbc6199a70",
+        "de7a7a619ce1b4fd2e17d005b2fc7dec795b3957b9c7008e742898201017ac1c",
+        "6ba1d825d894b0f47c990f92c4ab4c25354ba100f935602704c3a22b61dce16f"
+      ],
+      "answers": [
+        "Dans plusieurs chaussettes contenant de petits paquets ovales.",
+        "Dans une valise laissée ouverte sur le siège dans le train.",
+        "Dans une livraison de produits alimentaires pour un snack.",
+        "Dans un cadre de vélo spécialement préparé."
+      ],
+      "correctAnswerId": "e495d2256ac346b099b6cda5d0c20a1a47ebf3ae7bc5a6f6cf608a9f8d58f41a",
+      "correctIndex": 0,
+      "event": "Découverte de drogue à Bad Bentheim",
+      "eventDate": "",
+      "explanation": "Les douanes ont trouvé de l’héroïne et de la cocaïne dans des chaussettes dans les bagages de la femme. De telles découvertes montrent comment les contrôles douaniers aux nœuds de transport peuvent révéler des méthodes de contrebande.",
+      "id": "news_971549eb-1dcf-4aeb-990e-43e4b06e634a",
+      "locale": "fr",
+      "published": "2026-12-22T15:52:08.168000+01:00",
+      "question": "Selon les douanes à Bad Bentheim, comment la femme a-t-elle essayé de transporter la drogue en décembre 2026 ?",
+      "reviewHash": "e0e9fd925aabfb5a4bea7f9d28f3283446f1f4ff3a82995c0b66f8704479ff11",
+      "sourceHash": "981f5d66d2080a73cedaabe03b80840498125bc3eb45d4c00008e433aa4970a1",
+      "sourceTitle": "Zoll entdeckt Drogen in Socken - im Wert von 120.000 Euro",
+      "topic": "Douanes et contrebande",
+      "translationHash": "1d66ff8dbe38365cff7d586e8360a68ba172f1fd7d46b16eef8c3fd231b49a8c",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/zoll-entdeckt-drogen-in-socken-im-wert-von-120000-euro,aktuellosnabrueck-3398.html"
+    },
+    {
+      "answerIds": [
+        "a8fe81ff77444511663c7e0207cc79686a276fda59a4a18b0aac64e4340def2a",
+        "010ac42707386a24710cfc80f2a8eb32d5673ab0afe1e39f65371339e6c0815d",
+        "934414839d02415d6a9d5dbb227e2fd7aa6943e45508c6be1ec9018b4e8f8b22",
+        "4f9ea65e3bcc2950f3c21add67257f0eb0fd4f7645a3e13b4cd715f931d2d002"
+      ],
+      "answers": [
+        "La fusée a transporté pour la première fois des personnes de retour vers la station spatiale.",
+        "Les deux étages de la fusée ont pu être récupérés après le vol.",
+        "Seul l’étage supérieur a atterri en sécurité, tandis que l’étage inférieur a été perdu.",
+        "Le lancement a été annulé parce que la météo rendait le test impossible."
+      ],
+      "correctAnswerId": "010ac42707386a24710cfc80f2a8eb32d5673ab0afe1e39f65371339e6c0815d",
+      "correctIndex": 1,
+      "event": "Deuxième récupération complète des étages de Starship",
+      "eventDate": "",
+      "explanation": "Pour la première fois, les deux étages ont pu être récupérés après un vol d’essai de Starship. C’est important, car la réutilisabilité peut réduire les coûts de l’exploration spatiale et rendre les lancements plus efficaces à l’avenir.",
+      "id": "news_d8546274-83d1-4edd-a176-016a8fbaba6b",
+      "locale": "fr",
+      "published": "2026-12-22T21:55:45.244000+01:00",
+      "question": "Le 22 décembre 2026, SpaceX a réussi un test particulier avec la fusée Starship. Qu’a-t-on réussi à faire pour la première fois ?",
+      "reviewHash": "6f55065484d2422ab51d8cef600ec8af5ca54b32e98569d423b00686309e79e4",
+      "sourceHash": "9ed7ad296e20da3bd0216a0920e4629eeb4069c9e495a0718ab47d13f8f6b765",
+      "sourceTitle": "Wichtiger Schritt hin zu wiederverwendbaren Raketen",
+      "topic": "Exploration spatiale et réutilisabilité",
+      "translationHash": "4f1c6ecb7153ae6dab1fd9911db1f2f717f6bb6b98ccea7511de7e4d16d3e5d0",
+      "url": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html"
+    },
+    {
+      "answerIds": [
+        "d7b67f19d66b73450efe7c0d7b04ff12a58b7e3eefe274d9e3be7701b1bc67fa",
+        "01cbb3de8510945ab83f474e9de69f679b537fba6edb15a07769e44b990cf835",
+        "c171f314518e9587e789a95d8b98980a31d33814bf9c205ce2e3f48832526845",
+        "5aca910183a41df96bc5eec8ecf2c9dc243d9b91bcb9c10cd8db5b01776d36de"
+      ],
+      "answers": [
+        "Elle a déclaré le musée définitivement irrécupérablement fermé et a vendu la collection immédiatement.",
+        "Elle a laissé le musée continuer à fonctionner tel quel, parce que le financement était déjà assuré.",
+        "Elle a travaillé à une solution à long terme et a mené des discussions sur un nouveau gestionnaire.",
+        "Elle a transformé l’ensemble en centre commercial privé le jour même."
+      ],
+      "correctAnswerId": "c171f314518e9587e789a95d8b98980a31d33814bf9c205ce2e3f48832526845",
+      "correctIndex": 2,
+      "event": "Mise à l’arrêt du musée des moulins de Gifhorn",
+      "eventDate": "",
+      "explanation": "L’information montre que la ville ne veut pas abandonner le musée, mais cherche un nouveau gestionnaire. De telles solutions sont importantes, car après une faillite les lieux culturels ne peuvent souvent être préservés que par de nouvelles formes d’organisation.",
+      "id": "news_f0ccb5ff-990b-4b36-806e-6e94db587f50",
+      "locale": "fr",
+      "published": "2026-12-22T21:15:56.200000+01:00",
+      "question": "En décembre 2026, le musée des moulins de Gifhorn, en faillite, a cessé ses activités. Comment la ville a-t-elle réagi dans un premier temps à cette situation ?",
+      "reviewHash": "d87f251b8429875157bed93447efb509a8fc32914a5999c882de0428c1a220d1",
+      "sourceHash": "6a5ee6cb78fd71a62476a935577889738f2ab01c2b046552392fef639fa3aaeb",
+      "sourceTitle": "Mühlenmuseum Gifhorn: Mitarbeiter umgehend freigestellt",
+      "topic": "Fonctionnement des institutions culturelles et muséales",
+      "translationHash": "fabc5c97d31a8591b1fa71572cf74707d7febdc712aea4cc7a7542d884703479",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/muehlenmuseum-gifhorn-mitarbeiter-umgehend-freigestellt,gifhorn-108.html"
+    }
+  ],
+  "locale": "fr",
+  "sourceRelease": "4de0da06b6aa4761845c689424453fdde899296aed2b3b4288e8f674363ea60e",
+  "validFrom": "2026-12-23T00:00:00+01:00",
+  "validUntil": "2026-12-24T00:00:00+01:00"
+}

@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "answerIds": [
+        "3e1f9484eff70fdc209bf636a353a27db0ed34f33ee3171551ef89be0f6cab6d",
+        "7542b6e6ceb0ca7068e3738186a3ec488e2d761673a4b36f1fcff83a02254123",
+        "e5a5ec5a9cec9972071d13da06fa3f1f313bdd44cc288108fc2b2e10d22e11cb",
+        "dcfcf597a89d0c96b310ece485819397b6725d0f168e9b6615fd2a47041c979a"
+      ],
+      "answers": [
+        "Because a heatwave made normal school operations impossible nationwide.",
+        "Because the government wanted to save electricity and gas because of ongoing shortages in the energy supply.",
+        "Because a nationwide strike in the education sector brought all institutions to a sudden halt.",
+        "Because the buildings were closed as scheduled across the country for a public holiday."
+      ],
+      "correctAnswerId": "7542b6e6ceb0ca7068e3738186a3ec488e2d761673a4b36f1fcff83a02254123",
+      "correctIndex": 1,
+      "event": "Closure due to energy shortages in Iran",
+      "eventDate": "",
+      "explanation": "The government responded to ongoing energy shortages with a one-day closure. Measures like this show how strongly supply problems can affect everyday life and the operation of the state.",
+      "id": "news_00d201fb-c991-42b0-9d68-3e2a5a0f3b87",
+      "locale": "en",
+      "published": "2026-12-22T11:20:33.261000+01:00",
+      "question": "Why were schools, government offices and other state institutions in Iran closed for one day in December 2026?",
+      "reviewHash": "ce41016b51b50e8eecfc64911988f9a8e28813a255dba5fc37e8d716a04a8218",
+      "sourceHash": "b2838de10ccd5347cd5403993ee1ffeb011dee87da7f6699869e067cd4800c73",
+      "sourceTitle": "Iran schließt Schulen und Behörden für einen Tag",
+      "topic": "Energy crisis and state measures",
+      "translationHash": "d1f0412a0ebed11fc58c63ad448697c23af821134592d38ba1b7698ae52a13ca",
+      "url": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html"
+    },
+    {
+      "answerIds": [
+        "cf4b94d2703084d3221cb6a11e76f1e01d84ebebf8a9f30abe7746f60ebbd2db",
+        "639a95dde4600c32982bd4cd9bd585d1684a164849efb8ff680c9e727811cc2f",
+        "30397d49b08e3e33466c89d014af3e91b374dddaabc57deaee98ed90b88fbfb9",
+        "dfd4aba7887b5df86882ea52060c372a37d24736840af4f14f3c456dbf1819ca"
+      ],
+      "answers": [
+        "The draw took place entirely digitally for the first time and replaced the traditional event in Madrid.",
+        "The lottery was cancelled because of allegations of manipulation and later drawn again.",
+        "A large share of the main prizes ended up in a single town and sparked big celebrations there.",
+        "The top prize was paid out exclusively to foreign participants."
+      ],
+      "correctAnswerId": "30397d49b08e3e33466c89d014af3e91b374dddaabc57deaee98ed90b88fbfb9",
+      "correctIndex": 2,
+      "event": "El Gordo in Aranda de Duero",
+      "eventDate": "",
+      "explanation": "El Gordo is an annual major event in Spain, and in 2026 an especially large share of the main prizes went to Aranda de Duero. This shows how strongly lottery wins can shape entire places in the short term.",
+      "id": "news_10d93a3a-cb68-4fa2-a8f7-4e6c592ef2f6",
+      "locale": "en",
+      "published": "2026-12-22T14:29:00.379000+01:00",
+      "question": "What made the Christmas lottery El Gordo in December 2026 in Aranda de Duero particularly noteworthy?",
+      "reviewHash": "63535f3063d81a2ad8aa4d3fa7998c814680f9ab944d20a798853106bce26f21",
+      "sourceHash": "ebd9053ad212b8e24a154e7cc992bd565be159182481602b4df6dcfcde7d3b5e",
+      "sourceTitle": "Mega-Lotterie geknackt - eine Stadt im Freudentaumel",
+      "topic": "Spanish Christmas lottery",
+      "translationHash": "5a8db9802a6ac2260e50be580e1f50d34155c0ac2d2fe0d2a1592e13624ffbdf",
+      "url": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html"
+    },
+    {
+      "answerIds": [
+        "dbf4b34dac4ac47c779d2d93592e607ebd020ffedb2af1d328ff78cb38fa986e",
+        "1b5dda0fb07c28c80086c6eb2eba2f69d0d3cce5d13c4698709942ea9852e658",
+        "44f6fa07742f83e2e07297fd3d8fa8fba0f960d0a77c42f32d809914cef12f9a",
+        "be6716298a1321baac3f3278cd89e6cc4db25b2283f166809ad6d7d32aa46f7c"
+      ],
+      "answers": [
+        "He announced that he would set up the working group before the end of the year.",
+        "He called for leaving the issue entirely to the state parliaments.",
+        "He referred the decision to the European Court of Justice.",
+        "He clearly rejected forming such a working group."
+      ],
+      "correctAnswerId": "be6716298a1321baac3f3278cd89e6cc4db25b2283f166809ad6d7d32aa46f7c",
+      "correctIndex": 3,
+      "event": "Merz rejects AfD working group",
+      "eventDate": "",
+      "explanation": "Merz stated explicitly that there would be no such working group between the federal government and the Länder. The debate shows how politically controversial the handling of a possible party-ban review remains.",
+      "id": "news_1c71ce34-38cd-43ac-8938-e5bd23f47b1e",
+      "locale": "en",
+      "published": "2026-12-22T10:14:24.833000+01:00",
+      "question": "How did Federal Chancellor Friedrich Merz position himself in December 2026 on the federal-state working group demanded by the Bundesrat for a possible AfD ban procedure?",
+      "reviewHash": "dae9f26dd136f2fdcd0f864527998138d7918ff3521e281947923abe982e2f38",
+      "sourceHash": "15fb74abcfee1bec866879dfeb77e112b5e29f68b0749b1f952188cc26a8b220",
+      "sourceTitle": "Merz stellt sich gegen Bund-Länder-Arbeitsgruppe",
+      "topic": "AfD ban debate",
+      "translationHash": "b8bed1a2b743b0425c08804705e43e073ca4eae560e3bf0f9eb92a4960eece79",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
+    },
+    {
+      "answerIds": [
+        "abb734d38fb34d7e8f660c7c1f6698bb26a29c08431475931aacad1f956ea97b",
+        "8855b364f3953805f155f2f70ddffec12081bfa73b173e232e8a568ef3876462",
+        "971483a94abb1c2aaad9e3dee786c0bd2022f20bf5ada9c0a9bd87624af18b2f",
+        "8ac452978b490812c84319c0833a7ee0fe25b2633528a057472c79a113557bc0"
+      ],
+      "answers": [
+        "It banned wagers on wars, terrorism and the deaths of people.",
+        "It explicitly allowed new bets on wars and deaths.",
+        "It made all prediction platforms completely illegal in the United States.",
+        "It transferred regulation of such bets to the states without restrictions."
+      ],
+      "correctAnswerId": "abb734d38fb34d7e8f660c7c1f6698bb26a29c08431475931aacad1f956ea97b",
+      "correctIndex": 0,
+      "event": "US ban on bets on deaths and wars",
+      "eventDate": "",
+      "explanation": "Congress banned certain bets on prediction platforms, for example on wars and deaths. This is relevant because such markets shift ethical boundaries between financial product and speculation.",
+      "id": "news_40bb8431-40ac-4343-b367-db68f7a9b5f1",
+      "locale": "en",
+      "published": "2026-12-22T09:59:05.041000+01:00",
+      "question": "What did the US Congress decide in December 2026 regarding so-called prediction markets?",
+      "reviewHash": "ef06f33df56c4abe90bf058ac09fc3283a6ff4eb49f450da1c3d686adcea878b",
+      "sourceHash": "efd73bb7fb2eb720ca17abfb9bb2334f5aa4f2b23218326515f189899ee290e0",
+      "sourceTitle": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+      "topic": "Regulation of prediction platforms",
+      "translationHash": "9c75a354f2105d5b9ba57bd5b939f5baea3f2d0661d61025db7ede67c9d84de5",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html"
+    },
+    {
+      "answerIds": [
+        "d20401b4b877d93b35e21665231512d869f877ed27a48d2012fd28d044e4461c",
+        "a44fa6d19e4c407304893b97936a61fbcd4c50941292feff464d4ff5c3a1ce1e",
+        "8ccd92f7244c4ef1d5caaaa03386aa608fff885f9f975e18dd1cb489cce06b75",
+        "eaf209187626528eff557fd62944ae0db43ad0cb232d5c1f09c6a447c4c033d7"
+      ],
+      "answers": [
+        "Stefan Rahde from Stralsund.",
+        "Susanne Papenfuß from Greifswald.",
+        "Martin Schröter from Wolgast.",
+        "An as yet unnamed external specialist from Berlin."
+      ],
+      "correctAnswerId": "a44fa6d19e4c407304893b97936a61fbcd4c50941292feff464d4ff5c3a1ce1e",
+      "correctIndex": 1,
+      "event": "New museum management in Wolgast",
+      "eventDate": "",
+      "explanation": "The art historian Susanne Papenfuß from Greifswald is taking over the post. For a museum, such a personnel decision is important because it shapes professional priorities and future projects.",
+      "id": "news_69005945-8a49-4a55-a3f3-d31e3ef477c5",
+      "locale": "en",
+      "published": "2026-12-22T18:46:27.701000+01:00",
+      "question": "Who will take over the management of the Museum of Local History in Wolgast from April 2027?",
+      "reviewHash": "573512caa59b92cab7012f395d967c65e82b169211dd14f08b01c6f218fb1c17",
+      "sourceHash": "603e980400017276b7fac34f64e84634efeb8557d14b1643f933c9492abe17ae",
+      "sourceTitle": "Wolgast: Susanne Papenfuß wird neue Leiterin des Stadtgeschichtlichen Museums ",
+      "topic": "Culture and regional museums",
+      "translationHash": "86812d9165129889be7591ad53fb9d1de9a24e03d8f4fea4b61bf90e6f4f1eaa",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/wolgast-susanne-papenfuss-wird-neue-leiterin-des-stadtgeschichtlichen-museums,mvregiogreifswald-6998.html"
+    },
+    {
+      "answerIds": [
+        "ad53e329e1122d37484b5193d17e5c291446a97d1899afb46afd8f8a8325d86a",
+        "b1f6924d41852b0d31242687d67bc4c4aed35a02301a3087f7190d8d53c1017e",
+        "9d357530ede408ff9242e57e1c11b7b7c5d0642c09547780db312e0bb0b9c7cd",
+        "4edff3d10f311305402e2e5aeada70894ec2cfeb85834875f64f0b58a8c2de4e"
+      ],
+      "answers": [
+        "It had already been introduced as a permanent requirement for all specialist surgeries.",
+        "It was only still valid for children and was to disappear for adults immediately.",
+        "It was supposed to end on 1 January 2027, but the new rule had not yet been decided.",
+        "It was completely replaced by a EU-wide standard rule."
+      ],
+      "correctAnswerId": "9d357530ede408ff9242e57e1c11b7b7c5d0642c09547780db312e0bb0b9c7cd",
+      "correctIndex": 2,
+      "event": "Uncertain future of sick notes by telephone",
+      "eventDate": "",
+      "explanation": "The abolition was politically intended, but it had not yet been fully implemented in time for the turn of the year. This is relevant for surgeries and patients because such transitions affect access to a fit note.",
+      "id": "news_8a784a68-ac4b-4998-b46a-868ed135583e",
+      "locale": "en",
+      "published": "2026-12-22T12:14:52.606000+01:00",
+      "question": "What was unclear in Germany in December 2026 regarding sick notes by telephone?",
+      "reviewHash": "8b8e7bbbbad4eb477d538569355cdf146536d6b67c93db840ee3901cbd2939e6",
+      "sourceHash": "36efdea24a2b8e411bc48622cd53e69b562af0050cf2913da75c1db5375e8bb0",
+      "sourceTitle": "Aus für telefonische Krankschreibung - oder nicht?",
+      "topic": "Health policy and practice procedures",
+      "translationHash": "1788e47f48af2ec4f55df84df71d7c3de2bd73887615a47a8445ec5d30c6f35a",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html"
+    },
+    {
+      "answerIds": [
+        "30945700ce386c0a790e47c06291c24fb23c82d18cfd6422274cc9ff035d2de5",
+        "415e748c5d2d82d72cd714728fadec6e6f3768d7e47950ad53099ab77cb99a6f",
+        "ce81693b7c6537b374ce4089d7e01fc1fd6c9cd104bba64e02af34185459ed20",
+        "29adf3c813d9cf5062fb96bff1cff07f8857a943e89da5f7d008dd799be5709c"
+      ],
+      "answers": [
+        "Broad approval from all parties without any objection.",
+        "Criticism only from the FDP, while the SPD welcomed the cancellation.",
+        "An immediate resignation by several minister-presidents was announced.",
+        "There was incomprehension and clear criticism, especially from the SPD."
+      ],
+      "correctAnswerId": "29adf3c813d9cf5062fb96bff1cff07f8857a943e89da5f7d008dd799be5709c",
+      "correctIndex": 3,
+      "event": "Criticism of Merz after AfD cancellation",
+      "eventDate": "",
+      "explanation": "Several parties reacted with irritation or criticism, especially the SPD. This shows that the issue of an AfD ban remains highly controversial not only legally, but also strategically.",
+      "id": "news_8eb046bc-a980-4329-8588-0d9609b016a6",
+      "locale": "en",
+      "published": "2026-12-22T18:55:17.216000+01:00",
+      "question": "What reaction did Friedrich Merz’s cancellation of the AfD review group in December 2026 mainly trigger?",
+      "reviewHash": "c25d57bbc22daa49895cd84ba6b5459944a1be072013f2ed1382893f4608eccf",
+      "sourceHash": "5fbffa2bebb28798d8d04ffc6f0dfbd9babda986a86a70f30fa493567574dea1",
+      "sourceTitle": "Unverständnis nach Absage von Merz",
+      "topic": "Reactions to the AfD ban debate",
+      "translationHash": "e9812e28e373e9300be45fd3337773306ddad344998ef12da1db33bec9e22171",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
+    },
+    {
+      "answerIds": [
+        "e495d2256ac346b099b6cda5d0c20a1a47ebf3ae7bc5a6f6cf608a9f8d58f41a",
+        "4a31b34f34282e4b49f5a14327693c706a736c7b626550b7430168cbc6199a70",
+        "de7a7a619ce1b4fd2e17d005b2fc7dec795b3957b9c7008e742898201017ac1c",
+        "6ba1d825d894b0f47c990f92c4ab4c25354ba100f935602704c3a22b61dce16f"
+      ],
+      "answers": [
+        "In several socks with small, oval packets.",
+        "In a suitcase lying open on the seat on the train.",
+        "In a consignment of food for a snack bar.",
+        "In a specially prepared bicycle frame."
+      ],
+      "correctAnswerId": "e495d2256ac346b099b6cda5d0c20a1a47ebf3ae7bc5a6f6cf608a9f8d58f41a",
+      "correctIndex": 0,
+      "event": "Drug find in Bad Bentheim",
+      "eventDate": "",
+      "explanation": "Customs found heroin and cocaine in socks in the woman’s luggage. Finds like these show how customs checks at transport hubs can uncover smuggling methods.",
+      "id": "news_971549eb-1dcf-4aeb-990e-43e4b06e634a",
+      "locale": "en",
+      "published": "2026-12-22T15:52:08.168000+01:00",
+      "question": "According to customs in Bad Bentheim, how did the woman try to transport the drugs in December 2026?",
+      "reviewHash": "609bb9df62c3b54a6e70ae2c2828f4a614d7bbb5e95fe3fc62afb044c03745ab",
+      "sourceHash": "981f5d66d2080a73cedaabe03b80840498125bc3eb45d4c00008e433aa4970a1",
+      "sourceTitle": "Zoll entdeckt Drogen in Socken - im Wert von 120.000 Euro",
+      "topic": "Customs and smuggling",
+      "translationHash": "ecd7d7d285313970f6c2253c3d0cadefe6e5dc7793a4b56743f6197aa9ff0088",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/zoll-entdeckt-drogen-in-socken-im-wert-von-120000-euro,aktuellosnabrueck-3398.html"
+    },
+    {
+      "answerIds": [
+        "a8fe81ff77444511663c7e0207cc79686a276fda59a4a18b0aac64e4340def2a",
+        "010ac42707386a24710cfc80f2a8eb32d5673ab0afe1e39f65371339e6c0815d",
+        "934414839d02415d6a9d5dbb227e2fd7aa6943e45508c6be1ec9018b4e8f8b22",
+        "4f9ea65e3bcc2950f3c21add67257f0eb0fd4f7645a3e13b4cd715f931d2d002"
+      ],
+      "answers": [
+        "The rocket carried people back to the space station for the first time.",
+        "Both rocket stages were recovered after the flight.",
+        "Only the upper stage landed safely, while the lower stage was lost.",
+        "The launch was called off because the weather made the test impossible."
+      ],
+      "correctAnswerId": "010ac42707386a24710cfc80f2a8eb32d5673ab0afe1e39f65371339e6c0815d",
+      "correctIndex": 1,
+      "event": "Second complete recovery of Starship stages",
+      "eventDate": "",
+      "explanation": "For the first time, both stages were recovered during a Starship test flight. This matters because reusability can reduce the cost of spaceflight and make launches more efficient in future.",
+      "id": "news_d8546274-83d1-4edd-a176-016a8fbaba6b",
+      "locale": "en",
+      "published": "2026-12-22T21:55:45.244000+01:00",
+      "question": "On 22 December 2026, SpaceX achieved a special test with the Starship rocket. What was achieved for the first time?",
+      "reviewHash": "2c03aad772c606f08dafb46b69644b50b1878f583998154ef25487d7585603ca",
+      "sourceHash": "9ed7ad296e20da3bd0216a0920e4629eeb4069c9e495a0718ab47d13f8f6b765",
+      "sourceTitle": "Wichtiger Schritt hin zu wiederverwendbaren Raketen",
+      "topic": "Spaceflight and reusability",
+      "translationHash": "10d376df65f64b275893bffc6f40fdd0aa6c40b31b8ce07b2fb864fe0e8deeb2",
+      "url": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html"
+    },
+    {
+      "answerIds": [
+        "d7b67f19d66b73450efe7c0d7b04ff12a58b7e3eefe274d9e3be7701b1bc67fa",
+        "01cbb3de8510945ab83f474e9de69f679b537fba6edb15a07769e44b990cf835",
+        "c171f314518e9587e789a95d8b98980a31d33814bf9c205ce2e3f48832526845",
+        "5aca910183a41df96bc5eec8ecf2c9dc243d9b91bcb9c10cd8db5b01776d36de"
+      ],
+      "answers": [
+        "It declared the museum permanently beyond recovery and sold the collection immediately.",
+        "It let the museum continue unchanged because the financing had already been secured.",
+        "It worked on a long-term solution and held talks about a new operator.",
+        "It converted the site into a private shopping centre on the same day."
+      ],
+      "correctAnswerId": "c171f314518e9587e789a95d8b98980a31d33814bf9c205ce2e3f48832526845",
+      "correctIndex": 2,
+      "event": "Closure of the Gifhorn mill museum",
+      "eventDate": "",
+      "explanation": "The report shows that the town does not want to give up the museum, but is looking for a new operator. Such solutions are important because cultural venues after insolvency can often only be preserved through new organisational forms.",
+      "id": "news_f0ccb5ff-990b-4b36-806e-6e94db587f50",
+      "locale": "en",
+      "published": "2026-12-22T21:15:56.200000+01:00",
+      "question": "In December 2026, the insolvent Gifhorn mill museum ceased operations. How did the town initially respond to this situation?",
+      "reviewHash": "3b20d8827bca6affb27c2ccc7dc5a841a8d2ef62d34abfde5000833b5b7e460a",
+      "sourceHash": "6a5ee6cb78fd71a62476a935577889738f2ab01c2b046552392fef639fa3aaeb",
+      "sourceTitle": "Mühlenmuseum Gifhorn: Mitarbeiter umgehend freigestellt",
+      "topic": "Cultural and museum operations",
+      "translationHash": "ea64531ad06c0f2b7fda9e04fda5fa8c01b7ec29fb3c9390281a5154a01300e1",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/muehlenmuseum-gifhorn-mitarbeiter-umgehend-freigestellt,gifhorn-108.html"
+    }
+  ],
+  "locale": "en",
+  "sourceRelease": "4de0da06b6aa4761845c689424453fdde899296aed2b3b4288e8f674363ea60e",
+  "validFrom": "2026-12-23T00:00:00+01:00",
+  "validUntil": "2026-12-24T00:00:00+01:00"
+}
