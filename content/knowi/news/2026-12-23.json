@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "answers": [
+        "Weil eine Hitzewelle den regulären Schulbetrieb landesweit unmöglich machte.",
+        "Weil die Regierung wegen anhaltender Engpässe bei der Energieversorgung Strom und Gas sparen wollte.",
+        "Weil ein landesweiter Streik im Bildungswesen kurzfristig alle Einrichtungen lahmlegte.",
+        "Weil die Gebäude wegen eines Feiertags im ganzen Land planmäßig geschlossen waren."
+      ],
+      "correctIndex": 1,
+      "event": "Schließung wegen Energieengpässen in Iran",
+      "eventDate": "",
+      "explanation": "Die Regierung reagierte mit einer eintägigen Schließung auf die anhaltenden Energieengpässe. Solche Maßnahmen zeigen, wie stark Versorgungsprobleme den Alltag und den staatlichen Betrieb beeinflussen können.",
+      "id": "news_00d201fb-c991-42b0-9d68-3e2a5a0f3b87",
+      "published": "2026-12-22T11:20:33.261000+01:00",
+      "question": "Warum blieben in Iran im Dezember 2026 für einen Tag Schulen, Behörden und andere staatliche Einrichtungen geschlossen?",
+      "sourceTitle": "Iran schließt Schulen und Behörden für einen Tag",
+      "topic": "Energiekrise und staatliche Maßnahmen",
+      "url": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html"
+    },
+    {
+      "answers": [
+        "Die Ziehung fand erstmals vollständig digital statt und ersetzte die traditionelle Veranstaltung in Madrid.",
+        "Die Lotterie wurde wegen Manipulationsvorwürfen abgesagt und später neu ausgelost.",
+        "Ein Großteil der Hauptgewinne landete in einer einzigen Stadt und löste dort große Feiern aus.",
+        "Der Hauptgewinn wurde ausschließlich an ausländische Teilnehmende ausgeschüttet."
+      ],
+      "correctIndex": 2,
+      "event": "El Gordo in Aranda de Duero",
+      "eventDate": "",
+      "explanation": "El Gordo ist in Spanien ein jährliches Großereignis, und 2026 gingen besonders viele der Hauptgewinne nach Aranda de Duero. Das zeigt, wie stark Lotteriegewinne ganze Orte kurzfristig prägen können.",
+      "id": "news_10d93a3a-cb68-4fa2-a8f7-4e6c592ef2f6",
+      "published": "2026-12-22T14:29:00.379000+01:00",
+      "question": "Was machte die Weihnachtslotterie El Gordo im Dezember 2026 in Aranda de Duero besonders bemerkenswert?",
+      "sourceTitle": "Mega-Lotterie geknackt - eine Stadt im Freudentaumel",
+      "topic": "Spanische Weihnachtslotterie",
+      "url": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html"
+    },
+    {
+      "answers": [
+        "Er kündigte an, die Arbeitsgruppe noch vor Jahresende einzusetzen.",
+        "Er forderte, das Thema allein den Landesparlamenten zu überlassen.",
+        "Er verwies die Entscheidung an den Europäischen Gerichtshof.",
+        "Er lehnte die Bildung einer solchen Arbeitsgruppe klar ab."
+      ],
+      "correctIndex": 3,
+      "event": "Merz lehnt AfD-Arbeitsgruppe ab",
+      "eventDate": "",
+      "explanation": "Merz sagte ausdrücklich, dass es eine solche Arbeitsgruppe zwischen Bund und Ländern nicht geben werde. Die Debatte zeigt, wie umstritten der Umgang mit einer möglichen Parteiverbotsprüfung politisch ist.",
+      "id": "news_1c71ce34-38cd-43ac-8938-e5bd23f47b1e",
+      "published": "2026-12-22T10:14:24.833000+01:00",
+      "question": "Wie positionierte sich Bundeskanzler Friedrich Merz im Dezember 2026 zu der vom Bundesrat geforderten Bund-Länder-Arbeitsgruppe für ein mögliches AfD-Verbotsverfahren?",
+      "sourceTitle": "Merz stellt sich gegen Bund-Länder-Arbeitsgruppe",
+      "topic": "AfD-Verbotsdebatte",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
+    },
+    {
+      "answers": [
+        "Er verbot Wetteinsätze auf Kriege, Terrorismus und den Tod von Personen.",
+        "Er erlaubte neue Wetten auf Kriege und Todesfälle ausdrücklich.",
+        "Er machte alle Vorhersage-Plattformen in den USA vollständig illegal.",
+        "Er übertrug die Regulierung solcher Wetten an die Bundesstaaten ohne Einschränkungen."
+      ],
+      "correctIndex": 0,
+      "event": "US-Verbot von Wetten auf Todesfälle und Kriege",
+      "eventDate": "",
+      "explanation": "Der Kongress untersagte bestimmte Wetten auf Vorhersage-Plattformen, etwa zu Kriegen und Todesfällen. Das ist relevant, weil solche Märkte ethische Grenzen zwischen Finanzprodukt und Spekulation verschieben.",
+      "id": "news_40bb8431-40ac-4343-b367-db68f7a9b5f1",
+      "published": "2026-12-22T09:59:05.041000+01:00",
+      "question": "Was hat der US-Kongress im Dezember 2026 bei sogenannten Prediction Markets beschlossen?",
+      "sourceTitle": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+      "topic": "Regulierung von Vorhersage-Plattformen",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html"
+    },
+    {
+      "answers": [
+        "Stefan Rahde aus Stralsund.",
+        "Susanne Papenfuß aus Greifswald.",
+        "Martin Schröter aus Wolgast.",
+        "Eine noch nicht genannte externe Fachkraft aus Berlin."
+      ],
+      "correctIndex": 1,
+      "event": "Neue Museumsleitung in Wolgast",
+      "eventDate": "",
+      "explanation": "Die Greifswalder Kunsthistorikerin Susanne Papenfuß tritt die Leitung an. Für ein Museum ist eine solche Personalentscheidung wichtig, weil sie fachliche Schwerpunkte und künftige Projekte prägt.",
+      "id": "news_69005945-8a49-4a55-a3f3-d31e3ef477c5",
+      "published": "2026-12-22T18:46:27.701000+01:00",
+      "question": "Wer übernimmt ab April 2027 die Leitung des Stadtgeschichtlichen Museums in Wolgast?",
+      "sourceTitle": "Wolgast: Susanne Papenfuß wird neue Leiterin des Stadtgeschichtlichen Museums ",
+      "topic": "Kultur und regionale Museen",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/wolgast-susanne-papenfuss-wird-neue-leiterin-des-stadtgeschichtlichen-museums,mvregiogreifswald-6998.html"
+    },
+    {
+      "answers": [
+        "Sie wurde bereits für alle Facharztpraxen dauerhaft verpflichtend eingeführt.",
+        "Sie galt nur noch für Kinder und sollte bei Erwachsenen sofort wegfallen.",
+        "Sie sollte zum 1. Januar 2027 enden, doch die neue Regelung war noch nicht beschlossen.",
+        "Sie wurde durch eine EU-weite Einheitsregelung vollständig ersetzt."
+      ],
+      "correctIndex": 2,
+      "event": "Unklare Zukunft der telefonischen Krankschreibung",
+      "eventDate": "",
+      "explanation": "Die Abschaffung war politisch vorgesehen, aber rechtzeitig vor dem Jahreswechsel noch nicht endgültig umgesetzt. Für Praxen und Patientinnen und Patienten ist das relevant, weil solche Übergänge den Zugang zur Arbeitsunfähigkeitsbescheinigung beeinflussen.",
+      "id": "news_8a784a68-ac4b-4998-b46a-868ed135583e",
+      "published": "2026-12-22T12:14:52.606000+01:00",
+      "question": "Was war im Dezember 2026 zur telefonischen Krankschreibung in Deutschland unklar?",
+      "sourceTitle": "Aus für telefonische Krankschreibung - oder nicht?",
+      "topic": "Gesundheitspolitik und Praxisabläufe",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html"
+    },
+    {
+      "answers": [
+        "Breite Zustimmung aus allen Parteien ohne jeden Widerspruch.",
+        "Nur Kritik aus der FDP, während die SPD die Absage begrüßte.",
+        "Ein sofortiger Rücktritt mehrerer Ministerpräsidenten wurde angekündigt.",
+        "Unverständnis und deutliche Kritik, besonders aus der SPD."
+      ],
+      "correctIndex": 3,
+      "event": "Kritik an Merz nach AfD-Absage",
+      "eventDate": "",
+      "explanation": "Mehrere Parteien reagierten mit Irritation oder Kritik, vor allem die SPD. Das zeigt, dass die Frage eines AfD-Verbots nicht nur juristisch, sondern auch strategisch hoch umstritten bleibt.",
+      "id": "news_8eb046bc-a980-4329-8588-0d9609b016a6",
+      "published": "2026-12-22T18:55:17.216000+01:00",
+      "question": "Welche Reaktion löste Friedrich Merz’ Absage an die AfD-Prüfgruppe im Dezember 2026 vor allem aus?",
+      "sourceTitle": "Unverständnis nach Absage von Merz",
+      "topic": "Reaktionen auf die AfD-Verbotsdebatte",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
+    },
+    {
+      "answers": [
+        "In mehreren Socken mit kleinen, ovalen Päckchen.",
+        "In einem Koffer, der im Zug offen auf dem Sitz lag.",
+        "In einer Lieferung von Lebensmitteln für einen Imbiss.",
+        "In einem speziell präparierten Fahrradrahmen."
+      ],
+      "correctIndex": 0,
+      "event": "Drogenfund in Bad Bentheim",
+      "eventDate": "",
+      "explanation": "Der Zoll fand Heroin und Kokain in Socken im Gepäck der Frau. Solche Funde zeigen, wie Zollkontrollen an Verkehrsknotenpunkten Schmuggelmethoden aufdecken können.",
+      "id": "news_971549eb-1dcf-4aeb-990e-43e4b06e634a",
+      "published": "2026-12-22T15:52:08.168000+01:00",
+      "question": "Wie versuchte die Frau laut Zoll in Bad Bentheim im Dezember 2026 die Drogen zu transportieren?",
+      "sourceTitle": "Zoll entdeckt Drogen in Socken - im Wert von 120.000 Euro",
+      "topic": "Zoll und Schmuggel",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/zoll-entdeckt-drogen-in-socken-im-wert-von-120000-euro,aktuellosnabrueck-3398.html"
+    },
+    {
+      "answers": [
+        "Die Rakete brachte erstmals Menschen zur Raumstation zurück.",
+        "Beide Raketenstufen konnten nach dem Flug wieder eingefangen werden.",
+        "Nur die obere Stufe landete sicher, während die untere verlorenging.",
+        "Der Start wurde abgesagt, weil das Wetter den Test unmöglich machte."
+      ],
+      "correctIndex": 1,
+      "event": "Zweite vollständige Bergung von Starship-Stufen",
+      "eventDate": "",
+      "explanation": "Erstmals wurden bei einem Starship-Testflug beide Stufen wieder eingefangen. Das ist wichtig, weil Wiederverwendbarkeit die Kosten von Raumfahrt senken und Starts künftig effizienter machen kann.",
+      "id": "news_d8546274-83d1-4edd-a176-016a8fbaba6b",
+      "published": "2026-12-22T21:55:45.244000+01:00",
+      "question": "Am 22. Dezember 2026 gelang SpaceX ein besonderer Test mit der Starship-Rakete. Was wurde dabei erstmals erreicht?",
+      "sourceTitle": "Wichtiger Schritt hin zu wiederverwendbaren Raketen",
+      "topic": "Raumfahrt und Wiederverwendbarkeit",
+      "url": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html"
+    },
+    {
+      "answers": [
+        "Sie erklärte das Museum endgültig für unwiederbringlich geschlossen und verkaufte die Sammlung sofort.",
+        "Sie ließ das Museum unverändert weiterlaufen, weil die Finanzierung bereits gesichert war.",
+        "Sie arbeitete an einer langfristigen Lösung und führte Gespräche über einen neuen Träger.",
+        "Sie wandelte die Anlage noch am selben Tag in ein privates Einkaufszentrum um."
+      ],
+      "correctIndex": 2,
+      "event": "Stilllegung des Mühlenmuseums Gifhorn",
+      "eventDate": "",
+      "explanation": "Die Meldung zeigt, dass die Stadt das Museum nicht aufgeben will, sondern nach einem neuen Träger sucht. Solche Lösungen sind wichtig, weil Kulturorte nach einer Insolvenz oft nur durch neue Organisationsformen erhalten bleiben können.",
+      "id": "news_f0ccb5ff-990b-4b36-806e-6e94db587f50",
+      "published": "2026-12-22T21:15:56.200000+01:00",
+      "question": "Im Dezember 2026 stellte das insolvente Mühlenmuseum in Gifhorn seinen Betrieb ein. Wie reagierte die Stadt zunächst auf diese Lage?",
+      "sourceTitle": "Mühlenmuseum Gifhorn: Mitarbeiter umgehend freigestellt",
+      "topic": "Kultur- und Museumsbetrieb",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/muehlenmuseum-gifhorn-mitarbeiter-umgehend-freigestellt,gifhorn-108.html"
+    }
+  ],
+  "validFrom": "2026-12-23T00:00:00+01:00",
+  "validUntil": "2026-12-24T00:00:00+01:00"
+}

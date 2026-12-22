@@ -1,6 +1,6 @@
 {
-  "available": 20,
-  "editions": 2,
+  "available": 30,
+  "editions": 3,
   "items": [
     {
       "answers": [
@@ -42,22 +42,22 @@
     },
     {
       "answers": [
-        "Eine gemeinsame Bund-Länder-Arbeitsgruppe soll die Erfolgschancen eines Verbotsverfahrens ausloten.",
-        "Die AfD wurde sofort verboten und aus allen Parlamenten ausgeschlossen.",
-        "Der Bundesrat erklärte das Thema für erledigt und lehnte jede Prüfung ab.",
-        "Eine Volksabstimmung über die Parteizulassung wurde angesetzt."
+        "Er kündigte an, die Arbeitsgruppe noch vor Jahresende einzusetzen.",
+        "Er forderte, das Thema allein den Landesparlamenten zu überlassen.",
+        "Er verwies die Entscheidung an den Europäischen Gerichtshof.",
+        "Er lehnte die Bildung einer solchen Arbeitsgruppe klar ab."
       ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-22",
-      "event": "Bundesrat will AfD-Verbotsprüfung prüfen",
+      "correctIndex": 3,
+      "editionDate": "2026-12-23",
+      "event": "Merz lehnt AfD-Arbeitsgruppe ab",
       "eventDate": "",
-      "explanation": "Der Bundesrat will zunächst juristisch prüfen lassen, ob ein Verbotsverfahren Aussicht auf Erfolg hätte. Das ist wichtig, weil ein Parteiverbot in Deutschland sehr hohe rechtliche Hürden hat.",
-      "id": "news_0a0c27ed-2578-4ea1-93b3-d82218d67293",
-      "published": "2026-12-21T17:53:50.528000+01:00",
-      "question": "Was hat der Bundesrat im Dezember 2026 im Umgang mit der AfD beschlossen?",
-      "sourceTitle": "Dobrindt bremst Länderinitiative aus - und jetzt?",
-      "topic": "Parteien und Verfassungsrecht",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html"
+      "explanation": "Merz sagte ausdrücklich, dass es eine solche Arbeitsgruppe zwischen Bund und Ländern nicht geben werde. Die Debatte zeigt, wie umstritten der Umgang mit einer möglichen Parteiverbotsprüfung politisch ist.",
+      "id": "news_1c71ce34-38cd-43ac-8938-e5bd23f47b1e",
+      "published": "2026-12-22T10:14:24.833000+01:00",
+      "question": "Wie positionierte sich Bundeskanzler Friedrich Merz im Dezember 2026 zu der vom Bundesrat geforderten Bund-Länder-Arbeitsgruppe für ein mögliches AfD-Verbotsverfahren?",
+      "sourceTitle": "Merz stellt sich gegen Bund-Länder-Arbeitsgruppe",
+      "topic": "AfD-Verbotsdebatte",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
     },
     {
       "answers": [
@@ -80,41 +80,22 @@
     },
     {
       "answers": [
-        "Papst Franziskus hielt dort persönlich eine internationale Weihnachtsmesse ab.",
-        "Christliche Gemeinden mussten Gaza wegen eines Evakuierungsbefehls vollständig verlassen.",
-        "Der Lateinische Patriarch von Jerusalem besuchte die christliche Gemeinde in Gaza-Stadt.",
-        "Der Besuch fand in einer neuen Pilgerstätte außerhalb des Gazastreifens statt."
+        "Sie erklärte das Museum endgültig für unwiederbringlich geschlossen und verkaufte die Sammlung sofort.",
+        "Sie ließ das Museum unverändert weiterlaufen, weil die Finanzierung bereits gesichert war.",
+        "Sie arbeitete an einer langfristigen Lösung und führte Gespräche über einen neuen Träger.",
+        "Sie wandelte die Anlage noch am selben Tag in ein privates Einkaufszentrum um."
       ],
       "correctIndex": 2,
-      "editionDate": "2026-12-22",
-      "event": "Weihnachten in Gaza",
+      "editionDate": "2026-12-23",
+      "event": "Stilllegung des Mühlenmuseums Gifhorn",
       "eventDate": "",
-      "explanation": "Der Besuch des höchsten katholischen Vertreters im Heiligen Land sollte der kleinen christlichen Gemeinde in Gaza unter Kriegsbedingungen Nähe und Rückhalt zeigen. Das ist relevant, weil religiöse Besuche in Konfliktgebieten oft auch ein politisches und humanitäres Signal senden.",
-      "id": "news_7bb1e647-90fe-45b6-9022-d6783e595b76",
-      "published": "2026-12-21T20:20:02.379000+01:00",
-      "question": "Welches Zeichen der Solidarität prägte den Weihnachtsbesuch im Gazastreifen im Dezember 2026?",
-      "sourceTitle": "Ein Fest zwischen Trauer und Würde",
-      "topic": "Religion und Krieg",
-      "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html"
-    },
-    {
-      "answers": [
-        "Die Regierung hat angekündigt, die Hauptstadt von Tel Aviv nach Haifa zu verlegen, was viele ablehnen.",
-        "Die Regierung plant, alle Direktwahlen im Parlament durch ein reines Losverfahren zu ersetzen.",
-        "Die Regierung hat die Grenzen zu Jordanien geschlossen und damit den Außenhandel gestoppt.",
-        "Die Regierung ist auf arabische Parteien im Parlament angewiesen und wird deshalb von Gegnern als zu abhängig kritisiert."
-      ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-21",
-      "event": "Proteste gegen Eisenkot-Regierung in Tel Aviv",
-      "eventDate": "",
-      "explanation": "Die Proteste richteten sich vor allem gegen die politische Abhängigkeit der Minderheitsregierung von arabischen Parteien. Das zeigt, wie fragil Mehrheiten in parlamentarischen Systemen sein können und wie schnell daraus politische Mobilisierung entsteht.",
-      "id": "news_45508149-dcdf-48e7-a0b4-941ef052f9bd",
-      "published": "2026-12-20T03:36:21.143000+01:00",
-      "question": "Im Dezember 2026 protestierten in Tel Aviv Tausende gegen die neue Regierung von Gadi Eisenkot. Was war der zentrale Grund für den Widerstand gegen diese Minderheitsregierung?",
-      "sourceTitle": "Proteste gegen Regierung von Eisenkot in Tel Aviv",
-      "topic": "Israelische Politik",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
+      "explanation": "Die Meldung zeigt, dass die Stadt das Museum nicht aufgeben will, sondern nach einem neuen Träger sucht. Solche Lösungen sind wichtig, weil Kulturorte nach einer Insolvenz oft nur durch neue Organisationsformen erhalten bleiben können.",
+      "id": "news_f0ccb5ff-990b-4b36-806e-6e94db587f50",
+      "published": "2026-12-22T21:15:56.200000+01:00",
+      "question": "Im Dezember 2026 stellte das insolvente Mühlenmuseum in Gifhorn seinen Betrieb ein. Wie reagierte die Stadt zunächst auf diese Lage?",
+      "sourceTitle": "Mühlenmuseum Gifhorn: Mitarbeiter umgehend freigestellt",
+      "topic": "Kultur- und Museumsbetrieb",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/muehlenmuseum-gifhorn-mitarbeiter-umgehend-freigestellt,gifhorn-108.html"
     },
     {
       "answers": [
@@ -137,63 +118,82 @@
     },
     {
       "answers": [
-        "Dass ein Erdbeben die Explosionen ausgelöst hat.",
-        "Dass die Fabrik versehentlich mit Trinkwasser geflutet wurde.",
-        "Dass Russland hinter dem Vorfall stehen könnte.",
-        "Dass ein lokaler Wetterumschwung die Lagerhallen kollabieren ließ."
+        "Die Regierung hat angekündigt, die Hauptstadt von Tel Aviv nach Haifa zu verlegen, was viele ablehnen.",
+        "Die Regierung plant, alle Direktwahlen im Parlament durch ein reines Losverfahren zu ersetzen.",
+        "Die Regierung hat die Grenzen zu Jordanien geschlossen und damit den Außenhandel gestoppt.",
+        "Die Regierung ist auf arabische Parteien im Parlament angewiesen und wird deshalb von Gegnern als zu abhängig kritisiert."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-21",
+      "event": "Proteste gegen Eisenkot-Regierung in Tel Aviv",
+      "eventDate": "",
+      "explanation": "Die Proteste richteten sich vor allem gegen die politische Abhängigkeit der Minderheitsregierung von arabischen Parteien. Das zeigt, wie fragil Mehrheiten in parlamentarischen Systemen sein können und wie schnell daraus politische Mobilisierung entsteht.",
+      "id": "news_45508149-dcdf-48e7-a0b4-941ef052f9bd",
+      "published": "2026-12-20T03:36:21.143000+01:00",
+      "question": "Im Dezember 2026 protestierten in Tel Aviv Tausende gegen die neue Regierung von Gadi Eisenkot. Was war der zentrale Grund für den Widerstand gegen diese Minderheitsregierung?",
+      "sourceTitle": "Proteste gegen Regierung von Eisenkot in Tel Aviv",
+      "topic": "Israelische Politik",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
+    },
+    {
+      "answers": [
+        "Eine gemeinsame Bund-Länder-Arbeitsgruppe soll die Erfolgschancen eines Verbotsverfahrens ausloten.",
+        "Die AfD wurde sofort verboten und aus allen Parlamenten ausgeschlossen.",
+        "Der Bundesrat erklärte das Thema für erledigt und lehnte jede Prüfung ab.",
+        "Eine Volksabstimmung über die Parteizulassung wurde angesetzt."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-22",
+      "event": "Bundesrat will AfD-Verbotsprüfung prüfen",
+      "eventDate": "",
+      "explanation": "Der Bundesrat will zunächst juristisch prüfen lassen, ob ein Verbotsverfahren Aussicht auf Erfolg hätte. Das ist wichtig, weil ein Parteiverbot in Deutschland sehr hohe rechtliche Hürden hat.",
+      "id": "news_0a0c27ed-2578-4ea1-93b3-d82218d67293",
+      "published": "2026-12-21T17:53:50.528000+01:00",
+      "question": "Was hat der Bundesrat im Dezember 2026 im Umgang mit der AfD beschlossen?",
+      "sourceTitle": "Dobrindt bremst Länderinitiative aus - und jetzt?",
+      "topic": "Parteien und Verfassungsrecht",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html"
+    },
+    {
+      "answers": [
+        "Weil eine Hitzewelle den regulären Schulbetrieb landesweit unmöglich machte.",
+        "Weil die Regierung wegen anhaltender Engpässe bei der Energieversorgung Strom und Gas sparen wollte.",
+        "Weil ein landesweiter Streik im Bildungswesen kurzfristig alle Einrichtungen lahmlegte.",
+        "Weil die Gebäude wegen eines Feiertags im ganzen Land planmäßig geschlossen waren."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-23",
+      "event": "Schließung wegen Energieengpässen in Iran",
+      "eventDate": "",
+      "explanation": "Die Regierung reagierte mit einer eintägigen Schließung auf die anhaltenden Energieengpässe. Solche Maßnahmen zeigen, wie stark Versorgungsprobleme den Alltag und den staatlichen Betrieb beeinflussen können.",
+      "id": "news_00d201fb-c991-42b0-9d68-3e2a5a0f3b87",
+      "published": "2026-12-22T11:20:33.261000+01:00",
+      "question": "Warum blieben in Iran im Dezember 2026 für einen Tag Schulen, Behörden und andere staatliche Einrichtungen geschlossen?",
+      "sourceTitle": "Iran schließt Schulen und Behörden für einen Tag",
+      "topic": "Energiekrise und staatliche Maßnahmen",
+      "url": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html"
+    },
+    {
+      "answers": [
+        "Papst Franziskus hielt dort persönlich eine internationale Weihnachtsmesse ab.",
+        "Christliche Gemeinden mussten Gaza wegen eines Evakuierungsbefehls vollständig verlassen.",
+        "Der Lateinische Patriarch von Jerusalem besuchte die christliche Gemeinde in Gaza-Stadt.",
+        "Der Besuch fand in einer neuen Pilgerstätte außerhalb des Gazastreifens statt."
       ],
       "correctIndex": 2,
-      "editionDate": "2026-12-21",
-      "event": "Explosionen in Serbien",
-      "eventDate": "",
-      "explanation": "Die Meldung beschreibt einen möglichen Sabotageverdacht gegen Russland. Solche Hinweise sind politisch brisant, weil sie industrielle Unfälle in einen sicherheitspolitischen Kontext rücken können.",
-      "id": "news_561c14d9-4084-4e90-a636-e3db1aa936ec",
-      "published": "2026-12-20T02:08:18.383000+01:00",
-      "question": "Nach Explosionen in einer Sprengstofffabrik in Serbien berichteten US-Geheimdienste im Dezember 2026 über einen möglichen Hintergrund. Was vermuteten sie laut Meldung?",
-      "sourceTitle": "Verdacht fällt auf Russland nach Explosionen in Serbien",
-      "topic": "Sicherheitslage in Serbien",
-      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
-    },
-    {
-      "answers": [
-        "Für eine Hilfsorganisation zur Versorgung ukrainischer Flüchtlinge.",
-        "Für die Sicherung polnischer Eisenbahnstrecken vor Sabotage.",
-        "Für ein internationales Austauschprogramm der EU.",
-        "Für geplante Brandanschläge im Auftrag des russischen Militärs."
-      ],
-      "correctIndex": 3,
       "editionDate": "2026-12-22",
-      "event": "Mehrere mutmaßliche Agenten in Polen gefasst",
+      "event": "Weihnachten in Gaza",
       "eventDate": "",
-      "explanation": "Laut den Ermittlern sollten die Verdächtigen Anschläge und Brandstiftungen im Umfeld des Kriegs gegen die Ukraine vorbereiten. Der Fall zeigt, wie wichtig Nachrichtendienste und Strafverfolgung bei verdeckter Sabotage sind.",
-      "id": "news_07843027-35ce-460e-81ec-8c109c054266",
-      "published": "2026-12-21T14:45:29.620000+01:00",
-      "question": "Wofür sollen die in Polen festgenommenen mutmaßlichen Agenten Ende 2026 gearbeitet haben?",
-      "sourceTitle": "Mehrere mutmaßliche Agenten in Polen gefasst",
-      "topic": "Spionage und Sabotage",
-      "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html"
-    },
-    {
-      "answers": [
-        "Kostenlose Bahnsteigeingänge ohne jede Kontrolle.",
-        "Neue Hochgeschwindigkeitszüge ausschließlich für Nachtfahrten.",
-        "Eine Pflicht zum Vorzeigen von Ausweisen am Bahnsteig.",
-        "Zugangsschranken, die nur mit gültigem Ticket passieren lassen."
-      ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-21",
-      "event": "Ticketschranken-Test an Bahnhöfen",
-      "eventDate": "",
-      "explanation": "Bilger will prüfen, ob Zugangsbeschränkungen wie in anderen europäischen Ländern die Sicherheit verbessern können. Die Idee ist relevant, weil sie den bisherigen deutschen Standard der Kontrolle erst im Zug verändern könnte.",
-      "id": "news_ac395fb0-b8cc-4773-9e5d-b32e250f9157",
-      "published": "2026-12-20T10:57:16.014000+01:00",
-      "question": "Im Dezember 2026 kündigte der Bundesverkehrsminister Tests an deutschen Bahnhöfen an. Was soll dabei ausprobiert werden?",
-      "sourceTitle": "Zugang zur Bahn mit Ticketschranke?",
-      "topic": "Bahnverkehr in Deutschland",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
+      "explanation": "Der Besuch des höchsten katholischen Vertreters im Heiligen Land sollte der kleinen christlichen Gemeinde in Gaza unter Kriegsbedingungen Nähe und Rückhalt zeigen. Das ist relevant, weil religiöse Besuche in Konfliktgebieten oft auch ein politisches und humanitäres Signal senden.",
+      "id": "news_7bb1e647-90fe-45b6-9022-d6783e595b76",
+      "published": "2026-12-21T20:20:02.379000+01:00",
+      "question": "Welches Zeichen der Solidarität prägte den Weihnachtsbesuch im Gazastreifen im Dezember 2026?",
+      "sourceTitle": "Ein Fest zwischen Trauer und Würde",
+      "topic": "Religion und Krieg",
+      "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html"
     }
   ],
   "period": "week",
   "start": "2026-12-21",
-  "through": "2026-12-22"
+  "through": "2026-12-23"
 }

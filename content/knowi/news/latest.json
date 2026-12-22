@@ -1,187 +1,187 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": [
     {
       "answers": [
-        "E-Busse im öffentlichen Nahverkehr bei der Förderung bevorzugen.",
-        "Vor allem neue Dieselbusse günstiger finanzieren als andere Fahrzeuge.",
-        "Den Verkehr aus den Klimazielen ausklammern und später behandeln.",
-        "Nur den Fernverkehr fördern, während der Nahverkehr unverändert bleibt."
-      ],
-      "correctIndex": 0,
-      "event": "Klimarat Niedersachsen legt Empfehlungen vor",
-      "eventDate": "",
-      "explanation": "Der Klimarat sieht im ÖPNV mit E-Bussen einen Hebel für weniger Emissionen. Solche Empfehlungen sind relevant, weil sie zeigen, wo Landespolitik konkrete CO2-Einsparungen organisieren kann.",
-      "id": "news_20d298f6-b34c-41a4-a0e7-3af49a2e8dba",
-      "published": "2026-12-21T21:23:19.419000+01:00",
-      "question": "Was empfiehlt der niedersächsische Klimarat im Dezember 2026 für den Verkehr besonders, um die Klimaziele bis 2030 besser zu erreichen?",
-      "sourceTitle": "Mehr E-Busse und Solar im Moor: Klimarat stellt erste Ergebnisse vor",
-      "topic": "Klimaschutzstrategie",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/mehr-e-busse-und-solar-im-moor-klimarat-stellt-erste-ergebnisse-vor,klimarat-104.html"
-    },
-    {
-      "answers": [
-        "Weil der Journalist 2026 erneut öffentlich aufgetreten sein soll.",
-        "Weil neue Gutachten Zweifel an der Rolle des verurteilten Schützen wecken.",
-        "Weil das Gericht die Tat komplett aufgehoben und freigesprochen hat.",
-        "Weil der Fall nach einem neuen Mediengesetz automatisch neu verhandelt werden musste."
+        "Weil eine Hitzewelle den regulären Schulbetrieb landesweit unmöglich machte.",
+        "Weil die Regierung wegen anhaltender Engpässe bei der Energieversorgung Strom und Gas sparen wollte.",
+        "Weil ein landesweiter Streik im Bildungswesen kurzfristig alle Einrichtungen lahmlegte.",
+        "Weil die Gebäude wegen eines Feiertags im ganzen Land planmäßig geschlossen waren."
       ],
       "correctIndex": 1,
-      "event": "Neue Ermittlungen im Fall Hrant Dink",
-      "eventDate": "2007-01-19",
-      "explanation": "Neue fachliche Gutachten können alte Strafurteile infrage stellen, wenn sie Zweifel an der bisherigen Täterschaft wecken. Der Fall bleibt wichtig, weil er auch die Aufarbeitung politisch motivierter Gewalt in der Türkei berührt.",
-      "id": "news_6790e09d-2db2-4d58-9216-4986afa3a390",
-      "published": "2026-12-21T16:01:49.790000+01:00",
-      "question": "Warum hat die Istanbuler Staatsanwaltschaft im Dezember 2026 neue Ermittlungen zum Mord an Hrant Dink aufgenommen?",
-      "sourceTitle": "Neue Ermittlungen zu Mord an Journalist Hrant Dink",
-      "topic": "Justiz und Aufarbeitung",
-      "url": "https://www.tagesschau.de/ausland/europa/mord-dink-ermittlungen-100.html"
+      "event": "Schließung wegen Energieengpässen in Iran",
+      "eventDate": "",
+      "explanation": "Die Regierung reagierte mit einer eintägigen Schließung auf die anhaltenden Energieengpässe. Solche Maßnahmen zeigen, wie stark Versorgungsprobleme den Alltag und den staatlichen Betrieb beeinflussen können.",
+      "id": "news_00d201fb-c991-42b0-9d68-3e2a5a0f3b87",
+      "published": "2026-12-22T11:20:33.261000+01:00",
+      "question": "Warum blieben in Iran im Dezember 2026 für einen Tag Schulen, Behörden und andere staatliche Einrichtungen geschlossen?",
+      "sourceTitle": "Iran schließt Schulen und Behörden für einen Tag",
+      "topic": "Energiekrise und staatliche Maßnahmen",
+      "url": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html"
     },
     {
       "answers": [
-        "Dass Weidel damals bereits offiziell für die Bundesregierung nach Peking reiste.",
-        "Dass der Austausch nur ein privater Urlaubsplan ohne politische Bezüge war.",
-        "Dass es sich um eine langfristig angelegte chinesische Geheimdienstaktion handeln könnte.",
-        "Dass chinesische Behörden die Reise aus Sicherheitsgründen abgesagt hatten."
+        "Die Ziehung fand erstmals vollständig digital statt und ersetzte die traditionelle Veranstaltung in Madrid.",
+        "Die Lotterie wurde wegen Manipulationsvorwürfen abgesagt und später neu ausgelost.",
+        "Ein Großteil der Hauptgewinne landete in einer einzigen Stadt und löste dort große Feiern aus.",
+        "Der Hauptgewinn wurde ausschließlich an ausländische Teilnehmende ausgeschüttet."
       ],
       "correctIndex": 2,
-      "event": "BR-Recherche zu Alice Weidels China-Kontakt",
-      "eventDate": "2016-02-01",
-      "explanation": "Die Recherchen deuten darauf hin, dass die Kontaktaufnahme nicht nur höflicher politischer Austausch war, sondern Teil einer länger angelegten Einflussoperation sein könnte. Solche Fälle sind relevant, weil sie zeigen, wie Staaten versucht sein können, politische Netzwerke im Ausland aufzubauen.",
-      "id": "news_649f44b1-485c-4dcc-a6f3-10c8385243ad",
-      "published": "2026-12-21T16:33:07.869000+01:00",
-      "question": "Was legen die BR-Recherchen zu Alice Weidels Kontaktanbahnung nach China im Jahr 2016 nahe?",
-      "sourceTitle": "Alice Weidels dubioser Kontakt nach China",
-      "topic": "Auslandseinfluss und Politik",
-      "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html"
+      "event": "El Gordo in Aranda de Duero",
+      "eventDate": "",
+      "explanation": "El Gordo ist in Spanien ein jährliches Großereignis, und 2026 gingen besonders viele der Hauptgewinne nach Aranda de Duero. Das zeigt, wie stark Lotteriegewinne ganze Orte kurzfristig prägen können.",
+      "id": "news_10d93a3a-cb68-4fa2-a8f7-4e6c592ef2f6",
+      "published": "2026-12-22T14:29:00.379000+01:00",
+      "question": "Was machte die Weihnachtslotterie El Gordo im Dezember 2026 in Aranda de Duero besonders bemerkenswert?",
+      "sourceTitle": "Mega-Lotterie geknackt - eine Stadt im Freudentaumel",
+      "topic": "Spanische Weihnachtslotterie",
+      "url": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html"
     },
     {
       "answers": [
-        "Für eine Hilfsorganisation zur Versorgung ukrainischer Flüchtlinge.",
-        "Für die Sicherung polnischer Eisenbahnstrecken vor Sabotage.",
-        "Für ein internationales Austauschprogramm der EU.",
-        "Für geplante Brandanschläge im Auftrag des russischen Militärs."
+        "Er kündigte an, die Arbeitsgruppe noch vor Jahresende einzusetzen.",
+        "Er forderte, das Thema allein den Landesparlamenten zu überlassen.",
+        "Er verwies die Entscheidung an den Europäischen Gerichtshof.",
+        "Er lehnte die Bildung einer solchen Arbeitsgruppe klar ab."
       ],
       "correctIndex": 3,
-      "event": "Mehrere mutmaßliche Agenten in Polen gefasst",
+      "event": "Merz lehnt AfD-Arbeitsgruppe ab",
       "eventDate": "",
-      "explanation": "Laut den Ermittlern sollten die Verdächtigen Anschläge und Brandstiftungen im Umfeld des Kriegs gegen die Ukraine vorbereiten. Der Fall zeigt, wie wichtig Nachrichtendienste und Strafverfolgung bei verdeckter Sabotage sind.",
-      "id": "news_07843027-35ce-460e-81ec-8c109c054266",
-      "published": "2026-12-21T14:45:29.620000+01:00",
-      "question": "Wofür sollen die in Polen festgenommenen mutmaßlichen Agenten Ende 2026 gearbeitet haben?",
-      "sourceTitle": "Mehrere mutmaßliche Agenten in Polen gefasst",
-      "topic": "Spionage und Sabotage",
-      "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html"
+      "explanation": "Merz sagte ausdrücklich, dass es eine solche Arbeitsgruppe zwischen Bund und Ländern nicht geben werde. Die Debatte zeigt, wie umstritten der Umgang mit einer möglichen Parteiverbotsprüfung politisch ist.",
+      "id": "news_1c71ce34-38cd-43ac-8938-e5bd23f47b1e",
+      "published": "2026-12-22T10:14:24.833000+01:00",
+      "question": "Wie positionierte sich Bundeskanzler Friedrich Merz im Dezember 2026 zu der vom Bundesrat geforderten Bund-Länder-Arbeitsgruppe für ein mögliches AfD-Verbotsverfahren?",
+      "sourceTitle": "Merz stellt sich gegen Bund-Länder-Arbeitsgruppe",
+      "topic": "AfD-Verbotsdebatte",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
     },
     {
       "answers": [
-        "Eine gemeinsame Bund-Länder-Arbeitsgruppe soll die Erfolgschancen eines Verbotsverfahrens ausloten.",
-        "Die AfD wurde sofort verboten und aus allen Parlamenten ausgeschlossen.",
-        "Der Bundesrat erklärte das Thema für erledigt und lehnte jede Prüfung ab.",
-        "Eine Volksabstimmung über die Parteizulassung wurde angesetzt."
+        "Er verbot Wetteinsätze auf Kriege, Terrorismus und den Tod von Personen.",
+        "Er erlaubte neue Wetten auf Kriege und Todesfälle ausdrücklich.",
+        "Er machte alle Vorhersage-Plattformen in den USA vollständig illegal.",
+        "Er übertrug die Regulierung solcher Wetten an die Bundesstaaten ohne Einschränkungen."
       ],
       "correctIndex": 0,
-      "event": "Bundesrat will AfD-Verbotsprüfung prüfen",
+      "event": "US-Verbot von Wetten auf Todesfälle und Kriege",
       "eventDate": "",
-      "explanation": "Der Bundesrat will zunächst juristisch prüfen lassen, ob ein Verbotsverfahren Aussicht auf Erfolg hätte. Das ist wichtig, weil ein Parteiverbot in Deutschland sehr hohe rechtliche Hürden hat.",
-      "id": "news_0a0c27ed-2578-4ea1-93b3-d82218d67293",
-      "published": "2026-12-21T17:53:50.528000+01:00",
-      "question": "Was hat der Bundesrat im Dezember 2026 im Umgang mit der AfD beschlossen?",
-      "sourceTitle": "Dobrindt bremst Länderinitiative aus - und jetzt?",
-      "topic": "Parteien und Verfassungsrecht",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html"
+      "explanation": "Der Kongress untersagte bestimmte Wetten auf Vorhersage-Plattformen, etwa zu Kriegen und Todesfällen. Das ist relevant, weil solche Märkte ethische Grenzen zwischen Finanzprodukt und Spekulation verschieben.",
+      "id": "news_40bb8431-40ac-4343-b367-db68f7a9b5f1",
+      "published": "2026-12-22T09:59:05.041000+01:00",
+      "question": "Was hat der US-Kongress im Dezember 2026 bei sogenannten Prediction Markets beschlossen?",
+      "sourceTitle": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+      "topic": "Regulierung von Vorhersage-Plattformen",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html"
     },
     {
       "answers": [
-        "Kakaobäume werden durch wärmere Temperaturen grundsätzlich ertragreicher und widerstandsfähiger.",
-        "Kakaobäume in Plantagen sind nur begrenzt an den Klimawandel anpassbar und werden dadurch anfälliger für Krankheiten.",
-        "Der Klimawandel verbessert vor allem in Plantagen die genetische Vielfalt der Kakaopflanzen.",
-        "Die Schokoladenproduktion ist unabhängig von Wetterveränderungen, weil Kakao überall gleich wächst."
+        "Stefan Rahde aus Stralsund.",
+        "Susanne Papenfuß aus Greifswald.",
+        "Martin Schröter aus Wolgast.",
+        "Eine noch nicht genannte externe Fachkraft aus Berlin."
       ],
       "correctIndex": 1,
-      "event": "Kakaostudie aus Göttingen",
+      "event": "Neue Museumsleitung in Wolgast",
       "eventDate": "",
-      "explanation": "Die Studie ordnet ein, warum Kakaoanbau in Plantagen unter veränderten Wetterbedingungen besonders verwundbar ist. Relevant ist das, weil die Anpassungsfähigkeit von Nutzpflanzen über Ernten, Preise und die Versorgung mit Schokolade mitentscheidet.",
-      "id": "news_7b5ae63a-6a7f-4ca5-9292-a8922ed70693",
-      "published": "2026-12-21T14:40:25.669000+01:00",
-      "question": "Was zeigte die internationale Studie der Universität Göttingen vom Dezember 2026 zur Zukunft der Schokoladenproduktion?",
-      "sourceTitle": "Studie aus Göttingen: Klimawandel gefährdet Schokoladenproduktion",
-      "topic": "Klimawandel und Landwirtschaft",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/studie-aus-goettingen-klimawandel-gefaehrdet-schokoladenproduktion,aktuellbraunschweig-4610.html"
+      "explanation": "Die Greifswalder Kunsthistorikerin Susanne Papenfuß tritt die Leitung an. Für ein Museum ist eine solche Personalentscheidung wichtig, weil sie fachliche Schwerpunkte und künftige Projekte prägt.",
+      "id": "news_69005945-8a49-4a55-a3f3-d31e3ef477c5",
+      "published": "2026-12-22T18:46:27.701000+01:00",
+      "question": "Wer übernimmt ab April 2027 die Leitung des Stadtgeschichtlichen Museums in Wolgast?",
+      "sourceTitle": "Wolgast: Susanne Papenfuß wird neue Leiterin des Stadtgeschichtlichen Museums ",
+      "topic": "Kultur und regionale Museen",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/wolgast-susanne-papenfuss-wird-neue-leiterin-des-stadtgeschichtlichen-museums,mvregiogreifswald-6998.html"
     },
     {
       "answers": [
-        "Papst Franziskus hielt dort persönlich eine internationale Weihnachtsmesse ab.",
-        "Christliche Gemeinden mussten Gaza wegen eines Evakuierungsbefehls vollständig verlassen.",
-        "Der Lateinische Patriarch von Jerusalem besuchte die christliche Gemeinde in Gaza-Stadt.",
-        "Der Besuch fand in einer neuen Pilgerstätte außerhalb des Gazastreifens statt."
+        "Sie wurde bereits für alle Facharztpraxen dauerhaft verpflichtend eingeführt.",
+        "Sie galt nur noch für Kinder und sollte bei Erwachsenen sofort wegfallen.",
+        "Sie sollte zum 1. Januar 2027 enden, doch die neue Regelung war noch nicht beschlossen.",
+        "Sie wurde durch eine EU-weite Einheitsregelung vollständig ersetzt."
       ],
       "correctIndex": 2,
-      "event": "Weihnachten in Gaza",
+      "event": "Unklare Zukunft der telefonischen Krankschreibung",
       "eventDate": "",
-      "explanation": "Der Besuch des höchsten katholischen Vertreters im Heiligen Land sollte der kleinen christlichen Gemeinde in Gaza unter Kriegsbedingungen Nähe und Rückhalt zeigen. Das ist relevant, weil religiöse Besuche in Konfliktgebieten oft auch ein politisches und humanitäres Signal senden.",
-      "id": "news_7bb1e647-90fe-45b6-9022-d6783e595b76",
-      "published": "2026-12-21T20:20:02.379000+01:00",
-      "question": "Welches Zeichen der Solidarität prägte den Weihnachtsbesuch im Gazastreifen im Dezember 2026?",
-      "sourceTitle": "Ein Fest zwischen Trauer und Würde",
-      "topic": "Religion und Krieg",
-      "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html"
+      "explanation": "Die Abschaffung war politisch vorgesehen, aber rechtzeitig vor dem Jahreswechsel noch nicht endgültig umgesetzt. Für Praxen und Patientinnen und Patienten ist das relevant, weil solche Übergänge den Zugang zur Arbeitsunfähigkeitsbescheinigung beeinflussen.",
+      "id": "news_8a784a68-ac4b-4998-b46a-868ed135583e",
+      "published": "2026-12-22T12:14:52.606000+01:00",
+      "question": "Was war im Dezember 2026 zur telefonischen Krankschreibung in Deutschland unklar?",
+      "sourceTitle": "Aus für telefonische Krankschreibung - oder nicht?",
+      "topic": "Gesundheitspolitik und Praxisabläufe",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html"
     },
     {
       "answers": [
-        "Die Notenbank hatte überraschend den Leitzins gesenkt und damit einen Kurssprung ausgelöst.",
-        "Der DAX profitierte vor allem von einem unerwarteten Einbruch der US-Technologiewerte.",
-        "Anleger zogen sich aus Aktien zurück, was den Index künstlich nach oben trieb.",
-        "Neue Nachrichten deutscher Unternehmen und wieder mehr KI-Fantasie stärkten die Stimmung am Markt."
+        "Breite Zustimmung aus allen Parteien ohne jeden Widerspruch.",
+        "Nur Kritik aus der FDP, während die SPD die Absage begrüßte.",
+        "Ein sofortiger Rücktritt mehrerer Ministerpräsidenten wurde angekündigt.",
+        "Unverständnis und deutliche Kritik, besonders aus der SPD."
       ],
       "correctIndex": 3,
-      "event": "DAX-Erholung vor Weihnachten",
+      "event": "Kritik an Merz nach AfD-Absage",
       "eventDate": "",
-      "explanation": "Der Marktbericht verbindet den Anstieg des DAX mit neuen Unternehmensnachrichten und wachsendem Vertrauen in den KI-Sektor. Das ist wichtig, weil Börsen oft nicht nur auf Daten, sondern auch auf Erwartungen reagieren.",
-      "id": "news_8af38db9-d5e1-4d22-a931-e029159898e8",
-      "published": "2026-12-21T18:33:03.929000+01:00",
-      "question": "Warum legte der DAX in der Weihnachtswoche 2026 wieder zu?",
-      "sourceTitle": "Klares Plus zum Wochenstart",
-      "topic": "Börse und Konjunktur",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html"
+      "explanation": "Mehrere Parteien reagierten mit Irritation oder Kritik, vor allem die SPD. Das zeigt, dass die Frage eines AfD-Verbots nicht nur juristisch, sondern auch strategisch hoch umstritten bleibt.",
+      "id": "news_8eb046bc-a980-4329-8588-0d9609b016a6",
+      "published": "2026-12-22T18:55:17.216000+01:00",
+      "question": "Welche Reaktion löste Friedrich Merz’ Absage an die AfD-Prüfgruppe im Dezember 2026 vor allem aus?",
+      "sourceTitle": "Unverständnis nach Absage von Merz",
+      "topic": "Reaktionen auf die AfD-Verbotsdebatte",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
     },
     {
       "answers": [
-        "Bewohnerinnen und Bewohner müssen für einen Heimplatz im ersten Jahr deutlich mehr aus eigener Tasche zahlen als noch zwei Jahre zuvor.",
-        "Die Pflegeversicherung übernimmt inzwischen fast alle Kosten eines Heimplatzes vollständig.",
-        "Die Eigenbeteiligung ist bundesweit gesunken, weil die Länder die Heime komplett finanzieren.",
-        "Pflegeheime sind nur in Westdeutschland teurer geworden, nicht aber im Osten."
+        "In mehreren Socken mit kleinen, ovalen Päckchen.",
+        "In einem Koffer, der im Zug offen auf dem Sitz lag.",
+        "In einer Lieferung von Lebensmitteln für einen Imbiss.",
+        "In einem speziell präparierten Fahrradrahmen."
       ],
       "correctIndex": 0,
-      "event": "Pflegeheimkosten steigen",
+      "event": "Drogenfund in Bad Bentheim",
       "eventDate": "",
-      "explanation": "Die Analyse macht sichtbar, dass die Eigenanteile in Pflegeheimen weiter steigen und für viele Menschen zur finanziellen Belastung werden. Das ist relevant, weil die Finanzierung der Langzeitpflege direkt beeinflusst, ob sich professionelle Versorgung leisten lässt.",
-      "id": "news_92b0cdbc-351a-448e-8370-207c7d1d1a14",
-      "published": "2026-12-21T18:26:02.409000+01:00",
-      "question": "Was zeigt die Analyse des IW aus dem Dezember 2026 zu den Kosten in Pflegeheimen?",
-      "sourceTitle": "Kosten für Pflegeheime deutlich gestiegen",
-      "topic": "Pflege und Sozialkosten",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html"
+      "explanation": "Der Zoll fand Heroin und Kokain in Socken im Gepäck der Frau. Solche Funde zeigen, wie Zollkontrollen an Verkehrsknotenpunkten Schmuggelmethoden aufdecken können.",
+      "id": "news_971549eb-1dcf-4aeb-990e-43e4b06e634a",
+      "published": "2026-12-22T15:52:08.168000+01:00",
+      "question": "Wie versuchte die Frau laut Zoll in Bad Bentheim im Dezember 2026 die Drogen zu transportieren?",
+      "sourceTitle": "Zoll entdeckt Drogen in Socken - im Wert von 120.000 Euro",
+      "topic": "Zoll und Schmuggel",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/zoll-entdeckt-drogen-in-socken-im-wert-von-120000-euro,aktuellosnabrueck-3398.html"
     },
     {
       "answers": [
-        "Ein Forschungszentrum für die Rückkehr klassischer Telefonleitungen in den ganzen Freistaat.",
-        "Ein großes neues Rechenzentrum für Künstliche Intelligenz mit dem Ziel einer KI-Gigafactory.",
-        "Ein europaweites Museum für die Geschichte des Internets mit Standort Schweinfurt.",
-        "Ein Logistikzentrum für den Versand von Smartphones an deutsche Haushalte."
+        "Die Rakete brachte erstmals Menschen zur Raumstation zurück.",
+        "Beide Raketenstufen konnten nach dem Flug wieder eingefangen werden.",
+        "Nur die obere Stufe landete sicher, während die untere verlorenging.",
+        "Der Start wurde abgesagt, weil das Wetter den Test unmöglich machte."
       ],
       "correctIndex": 1,
-      "event": "Telekom plant KI-Gigafactory",
+      "event": "Zweite vollständige Bergung von Starship-Stufen",
       "eventDate": "",
-      "explanation": "Die Telekom will in Bayern ein besonders großes Rechenzentrum für KI aufbauen. Solche Anlagen sind wichtig, weil sie die Rechenleistung für moderne Anwendungen bereitstellen und als Teil der digitalen Infrastruktur gelten.",
-      "id": "news_c4b39bd8-c1ed-4bb1-af0e-a22c573ea842",
-      "published": "2026-12-21T14:45:06.330000+01:00",
-      "question": "Was ist im Dezember 2026 in Schweinfurt von der Deutschen Telekom gemeinsam mit Bayern angekündigt worden?",
-      "sourceTitle": "Telekom plant riesiges KI-Rechenzentrum",
-      "topic": "Digitale Infrastruktur",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html"
+      "explanation": "Erstmals wurden bei einem Starship-Testflug beide Stufen wieder eingefangen. Das ist wichtig, weil Wiederverwendbarkeit die Kosten von Raumfahrt senken und Starts künftig effizienter machen kann.",
+      "id": "news_d8546274-83d1-4edd-a176-016a8fbaba6b",
+      "published": "2026-12-22T21:55:45.244000+01:00",
+      "question": "Am 22. Dezember 2026 gelang SpaceX ein besonderer Test mit der Starship-Rakete. Was wurde dabei erstmals erreicht?",
+      "sourceTitle": "Wichtiger Schritt hin zu wiederverwendbaren Raketen",
+      "topic": "Raumfahrt und Wiederverwendbarkeit",
+      "url": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html"
+    },
+    {
+      "answers": [
+        "Sie erklärte das Museum endgültig für unwiederbringlich geschlossen und verkaufte die Sammlung sofort.",
+        "Sie ließ das Museum unverändert weiterlaufen, weil die Finanzierung bereits gesichert war.",
+        "Sie arbeitete an einer langfristigen Lösung und führte Gespräche über einen neuen Träger.",
+        "Sie wandelte die Anlage noch am selben Tag in ein privates Einkaufszentrum um."
+      ],
+      "correctIndex": 2,
+      "event": "Stilllegung des Mühlenmuseums Gifhorn",
+      "eventDate": "",
+      "explanation": "Die Meldung zeigt, dass die Stadt das Museum nicht aufgeben will, sondern nach einem neuen Träger sucht. Solche Lösungen sind wichtig, weil Kulturorte nach einer Insolvenz oft nur durch neue Organisationsformen erhalten bleiben können.",
+      "id": "news_f0ccb5ff-990b-4b36-806e-6e94db587f50",
+      "published": "2026-12-22T21:15:56.200000+01:00",
+      "question": "Im Dezember 2026 stellte das insolvente Mühlenmuseum in Gifhorn seinen Betrieb ein. Wie reagierte die Stadt zunächst auf diese Lage?",
+      "sourceTitle": "Mühlenmuseum Gifhorn: Mitarbeiter umgehend freigestellt",
+      "topic": "Kultur- und Museumsbetrieb",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/muehlenmuseum-gifhorn-mitarbeiter-umgehend-freigestellt,gifhorn-108.html"
     }
   ],
-  "validFrom": "2026-12-22T00:00:00+01:00",
-  "validUntil": "2026-12-23T00:00:00+01:00"
+  "validFrom": "2026-12-23T00:00:00+01:00",
+  "validUntil": "2026-12-24T00:00:00+01:00"
 }
