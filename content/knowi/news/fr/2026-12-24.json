@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "answerIds": [
+        "5ed04793dacac87d12f826c62af8a4404793ce0b80064d7fe4ef5e77f2ba3ed2",
+        "50b6c5f4a6f3fbfcb4886b3160903598f3a10af56180423d4174117651d06bbe",
+        "facedb3cbb753f15a1ab689e7c1b20ba39b836688432c095e7b0dbca1f315bae",
+        "150d74c296afb26808d668723daf7978ef62aaa88e8a289199be981f4f112550"
+      ],
+      "answers": [
+        "Les prix ont augmenté en moyenne de 0,3 % par rapport au même trimestre de l'année précédente.",
+        "Les prix sont restés pratiquement inchangés par rapport au même trimestre de l'année précédente.",
+        "Les prix ont baissé en moyenne de 0,3 % par rapport au même trimestre de l'année précédente.",
+        "Les prix ont baissé à deux chiffres dans toutes les régions d'Allemagne."
+      ],
+      "correctAnswerId": "facedb3cbb753f15a1ab689e7c1b20ba39b836688432c095e7b0dbca1f315bae",
+      "correctIndex": 2,
+      "event": "Baisse des prix des logements en Allemagne",
+      "eventDate": "",
+      "explanation": "Selon la dépêche, les prix des logements en Allemagne ont légèrement baissé au troisième trimestre 2026 pour la première fois depuis deux ans. C'est important, car cela interrompt la longue phase de hausse des prix et indique un ralentissement du marché immobilier.",
+      "id": "news_0ef9f2be-45aa-4904-9cf0-f92200ce89cd",
+      "locale": "fr",
+      "published": "2026-12-23T11:55:17.318000+01:00",
+      "question": "En décembre 2026, l'Office fédéral allemand de la statistique a signalé pour la première fois depuis deux ans une baisse des prix des logements en Allemagne. Quel était le constat central pour le troisième trimestre 2026 ?",
+      "reviewHash": "4c04db7fe27d196468620465c2b0ef5b0954715eced2ff24e6d85d258f13e65e",
+      "sourceHash": "902eea142c74bc9e6dce211a936334653c233094b6d45ba2298ea4b5af8783b1",
+      "sourceTitle": "Wohnimmobilien erstmals seit zwei Jahren günstiger",
+      "topic": "Marché du logement",
+      "translationHash": "7f0e44a662ed1cd7d586e28df4a870af1bb300e9a4ca6ad0a3e024c90da4250e",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html"
+    },
+    {
+      "answerIds": [
+        "ed809a179215180aee691d3d0fab54cb0740ec825709bd47794e98fd8680981f",
+        "64d53bd9c8ceda3518c0d1ec3e790e3e305fcdc9be0db6fa712905396a812d26",
+        "415258269b8ae15b9ccb0292639db92a851d619e1108ddbffb2eba7f0c9f8c9d",
+        "00f0a7232593bf1f8ebbe7ff21e86cd9681f2556f3db9d973e3ee67f543cf8aa"
+      ],
+      "answers": [
+        "Parce que la Finlande a pour la première fois obligé un avion de ligne civil à faire demi-tour à cause de problèmes météo.",
+        "Parce qu'un satellite a dû être ramené de manière contrôlée sur Terre au-dessus de la Finlande.",
+        "Parce que l'armée de l'air a poursuivi un avion militaire finlandais lancé pour un exercice.",
+        "Parce qu'un objet probablement venu de Russie a violé l'espace aérien finlandais et a été intercepté."
+      ],
+      "correctAnswerId": "00f0a7232593bf1f8ebbe7ff21e86cd9681f2556f3db9d973e3ee67f543cf8aa",
+      "correctIndex": 3,
+      "event": "Destruction d'un objet volant par la Finlande",
+      "eventDate": "",
+      "explanation": "La dépêche montre à quel point la situation reste tendue sur le flanc oriental de l'OTAN : la Finlande parle d'une violation de son espace aérien par un objet apparemment venu de Russie. De tels incidents comptent parce qu'ils concernent la surveillance aérienne et la capacité de réaction des forces armées.",
+      "id": "news_13b9f8d2-1761-4e6c-8d09-d14b56279623",
+      "locale": "fr",
+      "published": "2026-12-23T17:13:14.738000+01:00",
+      "question": "En décembre 2026, la Finlande a annoncé la destruction d'un objet volant non identifié. Pourquoi cet incident est-il important du point de vue de la sécurité ?",
+      "reviewHash": "3408c19a671e716dfbe7a8da0008f729971cc124fee4f64d3e2cbb67ee64f85c",
+      "sourceHash": "c930229d8d099606999773a3c422dd42ff1c40e63ce8b04487bba01a883ce913",
+      "sourceTitle": "Finnische Luftwaffe schießt Flugobjekt ab",
+      "topic": "Protection de l'espace aérien",
+      "translationHash": "061b632072f344d6a54f865b2e4b671509ca30ac72fde583813145c55e1ea378",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html"
+    },
+    {
+      "answerIds": [
+        "b2c2dd3530685a7b3c9b0cd965b2e0938061e46e031c16f037b5bd1b5feaa5dc",
+        "03b52cb256c691e0618c4004e894422dfffb35e8610582de8a83d13b2fc036fb",
+        "edda9693efd6bf78f256e10c8cbd9bd38737082b3ddffa2afb8b9b3006a91c34",
+        "805f02db1d80a49531649d834ca3ead3b793548da906f72d2c90827c464a73bd"
+      ],
+      "answers": [
+        "La réduction est expliquée par des travaux de maintenance non planifiés et par des attaques ukrainiennes contre des installations pétrolières et des raffineries.",
+        "Un embargo politique de tous les États de l'OPEP a complètement arrêté la production.",
+        "Un hiver rigoureux a interrompu toute la production à cause de dégâts dus au gel.",
+        "La Russie a volontairement cessé la production pour faire baisser le prix sur le marché mondial."
+      ],
+      "correctAnswerId": "b2c2dd3530685a7b3c9b0cd965b2e0938061e46e031c16f037b5bd1b5feaa5dc",
+      "correctIndex": 0,
+      "event": "Record historique à la baisse de la production pétrolière russe",
+      "eventDate": "",
+      "explanation": "La dépêche associe cette baisse à des problèmes de maintenance et aux attaques ukrainiennes renforcées contre des installations énergétiques. C'est important, car la production de pétrole est une source de revenus centrale pour la Russie et que l'approvisionnement du pays est aussi sous pression.",
+      "id": "news_164076d3-78a6-4252-923b-ca621cb2bae5",
+      "locale": "fr",
+      "published": "2026-12-23T15:40:32.306000+01:00",
+      "question": "La production pétrolière russe est tombée en décembre 2026 à son niveau le plus bas depuis 17 ans. Quel lien est mentionné dans la dépêche pour l'expliquer ?",
+      "reviewHash": "5f96e73b98b9e436dc301eb910ef237300d84517dfc31b8c1908a81afcf975f6",
+      "sourceHash": "93cd327f58e0bcc99f32d160c6a3836de9e571ac845da58f5a234c4f35a9867f",
+      "sourceTitle": "Russlands Ölförderung sinkt auf Rekordtief",
+      "topic": "Énergie et guerre",
+      "translationHash": "df9e3259c7f0d348f475f031d73475baea0295417d68fd4e7fc5b582f55179cf",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/russland-oelfoerderung-100.html"
+    },
+    {
+      "answerIds": [
+        "3612bf6eb4298e66555893d4011c7927dd676e552b529402c8fc18812ffb0ea9",
+        "7213ba16fd9eb63d07d911bd91b7f9e1ab04b9084604d547b94cf962534826fc",
+        "36b7215a3aca9b64f6d479589d3a1e664c1391b06fa5131fd7fb766d0dd99662",
+        "e9e508d09dc756edf42b43201f413eb6cd5c557089b271da370f2c9c6e13c0cd"
+      ],
+      "answers": [
+        "Une éruption volcanique a recouvert toute une région côtière de cendres et de lave.",
+        "Une avalanche de boue et de pierres a emporté plusieurs véhicules sur une route dans les Andes et les a précipités dans une rivière.",
+        "Un ouragan a détruit des installations portuaires sur la côte pacifique.",
+        "Une sécheresse a asséché les rivières et rendu l'approvisionnement en eau impossible."
+      ],
+      "correctAnswerId": "7213ba16fd9eb63d07d911bd91b7f9e1ab04b9084604d547b94cf962534826fc",
+      "correctIndex": 1,
+      "event": "Conséquences d'El Niño au Pérou",
+      "eventDate": "",
+      "explanation": "La dépêche montre comment El Niño peut menacer directement des vies par de fortes pluies et des glissements de terrain. Au Pérou, selon le rapport, la cause directe était une coulée de boue, et non un autre phénomène météorologique extrême.",
+      "id": "news_1c70cd28-8722-47c4-bcd6-53f9bcde03ef",
+      "locale": "fr",
+      "published": "2026-12-23T21:53:25.293000+01:00",
+      "question": "En décembre 2026, la dépêche a fait état de graves conséquences d'El Niño au Pérou. Selon les autorités, quelle était la cause immédiate de la catastrophe sur place ?",
+      "reviewHash": "d547df6668f6d7fd31989b25594bab14de3e6ae53c0dfbf9cd917e99614586eb",
+      "sourceHash": "232d7b14c0a188d98edea05fb80f25f9ad73f2d289cb2cc6c57cce8d37c6aacc",
+      "sourceTitle": "Südamerika kämpft mit Auswirkungen von El Niño",
+      "topic": "Extrêmes climatiques",
+      "translationHash": "fab4a50bd4a3e227a63d2ba6adee49c4b032c4794b79b72d857d23373ce5ff74",
+      "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html"
+    },
+    {
+      "answerIds": [
+        "cb956bf0dec267d3a08cf0646ff3c26f42250a018e988bc26af33f3b577fd36f",
+        "0a3e2df194e5b08157dd18bc36ddcc479bfe2abe3ec7e5539575fa6c5a130cf8",
+        "f2abb07398bae3ee7d910f14e8dbc0042555a1b9cf9b90f899605c81038881ea",
+        "27852f4a703a889ab9216be3a0c1a4f3183068d8a241f8fc100189e7f4fffef8"
+      ],
+      "answers": [
+        "Le président en exercice Aleksandar Vučić.",
+        "L'enseignante universitaire Jelena Marković.",
+        "L'ancien gouverneur de la banque centrale Dejan Soskic.",
+        "Le ministre des Affaires étrangères de longue date Ivica Dačić."
+      ],
+      "correctAnswerId": "f2abb07398bae3ee7d910f14e8dbc0042555a1b9cf9b90f899605c81038881ea",
+      "correctIndex": 2,
+      "event": "Élection d'un nouveau Premier ministre serbe",
+      "eventDate": "",
+      "explanation": "Selon la dépêche, des représentants du mouvement étudiant se sont accordés sur Dejan Soskic comme futur Premier ministre. C'est politiquement important, car un tel choix issu d'un mouvement de protestation signale une possible alternance et de nouvelles revendications de réforme.",
+      "id": "news_2cfe45a3-57b0-4f27-b688-d542a153aa7a",
+      "locale": "fr",
+      "published": "2026-12-23T12:58:32.595000+01:00",
+      "question": "En décembre 2026, la Serbie cherchait un nouveau chef de gouvernement. Selon la dépêche, qui le mouvement étudiant a-t-il désigné comme candidat au poste de Premier ministre ?",
+      "reviewHash": "df54197aa8baa839994f0be8a32280e7611966a35c0a8162d65a8530abfef5b8",
+      "sourceHash": "477547d8de11ae389fc8f6c4a5d012f940d241147a94755c65f35a6b92b4be9c",
+      "sourceTitle": "\"Wir wollen kein Einheitsdenken mehr\"",
+      "topic": "Serbie",
+      "translationHash": "191da6ec0191fbf898623f306ec8c26c36d84791654dd89f7220e8b79faabf63",
+      "url": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html"
+    },
+    {
+      "answerIds": [
+        "31b15ad1d6b27d60aacb290ffa61d5137ea33497e0ed23d6a00a1f473cf4cc02",
+        "7dfb31afa97a69cacd81cd6fc083ee088415424c95272edb71dddf769c26a9ca",
+        "53dc539eae63344b25bee1a4b09c57412fe69e5f15b0e33ad32e53a45d8c42be",
+        "144ec2c8f124cba71e99fe1f96b0866fd255f0253bace4e8293090b4ad35b429"
+      ],
+      "answers": [
+        "Tous les contrôles frontaliers doivent être totalement supprimés.",
+        "Des contrôles ne doivent plus être introduits que pour les citoyens de l'UE.",
+        "Des points de contrôle fixes supplémentaires doivent être mis en place durablement.",
+        "Il doit y avoir moins de contrôles fixes et davantage de contrôles mobiles."
+      ],
+      "correctAnswerId": "144ec2c8f124cba71e99fe1f96b0866fd255f0253bace4e8293090b4ad35b429",
+      "correctIndex": 3,
+      "event": "Allègement des contrôles frontaliers en Allemagne",
+      "eventDate": "",
+      "explanation": "La dépêche décrit un changement de cap vers des contrôles plus souples. C'est important, car cela doit faciliter le trafic frontalier sans abandonner totalement la recherche des tendances de migration irrégulière.",
+      "id": "news_48ef1a0c-2faf-4049-882b-97d91c79b60a",
+      "locale": "fr",
+      "published": "2026-12-23T18:38:26.623000+01:00",
+      "question": "En décembre 2026, l'Allemagne a annoncé un changement concernant les contrôles aux frontières. Que doit-il se passer à partir de janvier selon la dépêche ?",
+      "reviewHash": "e40be8a23e9e11675ac02d3b352db3dcb5d09be0cb6b0e450bb822b04631a57e",
+      "sourceHash": "8123671e8aa6313f07bab97684536ffc119ab8940a4a0c20c936c4b3807a3d48",
+      "sourceTitle": "Weniger Kontrollen an deutschen Grenzen",
+      "topic": "Migration et frontières",
+      "translationHash": "2cdd45ba3d7e8957888d47698452e22ec8ac05848b2ea0f08d9bd11a8bc6e8a5",
+      "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html"
+    },
+    {
+      "answerIds": [
+        "aad52768739f6b91098a7ec5027e350d8a2b51481f8b2573efaa6c21e52f7822",
+        "d33f1b462ec6dd27c9d977e86400940e449c04e18bd70a9e7731c8514bd57fb6",
+        "9ccf85ac519d5c0406f448eb215d427f28064bb9a4c07cf64183521a10795056",
+        "ad42e0e79f8721588d2b69330fae0d8c83ed28a8222de10311ed7bba9cb5ba1a"
+      ],
+      "answers": [
+        "Parce que le 1er mai, journée traditionnelle de manifestation en France, aurait été trop proche des délais de campagne et de réserve.",
+        "Parce que la France voulait coordonner l'élection avec les élections législatives en Espagne pour des raisons de sécurité.",
+        "Parce que la commission électorale n'a pas pu imprimer les bulletins à temps et a donc dû reporter le scrutin d'un mois.",
+        "Parce que le nouveau président devait entrer en fonction seulement après les vacances d'été."
+      ],
+      "correctAnswerId": "aad52768739f6b91098a7ec5027e350d8a2b51481f8b2573efaa6c21e52f7822",
+      "correctIndex": 0,
+      "event": "Avancement de l'élection présidentielle française",
+      "eventDate": "",
+      "explanation": "L'élection a été avancée au 11 et au 25 avril afin d'éviter que la période de réserve habituelle avant le scrutin ne tombe au milieu du 1er mai, jour de nombreuses manifestations. Cela montre le lien entre droit électoral, manifestations politiques et calendrier électoral.",
+      "id": "news_6d77fc6e-eda0-4d1f-b7ca-68c45ee34d2d",
+      "locale": "fr",
+      "published": "2026-12-23T18:11:52.181000+01:00",
+      "question": "Pourquoi les deux tours de l'élection présidentielle française d'avril 2026 ont-ils été avancés, alors que le 2 mai était initialement prévu ?",
+      "reviewHash": "1f0cb0a67eaf295a79f523f227948efeafe9131b0f073ae6912a581bb5822afc",
+      "sourceHash": "097001a4486b9e4ac75236f3689832cee5a8b2e2b17099fcf859609d0bfc1903",
+      "sourceTitle": "Präsidentschaftswahl in Frankreich vorverlegt",
+      "topic": "France",
+      "translationHash": "1623d1bb95b787942a4097b9e66e0a0343d89c6c410eeb67f68fa56cefb57b88",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html"
+    },
+    {
+      "answerIds": [
+        "49d40223236cbb6de402bf5e3e9ac3114baf56fb6e66cb15c7304eb34c80c3f5",
+        "c6a5ff711260a0c1178db4bb3feb319740d5f67af4ee2b5df9bc792dab35a20d",
+        "fc449f05abad021ceb2db550599c71280743e8c40ae7c122923f158e80ef9393",
+        "6b1f358e6df3143e6234a533f70cd747f4ac8feae5069baedc239239db0bc820"
+      ],
+      "answers": [
+        "Pour sa victoire aux Jeux paralympiques à Milan.",
+        "Pour ses performances remarquables à la fois en cyclisme et à l'école.",
+        "Pour son activité d'entraîneur de l'équipe de jeunes au Sportgymnasium Schwerin.",
+        "Pour une année de volontariat social dans un club sportif sans performances en compétition de sa part."
+      ],
+      "correctAnswerId": "c6a5ff711260a0c1178db4bb3feb319740d5f67af4ee2b5df9bc792dab35a20d",
+      "correctIndex": 1,
+      "event": "Distinction pour Julius Porthun comme élève d'élite du sport",
+      "eventDate": "",
+      "explanation": "Cette distinction récompense de jeunes sportives et sportifs qui allient performance sportive et réussite scolaire. Selon la dépêche, Julius Porthun a brillé au Sportgymnasium Schwerin et est resté fidèle au cyclisme pendant ses études.",
+      "id": "news_72c41a86-c189-464a-9363-08c0e102f06f",
+      "locale": "fr",
+      "published": "2026-12-23T17:03:04.200000+01:00",
+      "question": "Pour quoi Julius Porthun a-t-il été récompensé en décembre 2026 comme « élève d'élite du sport » ?",
+      "reviewHash": "75d41276c97ff31833c25858c208d65180be631a9113ab944e795dd43664826b",
+      "sourceHash": "ca0746228acd51f84141c312a5667d665ec902930af97c1704076f5a55646f9b",
+      "sourceTitle": "Schwerin: Julius Porthun \"Eliteschüler des Sports\" 2026",
+      "topic": "Jeunes sportifs",
+      "translationHash": "f2c1f9ae22c2e16d13b0c3a4e4a991997fb8e23ba7a3c1ef8d3c9a6243a69ca6",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/westmecklenburg/schwerin-julius-porthun-eliteschueler-des-sports-2026,mvregioschwerin-7068.html"
+    },
+    {
+      "answerIds": [
+        "3fa489879316ad30f52e462cb79e8609f585245980cb7b419a3cb530c3078031",
+        "3f8bd61a5d30238afd1a5fd1d3a0711029977634b464cbeb9a52e807034d8fcb",
+        "43a600af76f3574f2da08eb241b9028de999631b644d3ca9ec9cf15f6fdf968e",
+        "0c3f12f5f26779ff51899fb50b59cef6af6c4840e35382dd1edcb9f8a42b3ff4"
+      ],
+      "answers": [
+        "Le financement de la culture est supprimé entièrement afin d'équilibrer le budget.",
+        "L'argent va désormais uniquement aux musées régionaux, plus à la scène indépendante.",
+        "Jusqu'à 20 millions d'euros de plus par an sont alloués à la culture, notamment à la scène indépendante et à la culture des clubs.",
+        "Les moyens consacrés à la culture restent inchangés, alors que des coupes avaient été annoncées auparavant."
+      ],
+      "correctAnswerId": "43a600af76f3574f2da08eb241b9028de999631b644d3ca9ec9cf15f6fdf968e",
+      "correctIndex": 2,
+      "event": "Double budget saxon 2027/28 pour la culture",
+      "eventDate": "",
+      "explanation": "Après les coupes annoncées, le budget apporte désormais davantage de sécurité de planification aux acteurs culturels. C'est pertinent, car le financement de la culture dépend souvent de budgets pluriannuels et d'engagements fiables.",
+      "id": "news_8ead92ed-7bce-4dd7-802b-36baf36201ed",
+      "locale": "fr",
+      "published": "2026-12-23T07:40:15.031000+01:00",
+      "question": "Qu'est-ce qui change avec le double budget saxon 2027/28 pour le financement de la culture ?",
+      "reviewHash": "28868417b0207f3abe22f9ca69e59edc83c672545d2b6df372a15adfc2eb90a8",
+      "sourceHash": "586f837baa7abc69a1faa37583b593a22657217d4fa2077758ed1d3ce1931385",
+      "sourceTitle": "Erst Kürzungen, jetzt Millionenförderung: Sachsens Kulturakteure atmen auf",
+      "topic": "Soutien à la culture",
+      "translationHash": "7846da77a4af81ba1bd91805bbe3a689f1c4930185b001c633f5d51d4123047a",
+      "url": "https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/news-finanzen-kultur-foerderung-haushalt,haushalt-sachsen-kultur-kultur-news-100.html"
+    },
+    {
+      "answerIds": [
+        "8396cf008c5dda89233d16720757578f4f1ff576cb9ab2954a10864db65f3214",
+        "dd0e8eca0cfd115789e9a552bd68bc8344abf0c574e3f0e56a18b5fb56478e83",
+        "71931af42a39f62260e201456b7d508e701f0d34f2a57fc5f3fdc9c47f5a9f93",
+        "0126efc6b48c20783cfb08ef08e56a3772c11c4bc5b3bc3f611cad8bb26d3b20"
+      ],
+      "answers": [
+        "Parce que l'argent a été automatiquement transféré dans le budget national à cause des fêtes de Noël.",
+        "Parce que la Hongrie a elle-même suspendu le versement pour attendre des taux d'intérêt plus bas.",
+        "Parce que le Conseil européen a mis fin au fonds de relance cette année-là de manière complète.",
+        "Parce que la Commission européenne ne considère pas encore toutes les conditions du programme de réforme et d'investissement comme remplies."
+      ],
+      "correctAnswerId": "0126efc6b48c20783cfb08ef08e56a3772c11c4bc5b3bc3f611cad8bb26d3b20",
+      "correctIndex": 3,
+      "event": "L'UE verse à la Hongrie des fonds du fonds de relance",
+      "eventDate": "",
+      "explanation": "La Commission a versé environ 9,08 milliards d'euros, mais a retenu le reste parce que Budapest n'aurait pas rempli toutes les exigences. Cela montre que les fonds de l'UE sont liés à des conditions de réforme.",
+      "id": "news_a6dd6d7c-e669-4bd6-a29d-1f56b64b35f5",
+      "locale": "fr",
+      "published": "2026-12-23T14:49:48.390000+01:00",
+      "question": "Pourquoi la Hongrie n'a-t-elle reçu en décembre 2026 qu'une partie des fonds européens auparavant gelés provenant du fonds de relance ?",
+      "reviewHash": "642f0e4792f34890e0a1fe81746c4e0a46475f79c84b92f602c440cdad9df2f0",
+      "sourceHash": "879d13643ed92a8d0490ae9101aa5981966c16a28798269ac7994eba71684ac3",
+      "sourceTitle": "EU zahlt neun Milliarden Euro an Ungarn aus",
+      "topic": "Finances de l'UE",
+      "translationHash": "3f06278e47106583418f29453b9e9ec749ef77acce49aff478f75f4c9ed8104c",
+      "url": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html"
+    }
+  ],
+  "locale": "fr",
+  "sourceRelease": "ab537ae5738354e4088c9906caa5327200702333b3a7c2295c6c14aeeb5e1675",
+  "validFrom": "2026-12-24T00:00:00+01:00",
+  "validUntil": "2026-12-25T00:00:00+01:00"
+}
