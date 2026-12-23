@@ -1,6 +1,6 @@
 {
-  "available": 30,
-  "editions": 3,
+  "available": 40,
+  "editions": 4,
   "items": [
     {
       "answers": [
@@ -61,60 +61,60 @@
     },
     {
       "answers": [
-        "Es ist eine Pipeline, die Erdgas direkt von der Krim nach Odessa transportiert.",
-        "Es verbindet das russische Festland mit der von Russland annektierten Krim und ist auch für den Eisenbahnverkehr wichtig.",
-        "Es ist eine Autofähre zwischen Kiew und Sewastopol, die nur im Sommer fährt.",
-        "Es ist ein Tunnel unter dem Schwarzen Meer, der die Krim mit der Türkei verbindet."
+        "Ein Vulkanausbruch setzte eine ganze Küstenregion unter Asche und Lava.",
+        "Eine Lawine aus Schlamm und Geröll erfasste auf einer Straße in den Anden mehrere Fahrzeuge und riss sie in einen Fluss.",
+        "Ein Hurrikan zerstörte Hafenanlagen an der Pazifikküste.",
+        "Eine Dürre ließ Flüsse austrocknen und machte die Wasserversorgung unmöglich."
       ],
       "correctIndex": 1,
-      "editionDate": "2026-12-21",
-      "event": "Neuer ukrainischer Angriff auf die Krim-Brücke",
+      "editionDate": "2026-12-24",
+      "event": "El-Niño-Folgen in Peru",
       "eventDate": "",
-      "explanation": "Die Brücke ist eine zentrale Verbindung zwischen Russland und der annektierten Krim, deshalb hat sie große militärische und symbolische Bedeutung. Angriffe darauf zielen nicht nur auf Infrastruktur, sondern auch auf die Logistik und das Prestige Moskaus.",
-      "id": "news_052b9907-3bfb-4c9f-9fc6-402054a443f8",
-      "published": "2026-12-20T18:56:12.306000+01:00",
-      "question": "Bei einem ukrainischen Angriff im Dezember 2026 wurde erneut die Krim-Brücke getroffen. Welche Funktion hat dieses Bauwerk, das seit Jahren als Prestigeprojekt gilt?",
-      "sourceTitle": "Neuer ukrainischer Angriff auf Krim-Brücke",
-      "topic": "Krieg in der Ukraine",
-      "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
+      "explanation": "Die Meldung zeigt, wie El Niño über Starkregen und Erdrutsche unmittelbar Leben gefährden kann. In Peru war laut Bericht eine Schlammlawine die direkte Ursache, nicht ein anderer Extremwettereinfluss.",
+      "id": "news_1c70cd28-8722-47c4-bcd6-53f9bcde03ef",
+      "published": "2026-12-23T21:53:25.293000+01:00",
+      "question": "Im Dezember 2026 berichtete die Meldung über schwere El-Niño-Folgen in Peru. Was war dort nach Angaben der Behörden die unmittelbare Ursache der Katastrophe?",
+      "sourceTitle": "Südamerika kämpft mit Auswirkungen von El Niño",
+      "topic": "Klimaextreme",
+      "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html"
     },
     {
       "answers": [
-        "Sie erklärte das Museum endgültig für unwiederbringlich geschlossen und verkaufte die Sammlung sofort.",
-        "Sie ließ das Museum unverändert weiterlaufen, weil die Finanzierung bereits gesichert war.",
-        "Sie arbeitete an einer langfristigen Lösung und führte Gespräche über einen neuen Träger.",
-        "Sie wandelte die Anlage noch am selben Tag in ein privates Einkaufszentrum um."
+        "Die Kulturförderung wird vollständig gestrichen, um den Haushalt auszugleichen.",
+        "Das Geld fließt nur noch in die Landesmuseen, nicht mehr in die freie Szene.",
+        "Es gibt jährlich bis zu 20 Millionen Euro mehr für Kultur, unter anderem für freie Szene und Clubkultur.",
+        "Die Kulturmittel bleiben unverändert, obwohl vorher Kürzungen angekündigt waren."
       ],
       "correctIndex": 2,
-      "editionDate": "2026-12-23",
-      "event": "Stilllegung des Mühlenmuseums Gifhorn",
+      "editionDate": "2026-12-24",
+      "event": "Sächsischer Doppelhaushalt 2027/28 für Kultur",
       "eventDate": "",
-      "explanation": "Die Meldung zeigt, dass die Stadt das Museum nicht aufgeben will, sondern nach einem neuen Träger sucht. Solche Lösungen sind wichtig, weil Kulturorte nach einer Insolvenz oft nur durch neue Organisationsformen erhalten bleiben können.",
-      "id": "news_f0ccb5ff-990b-4b36-806e-6e94db587f50",
-      "published": "2026-12-22T21:15:56.200000+01:00",
-      "question": "Im Dezember 2026 stellte das insolvente Mühlenmuseum in Gifhorn seinen Betrieb ein. Wie reagierte die Stadt zunächst auf diese Lage?",
-      "sourceTitle": "Mühlenmuseum Gifhorn: Mitarbeiter umgehend freigestellt",
-      "topic": "Kultur- und Museumsbetrieb",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/muehlenmuseum-gifhorn-mitarbeiter-umgehend-freigestellt,gifhorn-108.html"
+      "explanation": "Nach den angekündigten Kürzungen bringt der Haushalt nun mehr Planungssicherheit für Kulturschaffende. Relevant ist das, weil Kulturförderung oft von mehrjährigen Budgets und verlässlichen Zusagen abhängt.",
+      "id": "news_8ead92ed-7bce-4dd7-802b-36baf36201ed",
+      "published": "2026-12-23T07:40:15.031000+01:00",
+      "question": "Was ändert sich mit dem sächsischen Doppelhaushalt 2027/28 für die Kulturförderung?",
+      "sourceTitle": "Erst Kürzungen, jetzt Millionenförderung: Sachsens Kulturakteure atmen auf",
+      "topic": "Kulturförderung",
+      "url": "https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/news-finanzen-kultur-foerderung-haushalt,haushalt-sachsen-kultur-kultur-news-100.html"
     },
     {
       "answers": [
-        "Ein Forschungszentrum für die Rückkehr klassischer Telefonleitungen in den ganzen Freistaat.",
-        "Ein großes neues Rechenzentrum für Künstliche Intelligenz mit dem Ziel einer KI-Gigafactory.",
-        "Ein europaweites Museum für die Geschichte des Internets mit Standort Schweinfurt.",
-        "Ein Logistikzentrum für den Versand von Smartphones an deutsche Haushalte."
+        "Die Rakete brachte erstmals Menschen zur Raumstation zurück.",
+        "Beide Raketenstufen konnten nach dem Flug wieder eingefangen werden.",
+        "Nur die obere Stufe landete sicher, während die untere verlorenging.",
+        "Der Start wurde abgesagt, weil das Wetter den Test unmöglich machte."
       ],
       "correctIndex": 1,
-      "editionDate": "2026-12-22",
-      "event": "Telekom plant KI-Gigafactory",
+      "editionDate": "2026-12-23",
+      "event": "Zweite vollständige Bergung von Starship-Stufen",
       "eventDate": "",
-      "explanation": "Die Telekom will in Bayern ein besonders großes Rechenzentrum für KI aufbauen. Solche Anlagen sind wichtig, weil sie die Rechenleistung für moderne Anwendungen bereitstellen und als Teil der digitalen Infrastruktur gelten.",
-      "id": "news_c4b39bd8-c1ed-4bb1-af0e-a22c573ea842",
-      "published": "2026-12-21T14:45:06.330000+01:00",
-      "question": "Was ist im Dezember 2026 in Schweinfurt von der Deutschen Telekom gemeinsam mit Bayern angekündigt worden?",
-      "sourceTitle": "Telekom plant riesiges KI-Rechenzentrum",
-      "topic": "Digitale Infrastruktur",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html"
+      "explanation": "Erstmals wurden bei einem Starship-Testflug beide Stufen wieder eingefangen. Das ist wichtig, weil Wiederverwendbarkeit die Kosten von Raumfahrt senken und Starts künftig effizienter machen kann.",
+      "id": "news_d8546274-83d1-4edd-a176-016a8fbaba6b",
+      "published": "2026-12-22T21:55:45.244000+01:00",
+      "question": "Am 22. Dezember 2026 gelang SpaceX ein besonderer Test mit der Starship-Rakete. Was wurde dabei erstmals erreicht?",
+      "sourceTitle": "Wichtiger Schritt hin zu wiederverwendbaren Raketen",
+      "topic": "Raumfahrt und Wiederverwendbarkeit",
+      "url": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html"
     },
     {
       "answers": [
@@ -156,44 +156,44 @@
     },
     {
       "answers": [
-        "Weil eine Hitzewelle den regulären Schulbetrieb landesweit unmöglich machte.",
-        "Weil die Regierung wegen anhaltender Engpässe bei der Energieversorgung Strom und Gas sparen wollte.",
-        "Weil ein landesweiter Streik im Bildungswesen kurzfristig alle Einrichtungen lahmlegte.",
-        "Weil die Gebäude wegen eines Feiertags im ganzen Land planmäßig geschlossen waren."
+        "Es ist eine Pipeline, die Erdgas direkt von der Krim nach Odessa transportiert.",
+        "Es verbindet das russische Festland mit der von Russland annektierten Krim und ist auch für den Eisenbahnverkehr wichtig.",
+        "Es ist eine Autofähre zwischen Kiew und Sewastopol, die nur im Sommer fährt.",
+        "Es ist ein Tunnel unter dem Schwarzen Meer, der die Krim mit der Türkei verbindet."
       ],
       "correctIndex": 1,
-      "editionDate": "2026-12-23",
-      "event": "Schließung wegen Energieengpässen in Iran",
+      "editionDate": "2026-12-21",
+      "event": "Neuer ukrainischer Angriff auf die Krim-Brücke",
       "eventDate": "",
-      "explanation": "Die Regierung reagierte mit einer eintägigen Schließung auf die anhaltenden Energieengpässe. Solche Maßnahmen zeigen, wie stark Versorgungsprobleme den Alltag und den staatlichen Betrieb beeinflussen können.",
-      "id": "news_00d201fb-c991-42b0-9d68-3e2a5a0f3b87",
-      "published": "2026-12-22T11:20:33.261000+01:00",
-      "question": "Warum blieben in Iran im Dezember 2026 für einen Tag Schulen, Behörden und andere staatliche Einrichtungen geschlossen?",
-      "sourceTitle": "Iran schließt Schulen und Behörden für einen Tag",
-      "topic": "Energiekrise und staatliche Maßnahmen",
-      "url": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html"
+      "explanation": "Die Brücke ist eine zentrale Verbindung zwischen Russland und der annektierten Krim, deshalb hat sie große militärische und symbolische Bedeutung. Angriffe darauf zielen nicht nur auf Infrastruktur, sondern auch auf die Logistik und das Prestige Moskaus.",
+      "id": "news_052b9907-3bfb-4c9f-9fc6-402054a443f8",
+      "published": "2026-12-20T18:56:12.306000+01:00",
+      "question": "Bei einem ukrainischen Angriff im Dezember 2026 wurde erneut die Krim-Brücke getroffen. Welche Funktion hat dieses Bauwerk, das seit Jahren als Prestigeprojekt gilt?",
+      "sourceTitle": "Neuer ukrainischer Angriff auf Krim-Brücke",
+      "topic": "Krieg in der Ukraine",
+      "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
     },
     {
       "answers": [
-        "Papst Franziskus hielt dort persönlich eine internationale Weihnachtsmesse ab.",
-        "Christliche Gemeinden mussten Gaza wegen eines Evakuierungsbefehls vollständig verlassen.",
-        "Der Lateinische Patriarch von Jerusalem besuchte die christliche Gemeinde in Gaza-Stadt.",
-        "Der Besuch fand in einer neuen Pilgerstätte außerhalb des Gazastreifens statt."
+        "Sie erklärte das Museum endgültig für unwiederbringlich geschlossen und verkaufte die Sammlung sofort.",
+        "Sie ließ das Museum unverändert weiterlaufen, weil die Finanzierung bereits gesichert war.",
+        "Sie arbeitete an einer langfristigen Lösung und führte Gespräche über einen neuen Träger.",
+        "Sie wandelte die Anlage noch am selben Tag in ein privates Einkaufszentrum um."
       ],
       "correctIndex": 2,
-      "editionDate": "2026-12-22",
-      "event": "Weihnachten in Gaza",
+      "editionDate": "2026-12-23",
+      "event": "Stilllegung des Mühlenmuseums Gifhorn",
       "eventDate": "",
-      "explanation": "Der Besuch des höchsten katholischen Vertreters im Heiligen Land sollte der kleinen christlichen Gemeinde in Gaza unter Kriegsbedingungen Nähe und Rückhalt zeigen. Das ist relevant, weil religiöse Besuche in Konfliktgebieten oft auch ein politisches und humanitäres Signal senden.",
-      "id": "news_7bb1e647-90fe-45b6-9022-d6783e595b76",
-      "published": "2026-12-21T20:20:02.379000+01:00",
-      "question": "Welches Zeichen der Solidarität prägte den Weihnachtsbesuch im Gazastreifen im Dezember 2026?",
-      "sourceTitle": "Ein Fest zwischen Trauer und Würde",
-      "topic": "Religion und Krieg",
-      "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html"
+      "explanation": "Die Meldung zeigt, dass die Stadt das Museum nicht aufgeben will, sondern nach einem neuen Träger sucht. Solche Lösungen sind wichtig, weil Kulturorte nach einer Insolvenz oft nur durch neue Organisationsformen erhalten bleiben können.",
+      "id": "news_f0ccb5ff-990b-4b36-806e-6e94db587f50",
+      "published": "2026-12-22T21:15:56.200000+01:00",
+      "question": "Im Dezember 2026 stellte das insolvente Mühlenmuseum in Gifhorn seinen Betrieb ein. Wie reagierte die Stadt zunächst auf diese Lage?",
+      "sourceTitle": "Mühlenmuseum Gifhorn: Mitarbeiter umgehend freigestellt",
+      "topic": "Kultur- und Museumsbetrieb",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/muehlenmuseum-gifhorn-mitarbeiter-umgehend-freigestellt,gifhorn-108.html"
     }
   ],
   "period": "week",
   "start": "2026-12-21",
-  "through": "2026-12-23"
+  "through": "2026-12-24"
 }

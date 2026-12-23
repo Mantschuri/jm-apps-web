@@ -1,6 +1,6 @@
 {
-  "available": 220,
-  "editions": 22,
+  "available": 230,
+  "editions": 23,
   "items": [
     {
       "answers": [
@@ -61,22 +61,22 @@
     },
     {
       "answers": [
-        "Es ist eine Pipeline, die Erdgas direkt von der Krim nach Odessa transportiert.",
-        "Es verbindet das russische Festland mit der von Russland annektierten Krim und ist auch für den Eisenbahnverkehr wichtig.",
-        "Es ist eine Autofähre zwischen Kiew und Sewastopol, die nur im Sommer fährt.",
-        "Es ist ein Tunnel unter dem Schwarzen Meer, der die Krim mit der Türkei verbindet."
+        "Ein Vulkanausbruch setzte eine ganze Küstenregion unter Asche und Lava.",
+        "Eine Lawine aus Schlamm und Geröll erfasste auf einer Straße in den Anden mehrere Fahrzeuge und riss sie in einen Fluss.",
+        "Ein Hurrikan zerstörte Hafenanlagen an der Pazifikküste.",
+        "Eine Dürre ließ Flüsse austrocknen und machte die Wasserversorgung unmöglich."
       ],
       "correctIndex": 1,
-      "editionDate": "2026-12-21",
-      "event": "Neuer ukrainischer Angriff auf die Krim-Brücke",
+      "editionDate": "2026-12-24",
+      "event": "El-Niño-Folgen in Peru",
       "eventDate": "",
-      "explanation": "Die Brücke ist eine zentrale Verbindung zwischen Russland und der annektierten Krim, deshalb hat sie große militärische und symbolische Bedeutung. Angriffe darauf zielen nicht nur auf Infrastruktur, sondern auch auf die Logistik und das Prestige Moskaus.",
-      "id": "news_052b9907-3bfb-4c9f-9fc6-402054a443f8",
-      "published": "2026-12-20T18:56:12.306000+01:00",
-      "question": "Bei einem ukrainischen Angriff im Dezember 2026 wurde erneut die Krim-Brücke getroffen. Welche Funktion hat dieses Bauwerk, das seit Jahren als Prestigeprojekt gilt?",
-      "sourceTitle": "Neuer ukrainischer Angriff auf Krim-Brücke",
-      "topic": "Krieg in der Ukraine",
-      "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
+      "explanation": "Die Meldung zeigt, wie El Niño über Starkregen und Erdrutsche unmittelbar Leben gefährden kann. In Peru war laut Bericht eine Schlammlawine die direkte Ursache, nicht ein anderer Extremwettereinfluss.",
+      "id": "news_1c70cd28-8722-47c4-bcd6-53f9bcde03ef",
+      "published": "2026-12-23T21:53:25.293000+01:00",
+      "question": "Im Dezember 2026 berichtete die Meldung über schwere El-Niño-Folgen in Peru. Was war dort nach Angaben der Behörden die unmittelbare Ursache der Katastrophe?",
+      "sourceTitle": "Südamerika kämpft mit Auswirkungen von El Niño",
+      "topic": "Klimaextreme",
+      "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html"
     },
     {
       "answers": [
@@ -195,5 +195,5 @@
   ],
   "period": "month",
   "start": "2026-12-01",
-  "through": "2026-12-23"
+  "through": "2026-12-24"
 }

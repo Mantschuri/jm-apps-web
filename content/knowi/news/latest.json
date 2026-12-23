@@ -1,187 +1,187 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
     {
       "answers": [
-        "Weil eine Hitzewelle den regulären Schulbetrieb landesweit unmöglich machte.",
-        "Weil die Regierung wegen anhaltender Engpässe bei der Energieversorgung Strom und Gas sparen wollte.",
-        "Weil ein landesweiter Streik im Bildungswesen kurzfristig alle Einrichtungen lahmlegte.",
-        "Weil die Gebäude wegen eines Feiertags im ganzen Land planmäßig geschlossen waren."
-      ],
-      "correctIndex": 1,
-      "event": "Schließung wegen Energieengpässen in Iran",
-      "eventDate": "",
-      "explanation": "Die Regierung reagierte mit einer eintägigen Schließung auf die anhaltenden Energieengpässe. Solche Maßnahmen zeigen, wie stark Versorgungsprobleme den Alltag und den staatlichen Betrieb beeinflussen können.",
-      "id": "news_00d201fb-c991-42b0-9d68-3e2a5a0f3b87",
-      "published": "2026-12-22T11:20:33.261000+01:00",
-      "question": "Warum blieben in Iran im Dezember 2026 für einen Tag Schulen, Behörden und andere staatliche Einrichtungen geschlossen?",
-      "sourceTitle": "Iran schließt Schulen und Behörden für einen Tag",
-      "topic": "Energiekrise und staatliche Maßnahmen",
-      "url": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html"
-    },
-    {
-      "answers": [
-        "Die Ziehung fand erstmals vollständig digital statt und ersetzte die traditionelle Veranstaltung in Madrid.",
-        "Die Lotterie wurde wegen Manipulationsvorwürfen abgesagt und später neu ausgelost.",
-        "Ein Großteil der Hauptgewinne landete in einer einzigen Stadt und löste dort große Feiern aus.",
-        "Der Hauptgewinn wurde ausschließlich an ausländische Teilnehmende ausgeschüttet."
+        "Die Preise stiegen im Vergleich zum Vorjahresquartal im Schnitt um 0,3 Prozent.",
+        "Die Preise blieben im Vergleich zum Vorjahresquartal praktisch unverändert.",
+        "Die Preise fielen im Vergleich zum Vorjahresquartal im Schnitt leicht um 0,3 Prozent.",
+        "Die Preise sanken in allen Regionen Deutschlands zweistellig."
       ],
       "correctIndex": 2,
-      "event": "El Gordo in Aranda de Duero",
+      "event": "Rückgang der Wohnimmobilienpreise in Deutschland",
       "eventDate": "",
-      "explanation": "El Gordo ist in Spanien ein jährliches Großereignis, und 2026 gingen besonders viele der Hauptgewinne nach Aranda de Duero. Das zeigt, wie stark Lotteriegewinne ganze Orte kurzfristig prägen können.",
-      "id": "news_10d93a3a-cb68-4fa2-a8f7-4e6c592ef2f6",
-      "published": "2026-12-22T14:29:00.379000+01:00",
-      "question": "Was machte die Weihnachtslotterie El Gordo im Dezember 2026 in Aranda de Duero besonders bemerkenswert?",
-      "sourceTitle": "Mega-Lotterie geknackt - eine Stadt im Freudentaumel",
-      "topic": "Spanische Weihnachtslotterie",
-      "url": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html"
+      "explanation": "Laut Meldung sind die Wohnimmobilienpreise in Deutschland im dritten Quartal 2026 erstmals seit zwei Jahren wieder leicht gesunken. Das ist relevant, weil es die lange Phase steigender Preise unterbricht und auf eine Abkühlung am Immobilienmarkt hinweist.",
+      "id": "news_0ef9f2be-45aa-4904-9cf0-f92200ce89cd",
+      "published": "2026-12-23T11:55:17.318000+01:00",
+      "question": "Im Dezember 2026 meldete das Statistische Bundesamt erstmals seit zwei Jahren wieder sinkende Wohnimmobilienpreise in Deutschland. Was war der zentrale Befund für das dritte Quartal 2026?",
+      "sourceTitle": "Wohnimmobilien erstmals seit zwei Jahren günstiger",
+      "topic": "Wohnungsmarkt",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html"
     },
     {
       "answers": [
-        "Er kündigte an, die Arbeitsgruppe noch vor Jahresende einzusetzen.",
-        "Er forderte, das Thema allein den Landesparlamenten zu überlassen.",
-        "Er verwies die Entscheidung an den Europäischen Gerichtshof.",
-        "Er lehnte die Bildung einer solchen Arbeitsgruppe klar ab."
+        "Weil Finnland erstmals ein ziviles Passagierflugzeug wegen Wetterproblemen zum Umkehren zwang.",
+        "Weil ein Satellit über Finnland kontrolliert zur Erde gebracht werden musste.",
+        "Weil die Luftwaffe ein übungsweise gestartetes finnisches Militärflugzeug verfolgte.",
+        "Weil ein mutmaßlich aus Russland kommendes Objekt den finnischen Luftraum verletzte und abgefangen wurde."
       ],
       "correctIndex": 3,
-      "event": "Merz lehnt AfD-Arbeitsgruppe ab",
+      "event": "Abschuss eines Flugobjekts durch Finnland",
       "eventDate": "",
-      "explanation": "Merz sagte ausdrücklich, dass es eine solche Arbeitsgruppe zwischen Bund und Ländern nicht geben werde. Die Debatte zeigt, wie umstritten der Umgang mit einer möglichen Parteiverbotsprüfung politisch ist.",
-      "id": "news_1c71ce34-38cd-43ac-8938-e5bd23f47b1e",
-      "published": "2026-12-22T10:14:24.833000+01:00",
-      "question": "Wie positionierte sich Bundeskanzler Friedrich Merz im Dezember 2026 zu der vom Bundesrat geforderten Bund-Länder-Arbeitsgruppe für ein mögliches AfD-Verbotsverfahren?",
-      "sourceTitle": "Merz stellt sich gegen Bund-Länder-Arbeitsgruppe",
-      "topic": "AfD-Verbotsdebatte",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
+      "explanation": "Die Meldung zeigt, wie angespannt die Lage an der NATO-Ostflanke bleibt: Finnland spricht von einer Luftraumverletzung durch ein offenbar aus Russland kommendes Objekt. Solche Vorfälle sind relevant, weil sie die Luftüberwachung und die Reaktionsfähigkeit der Streitkräfte betreffen.",
+      "id": "news_13b9f8d2-1761-4e6c-8d09-d14b56279623",
+      "published": "2026-12-23T17:13:14.738000+01:00",
+      "question": "Im Dezember 2026 meldete Finnland den Abschuss eines unbekannten Flugobjekts. Warum ist dieser Vorgang sicherheitspolitisch bedeutsam?",
+      "sourceTitle": "Finnische Luftwaffe schießt Flugobjekt ab",
+      "topic": "Luftraumschutz",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html"
     },
     {
       "answers": [
-        "Er verbot Wetteinsätze auf Kriege, Terrorismus und den Tod von Personen.",
-        "Er erlaubte neue Wetten auf Kriege und Todesfälle ausdrücklich.",
-        "Er machte alle Vorhersage-Plattformen in den USA vollständig illegal.",
-        "Er übertrug die Regulierung solcher Wetten an die Bundesstaaten ohne Einschränkungen."
+        "Die Drosselung wird mit ungeplanten Wartungsarbeiten und ukrainischen Angriffen auf Öl- und Raffinerieanlagen erklärt.",
+        "Ein politisches Embargo aller OPEC-Staaten stoppte die Förderung vollständig.",
+        "Ein harter Winter ließ die gesamte Produktion wegen Frostschäden ausfallen.",
+        "Russland stellte die Förderung freiwillig ein, um den Weltmarktpreis zu senken."
       ],
       "correctIndex": 0,
-      "event": "US-Verbot von Wetten auf Todesfälle und Kriege",
+      "event": "Rekordtief der russischen Ölförderung",
       "eventDate": "",
-      "explanation": "Der Kongress untersagte bestimmte Wetten auf Vorhersage-Plattformen, etwa zu Kriegen und Todesfällen. Das ist relevant, weil solche Märkte ethische Grenzen zwischen Finanzprodukt und Spekulation verschieben.",
-      "id": "news_40bb8431-40ac-4343-b367-db68f7a9b5f1",
-      "published": "2026-12-22T09:59:05.041000+01:00",
-      "question": "Was hat der US-Kongress im Dezember 2026 bei sogenannten Prediction Markets beschlossen?",
-      "sourceTitle": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
-      "topic": "Regulierung von Vorhersage-Plattformen",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html"
+      "explanation": "Die Meldung verbindet den Rückgang mit Wartungsproblemen und mit den verstärkten ukrainischen Angriffen auf Energieanlagen. Das ist wichtig, weil die Ölförderung eine zentrale Einnahmequelle Russlands ist und zugleich die Versorgung im Land unter Druck gerät.",
+      "id": "news_164076d3-78a6-4252-923b-ca621cb2bae5",
+      "published": "2026-12-23T15:40:32.306000+01:00",
+      "question": "Russlands Ölförderung fiel im Dezember 2026 auf den niedrigsten Stand seit 17 Jahren. Welcher Zusammenhang wird in der Meldung dafür genannt?",
+      "sourceTitle": "Russlands Ölförderung sinkt auf Rekordtief",
+      "topic": "Energie und Krieg",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/russland-oelfoerderung-100.html"
     },
     {
       "answers": [
-        "Stefan Rahde aus Stralsund.",
-        "Susanne Papenfuß aus Greifswald.",
-        "Martin Schröter aus Wolgast.",
-        "Eine noch nicht genannte externe Fachkraft aus Berlin."
+        "Ein Vulkanausbruch setzte eine ganze Küstenregion unter Asche und Lava.",
+        "Eine Lawine aus Schlamm und Geröll erfasste auf einer Straße in den Anden mehrere Fahrzeuge und riss sie in einen Fluss.",
+        "Ein Hurrikan zerstörte Hafenanlagen an der Pazifikküste.",
+        "Eine Dürre ließ Flüsse austrocknen und machte die Wasserversorgung unmöglich."
       ],
       "correctIndex": 1,
-      "event": "Neue Museumsleitung in Wolgast",
+      "event": "El-Niño-Folgen in Peru",
       "eventDate": "",
-      "explanation": "Die Greifswalder Kunsthistorikerin Susanne Papenfuß tritt die Leitung an. Für ein Museum ist eine solche Personalentscheidung wichtig, weil sie fachliche Schwerpunkte und künftige Projekte prägt.",
-      "id": "news_69005945-8a49-4a55-a3f3-d31e3ef477c5",
-      "published": "2026-12-22T18:46:27.701000+01:00",
-      "question": "Wer übernimmt ab April 2027 die Leitung des Stadtgeschichtlichen Museums in Wolgast?",
-      "sourceTitle": "Wolgast: Susanne Papenfuß wird neue Leiterin des Stadtgeschichtlichen Museums ",
-      "topic": "Kultur und regionale Museen",
-      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/wolgast-susanne-papenfuss-wird-neue-leiterin-des-stadtgeschichtlichen-museums,mvregiogreifswald-6998.html"
+      "explanation": "Die Meldung zeigt, wie El Niño über Starkregen und Erdrutsche unmittelbar Leben gefährden kann. In Peru war laut Bericht eine Schlammlawine die direkte Ursache, nicht ein anderer Extremwettereinfluss.",
+      "id": "news_1c70cd28-8722-47c4-bcd6-53f9bcde03ef",
+      "published": "2026-12-23T21:53:25.293000+01:00",
+      "question": "Im Dezember 2026 berichtete die Meldung über schwere El-Niño-Folgen in Peru. Was war dort nach Angaben der Behörden die unmittelbare Ursache der Katastrophe?",
+      "sourceTitle": "Südamerika kämpft mit Auswirkungen von El Niño",
+      "topic": "Klimaextreme",
+      "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html"
     },
     {
       "answers": [
-        "Sie wurde bereits für alle Facharztpraxen dauerhaft verpflichtend eingeführt.",
-        "Sie galt nur noch für Kinder und sollte bei Erwachsenen sofort wegfallen.",
-        "Sie sollte zum 1. Januar 2027 enden, doch die neue Regelung war noch nicht beschlossen.",
-        "Sie wurde durch eine EU-weite Einheitsregelung vollständig ersetzt."
+        "Den bisherigen Präsidenten Aleksandar Vučić.",
+        "Die Hochschuldozentin Jelena Marković.",
+        "Den früheren Notenbankchef Dejan Soskic.",
+        "Den langjährigen Außenminister Ivica Dačić."
       ],
       "correctIndex": 2,
-      "event": "Unklare Zukunft der telefonischen Krankschreibung",
+      "event": "Wahl eines neuen serbischen Ministerpräsidenten",
       "eventDate": "",
-      "explanation": "Die Abschaffung war politisch vorgesehen, aber rechtzeitig vor dem Jahreswechsel noch nicht endgültig umgesetzt. Für Praxen und Patientinnen und Patienten ist das relevant, weil solche Übergänge den Zugang zur Arbeitsunfähigkeitsbescheinigung beeinflussen.",
-      "id": "news_8a784a68-ac4b-4998-b46a-868ed135583e",
-      "published": "2026-12-22T12:14:52.606000+01:00",
-      "question": "Was war im Dezember 2026 zur telefonischen Krankschreibung in Deutschland unklar?",
-      "sourceTitle": "Aus für telefonische Krankschreibung - oder nicht?",
-      "topic": "Gesundheitspolitik und Praxisabläufe",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html"
+      "explanation": "Laut Meldung einigten sich Vertreter der Studentenbewegung auf Dejan Soskic als künftigen Premier. Das ist politisch bedeutsam, weil die Auswahl aus einer Protestbewegung heraus ein Signal für einen möglichen Machtwechsel und neue Reformansprüche ist.",
+      "id": "news_2cfe45a3-57b0-4f27-b688-d542a153aa7a",
+      "published": "2026-12-23T12:58:32.595000+01:00",
+      "question": "Im Dezember 2026 suchte Serbien einen neuen Regierungschef. Wen bestimmte die Studentenbewegung nach der Meldung als Kandidaten für das Amt des Ministerpräsidenten?",
+      "sourceTitle": "\"Wir wollen kein Einheitsdenken mehr\"",
+      "topic": "Serbien",
+      "url": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html"
     },
     {
       "answers": [
-        "Breite Zustimmung aus allen Parteien ohne jeden Widerspruch.",
-        "Nur Kritik aus der FDP, während die SPD die Absage begrüßte.",
-        "Ein sofortiger Rücktritt mehrerer Ministerpräsidenten wurde angekündigt.",
-        "Unverständnis und deutliche Kritik, besonders aus der SPD."
+        "Es sollen alle Grenzkontrollen vollständig abgeschafft werden.",
+        "Es sollen nur noch Kontrollen für EU-Bürger eingeführt werden.",
+        "Es sollen dauerhaft zusätzliche stationäre Kontrollstellen aufgebaut werden.",
+        "Es soll weniger feste Kontrollen geben und stattdessen mehr mobile Fahndungen."
       ],
       "correctIndex": 3,
-      "event": "Kritik an Merz nach AfD-Absage",
+      "event": "Lockerung der Grenzkontrollen in Deutschland",
       "eventDate": "",
-      "explanation": "Mehrere Parteien reagierten mit Irritation oder Kritik, vor allem die SPD. Das zeigt, dass die Frage eines AfD-Verbots nicht nur juristisch, sondern auch strategisch hoch umstritten bleibt.",
-      "id": "news_8eb046bc-a980-4329-8588-0d9609b016a6",
-      "published": "2026-12-22T18:55:17.216000+01:00",
-      "question": "Welche Reaktion löste Friedrich Merz’ Absage an die AfD-Prüfgruppe im Dezember 2026 vor allem aus?",
-      "sourceTitle": "Unverständnis nach Absage von Merz",
-      "topic": "Reaktionen auf die AfD-Verbotsdebatte",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
+      "explanation": "Die Meldung beschreibt einen Kurswechsel hin zu flexibleren Kontrollen. Das ist relevant, weil damit der Grenzverkehr erleichtert werden soll, ohne die Fahndung nach irregulären Migrationstrends ganz aufzugeben.",
+      "id": "news_48ef1a0c-2faf-4049-882b-97d91c79b60a",
+      "published": "2026-12-23T18:38:26.623000+01:00",
+      "question": "Im Dezember 2026 kündigte Deutschland eine Änderung bei den Grenzkontrollen an. Was soll ab Januar nach der Meldung passieren?",
+      "sourceTitle": "Weniger Kontrollen an deutschen Grenzen",
+      "topic": "Migration und Grenzen",
+      "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html"
     },
     {
       "answers": [
-        "In mehreren Socken mit kleinen, ovalen Päckchen.",
-        "In einem Koffer, der im Zug offen auf dem Sitz lag.",
-        "In einer Lieferung von Lebensmitteln für einen Imbiss.",
-        "In einem speziell präparierten Fahrradrahmen."
+        "Weil der 1. Mai als traditioneller Demonstrationstag in Frankreich den Wahlkampf- und Ruhefristen zu nahe gekommen wäre.",
+        "Weil Frankreich die Wahl aus Sicherheitsgründen mit der Parlamentswahl in Spanien abstimmen wollte.",
+        "Weil die Wahlkommission die Stimmzettel nicht rechtzeitig drucken konnte und deshalb einen Monat verschieben musste.",
+        "Weil der neue Präsident erst nach den Sommerferien ins Amt kommen sollte."
       ],
       "correctIndex": 0,
-      "event": "Drogenfund in Bad Bentheim",
+      "event": "Vorverlegung der französischen Präsidentschaftswahl",
       "eventDate": "",
-      "explanation": "Der Zoll fand Heroin und Kokain in Socken im Gepäck der Frau. Solche Funde zeigen, wie Zollkontrollen an Verkehrsknotenpunkten Schmuggelmethoden aufdecken können.",
-      "id": "news_971549eb-1dcf-4aeb-990e-43e4b06e634a",
-      "published": "2026-12-22T15:52:08.168000+01:00",
-      "question": "Wie versuchte die Frau laut Zoll in Bad Bentheim im Dezember 2026 die Drogen zu transportieren?",
-      "sourceTitle": "Zoll entdeckt Drogen in Socken - im Wert von 120.000 Euro",
-      "topic": "Zoll und Schmuggel",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/zoll-entdeckt-drogen-in-socken-im-wert-von-120000-euro,aktuellosnabrueck-3398.html"
+      "explanation": "Die Wahl wurde auf den 11. und 25. April vorgezogen, damit nicht die übliche Ruhephase vor der Wahl mitten in den protestreichen 1. Mai fällt. Das zeigt, wie Wahlrecht, politische Demonstrationen und der Wahlkalender zusammenhängen.",
+      "id": "news_6d77fc6e-eda0-4d1f-b7ca-68c45ee34d2d",
+      "published": "2026-12-23T18:11:52.181000+01:00",
+      "question": "Warum wurden die beiden Runden der französischen Präsidentschaftswahl im April 2026 vorverlegt, obwohl ursprünglich der 2. Mai geplant war?",
+      "sourceTitle": "Präsidentschaftswahl in Frankreich vorverlegt",
+      "topic": "Frankreich",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html"
     },
     {
       "answers": [
-        "Die Rakete brachte erstmals Menschen zur Raumstation zurück.",
-        "Beide Raketenstufen konnten nach dem Flug wieder eingefangen werden.",
-        "Nur die obere Stufe landete sicher, während die untere verlorenging.",
-        "Der Start wurde abgesagt, weil das Wetter den Test unmöglich machte."
+        "Für seinen Sieg bei den Paralympics in Mailand.",
+        "Für besondere Leistungen zugleich im Radsport und in der Schule.",
+        "Für seine Tätigkeit als Trainer der Nachwuchsmannschaft am Sportgymnasium Schwerin.",
+        "Für ein freiwilliges soziales Jahr im Sportverein ohne eigene Wettkampfleistungen."
       ],
       "correctIndex": 1,
-      "event": "Zweite vollständige Bergung von Starship-Stufen",
+      "event": "Auszeichnung für Julius Porthun als Eliteschüler des Sports",
       "eventDate": "",
-      "explanation": "Erstmals wurden bei einem Starship-Testflug beide Stufen wieder eingefangen. Das ist wichtig, weil Wiederverwendbarkeit die Kosten von Raumfahrt senken und Starts künftig effizienter machen kann.",
-      "id": "news_d8546274-83d1-4edd-a176-016a8fbaba6b",
-      "published": "2026-12-22T21:55:45.244000+01:00",
-      "question": "Am 22. Dezember 2026 gelang SpaceX ein besonderer Test mit der Starship-Rakete. Was wurde dabei erstmals erreicht?",
-      "sourceTitle": "Wichtiger Schritt hin zu wiederverwendbaren Raketen",
-      "topic": "Raumfahrt und Wiederverwendbarkeit",
-      "url": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html"
+      "explanation": "Die Auszeichnung würdigt junge Athletinnen und Athleten, die sportliche Leistung und schulischen Erfolg verbinden. Julius Porthun überzeugte laut Meldung am Sportgymnasium Schwerin und blieb dem Radsport auch im Studium treu.",
+      "id": "news_72c41a86-c189-464a-9363-08c0e102f06f",
+      "published": "2026-12-23T17:03:04.200000+01:00",
+      "question": "Wofür wurde Julius Porthun im Dezember 2026 als „Eliteschüler des Sports“ ausgezeichnet?",
+      "sourceTitle": "Schwerin: Julius Porthun \"Eliteschüler des Sports\" 2026",
+      "topic": "Nachwuchssport",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/westmecklenburg/schwerin-julius-porthun-eliteschueler-des-sports-2026,mvregioschwerin-7068.html"
     },
     {
       "answers": [
-        "Sie erklärte das Museum endgültig für unwiederbringlich geschlossen und verkaufte die Sammlung sofort.",
-        "Sie ließ das Museum unverändert weiterlaufen, weil die Finanzierung bereits gesichert war.",
-        "Sie arbeitete an einer langfristigen Lösung und führte Gespräche über einen neuen Träger.",
-        "Sie wandelte die Anlage noch am selben Tag in ein privates Einkaufszentrum um."
+        "Die Kulturförderung wird vollständig gestrichen, um den Haushalt auszugleichen.",
+        "Das Geld fließt nur noch in die Landesmuseen, nicht mehr in die freie Szene.",
+        "Es gibt jährlich bis zu 20 Millionen Euro mehr für Kultur, unter anderem für freie Szene und Clubkultur.",
+        "Die Kulturmittel bleiben unverändert, obwohl vorher Kürzungen angekündigt waren."
       ],
       "correctIndex": 2,
-      "event": "Stilllegung des Mühlenmuseums Gifhorn",
+      "event": "Sächsischer Doppelhaushalt 2027/28 für Kultur",
       "eventDate": "",
-      "explanation": "Die Meldung zeigt, dass die Stadt das Museum nicht aufgeben will, sondern nach einem neuen Träger sucht. Solche Lösungen sind wichtig, weil Kulturorte nach einer Insolvenz oft nur durch neue Organisationsformen erhalten bleiben können.",
-      "id": "news_f0ccb5ff-990b-4b36-806e-6e94db587f50",
-      "published": "2026-12-22T21:15:56.200000+01:00",
-      "question": "Im Dezember 2026 stellte das insolvente Mühlenmuseum in Gifhorn seinen Betrieb ein. Wie reagierte die Stadt zunächst auf diese Lage?",
-      "sourceTitle": "Mühlenmuseum Gifhorn: Mitarbeiter umgehend freigestellt",
-      "topic": "Kultur- und Museumsbetrieb",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/muehlenmuseum-gifhorn-mitarbeiter-umgehend-freigestellt,gifhorn-108.html"
+      "explanation": "Nach den angekündigten Kürzungen bringt der Haushalt nun mehr Planungssicherheit für Kulturschaffende. Relevant ist das, weil Kulturförderung oft von mehrjährigen Budgets und verlässlichen Zusagen abhängt.",
+      "id": "news_8ead92ed-7bce-4dd7-802b-36baf36201ed",
+      "published": "2026-12-23T07:40:15.031000+01:00",
+      "question": "Was ändert sich mit dem sächsischen Doppelhaushalt 2027/28 für die Kulturförderung?",
+      "sourceTitle": "Erst Kürzungen, jetzt Millionenförderung: Sachsens Kulturakteure atmen auf",
+      "topic": "Kulturförderung",
+      "url": "https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/news-finanzen-kultur-foerderung-haushalt,haushalt-sachsen-kultur-kultur-news-100.html"
+    },
+    {
+      "answers": [
+        "Weil das Geld automatisch wegen der Weihnachtsfeiertage in den nationalen Haushalt umgebucht wurde.",
+        "Weil Ungarn die Auszahlung selbst ausgesetzt hat, um auf niedrigere Zinsen zu warten.",
+        "Weil der Europäische Rat den Wiederaufbaufonds in diesem Jahr vollständig beendet hat.",
+        "Weil die EU-Kommission noch nicht alle Bedingungen des Reform- und Investitionsprogramms als erfüllt ansieht."
+      ],
+      "correctIndex": 3,
+      "event": "EU zahlt Ungarn Mittel aus dem Wiederaufbaufonds",
+      "eventDate": "",
+      "explanation": "Die Kommission zahlte rund 9,08 Milliarden Euro aus, behielt aber einen Rest ein, weil Budapest nicht alle Vorgaben erfüllt habe. Das zeigt, dass EU-Gelder an Reformauflagen gekoppelt sind.",
+      "id": "news_a6dd6d7c-e669-4bd6-a29d-1f56b64b35f5",
+      "published": "2026-12-23T14:49:48.390000+01:00",
+      "question": "Warum erhielt Ungarn im Dezember 2026 nur einen Teil der zuvor eingefrorenen EU-Mittel aus dem Wiederaufbaufonds?",
+      "sourceTitle": "EU zahlt neun Milliarden Euro an Ungarn aus",
+      "topic": "EU-Finanzen",
+      "url": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html"
     }
   ],
-  "validFrom": "2026-12-23T00:00:00+01:00",
-  "validUntil": "2026-12-24T00:00:00+01:00"
+  "validFrom": "2026-12-24T00:00:00+01:00",
+  "validUntil": "2026-12-25T00:00:00+01:00"
 }
