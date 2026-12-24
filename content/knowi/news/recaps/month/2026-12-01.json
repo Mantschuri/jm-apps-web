@@ -1,6 +1,6 @@
 {
-  "available": 230,
-  "editions": 23,
+  "available": 240,
+  "editions": 24,
   "items": [
     {
       "answers": [
@@ -61,22 +61,22 @@
     },
     {
       "answers": [
-        "Ein Vulkanausbruch setzte eine ganze Küstenregion unter Asche und Lava.",
-        "Eine Lawine aus Schlamm und Geröll erfasste auf einer Straße in den Anden mehrere Fahrzeuge und riss sie in einen Fluss.",
-        "Ein Hurrikan zerstörte Hafenanlagen an der Pazifikküste.",
-        "Eine Dürre ließ Flüsse austrocknen und machte die Wasserversorgung unmöglich."
+        "Eine wachsende Cholera-Gefahr wegen beschädigter Latrinen und verunreinigter Brunnen.",
+        "Eine monatelange Dürre mit Wasserrationierung in der ganzen Stadt.",
+        "Ein großflächiger Stromausfall durch einen Vulkanausbruch.",
+        "Ein Erdrutsch, der den Hafen der Stadt vollständig zerstörte."
       ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-24",
-      "event": "El-Niño-Folgen in Peru",
+      "correctIndex": 0,
+      "editionDate": "2026-12-25",
+      "event": "Überschwemmungen in Kinshasa",
       "eventDate": "",
-      "explanation": "Die Meldung zeigt, wie El Niño über Starkregen und Erdrutsche unmittelbar Leben gefährden kann. In Peru war laut Bericht eine Schlammlawine die direkte Ursache, nicht ein anderer Extremwettereinfluss.",
-      "id": "news_1c70cd28-8722-47c4-bcd6-53f9bcde03ef",
-      "published": "2026-12-23T21:53:25.293000+01:00",
-      "question": "Im Dezember 2026 berichtete die Meldung über schwere El-Niño-Folgen in Peru. Was war dort nach Angaben der Behörden die unmittelbare Ursache der Katastrophe?",
-      "sourceTitle": "Südamerika kämpft mit Auswirkungen von El Niño",
-      "topic": "Klimaextreme",
-      "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html"
+      "explanation": "Die Behörden warnten vor Cholera, weil Abwasser- und Trinkwasserinfrastruktur beschädigt wurden. So wird verständlich, warum Überschwemmungen nicht nur direkt zerstören, sondern auch Gesundheitsrisiken nach sich ziehen.",
+      "id": "news_af606eee-d3c9-4733-bbf0-fe81d3b6d3ed",
+      "published": "2026-12-24T21:11:33.495000+01:00",
+      "question": "Welche Folge der Unwetter in Kinshasa wurde im Dezember 2026 besonders hervorgehoben?",
+      "sourceTitle": "Viele Tote nach schweren Regenfällen in Kinshasa",
+      "topic": "Unwetterfolgen in Afrika",
+      "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html"
     },
     {
       "answers": [
@@ -195,5 +195,5 @@
   ],
   "period": "month",
   "start": "2026-12-01",
-  "through": "2026-12-24"
+  "through": "2026-12-25"
 }

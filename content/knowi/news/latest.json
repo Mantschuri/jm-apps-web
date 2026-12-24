@@ -1,187 +1,187 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
     {
       "answers": [
-        "Die Preise stiegen im Vergleich zum Vorjahresquartal im Schnitt um 0,3 Prozent.",
-        "Die Preise blieben im Vergleich zum Vorjahresquartal praktisch unverändert.",
-        "Die Preise fielen im Vergleich zum Vorjahresquartal im Schnitt leicht um 0,3 Prozent.",
-        "Die Preise sanken in allen Regionen Deutschlands zweistellig."
-      ],
-      "correctIndex": 2,
-      "event": "Rückgang der Wohnimmobilienpreise in Deutschland",
-      "eventDate": "",
-      "explanation": "Laut Meldung sind die Wohnimmobilienpreise in Deutschland im dritten Quartal 2026 erstmals seit zwei Jahren wieder leicht gesunken. Das ist relevant, weil es die lange Phase steigender Preise unterbricht und auf eine Abkühlung am Immobilienmarkt hinweist.",
-      "id": "news_0ef9f2be-45aa-4904-9cf0-f92200ce89cd",
-      "published": "2026-12-23T11:55:17.318000+01:00",
-      "question": "Im Dezember 2026 meldete das Statistische Bundesamt erstmals seit zwei Jahren wieder sinkende Wohnimmobilienpreise in Deutschland. Was war der zentrale Befund für das dritte Quartal 2026?",
-      "sourceTitle": "Wohnimmobilien erstmals seit zwei Jahren günstiger",
-      "topic": "Wohnungsmarkt",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html"
-    },
-    {
-      "answers": [
-        "Weil Finnland erstmals ein ziviles Passagierflugzeug wegen Wetterproblemen zum Umkehren zwang.",
-        "Weil ein Satellit über Finnland kontrolliert zur Erde gebracht werden musste.",
-        "Weil die Luftwaffe ein übungsweise gestartetes finnisches Militärflugzeug verfolgte.",
-        "Weil ein mutmaßlich aus Russland kommendes Objekt den finnischen Luftraum verletzte und abgefangen wurde."
+        "Ein neues Kernkraftwerk zur Stromversorgung des Hamburger Hafens.",
+        "Ein Observatorium für die Beobachtung ferner Galaxien im Infrarotbereich.",
+        "Eine Fabrik für die Serienproduktion von Quantencomputern.",
+        "Die weltweit stärkste Röntgenstrahlenanlage für Grundlagenforschung und Materialstudien."
       ],
       "correctIndex": 3,
-      "event": "Abschuss eines Flugobjekts durch Finnland",
+      "event": "DESY plant PETRA 4",
       "eventDate": "",
-      "explanation": "Die Meldung zeigt, wie angespannt die Lage an der NATO-Ostflanke bleibt: Finnland spricht von einer Luftraumverletzung durch ein offenbar aus Russland kommendes Objekt. Solche Vorfälle sind relevant, weil sie die Luftüberwachung und die Reaktionsfähigkeit der Streitkräfte betreffen.",
-      "id": "news_13b9f8d2-1761-4e6c-8d09-d14b56279623",
-      "published": "2026-12-23T17:13:14.738000+01:00",
-      "question": "Im Dezember 2026 meldete Finnland den Abschuss eines unbekannten Flugobjekts. Warum ist dieser Vorgang sicherheitspolitisch bedeutsam?",
-      "sourceTitle": "Finnische Luftwaffe schießt Flugobjekt ab",
-      "topic": "Luftraumschutz",
-      "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html"
+      "explanation": "DESY will mit PETRA 4 eine besonders leistungsfähige Röntgenquelle bauen, um in Materialforschung und anderen Experimenten international konkurrenzfähig zu bleiben. Solche Anlagen liefern extrem präzise Messdaten und sind deshalb für moderne Forschung wichtig.",
+      "id": "news_2116090a-ca6d-49ba-8923-877542206807",
+      "published": "2026-12-24T14:16:20.170000+01:00",
+      "question": "Was soll am Forschungszentrum DESY in Hamburg im Dezember 2026 mit dem Projekt „PETRA 4“ entstehen?",
+      "sourceTitle": "Forschungszentrum DESY plant weltweit stärkste Röntgenlichtquelle ",
+      "topic": "Forschungseinrichtung",
+      "url": "https://www.ndr.de/nachrichten/hamburg/forschungszentrum-desy-plant-weltweit-staerkste-roentgenlichtquelle,desy-108.html"
     },
     {
       "answers": [
-        "Die Drosselung wird mit ungeplanten Wartungsarbeiten und ukrainischen Angriffen auf Öl- und Raffinerieanlagen erklärt.",
-        "Ein politisches Embargo aller OPEC-Staaten stoppte die Förderung vollständig.",
-        "Ein harter Winter ließ die gesamte Produktion wegen Frostschäden ausfallen.",
-        "Russland stellte die Förderung freiwillig ein, um den Weltmarktpreis zu senken."
+        "Weil die Brillen wegen Kamera und Mikrofon die Privatsphäre von Menschen verletzen können.",
+        "Weil die Brillen technisch nicht mit europäischen Mobilfunknetzen kompatibel sind.",
+        "Weil Meta damit keine Musik mehr in den Niederlanden anbieten darf.",
+        "Weil die Brillen ausschließlich an Minderjährige verkauft wurden."
       ],
       "correctIndex": 0,
-      "event": "Rekordtief der russischen Ölförderung",
+      "event": "Meta-Brillen in den Niederlanden verboten",
       "eventDate": "",
-      "explanation": "Die Meldung verbindet den Rückgang mit Wartungsproblemen und mit den verstärkten ukrainischen Angriffen auf Energieanlagen. Das ist wichtig, weil die Ölförderung eine zentrale Einnahmequelle Russlands ist und zugleich die Versorgung im Land unter Druck gerät.",
-      "id": "news_164076d3-78a6-4252-923b-ca621cb2bae5",
-      "published": "2026-12-23T15:40:32.306000+01:00",
-      "question": "Russlands Ölförderung fiel im Dezember 2026 auf den niedrigsten Stand seit 17 Jahren. Welcher Zusammenhang wird in der Meldung dafür genannt?",
-      "sourceTitle": "Russlands Ölförderung sinkt auf Rekordtief",
-      "topic": "Energie und Krieg",
-      "url": "https://www.tagesschau.de/wirtschaft/energie/russland-oelfoerderung-100.html"
+      "explanation": "Das Gericht sah in den Kamerabrillen ein Risiko für die Privatsphäre, weil Aufnahmen unbemerkt entstehen können und auch für KI-Training genutzt werden sollten. Der Fall zeigt, wie Datenschutzrecht auf neue Wearables reagiert.",
+      "id": "news_503f8725-f267-4c59-961e-9b46f33f4762",
+      "published": "2026-12-24T15:16:26.264000+01:00",
+      "question": "Warum hat ein Gericht in Amsterdam im Dezember 2026 den Verkauf von Meta-Smart-Glasses in den Niederlanden verboten?",
+      "sourceTitle": "Gericht verbietet Meta-Brillen in den Niederlanden",
+      "topic": "Datenschutz und KI",
+      "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html"
     },
     {
       "answers": [
-        "Ein Vulkanausbruch setzte eine ganze Küstenregion unter Asche und Lava.",
-        "Eine Lawine aus Schlamm und Geröll erfasste auf einer Straße in den Anden mehrere Fahrzeuge und riss sie in einen Fluss.",
-        "Ein Hurrikan zerstörte Hafenanlagen an der Pazifikküste.",
-        "Eine Dürre ließ Flüsse austrocknen und machte die Wasserversorgung unmöglich."
+        "Ein staatliches Verbot von Weihnachtsfilmen ersetzte die Fernsehübertragung.",
+        "Ein aufwendig produzierter neuer Weihnachtsfilm läuft im Hauptprogramm und erreicht regelmäßig Millionenpublikum.",
+        "Ein Wettbewerb für Amateurfilme bestimmt jedes Jahr den Feiertags-Sender.",
+        "Ein internationales Fußballturnier läuft traditionell an Heiligabend im Abendprogramm."
       ],
       "correctIndex": 1,
-      "event": "El-Niño-Folgen in Peru",
+      "event": "Tschechiens Weihnachtsfilm-Tradition",
       "eventDate": "",
-      "explanation": "Die Meldung zeigt, wie El Niño über Starkregen und Erdrutsche unmittelbar Leben gefährden kann. In Peru war laut Bericht eine Schlammlawine die direkte Ursache, nicht ein anderer Extremwettereinfluss.",
-      "id": "news_1c70cd28-8722-47c4-bcd6-53f9bcde03ef",
-      "published": "2026-12-23T21:53:25.293000+01:00",
-      "question": "Im Dezember 2026 berichtete die Meldung über schwere El-Niño-Folgen in Peru. Was war dort nach Angaben der Behörden die unmittelbare Ursache der Katastrophe?",
-      "sourceTitle": "Südamerika kämpft mit Auswirkungen von El Niño",
-      "topic": "Klimaextreme",
-      "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html"
+      "explanation": "In Tschechien ist der neue Weihnachtsfilm ein festes Medienereignis mit großer Reichweite. Die Meldung zeigt, wie solche Produktionen kulturelle Rituale prägen und über Jahrzehnte Publikum binden.",
+      "id": "news_6a924fdd-850b-4d6f-aa59-442bb1b5bad3",
+      "published": "2026-12-24T08:31:18.461000+01:00",
+      "question": "Was ist laut der Meldung im Dezember 2026 in Tschechien an Heiligabend besonders typisch?",
+      "sourceTitle": "Mehr als \"Drei Haselnüsse für Aschenbrödel\"",
+      "topic": "Fernseh- und Filmkultur",
+      "url": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html"
     },
     {
       "answers": [
-        "Den bisherigen Präsidenten Aleksandar Vučić.",
-        "Die Hochschuldozentin Jelena Marković.",
-        "Den früheren Notenbankchef Dejan Soskic.",
-        "Den langjährigen Außenminister Ivica Dačić."
+        "Weil Hopfen in Deutschland gesetzlich nur noch in Gewächshäusern angebaut werden darf.",
+        "Weil Bier künftig ausschließlich ohne Hopfen gebraut werden soll.",
+        "Weil der Klimawandel den Hopfenanbau belastet und sich das auf Ernten und Produktion auswirkt.",
+        "Weil die Brauereien auf importierte Zitrusfrüchte als Ersatz setzen müssen."
       ],
       "correctIndex": 2,
-      "event": "Wahl eines neuen serbischen Ministerpräsidenten",
+      "event": "Hopfen unter Klimadruck",
       "eventDate": "",
-      "explanation": "Laut Meldung einigten sich Vertreter der Studentenbewegung auf Dejan Soskic als künftigen Premier. Das ist politisch bedeutsam, weil die Auswahl aus einer Protestbewegung heraus ein Signal für einen möglichen Machtwechsel und neue Reformansprüche ist.",
-      "id": "news_2cfe45a3-57b0-4f27-b688-d542a153aa7a",
-      "published": "2026-12-23T12:58:32.595000+01:00",
-      "question": "Im Dezember 2026 suchte Serbien einen neuen Regierungschef. Wen bestimmte die Studentenbewegung nach der Meldung als Kandidaten für das Amt des Ministerpräsidenten?",
-      "sourceTitle": "\"Wir wollen kein Einheitsdenken mehr\"",
-      "topic": "Serbien",
-      "url": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html"
+      "explanation": "Hopfen reagiert empfindlich auf steigende Temperaturen, deshalb suchen Züchter nach robusteren Sorten. Die Entwicklung ist wichtig, weil sie direkt beeinflusst, wie stabil Rohstoffversorgung und Bierproduktion bleiben.",
+      "id": "news_5d9b1bac-c325-4594-81bd-86c6bb1ad43b",
+      "published": "2026-12-24T15:46:07.251000+01:00",
+      "question": "Warum setzt die Braubranche laut der Meldung von Dezember 2026 stärker auf hitzeresistente Hopfenzüchtungen?",
+      "sourceTitle": "Schmeckt das Bier bald anders?",
+      "topic": "Landwirtschaft und Klimawandel",
+      "url": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html"
     },
     {
       "answers": [
-        "Es sollen alle Grenzkontrollen vollständig abgeschafft werden.",
-        "Es sollen nur noch Kontrollen für EU-Bürger eingeführt werden.",
-        "Es sollen dauerhaft zusätzliche stationäre Kontrollstellen aufgebaut werden.",
-        "Es soll weniger feste Kontrollen geben und stattdessen mehr mobile Fahndungen."
+        "Die Ukraine feiert eine vollständige Normalisierung ohne weitere Folgen des Krieges.",
+        "Russland und die Ukraine haben sofort mit einem dauerhaften Friedensvertrag begonnen.",
+        "Alle Städte des Landes waren schon vor Weihnachten wieder komplett mit Strom und Heizung versorgt.",
+        "Die Feuerpause wirkt für viele Menschen kaum glaubwürdig, weil zuvor schwere Angriffe große Schäden angerichtet haben."
       ],
       "correctIndex": 3,
-      "event": "Lockerung der Grenzkontrollen in Deutschland",
+      "event": "Weihnachts-Waffenruhe in der Ukraine",
       "eventDate": "",
-      "explanation": "Die Meldung beschreibt einen Kurswechsel hin zu flexibleren Kontrollen. Das ist relevant, weil damit der Grenzverkehr erleichtert werden soll, ohne die Fahndung nach irregulären Migrationstrends ganz aufzugeben.",
-      "id": "news_48ef1a0c-2faf-4049-882b-97d91c79b60a",
-      "published": "2026-12-23T18:38:26.623000+01:00",
-      "question": "Im Dezember 2026 kündigte Deutschland eine Änderung bei den Grenzkontrollen an. Was soll ab Januar nach der Meldung passieren?",
-      "sourceTitle": "Weniger Kontrollen an deutschen Grenzen",
-      "topic": "Migration und Grenzen",
-      "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html"
+      "explanation": "Die Meldung zeigt, dass eine angekündigte Waffenruhe nicht automatisch Vertrauen schafft, wenn vorher noch massive Angriffe stattfanden. Gerade in einem Krieg entscheidet die tatsächliche Umsetzung darüber, ob eine Feuerpause als Entlastung wahrgenommen wird.",
+      "id": "news_4df70e67-9258-491f-a532-3fa8cc647707",
+      "published": "2026-12-24T08:24:37.351000+01:00",
+      "question": "Wie wird in der Meldung vom 24. Dezember 2026 die Lage in der Ukraine trotz vereinbarter Waffenruhe beschrieben?",
+      "sourceTitle": "Feuerpause ohne Bedeutung?",
+      "topic": "Krieg und Feuerpause",
+      "url": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html"
     },
     {
       "answers": [
-        "Weil der 1. Mai als traditioneller Demonstrationstag in Frankreich den Wahlkampf- und Ruhefristen zu nahe gekommen wäre.",
-        "Weil Frankreich die Wahl aus Sicherheitsgründen mit der Parlamentswahl in Spanien abstimmen wollte.",
-        "Weil die Wahlkommission die Stimmzettel nicht rechtzeitig drucken konnte und deshalb einen Monat verschieben musste.",
-        "Weil der neue Präsident erst nach den Sommerferien ins Amt kommen sollte."
+        "Es soll älteren Menschen mit Musik, Essen und Geschenken gegen Einsamkeit helfen.",
+        "Es ist eine verpflichtende Spendenaktion für alle Hotelgäste der Stadt.",
+        "Es richtet sich nur an Kinder aus Ferienlagern und Schullandheimen.",
+        "Es ist ein politischer Empfang für Vertreterinnen und Vertreter der Bezirksämter."
       ],
       "correctIndex": 0,
-      "event": "Vorverlegung der französischen Präsidentschaftswahl",
+      "event": "Weihnachtsessen gegen Einsamkeit",
       "eventDate": "",
-      "explanation": "Die Wahl wurde auf den 11. und 25. April vorgezogen, damit nicht die übliche Ruhephase vor der Wahl mitten in den protestreichen 1. Mai fällt. Das zeigt, wie Wahlrecht, politische Demonstrationen und der Wahlkalender zusammenhängen.",
-      "id": "news_6d77fc6e-eda0-4d1f-b7ca-68c45ee34d2d",
-      "published": "2026-12-23T18:11:52.181000+01:00",
-      "question": "Warum wurden die beiden Runden der französischen Präsidentschaftswahl im April 2026 vorverlegt, obwohl ursprünglich der 2. Mai geplant war?",
-      "sourceTitle": "Präsidentschaftswahl in Frankreich vorverlegt",
-      "topic": "Frankreich",
-      "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html"
+      "explanation": "Das Festmahl ist ein niedrigschwelliges Angebot für Seniorinnen und Senioren, die sich allein fühlen oder finanziell belastet sind. Die Meldung macht sichtbar, wie soziale Teilhabe gerade an Feiertagen gezielt organisiert werden kann.",
+      "id": "news_08418997-8b6f-43d3-9656-0acdca6b626b",
+      "published": "2026-12-24T10:24:41.811000+01:00",
+      "question": "Wozu dient das Weihnachtsessen in Hamburg, über das im Dezember 2026 berichtet wurde?",
+      "sourceTitle": "Gemeinsames Festmahl gegen die Einsamkeit",
+      "topic": "Soziales Engagement",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html"
     },
     {
       "answers": [
-        "Für seinen Sieg bei den Paralympics in Mailand.",
-        "Für besondere Leistungen zugleich im Radsport und in der Schule.",
-        "Für seine Tätigkeit als Trainer der Nachwuchsmannschaft am Sportgymnasium Schwerin.",
-        "Für ein freiwilliges soziales Jahr im Sportverein ohne eigene Wettkampfleistungen."
+        "Auf sofortige neue Sanktionen gegen alle EU-Staaten.",
+        "Auf eine Verlängerung der Waffenruhe über die geplanten zwei Tage hinaus.",
+        "Auf eine vollständige Entwaffnung der ukrainischen Armee.",
+        "Auf den Abbruch aller Gespräche mit Kiew und Moskau."
       ],
       "correctIndex": 1,
-      "event": "Auszeichnung für Julius Porthun als Eliteschüler des Sports",
+      "event": "EU-Forderung nach längerer Waffenruhe",
       "eventDate": "",
-      "explanation": "Die Auszeichnung würdigt junge Athletinnen und Athleten, die sportliche Leistung und schulischen Erfolg verbinden. Julius Porthun überzeugte laut Meldung am Sportgymnasium Schwerin und blieb dem Radsport auch im Studium treu.",
-      "id": "news_72c41a86-c189-464a-9363-08c0e102f06f",
-      "published": "2026-12-23T17:03:04.200000+01:00",
-      "question": "Wofür wurde Julius Porthun im Dezember 2026 als „Eliteschüler des Sports“ ausgezeichnet?",
-      "sourceTitle": "Schwerin: Julius Porthun \"Eliteschüler des Sports\" 2026",
-      "topic": "Nachwuchssport",
-      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/westmecklenburg/schwerin-julius-porthun-eliteschueler-des-sports-2026,mvregioschwerin-7068.html"
+      "explanation": "Mehrere EU-Regierungschefs, darunter Friedrich Merz, wollten die kurze Feuerpause auf mindestens zwei Wochen ausdehnen. Das zeigt, wie Waffenruhen auch als politisches Signal für weitere Verhandlungen genutzt werden können.",
+      "id": "news_87cd463c-80b4-423f-8b23-13e94916cbdc",
+      "published": "2026-12-24T14:02:08.635000+01:00",
+      "question": "Worauf drängen mehrere EU-Staats- und Regierungschefs in der Weihnachtszeit 2026 im Zusammenhang mit der Ukraine und Russland?",
+      "sourceTitle": "EU-Staatschefs fordern Verlängerung der Waffenruhe",
+      "topic": "Ukraine-Krieg",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"
     },
     {
       "answers": [
-        "Die Kulturförderung wird vollständig gestrichen, um den Haushalt auszugleichen.",
-        "Das Geld fließt nur noch in die Landesmuseen, nicht mehr in die freie Szene.",
-        "Es gibt jährlich bis zu 20 Millionen Euro mehr für Kultur, unter anderem für freie Szene und Clubkultur.",
-        "Die Kulturmittel bleiben unverändert, obwohl vorher Kürzungen angekündigt waren."
+        "Sie ist sofort komplett zusammengebrochen und wurde offiziell beendet.",
+        "Sie wurde von beiden Seiten gemeinsam auf unbestimmte Zeit verlängert.",
+        "Sie scheint bislang weitgehend zu halten, obwohl beide Seiten Verstöße melden.",
+        "Sie galt nur an der Front in der Ostukraine, sonst aber nicht."
       ],
       "correctIndex": 2,
-      "event": "Sächsischer Doppelhaushalt 2027/28 für Kultur",
+      "event": "Waffenruhe zwischen Russland und der Ukraine",
       "eventDate": "",
-      "explanation": "Nach den angekündigten Kürzungen bringt der Haushalt nun mehr Planungssicherheit für Kulturschaffende. Relevant ist das, weil Kulturförderung oft von mehrjährigen Budgets und verlässlichen Zusagen abhängt.",
-      "id": "news_8ead92ed-7bce-4dd7-802b-36baf36201ed",
-      "published": "2026-12-23T07:40:15.031000+01:00",
-      "question": "Was ändert sich mit dem sächsischen Doppelhaushalt 2027/28 für die Kulturförderung?",
-      "sourceTitle": "Erst Kürzungen, jetzt Millionenförderung: Sachsens Kulturakteure atmen auf",
-      "topic": "Kulturförderung",
-      "url": "https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/news-finanzen-kultur-foerderung-haushalt,haushalt-sachsen-kultur-kultur-news-100.html"
+      "explanation": "Laut Bericht halten sich die Kämpfe überwiegend an die vereinbarte Pause, auch wenn es einzelne Verstöße gibt. Das macht deutlich, wie fragil selbst zeitlich begrenzte Waffenruhen im Krieg bleiben.",
+      "id": "news_75360d84-a7d1-4cf4-8502-4713549454f5",
+      "published": "2026-12-24T17:31:03.210000+01:00",
+      "question": "Wie wird die zweitägige Waffenruhe zwischen Russland und der Ukraine im Dezember 2026 bislang beschrieben?",
+      "sourceTitle": "Waffenruhe scheint weitgehend zu halten",
+      "topic": "Ukraine-Krieg",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
     },
     {
       "answers": [
-        "Weil das Geld automatisch wegen der Weihnachtsfeiertage in den nationalen Haushalt umgebucht wurde.",
-        "Weil Ungarn die Auszahlung selbst ausgesetzt hat, um auf niedrigere Zinsen zu warten.",
-        "Weil der Europäische Rat den Wiederaufbaufonds in diesem Jahr vollständig beendet hat.",
-        "Weil die EU-Kommission noch nicht alle Bedingungen des Reform- und Investitionsprogramms als erfüllt ansieht."
+        "Durch einen Grubenbrand nach einer Explosion.",
+        "Durch einen Streik der Minenarbeiter.",
+        "Durch eine vorsorgliche Evakuierung wegen Gasalarm.",
+        "Durch Sturzfluten nach heftigen Regenfällen."
       ],
       "correctIndex": 3,
-      "event": "EU zahlt Ungarn Mittel aus dem Wiederaufbaufonds",
+      "event": "Rettung von Bergleuten in Bolivien",
       "eventDate": "",
-      "explanation": "Die Kommission zahlte rund 9,08 Milliarden Euro aus, behielt aber einen Rest ein, weil Budapest nicht alle Vorgaben erfüllt habe. Das zeigt, dass EU-Gelder an Reformauflagen gekoppelt sind.",
-      "id": "news_a6dd6d7c-e669-4bd6-a29d-1f56b64b35f5",
-      "published": "2026-12-23T14:49:48.390000+01:00",
-      "question": "Warum erhielt Ungarn im Dezember 2026 nur einen Teil der zuvor eingefrorenen EU-Mittel aus dem Wiederaufbaufonds?",
-      "sourceTitle": "EU zahlt neun Milliarden Euro an Ungarn aus",
-      "topic": "EU-Finanzen",
-      "url": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html"
+      "explanation": "Die Mine wurde durch über die Ufer getretene Flüsse und Sturzfluten überflutet. Der Fall zeigt, wie Extremwetter direkt lebenswichtige Infrastruktur und Rettungseinsätze beeinflusst.",
+      "id": "news_6c2ba4b2-cec6-4813-bac1-b12f6043d5fa",
+      "published": "2026-12-24T09:03:46.295000+01:00",
+      "question": "Wodurch wurden die Bergleute in einer Goldmine in Bolivien im Dezember 2026 eingeschlossen?",
+      "sourceTitle": "Mindestens 25 Bergleute aus Goldmine gerettet",
+      "topic": "Extremwetter und Rettungseinsatz",
+      "url": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html"
+    },
+    {
+      "answers": [
+        "Eine wachsende Cholera-Gefahr wegen beschädigter Latrinen und verunreinigter Brunnen.",
+        "Eine monatelange Dürre mit Wasserrationierung in der ganzen Stadt.",
+        "Ein großflächiger Stromausfall durch einen Vulkanausbruch.",
+        "Ein Erdrutsch, der den Hafen der Stadt vollständig zerstörte."
+      ],
+      "correctIndex": 0,
+      "event": "Überschwemmungen in Kinshasa",
+      "eventDate": "",
+      "explanation": "Die Behörden warnten vor Cholera, weil Abwasser- und Trinkwasserinfrastruktur beschädigt wurden. So wird verständlich, warum Überschwemmungen nicht nur direkt zerstören, sondern auch Gesundheitsrisiken nach sich ziehen.",
+      "id": "news_af606eee-d3c9-4733-bbf0-fe81d3b6d3ed",
+      "published": "2026-12-24T21:11:33.495000+01:00",
+      "question": "Welche Folge der Unwetter in Kinshasa wurde im Dezember 2026 besonders hervorgehoben?",
+      "sourceTitle": "Viele Tote nach schweren Regenfällen in Kinshasa",
+      "topic": "Unwetterfolgen in Afrika",
+      "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html"
     }
   ],
-  "validFrom": "2026-12-24T00:00:00+01:00",
-  "validUntil": "2026-12-25T00:00:00+01:00"
+  "validFrom": "2026-12-25T00:00:00+01:00",
+  "validUntil": "2026-12-26T00:00:00+01:00"
 }

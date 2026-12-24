@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "answers": [
+        "Ein neues Kernkraftwerk zur Stromversorgung des Hamburger Hafens.",
+        "Ein Observatorium für die Beobachtung ferner Galaxien im Infrarotbereich.",
+        "Eine Fabrik für die Serienproduktion von Quantencomputern.",
+        "Die weltweit stärkste Röntgenstrahlenanlage für Grundlagenforschung und Materialstudien."
+      ],
+      "correctIndex": 3,
+      "event": "DESY plant PETRA 4",
+      "eventDate": "",
+      "explanation": "DESY will mit PETRA 4 eine besonders leistungsfähige Röntgenquelle bauen, um in Materialforschung und anderen Experimenten international konkurrenzfähig zu bleiben. Solche Anlagen liefern extrem präzise Messdaten und sind deshalb für moderne Forschung wichtig.",
+      "id": "news_2116090a-ca6d-49ba-8923-877542206807",
+      "published": "2026-12-24T14:16:20.170000+01:00",
+      "question": "Was soll am Forschungszentrum DESY in Hamburg im Dezember 2026 mit dem Projekt „PETRA 4“ entstehen?",
+      "sourceTitle": "Forschungszentrum DESY plant weltweit stärkste Röntgenlichtquelle ",
+      "topic": "Forschungseinrichtung",
+      "url": "https://www.ndr.de/nachrichten/hamburg/forschungszentrum-desy-plant-weltweit-staerkste-roentgenlichtquelle,desy-108.html"
+    },
+    {
+      "answers": [
+        "Weil die Brillen wegen Kamera und Mikrofon die Privatsphäre von Menschen verletzen können.",
+        "Weil die Brillen technisch nicht mit europäischen Mobilfunknetzen kompatibel sind.",
+        "Weil Meta damit keine Musik mehr in den Niederlanden anbieten darf.",
+        "Weil die Brillen ausschließlich an Minderjährige verkauft wurden."
+      ],
+      "correctIndex": 0,
+      "event": "Meta-Brillen in den Niederlanden verboten",
+      "eventDate": "",
+      "explanation": "Das Gericht sah in den Kamerabrillen ein Risiko für die Privatsphäre, weil Aufnahmen unbemerkt entstehen können und auch für KI-Training genutzt werden sollten. Der Fall zeigt, wie Datenschutzrecht auf neue Wearables reagiert.",
+      "id": "news_503f8725-f267-4c59-961e-9b46f33f4762",
+      "published": "2026-12-24T15:16:26.264000+01:00",
+      "question": "Warum hat ein Gericht in Amsterdam im Dezember 2026 den Verkauf von Meta-Smart-Glasses in den Niederlanden verboten?",
+      "sourceTitle": "Gericht verbietet Meta-Brillen in den Niederlanden",
+      "topic": "Datenschutz und KI",
+      "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html"
+    },
+    {
+      "answers": [
+        "Ein staatliches Verbot von Weihnachtsfilmen ersetzte die Fernsehübertragung.",
+        "Ein aufwendig produzierter neuer Weihnachtsfilm läuft im Hauptprogramm und erreicht regelmäßig Millionenpublikum.",
+        "Ein Wettbewerb für Amateurfilme bestimmt jedes Jahr den Feiertags-Sender.",
+        "Ein internationales Fußballturnier läuft traditionell an Heiligabend im Abendprogramm."
+      ],
+      "correctIndex": 1,
+      "event": "Tschechiens Weihnachtsfilm-Tradition",
+      "eventDate": "",
+      "explanation": "In Tschechien ist der neue Weihnachtsfilm ein festes Medienereignis mit großer Reichweite. Die Meldung zeigt, wie solche Produktionen kulturelle Rituale prägen und über Jahrzehnte Publikum binden.",
+      "id": "news_6a924fdd-850b-4d6f-aa59-442bb1b5bad3",
+      "published": "2026-12-24T08:31:18.461000+01:00",
+      "question": "Was ist laut der Meldung im Dezember 2026 in Tschechien an Heiligabend besonders typisch?",
+      "sourceTitle": "Mehr als \"Drei Haselnüsse für Aschenbrödel\"",
+      "topic": "Fernseh- und Filmkultur",
+      "url": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html"
+    },
+    {
+      "answers": [
+        "Weil Hopfen in Deutschland gesetzlich nur noch in Gewächshäusern angebaut werden darf.",
+        "Weil Bier künftig ausschließlich ohne Hopfen gebraut werden soll.",
+        "Weil der Klimawandel den Hopfenanbau belastet und sich das auf Ernten und Produktion auswirkt.",
+        "Weil die Brauereien auf importierte Zitrusfrüchte als Ersatz setzen müssen."
+      ],
+      "correctIndex": 2,
+      "event": "Hopfen unter Klimadruck",
+      "eventDate": "",
+      "explanation": "Hopfen reagiert empfindlich auf steigende Temperaturen, deshalb suchen Züchter nach robusteren Sorten. Die Entwicklung ist wichtig, weil sie direkt beeinflusst, wie stabil Rohstoffversorgung und Bierproduktion bleiben.",
+      "id": "news_5d9b1bac-c325-4594-81bd-86c6bb1ad43b",
+      "published": "2026-12-24T15:46:07.251000+01:00",
+      "question": "Warum setzt die Braubranche laut der Meldung von Dezember 2026 stärker auf hitzeresistente Hopfenzüchtungen?",
+      "sourceTitle": "Schmeckt das Bier bald anders?",
+      "topic": "Landwirtschaft und Klimawandel",
+      "url": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html"
+    },
+    {
+      "answers": [
+        "Die Ukraine feiert eine vollständige Normalisierung ohne weitere Folgen des Krieges.",
+        "Russland und die Ukraine haben sofort mit einem dauerhaften Friedensvertrag begonnen.",
+        "Alle Städte des Landes waren schon vor Weihnachten wieder komplett mit Strom und Heizung versorgt.",
+        "Die Feuerpause wirkt für viele Menschen kaum glaubwürdig, weil zuvor schwere Angriffe große Schäden angerichtet haben."
+      ],
+      "correctIndex": 3,
+      "event": "Weihnachts-Waffenruhe in der Ukraine",
+      "eventDate": "",
+      "explanation": "Die Meldung zeigt, dass eine angekündigte Waffenruhe nicht automatisch Vertrauen schafft, wenn vorher noch massive Angriffe stattfanden. Gerade in einem Krieg entscheidet die tatsächliche Umsetzung darüber, ob eine Feuerpause als Entlastung wahrgenommen wird.",
+      "id": "news_4df70e67-9258-491f-a532-3fa8cc647707",
+      "published": "2026-12-24T08:24:37.351000+01:00",
+      "question": "Wie wird in der Meldung vom 24. Dezember 2026 die Lage in der Ukraine trotz vereinbarter Waffenruhe beschrieben?",
+      "sourceTitle": "Feuerpause ohne Bedeutung?",
+      "topic": "Krieg und Feuerpause",
+      "url": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html"
+    },
+    {
+      "answers": [
+        "Es soll älteren Menschen mit Musik, Essen und Geschenken gegen Einsamkeit helfen.",
+        "Es ist eine verpflichtende Spendenaktion für alle Hotelgäste der Stadt.",
+        "Es richtet sich nur an Kinder aus Ferienlagern und Schullandheimen.",
+        "Es ist ein politischer Empfang für Vertreterinnen und Vertreter der Bezirksämter."
+      ],
+      "correctIndex": 0,
+      "event": "Weihnachtsessen gegen Einsamkeit",
+      "eventDate": "",
+      "explanation": "Das Festmahl ist ein niedrigschwelliges Angebot für Seniorinnen und Senioren, die sich allein fühlen oder finanziell belastet sind. Die Meldung macht sichtbar, wie soziale Teilhabe gerade an Feiertagen gezielt organisiert werden kann.",
+      "id": "news_08418997-8b6f-43d3-9656-0acdca6b626b",
+      "published": "2026-12-24T10:24:41.811000+01:00",
+      "question": "Wozu dient das Weihnachtsessen in Hamburg, über das im Dezember 2026 berichtet wurde?",
+      "sourceTitle": "Gemeinsames Festmahl gegen die Einsamkeit",
+      "topic": "Soziales Engagement",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html"
+    },
+    {
+      "answers": [
+        "Auf sofortige neue Sanktionen gegen alle EU-Staaten.",
+        "Auf eine Verlängerung der Waffenruhe über die geplanten zwei Tage hinaus.",
+        "Auf eine vollständige Entwaffnung der ukrainischen Armee.",
+        "Auf den Abbruch aller Gespräche mit Kiew und Moskau."
+      ],
+      "correctIndex": 1,
+      "event": "EU-Forderung nach längerer Waffenruhe",
+      "eventDate": "",
+      "explanation": "Mehrere EU-Regierungschefs, darunter Friedrich Merz, wollten die kurze Feuerpause auf mindestens zwei Wochen ausdehnen. Das zeigt, wie Waffenruhen auch als politisches Signal für weitere Verhandlungen genutzt werden können.",
+      "id": "news_87cd463c-80b4-423f-8b23-13e94916cbdc",
+      "published": "2026-12-24T14:02:08.635000+01:00",
+      "question": "Worauf drängen mehrere EU-Staats- und Regierungschefs in der Weihnachtszeit 2026 im Zusammenhang mit der Ukraine und Russland?",
+      "sourceTitle": "EU-Staatschefs fordern Verlängerung der Waffenruhe",
+      "topic": "Ukraine-Krieg",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"
+    },
+    {
+      "answers": [
+        "Sie ist sofort komplett zusammengebrochen und wurde offiziell beendet.",
+        "Sie wurde von beiden Seiten gemeinsam auf unbestimmte Zeit verlängert.",
+        "Sie scheint bislang weitgehend zu halten, obwohl beide Seiten Verstöße melden.",
+        "Sie galt nur an der Front in der Ostukraine, sonst aber nicht."
+      ],
+      "correctIndex": 2,
+      "event": "Waffenruhe zwischen Russland und der Ukraine",
+      "eventDate": "",
+      "explanation": "Laut Bericht halten sich die Kämpfe überwiegend an die vereinbarte Pause, auch wenn es einzelne Verstöße gibt. Das macht deutlich, wie fragil selbst zeitlich begrenzte Waffenruhen im Krieg bleiben.",
+      "id": "news_75360d84-a7d1-4cf4-8502-4713549454f5",
+      "published": "2026-12-24T17:31:03.210000+01:00",
+      "question": "Wie wird die zweitägige Waffenruhe zwischen Russland und der Ukraine im Dezember 2026 bislang beschrieben?",
+      "sourceTitle": "Waffenruhe scheint weitgehend zu halten",
+      "topic": "Ukraine-Krieg",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
+    },
+    {
+      "answers": [
+        "Durch einen Grubenbrand nach einer Explosion.",
+        "Durch einen Streik der Minenarbeiter.",
+        "Durch eine vorsorgliche Evakuierung wegen Gasalarm.",
+        "Durch Sturzfluten nach heftigen Regenfällen."
+      ],
+      "correctIndex": 3,
+      "event": "Rettung von Bergleuten in Bolivien",
+      "eventDate": "",
+      "explanation": "Die Mine wurde durch über die Ufer getretene Flüsse und Sturzfluten überflutet. Der Fall zeigt, wie Extremwetter direkt lebenswichtige Infrastruktur und Rettungseinsätze beeinflusst.",
+      "id": "news_6c2ba4b2-cec6-4813-bac1-b12f6043d5fa",
+      "published": "2026-12-24T09:03:46.295000+01:00",
+      "question": "Wodurch wurden die Bergleute in einer Goldmine in Bolivien im Dezember 2026 eingeschlossen?",
+      "sourceTitle": "Mindestens 25 Bergleute aus Goldmine gerettet",
+      "topic": "Extremwetter und Rettungseinsatz",
+      "url": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html"
+    },
+    {
+      "answers": [
+        "Eine wachsende Cholera-Gefahr wegen beschädigter Latrinen und verunreinigter Brunnen.",
+        "Eine monatelange Dürre mit Wasserrationierung in der ganzen Stadt.",
+        "Ein großflächiger Stromausfall durch einen Vulkanausbruch.",
+        "Ein Erdrutsch, der den Hafen der Stadt vollständig zerstörte."
+      ],
+      "correctIndex": 0,
+      "event": "Überschwemmungen in Kinshasa",
+      "eventDate": "",
+      "explanation": "Die Behörden warnten vor Cholera, weil Abwasser- und Trinkwasserinfrastruktur beschädigt wurden. So wird verständlich, warum Überschwemmungen nicht nur direkt zerstören, sondern auch Gesundheitsrisiken nach sich ziehen.",
+      "id": "news_af606eee-d3c9-4733-bbf0-fe81d3b6d3ed",
+      "published": "2026-12-24T21:11:33.495000+01:00",
+      "question": "Welche Folge der Unwetter in Kinshasa wurde im Dezember 2026 besonders hervorgehoben?",
+      "sourceTitle": "Viele Tote nach schweren Regenfällen in Kinshasa",
+      "topic": "Unwetterfolgen in Afrika",
+      "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html"
+    }
+  ],
+  "validFrom": "2026-12-25T00:00:00+01:00",
+  "validUntil": "2026-12-26T00:00:00+01:00"
+}

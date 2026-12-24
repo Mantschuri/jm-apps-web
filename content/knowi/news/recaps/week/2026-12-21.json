@@ -1,6 +1,6 @@
 {
-  "available": 40,
-  "editions": 4,
+  "available": 50,
+  "editions": 5,
   "items": [
     {
       "answers": [
@@ -20,6 +20,25 @@
       "sourceTitle": "Studie aus Göttingen: Klimawandel gefährdet Schokoladenproduktion",
       "topic": "Klimawandel und Landwirtschaft",
       "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/studie-aus-goettingen-klimawandel-gefaehrdet-schokoladenproduktion,aktuellbraunschweig-4610.html"
+    },
+    {
+      "answers": [
+        "Eine wachsende Cholera-Gefahr wegen beschädigter Latrinen und verunreinigter Brunnen.",
+        "Eine monatelange Dürre mit Wasserrationierung in der ganzen Stadt.",
+        "Ein großflächiger Stromausfall durch einen Vulkanausbruch.",
+        "Ein Erdrutsch, der den Hafen der Stadt vollständig zerstörte."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-25",
+      "event": "Überschwemmungen in Kinshasa",
+      "eventDate": "",
+      "explanation": "Die Behörden warnten vor Cholera, weil Abwasser- und Trinkwasserinfrastruktur beschädigt wurden. So wird verständlich, warum Überschwemmungen nicht nur direkt zerstören, sondern auch Gesundheitsrisiken nach sich ziehen.",
+      "id": "news_af606eee-d3c9-4733-bbf0-fe81d3b6d3ed",
+      "published": "2026-12-24T21:11:33.495000+01:00",
+      "question": "Welche Folge der Unwetter in Kinshasa wurde im Dezember 2026 besonders hervorgehoben?",
+      "sourceTitle": "Viele Tote nach schweren Regenfällen in Kinshasa",
+      "topic": "Unwetterfolgen in Afrika",
+      "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html"
     },
     {
       "answers": [
@@ -58,25 +77,6 @@
       "sourceTitle": "Merz stellt sich gegen Bund-Länder-Arbeitsgruppe",
       "topic": "AfD-Verbotsdebatte",
       "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
-    },
-    {
-      "answers": [
-        "Ein Vulkanausbruch setzte eine ganze Küstenregion unter Asche und Lava.",
-        "Eine Lawine aus Schlamm und Geröll erfasste auf einer Straße in den Anden mehrere Fahrzeuge und riss sie in einen Fluss.",
-        "Ein Hurrikan zerstörte Hafenanlagen an der Pazifikküste.",
-        "Eine Dürre ließ Flüsse austrocknen und machte die Wasserversorgung unmöglich."
-      ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-24",
-      "event": "El-Niño-Folgen in Peru",
-      "eventDate": "",
-      "explanation": "Die Meldung zeigt, wie El Niño über Starkregen und Erdrutsche unmittelbar Leben gefährden kann. In Peru war laut Bericht eine Schlammlawine die direkte Ursache, nicht ein anderer Extremwettereinfluss.",
-      "id": "news_1c70cd28-8722-47c4-bcd6-53f9bcde03ef",
-      "published": "2026-12-23T21:53:25.293000+01:00",
-      "question": "Im Dezember 2026 berichtete die Meldung über schwere El-Niño-Folgen in Peru. Was war dort nach Angaben der Behörden die unmittelbare Ursache der Katastrophe?",
-      "sourceTitle": "Südamerika kämpft mit Auswirkungen von El Niño",
-      "topic": "Klimaextreme",
-      "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html"
     },
     {
       "answers": [
@@ -137,6 +137,25 @@
     },
     {
       "answers": [
+        "Ein Vulkanausbruch setzte eine ganze Küstenregion unter Asche und Lava.",
+        "Eine Lawine aus Schlamm und Geröll erfasste auf einer Straße in den Anden mehrere Fahrzeuge und riss sie in einen Fluss.",
+        "Ein Hurrikan zerstörte Hafenanlagen an der Pazifikküste.",
+        "Eine Dürre ließ Flüsse austrocknen und machte die Wasserversorgung unmöglich."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-24",
+      "event": "El-Niño-Folgen in Peru",
+      "eventDate": "",
+      "explanation": "Die Meldung zeigt, wie El Niño über Starkregen und Erdrutsche unmittelbar Leben gefährden kann. In Peru war laut Bericht eine Schlammlawine die direkte Ursache, nicht ein anderer Extremwettereinfluss.",
+      "id": "news_1c70cd28-8722-47c4-bcd6-53f9bcde03ef",
+      "published": "2026-12-23T21:53:25.293000+01:00",
+      "question": "Im Dezember 2026 berichtete die Meldung über schwere El-Niño-Folgen in Peru. Was war dort nach Angaben der Behörden die unmittelbare Ursache der Katastrophe?",
+      "sourceTitle": "Südamerika kämpft mit Auswirkungen von El Niño",
+      "topic": "Klimaextreme",
+      "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html"
+    },
+    {
+      "answers": [
         "Eine gemeinsame Bund-Länder-Arbeitsgruppe soll die Erfolgschancen eines Verbotsverfahrens ausloten.",
         "Die AfD wurde sofort verboten und aus allen Parlamenten ausgeschlossen.",
         "Der Bundesrat erklärte das Thema für erledigt und lehnte jede Prüfung ab.",
@@ -156,44 +175,25 @@
     },
     {
       "answers": [
-        "Es ist eine Pipeline, die Erdgas direkt von der Krim nach Odessa transportiert.",
-        "Es verbindet das russische Festland mit der von Russland annektierten Krim und ist auch für den Eisenbahnverkehr wichtig.",
-        "Es ist eine Autofähre zwischen Kiew und Sewastopol, die nur im Sommer fährt.",
-        "Es ist ein Tunnel unter dem Schwarzen Meer, der die Krim mit der Türkei verbindet."
+        "Ein staatliches Verbot von Weihnachtsfilmen ersetzte die Fernsehübertragung.",
+        "Ein aufwendig produzierter neuer Weihnachtsfilm läuft im Hauptprogramm und erreicht regelmäßig Millionenpublikum.",
+        "Ein Wettbewerb für Amateurfilme bestimmt jedes Jahr den Feiertags-Sender.",
+        "Ein internationales Fußballturnier läuft traditionell an Heiligabend im Abendprogramm."
       ],
       "correctIndex": 1,
-      "editionDate": "2026-12-21",
-      "event": "Neuer ukrainischer Angriff auf die Krim-Brücke",
+      "editionDate": "2026-12-25",
+      "event": "Tschechiens Weihnachtsfilm-Tradition",
       "eventDate": "",
-      "explanation": "Die Brücke ist eine zentrale Verbindung zwischen Russland und der annektierten Krim, deshalb hat sie große militärische und symbolische Bedeutung. Angriffe darauf zielen nicht nur auf Infrastruktur, sondern auch auf die Logistik und das Prestige Moskaus.",
-      "id": "news_052b9907-3bfb-4c9f-9fc6-402054a443f8",
-      "published": "2026-12-20T18:56:12.306000+01:00",
-      "question": "Bei einem ukrainischen Angriff im Dezember 2026 wurde erneut die Krim-Brücke getroffen. Welche Funktion hat dieses Bauwerk, das seit Jahren als Prestigeprojekt gilt?",
-      "sourceTitle": "Neuer ukrainischer Angriff auf Krim-Brücke",
-      "topic": "Krieg in der Ukraine",
-      "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
-    },
-    {
-      "answers": [
-        "Sie erklärte das Museum endgültig für unwiederbringlich geschlossen und verkaufte die Sammlung sofort.",
-        "Sie ließ das Museum unverändert weiterlaufen, weil die Finanzierung bereits gesichert war.",
-        "Sie arbeitete an einer langfristigen Lösung und führte Gespräche über einen neuen Träger.",
-        "Sie wandelte die Anlage noch am selben Tag in ein privates Einkaufszentrum um."
-      ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-23",
-      "event": "Stilllegung des Mühlenmuseums Gifhorn",
-      "eventDate": "",
-      "explanation": "Die Meldung zeigt, dass die Stadt das Museum nicht aufgeben will, sondern nach einem neuen Träger sucht. Solche Lösungen sind wichtig, weil Kulturorte nach einer Insolvenz oft nur durch neue Organisationsformen erhalten bleiben können.",
-      "id": "news_f0ccb5ff-990b-4b36-806e-6e94db587f50",
-      "published": "2026-12-22T21:15:56.200000+01:00",
-      "question": "Im Dezember 2026 stellte das insolvente Mühlenmuseum in Gifhorn seinen Betrieb ein. Wie reagierte die Stadt zunächst auf diese Lage?",
-      "sourceTitle": "Mühlenmuseum Gifhorn: Mitarbeiter umgehend freigestellt",
-      "topic": "Kultur- und Museumsbetrieb",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/muehlenmuseum-gifhorn-mitarbeiter-umgehend-freigestellt,gifhorn-108.html"
+      "explanation": "In Tschechien ist der neue Weihnachtsfilm ein festes Medienereignis mit großer Reichweite. Die Meldung zeigt, wie solche Produktionen kulturelle Rituale prägen und über Jahrzehnte Publikum binden.",
+      "id": "news_6a924fdd-850b-4d6f-aa59-442bb1b5bad3",
+      "published": "2026-12-24T08:31:18.461000+01:00",
+      "question": "Was ist laut der Meldung im Dezember 2026 in Tschechien an Heiligabend besonders typisch?",
+      "sourceTitle": "Mehr als \"Drei Haselnüsse für Aschenbrödel\"",
+      "topic": "Fernseh- und Filmkultur",
+      "url": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html"
     }
   ],
   "period": "week",
   "start": "2026-12-21",
-  "through": "2026-12-24"
+  "through": "2026-12-25"
 }

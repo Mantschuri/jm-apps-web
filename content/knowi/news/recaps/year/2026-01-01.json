@@ -1,6 +1,6 @@
 {
-  "available": 240,
-  "editions": 24,
+  "available": 250,
+  "editions": 25,
   "items": [
     {
       "answers": [
@@ -80,22 +80,22 @@
     },
     {
       "answers": [
-        "Er reiste zunächst nach Madrid.",
-        "Er reiste zunächst nach Barcelona.",
-        "Er reiste zunächst nach Valencia.",
-        "Er reiste zunächst nach Sevilla."
+        "Eine wachsende Cholera-Gefahr wegen beschädigter Latrinen und verunreinigter Brunnen.",
+        "Eine monatelange Dürre mit Wasserrationierung in der ganzen Stadt.",
+        "Ein großflächiger Stromausfall durch einen Vulkanausbruch.",
+        "Ein Erdrutsch, der den Hafen der Stadt vollständig zerstörte."
       ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-13",
-      "event": "Puigdemont-Rückkehr",
+      "correctIndex": 0,
+      "editionDate": "2026-12-25",
+      "event": "Überschwemmungen in Kinshasa",
       "eventDate": "",
-      "explanation": "Puigdemont war nach dem katalanischen Unabhängigkeitskonflikt lange im Exil in Belgien. Seine Rückkehr nach Barcelona war politisch relevant, weil sie die Frage nach seiner rechtlichen und symbolischen Rolle in Katalonien neu aufwarf.",
-      "id": "news_9829e752-b44c-422c-b439-6855a952dc2e",
-      "published": "2026-12-12T11:31:56.324000+01:00",
-      "question": "Im Dezember 2026 kehrte Carles Puigdemont nach Jahren im Exil nach Spanien zurück. In welche Stadt reiste er bei seiner Rückkehr zunächst?",
-      "sourceTitle": "Puigdemont zurück in Spanien",
-      "topic": "Spanien und Katalonien",
-      "url": "https://www.tagesschau.de/ausland/europa/puigdemont-rueckkehr-barcelona-100.html"
+      "explanation": "Die Behörden warnten vor Cholera, weil Abwasser- und Trinkwasserinfrastruktur beschädigt wurden. So wird verständlich, warum Überschwemmungen nicht nur direkt zerstören, sondern auch Gesundheitsrisiken nach sich ziehen.",
+      "id": "news_af606eee-d3c9-4733-bbf0-fe81d3b6d3ed",
+      "published": "2026-12-24T21:11:33.495000+01:00",
+      "question": "Welche Folge der Unwetter in Kinshasa wurde im Dezember 2026 besonders hervorgehoben?",
+      "sourceTitle": "Viele Tote nach schweren Regenfällen in Kinshasa",
+      "topic": "Unwetterfolgen in Afrika",
+      "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html"
     },
     {
       "answers": [
@@ -195,5 +195,5 @@
   ],
   "period": "year",
   "start": "2026-01-01",
-  "through": "2026-12-24"
+  "through": "2026-12-25"
 }

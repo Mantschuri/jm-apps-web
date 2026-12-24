@@ -242,6 +242,33 @@
       "subtopic": "technology",
       "topic": "Hafenforschung und Logistik",
       "url": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/hochschule-osnabrueck-forscht-zu-umweltfreundlicheren-binnenhaefen,aktuellosnabrueck-3372.html"
+    },
+    {
+      "answers": [
+        "Eine neue Röntgenstrahlenanlage",
+        "Ein Kernkraftwerk",
+        "Ein Observatorium",
+        "Eine Quantencomputerfabrik"
+      ],
+      "aspect": "technology",
+      "canonicalId": "knowi_news_04c119b9_46c4_538f_99fb_56551cfaae8a",
+      "category": "science",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-25",
+      "event": "DESY plant PETRA 4",
+      "eventDate": "",
+      "explanation": "Die Meldung sagt, dass DESY mit „PETRA 4“ die weltweit modernste bzw. leistungsstärkste Röntgenstrahlenanlage bauen will.",
+      "family": "scientific_instruments",
+      "id": "news_04c119b9-46c4-538f-99fb-56551cfaae8a",
+      "newsOrigin": "news_2116090a-ca6d-49ba-8923-877542206807",
+      "published": "2026-12-24T14:16:20.170000+01:00",
+      "question": "Was soll mit „PETRA 4“ am DESY in Hamburg entstehen?",
+      "sourceTitle": "Forschungszentrum DESY plant weltweit stärkste Röntgenlichtquelle ",
+      "subject": "scientific_instruments",
+      "subtopic": "physics",
+      "topic": "Forschungseinrichtung",
+      "url": "https://www.ndr.de/nachrichten/hamburg/forschungszentrum-desy-plant-weltweit-staerkste-roentgenlichtquelle,desy-108.html"
     }
   ]
 }
