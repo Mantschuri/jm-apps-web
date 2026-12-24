@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "answerIds": [
+        "1941861e7cac6ba465ed576506d50e2b784121577fc098015adc1e02f1b2eed9",
+        "d5fc45122e4ef4abb30d43b2abcb449f1c336a1843b80f43d803760498437ca8",
+        "66d41f2db9c5d2352a941b9c81066d51e05e282c83d59770568a3ff69acfd46e",
+        "7ebfd0ccd4f4559ba29bdfb6f642d9494f1b7fb2c860c30ee35cc0b0da43d079"
+      ],
+      "answers": [
+        "A new nuclear power plant to supply electricity to Hamburg harbour.",
+        "An observatory for observing distant galaxies in the infrared range.",
+        "A factory for the mass production of quantum computers.",
+        "The world’s most powerful X-ray facility for basic research and materials studies."
+      ],
+      "correctAnswerId": "7ebfd0ccd4f4559ba29bdfb6f642d9494f1b7fb2c860c30ee35cc0b0da43d079",
+      "correctIndex": 3,
+      "event": "DESY plans PETRA 4",
+      "eventDate": "",
+      "explanation": "DESY wants to build a particularly powerful X-ray source with PETRA 4 in order to remain internationally competitive in materials research and other experiments. Such facilities deliver extremely precise measurement data and are therefore important for modern research.",
+      "id": "news_2116090a-ca6d-49ba-8923-877542206807",
+      "locale": "en",
+      "published": "2026-12-24T14:16:20.170000+01:00",
+      "question": "What is due to be created at the DESY research centre in Hamburg in December 2026 with the ‘PETRA 4’ project?",
+      "reviewHash": "3fc777eb59486e4ddd7a911d609e6bc3d94f83280828a4c934029419dcccdd3f",
+      "sourceHash": "62efeb87ca174f4227ec270d94849d57558c802ea20cf3f1dfc418a87725673f",
+      "sourceTitle": "Forschungszentrum DESY plant weltweit stärkste Röntgenlichtquelle ",
+      "topic": "Research facility",
+      "translationHash": "814265955f557c29eea63ff71da22c502a16cd86fe21cc0818686578d8e39e58",
+      "url": "https://www.ndr.de/nachrichten/hamburg/forschungszentrum-desy-plant-weltweit-staerkste-roentgenlichtquelle,desy-108.html"
+    },
+    {
+      "answerIds": [
+        "4f5de2c21bbbf5d64ba4c1f0c9e98b8be7420d9be1ee30e330c560b0f6833132",
+        "4b90fe52fd4413135673997bce6237eb0841d5130a97236dafc881a60d3ded90",
+        "70af08f5a2f78d5225d8d2d666c6a89b5771ddb4dfd09f149e34f2ea23bd3834",
+        "c7f2ebdceebed289fa1daa7aaac38576a9dc374b9cf17c1ea71fc20ede7166ff"
+      ],
+      "answers": [
+        "Because the glasses, due to their camera and microphone, can violate people’s privacy.",
+        "Because the glasses are technically incompatible with European mobile networks.",
+        "Because Meta is no longer allowed to offer music in the Netherlands.",
+        "Because the glasses were sold exclusively to minors."
+      ],
+      "correctAnswerId": "4f5de2c21bbbf5d64ba4c1f0c9e98b8be7420d9be1ee30e330c560b0f6833132",
+      "correctIndex": 0,
+      "event": "Meta glasses banned in the Netherlands",
+      "eventDate": "",
+      "explanation": "The court saw the camera glasses as a privacy risk because recordings can be made unnoticed and were also intended for use in AI training. The case shows how data protection law is responding to new wearables.",
+      "id": "news_503f8725-f267-4c59-961e-9b46f33f4762",
+      "locale": "en",
+      "published": "2026-12-24T15:16:26.264000+01:00",
+      "question": "Why did a court in Amsterdam ban the sale of Meta smart glasses in the Netherlands in December 2026?",
+      "reviewHash": "a4226f71be22d86086b95233cfcae818b99818c4af00e79ce520d37f3d0b968f",
+      "sourceHash": "35810c9cfc087141646693844d363ad875e0fb65f2a5d3bf91a867ce54b8d6b7",
+      "sourceTitle": "Gericht verbietet Meta-Brillen in den Niederlanden",
+      "topic": "Data protection and AI",
+      "translationHash": "207b71d0d00fbb34e352790156fa36a88e61ac439e49fec9d4a656d5614bce82",
+      "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html"
+    },
+    {
+      "answerIds": [
+        "985a24e141d113328e8a220bc97343f51625144c25d121931c5fad44aab0f5ff",
+        "d3a13dd1c6fc8fe737e14ffd01a3d0367b4cc59be0f3c5a3bc51c79d02526419",
+        "0dcb3bc1d51d8583160d7fa296844d0d8afb1fed16eecbf932d62a2816753d48",
+        "a05b996ceafabc8b022e4276af68faf9abf075432d03a159de94847d68e796ff"
+      ],
+      "answers": [
+        "A state ban on Christmas films replaced the television broadcast.",
+        "An elaborately produced new Christmas film is shown in the main programme and regularly reaches millions of viewers.",
+        "A competition for amateur films decides the holiday channel each year.",
+        "An international football tournament traditionally runs on Christmas Eve in the evening schedule."
+      ],
+      "correctAnswerId": "d3a13dd1c6fc8fe737e14ffd01a3d0367b4cc59be0f3c5a3bc51c79d02526419",
+      "correctIndex": 1,
+      "event": "The Czech Republic’s Christmas film tradition",
+      "eventDate": "",
+      "explanation": "In the Czech Republic, the new Christmas film is a fixed media event with a large reach. The report shows how such productions shape cultural rituals and bind audiences over decades.",
+      "id": "news_6a924fdd-850b-4d6f-aa59-442bb1b5bad3",
+      "locale": "en",
+      "published": "2026-12-24T08:31:18.461000+01:00",
+      "question": "What is especially typical in the Czech Republic on Christmas Eve, according to the report from December 2026?",
+      "reviewHash": "7cbfeec3b0478bff4dcde76c19be27aa4b6867ab3eda033f3942d3c95fc711fc",
+      "sourceHash": "07d02d955b819781091b21943bf8f5327f25b475bec7e4101476e670c5792edb",
+      "sourceTitle": "Mehr als \"Drei Haselnüsse für Aschenbrödel\"",
+      "topic": "Television and film culture",
+      "translationHash": "5c36ddca54938cc2a2e551d420000bf59a1b7ba42119d15acb41b3c1a9295926",
+      "url": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html"
+    },
+    {
+      "answerIds": [
+        "73c5684dc10743fc49fdc47458af4ccfd5e1a4b09faca88b494ad9009d5cdd6d",
+        "efae3f5f65a0b177892edee60e42a13fca7d23d150a96bffc7d095f31db9b417",
+        "7e860d7fb92794f500bc934a3570fa8a53b9aebb98787df6e2bb331f0b3a174d",
+        "5197b9bfc1cdb88426351fbd92c624707572c0eb8f5548ece2001d975f112e1c"
+      ],
+      "answers": [
+        "Because hops may now only be grown in greenhouses under German law.",
+        "Because beer is in future to be brewed exclusively without hops.",
+        "Because climate change is putting pressure on hop cultivation and affecting harvests and production.",
+        "Because breweries must switch to imported citrus fruits as a substitute."
+      ],
+      "correctAnswerId": "7e860d7fb92794f500bc934a3570fa8a53b9aebb98787df6e2bb331f0b3a174d",
+      "correctIndex": 2,
+      "event": "Hops under climate pressure",
+      "eventDate": "",
+      "explanation": "Hops are sensitive to rising temperatures, which is why breeders are looking for more robust varieties. This development matters because it directly affects how stable raw-material supplies and beer production remain.",
+      "id": "news_5d9b1bac-c325-4594-81bd-86c6bb1ad43b",
+      "locale": "en",
+      "published": "2026-12-24T15:46:07.251000+01:00",
+      "question": "Why is the brewing industry, according to the report from December 2026, placing greater emphasis on heat-resistant hop varieties?",
+      "reviewHash": "0e71903142baf048d0e6260dfc8dd594ff4191b383730683fca0bfef55085c2d",
+      "sourceHash": "ca13e7d4493cd6521319d1b6095b6fa5ee8a5cd8e77d7a0b6ac567280aa70bf6",
+      "sourceTitle": "Schmeckt das Bier bald anders?",
+      "topic": "Agriculture and climate change",
+      "translationHash": "d2dc407c137112d86721878b1e03f51fa5ca9b8b3d7e0599907e5688a6c2a8c4",
+      "url": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html"
+    },
+    {
+      "answerIds": [
+        "df73c2a802884ab883f5c2028a28ee2e6b6d184eab8fca83d52b9bf76507cce3",
+        "1fff9db40f29c16ea4c31592a9092a6a451229a5782b94968399f2cb349fbb6e",
+        "3e7caa7e0212bbeaeb720646f1bccc8eda5223b188fc8b78835142a0b7390294",
+        "53d871f646e4b9fd99dfa483a7661039e228f7baf730c80081e2c94df1d797d2"
+      ],
+      "answers": [
+        "Ukraine is celebrating a complete return to normal with no further consequences of the war.",
+        "Russia and Ukraine have immediately begun work on a lasting peace treaty.",
+        "All cities in the country were already fully supplied with electricity and heating before Christmas.",
+        "For many people the ceasefire seems hardly credible, because severe attacks had caused major damage beforehand."
+      ],
+      "correctAnswerId": "53d871f646e4b9fd99dfa483a7661039e228f7baf730c80081e2c94df1d797d2",
+      "correctIndex": 3,
+      "event": "Christmas ceasefire in Ukraine",
+      "eventDate": "",
+      "explanation": "The report shows that an announced ceasefire does not automatically create trust if there had been massive attacks shortly beforehand. Especially in a war, it is the actual implementation that determines whether a pause in fighting is felt as relief.",
+      "id": "news_4df70e67-9258-491f-a532-3fa8cc647707",
+      "locale": "en",
+      "published": "2026-12-24T08:24:37.351000+01:00",
+      "question": "How is the situation in Ukraine described in the report of 24 December 2026 despite the agreed ceasefire?",
+      "reviewHash": "8b88c1fdd05305acf2f9de44ce61ee570ed1049f0b70849f40f122abdab178ba",
+      "sourceHash": "f807d563ccbc932d9ea220ff6fab355b1b0ca0bda52ded3f7697df151ad37b6d",
+      "sourceTitle": "Feuerpause ohne Bedeutung?",
+      "topic": "War and ceasefire",
+      "translationHash": "ed52b37c3ebeeef7b94344229b4b45ab6ebafe9a48988d62217018f1cad3d239",
+      "url": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html"
+    },
+    {
+      "answerIds": [
+        "053350cde8ac760148e0770f22d4accf6bf843aa5ee9151fff0ed2896dd54bed",
+        "77d08aacd977199191d1e53efaf256af81a9dc26f552d5e6aa2afb76e8fa4386",
+        "47b70b557e278f1b518ce21db13550abbdc6efe0fb758504f3e5242a0a0b769d",
+        "b0559727e240e0ae34812b90169a1ae5a37003843b124923cd69d31ce224bbd3"
+      ],
+      "answers": [
+        "It is meant to help older people combat loneliness with music, food and gifts.",
+        "It is a compulsory fundraising campaign for all hotel guests in the city.",
+        "It is aimed only at children from holiday camps and school residential centres.",
+        "It is a political reception for representatives of the district offices."
+      ],
+      "correctAnswerId": "053350cde8ac760148e0770f22d4accf6bf843aa5ee9151fff0ed2896dd54bed",
+      "correctIndex": 0,
+      "event": "Christmas meal against loneliness",
+      "eventDate": "",
+      "explanation": "The festive meal is a low-threshold offer for senior citizens who feel lonely or are under financial pressure. The report shows how social participation can be organised in a targeted way, especially on public holidays.",
+      "id": "news_08418997-8b6f-43d3-9656-0acdca6b626b",
+      "locale": "en",
+      "published": "2026-12-24T10:24:41.811000+01:00",
+      "question": "What is the purpose of the Christmas meal in Hamburg that was reported on in December 2026?",
+      "reviewHash": "e0f4c6e8866a0124624230f5160de89e2fe396b0dd843b0b133b84fd8246692c",
+      "sourceHash": "f8d327bf3815291d88754682257068d14b1076461738987f5644f60e871ea6b3",
+      "sourceTitle": "Gemeinsames Festmahl gegen die Einsamkeit",
+      "topic": "Social engagement",
+      "translationHash": "2fe8b881564682bdec53330ec2bbf8c678a423c9876a7aff3ee6c60511d7d5a7",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html"
+    },
+    {
+      "answerIds": [
+        "2c78d347e2c0aa2f090675225109924218414ed8c8ab09849ffe5fb05b5d1ad2",
+        "bad92e7beacf850d4ab8276d9cf84575c4f6638469a2b64ecbecf16cb65f3883",
+        "62c57af0123c71f192a41e95e025af2931ff7ed94c8df05113f88af3ed8f36a1",
+        "97d0148a9100877885c451e55b64eaaad353bf7282931a521d567b3e29209c7a"
+      ],
+      "answers": [
+        "Immediate new sanctions against all EU states.",
+        "An extension of the ceasefire beyond the planned two days.",
+        "The complete disarmament of the Ukrainian army.",
+        "The termination of all talks with Kyiv and Moscow."
+      ],
+      "correctAnswerId": "bad92e7beacf850d4ab8276d9cf84575c4f6638469a2b64ecbecf16cb65f3883",
+      "correctIndex": 1,
+      "event": "EU call for a longer ceasefire",
+      "eventDate": "",
+      "explanation": "Several EU heads of government, including Friedrich Merz, wanted to extend the short ceasefire to at least two weeks. This shows how ceasefires can also be used as a political signal for further negotiations.",
+      "id": "news_87cd463c-80b4-423f-8b23-13e94916cbdc",
+      "locale": "en",
+      "published": "2026-12-24T14:02:08.635000+01:00",
+      "question": "What are several EU heads of state and government pressing for during the Christmas period of 2026 in connection with Ukraine and Russia?",
+      "reviewHash": "3ee9761f9bae75571beee711d0fd6c5ae9f712b6dda31df20f4aa031f0313cf4",
+      "sourceHash": "eaa8e88b4a14caf71fd0b3c1bf901055dbb193dfd14287bb2efdb16586fa5905",
+      "sourceTitle": "EU-Staatschefs fordern Verlängerung der Waffenruhe",
+      "topic": "Ukraine war",
+      "translationHash": "1e55a2feb66062280523c5f4b89b19775c40455043442c633ecea44b0a27849c",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"
+    },
+    {
+      "answerIds": [
+        "224c4deef1f5b25ba6c80d8f6480762d346bb8cdc5d267182d23a6b282ece80a",
+        "d6fba75b1694442672427b1f7378e97259e33b25659e73c80d0132f0feee4ff0",
+        "9dd958f6a5ec20b370f137dab14038d459fc73769ae675cbc213103dc15c2c4d",
+        "72412019433c9f92d94272c174f5eced28e5f66ce4c7674b275ac5302a9c836c"
+      ],
+      "answers": [
+        "It collapsed completely immediately and was officially ended.",
+        "It was jointly extended by both sides for an indefinite period.",
+        "So far it appears to be holding largely, although both sides are reporting violations.",
+        "It applied only at the front in eastern Ukraine, but nowhere else."
+      ],
+      "correctAnswerId": "9dd958f6a5ec20b370f137dab14038d459fc73769ae675cbc213103dc15c2c4d",
+      "correctIndex": 2,
+      "event": "Ceasefire between Russia and Ukraine",
+      "eventDate": "",
+      "explanation": "According to the report, the fighting is largely sticking to the agreed pause, even though there are individual violations. This makes it clear how fragile even time-limited ceasefires remain in war.",
+      "id": "news_75360d84-a7d1-4cf4-8502-4713549454f5",
+      "locale": "en",
+      "published": "2026-12-24T17:31:03.210000+01:00",
+      "question": "How is the two-day ceasefire between Russia and Ukraine in December 2026 being described so far?",
+      "reviewHash": "9974fa1b35b891fd99d3dbae07c8574319ccf1442f9818a543f209fee344b6bb",
+      "sourceHash": "a234e8b6ff6e4464a06b2450efa62ebe43667c9ed69f3f7543d27c9f0027f539",
+      "sourceTitle": "Waffenruhe scheint weitgehend zu halten",
+      "topic": "Ukraine war",
+      "translationHash": "268804b47558e8b34afb1b4ad638a6f602db666527e73a679013206a9e584adb",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
+    },
+    {
+      "answerIds": [
+        "5060edc1d526e599ffcb1efeae94eea86f004ca9c2dce7713c28c4401a1c86d9",
+        "7badcb455d856b35a1ec39fb92495291613c4f3204b6554b44f687e2023aa739",
+        "f48683bdbe0f88f57d51efdd6663cdf037ba48f760202b33508b0fb0e5393629",
+        "78dfd870d4d70ee9041c18efa58f938cb39b3291fd9f2923bd5a2005fdba7152"
+      ],
+      "answers": [
+        "A pit fire after an explosion.",
+        "A strike by the mine workers.",
+        "A precautionary evacuation due to a gas alarm.",
+        "Flash floods after heavy rainfall."
+      ],
+      "correctAnswerId": "78dfd870d4d70ee9041c18efa58f938cb39b3291fd9f2923bd5a2005fdba7152",
+      "correctIndex": 3,
+      "event": "Rescue of miners in Bolivia",
+      "eventDate": "",
+      "explanation": "The mine was flooded by rivers bursting their banks and by flash floods. The case shows how extreme weather directly affects vital infrastructure and rescue operations.",
+      "id": "news_6c2ba4b2-cec6-4813-bac1-b12f6043d5fa",
+      "locale": "en",
+      "published": "2026-12-24T09:03:46.295000+01:00",
+      "question": "What trapped the miners in a gold mine in Bolivia in December 2026?",
+      "reviewHash": "77c84ea68d72eae0d9cfc9ed2e88e908fdf54b7c449a675b20d37c9ad32621d0",
+      "sourceHash": "6762d1015b96b1c8da8df49beebdf1c38d2ff96244e0dc4e28e411712eb49e88",
+      "sourceTitle": "Mindestens 25 Bergleute aus Goldmine gerettet",
+      "topic": "Extreme weather and rescue operation",
+      "translationHash": "8c6ed2a52706a32ce92e9cc999a233d32013c12c64a9ecf4affcd6e1dc534268",
+      "url": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html"
+    },
+    {
+      "answerIds": [
+        "22213c79119ea8968895358059bffd9a5910585d7f33af0c0c12f8bd293d3661",
+        "362db93681d39992c0ef1458b143e81c5765fb7cc630d24ddde5916d48c4a84e",
+        "8c559ab76f4580926286e9c88920149aaf7558d0a90896f6a255f04760daea89",
+        "fb4f90ec178dc1fcadb754761a3739aaf867636c74b605e79a551d55a4ee3929"
+      ],
+      "answers": [
+        "A growing risk of cholera because latrines were damaged and wells were contaminated.",
+        "A months-long drought with water rationing across the whole city.",
+        "A widespread power cut caused by a volcanic eruption.",
+        "A landslide that completely destroyed the city’s harbour."
+      ],
+      "correctAnswerId": "22213c79119ea8968895358059bffd9a5910585d7f33af0c0c12f8bd293d3661",
+      "correctIndex": 0,
+      "event": "Flooding in Kinshasa",
+      "eventDate": "",
+      "explanation": "The authorities warned of cholera because sewage and drinking-water infrastructure had been damaged. This makes it clear why flooding not only destroys directly, but also creates health risks.",
+      "id": "news_af606eee-d3c9-4733-bbf0-fe81d3b6d3ed",
+      "locale": "en",
+      "published": "2026-12-24T21:11:33.495000+01:00",
+      "question": "Which consequence of the severe weather in Kinshasa was highlighted particularly in December 2026?",
+      "reviewHash": "104882d3e2466ed02dff34422a3e98deae37bb82ecf7eaef61622088e0bc0df7",
+      "sourceHash": "ed15975f9707d2da8c79cea17feb27a7e8996f0ff6a27a1b7b83a825a4eb03fa",
+      "sourceTitle": "Viele Tote nach schweren Regenfällen in Kinshasa",
+      "topic": "Consequences of severe weather in Africa",
+      "translationHash": "111ddd9ec4e84d11b847b393e46dc667a6a20b886a1d019f592e90bade3c3361",
+      "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html"
+    }
+  ],
+  "locale": "en",
+  "sourceRelease": "b0fc51811989414a78e5844300af101bc8e79c8b5347ea619e873fdd99b3c89f",
+  "validFrom": "2026-12-25T00:00:00+01:00",
+  "validUntil": "2026-12-26T00:00:00+01:00"
+}

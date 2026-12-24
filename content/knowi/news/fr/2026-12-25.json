@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "answerIds": [
+        "1941861e7cac6ba465ed576506d50e2b784121577fc098015adc1e02f1b2eed9",
+        "d5fc45122e4ef4abb30d43b2abcb449f1c336a1843b80f43d803760498437ca8",
+        "66d41f2db9c5d2352a941b9c81066d51e05e282c83d59770568a3ff69acfd46e",
+        "7ebfd0ccd4f4559ba29bdfb6f642d9494f1b7fb2c860c30ee35cc0b0da43d079"
+      ],
+      "answers": [
+        "Une nouvelle centrale nucléaire pour alimenter le port de Hambourg en électricité.",
+        "Un observatoire pour l'observation de galaxies lointaines dans l'infrarouge.",
+        "Une usine pour la production en série d'ordinateurs quantiques.",
+        "L'installation de rayons X la plus puissante au monde pour la recherche fondamentale et les études des matériaux."
+      ],
+      "correctAnswerId": "7ebfd0ccd4f4559ba29bdfb6f642d9494f1b7fb2c860c30ee35cc0b0da43d079",
+      "correctIndex": 3,
+      "event": "DESY prévoit PETRA 4",
+      "eventDate": "",
+      "explanation": "DESY veut construire avec PETRA 4 une source de rayons X particulièrement performante afin de rester compétitif au niveau international dans la recherche sur les matériaux et d'autres expériences. De telles installations fournissent des données de mesure extrêmement précises et sont donc importantes pour la recherche moderne.",
+      "id": "news_2116090a-ca6d-49ba-8923-877542206807",
+      "locale": "fr",
+      "published": "2026-12-24T14:16:20.170000+01:00",
+      "question": "Que doit voir le jour en décembre 2026 au centre de recherche DESY à Hambourg avec le projet « PETRA 4 » ?",
+      "reviewHash": "8c11861b52bf205b6fffb84ef0965cc468156de6d92e09aa401d119ebda566b5",
+      "sourceHash": "62efeb87ca174f4227ec270d94849d57558c802ea20cf3f1dfc418a87725673f",
+      "sourceTitle": "Forschungszentrum DESY plant weltweit stärkste Röntgenlichtquelle ",
+      "topic": "Centre de recherche",
+      "translationHash": "e133ad60265ce312fba4a82a4b8c893d8c18e55b06868046ad74c062a6f45ff9",
+      "url": "https://www.ndr.de/nachrichten/hamburg/forschungszentrum-desy-plant-weltweit-staerkste-roentgenlichtquelle,desy-108.html"
+    },
+    {
+      "answerIds": [
+        "4f5de2c21bbbf5d64ba4c1f0c9e98b8be7420d9be1ee30e330c560b0f6833132",
+        "4b90fe52fd4413135673997bce6237eb0841d5130a97236dafc881a60d3ded90",
+        "70af08f5a2f78d5225d8d2d666c6a89b5771ddb4dfd09f149e34f2ea23bd3834",
+        "c7f2ebdceebed289fa1daa7aaac38576a9dc374b9cf17c1ea71fc20ede7166ff"
+      ],
+      "answers": [
+        "Parce que les lunettes, à cause de la caméra et du microphone, peuvent porter atteinte à la vie privée des personnes.",
+        "Parce que les lunettes ne sont techniquement pas compatibles avec les réseaux mobiles européens.",
+        "Parce que Meta n'a plus le droit de proposer de la musique aux Pays-Bas.",
+        "Parce que les lunettes ont été vendues exclusivement à des mineurs."
+      ],
+      "correctAnswerId": "4f5de2c21bbbf5d64ba4c1f0c9e98b8be7420d9be1ee30e330c560b0f6833132",
+      "correctIndex": 0,
+      "event": "Lunettes Meta interdites aux Pays-Bas",
+      "eventDate": "",
+      "explanation": "Le tribunal a vu dans ces lunettes avec caméra un risque pour la vie privée, parce que des enregistrements peuvent être réalisés à l'insu des personnes et qu'ils devaient aussi être utilisés pour l'entraînement de l'IA. Cette affaire montre comment le droit à la protection des données réagit aux nouveaux objets connectés portables.",
+      "id": "news_503f8725-f267-4c59-961e-9b46f33f4762",
+      "locale": "fr",
+      "published": "2026-12-24T15:16:26.264000+01:00",
+      "question": "Pourquoi un tribunal d'Amsterdam a-t-il interdit en décembre 2026 la vente des lunettes connectées Meta aux Pays-Bas ?",
+      "reviewHash": "cfc4a8b55a40343e052b259384d93a4fad9357c3640a1c6ce2be16edff7f47ce",
+      "sourceHash": "35810c9cfc087141646693844d363ad875e0fb65f2a5d3bf91a867ce54b8d6b7",
+      "sourceTitle": "Gericht verbietet Meta-Brillen in den Niederlanden",
+      "topic": "Protection des données et IA",
+      "translationHash": "84bb51234579d1d13e497418f92f002e929676aeb1e669449463fbb8cf4a0ca4",
+      "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html"
+    },
+    {
+      "answerIds": [
+        "985a24e141d113328e8a220bc97343f51625144c25d121931c5fad44aab0f5ff",
+        "d3a13dd1c6fc8fe737e14ffd01a3d0367b4cc59be0f3c5a3bc51c79d02526419",
+        "0dcb3bc1d51d8583160d7fa296844d0d8afb1fed16eecbf932d62a2816753d48",
+        "a05b996ceafabc8b022e4276af68faf9abf075432d03a159de94847d68e796ff"
+      ],
+      "answers": [
+        "Une interdiction d'État des films de Noël a remplacé la diffusion télévisée.",
+        "Un nouveau film de Noël, produit avec grand soin, est diffusé en première partie de soirée et atteint régulièrement des millions de téléspectateurs.",
+        "Un concours de films amateurs désigne chaque année la chaîne des fêtes.",
+        "Un tournoi international de football se déroule traditionnellement la veille de Noël dans le programme du soir."
+      ],
+      "correctAnswerId": "d3a13dd1c6fc8fe737e14ffd01a3d0367b4cc59be0f3c5a3bc51c79d02526419",
+      "correctIndex": 1,
+      "event": "Tradition du film de Noël en Tchéquie",
+      "eventDate": "",
+      "explanation": "En Tchéquie, le nouveau film de Noël est un rendez-vous médiatique fixe qui touche un large public. L'information montre comment de telles productions façonnent des rituels culturels et fidélisent le public pendant des décennies.",
+      "id": "news_6a924fdd-850b-4d6f-aa59-442bb1b5bad3",
+      "locale": "fr",
+      "published": "2026-12-24T08:31:18.461000+01:00",
+      "question": "Selon l'information de décembre 2026, qu'est-ce qui est particulièrement typique en Tchéquie la veille de Noël ?",
+      "reviewHash": "2ae937efa8e3101425603f629f8a5d680d1fb0eee3f3b14a7455f43599b1a2f5",
+      "sourceHash": "07d02d955b819781091b21943bf8f5327f25b475bec7e4101476e670c5792edb",
+      "sourceTitle": "Mehr als \"Drei Haselnüsse für Aschenbrödel\"",
+      "topic": "Culture télévisuelle et cinématographique",
+      "translationHash": "2893464d001ac9f9bb4f53c01d2e67fd0333d1485a721eeb9f37bde88819c0a8",
+      "url": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html"
+    },
+    {
+      "answerIds": [
+        "73c5684dc10743fc49fdc47458af4ccfd5e1a4b09faca88b494ad9009d5cdd6d",
+        "efae3f5f65a0b177892edee60e42a13fca7d23d150a96bffc7d095f31db9b417",
+        "7e860d7fb92794f500bc934a3570fa8a53b9aebb98787df6e2bb331f0b3a174d",
+        "5197b9bfc1cdb88426351fbd92c624707572c0eb8f5548ece2001d975f112e1c"
+      ],
+      "answers": [
+        "Parce qu'en Allemagne, la culture du houblon n'est désormais autorisée que sous serre par la loi.",
+        "Parce que la bière devra à l'avenir être brassée exclusivement sans houblon.",
+        "Parce que le changement climatique pèse sur la culture du houblon et que cela a des effets sur les récoltes et la production.",
+        "Parce que les brasseries doivent miser sur des agrumes importés comme substitut."
+      ],
+      "correctAnswerId": "7e860d7fb92794f500bc934a3570fa8a53b9aebb98787df6e2bb331f0b3a174d",
+      "correctIndex": 2,
+      "event": "Le houblon sous pression climatique",
+      "eventDate": "",
+      "explanation": "Le houblon réagit de manière sensible à la hausse des températures, c'est pourquoi les sélectionneurs recherchent des variétés plus robustes. Cette évolution est importante, car elle influence directement la stabilité de l'approvisionnement en matières premières et de la production de bière.",
+      "id": "news_5d9b1bac-c325-4594-81bd-86c6bb1ad43b",
+      "locale": "fr",
+      "published": "2026-12-24T15:46:07.251000+01:00",
+      "question": "Pourquoi le secteur brassicole mise-t-il davantage sur des variétés de houblon résistantes à la chaleur, selon l'information de décembre 2026 ?",
+      "reviewHash": "94c0526004d07ab98f232c797eae1f0544fe0c3e2070fd21a042e6e572f43c6b",
+      "sourceHash": "ca13e7d4493cd6521319d1b6095b6fa5ee8a5cd8e77d7a0b6ac567280aa70bf6",
+      "sourceTitle": "Schmeckt das Bier bald anders?",
+      "topic": "Agriculture et changement climatique",
+      "translationHash": "a7a54b195555a5ba7104c49a7808c08fdd5ba2287db1d4f77fb5c43fb3a28358",
+      "url": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html"
+    },
+    {
+      "answerIds": [
+        "df73c2a802884ab883f5c2028a28ee2e6b6d184eab8fca83d52b9bf76507cce3",
+        "1fff9db40f29c16ea4c31592a9092a6a451229a5782b94968399f2cb349fbb6e",
+        "3e7caa7e0212bbeaeb720646f1bccc8eda5223b188fc8b78835142a0b7390294",
+        "53d871f646e4b9fd99dfa483a7661039e228f7baf730c80081e2c94df1d797d2"
+      ],
+      "answers": [
+        "L'Ukraine célèbre une normalisation complète sans autres conséquences de la guerre.",
+        "La Russie et l'Ukraine ont immédiatement commencé à négocier un traité de paix durable.",
+        "Toutes les villes du pays étaient déjà de nouveau entièrement alimentées en électricité et en chauffage avant Noël.",
+        "La pause des combats paraît peu crédible pour beaucoup de personnes, car de lourdes attaques ont auparavant causé de grands dégâts."
+      ],
+      "correctAnswerId": "53d871f646e4b9fd99dfa483a7661039e228f7baf730c80081e2c94df1d797d2",
+      "correctIndex": 3,
+      "event": "Trêve de Noël en Ukraine",
+      "eventDate": "",
+      "explanation": "L'information montre qu'un cessez-le-feu annoncé ne crée pas automatiquement la confiance si de graves attaques ont encore eu lieu auparavant. Dans une guerre, c'est la mise en œuvre réelle qui détermine si une pause des combats est perçue comme un soulagement.",
+      "id": "news_4df70e67-9258-491f-a532-3fa8cc647707",
+      "locale": "fr",
+      "published": "2026-12-24T08:24:37.351000+01:00",
+      "question": "Comment la situation en Ukraine est-elle décrite dans l'information du 24 décembre 2026 malgré le cessez-le-feu convenu ?",
+      "reviewHash": "df2be4ed463d177838907e0321d73218ef055ca87cae6fe5fafb5ba227fc889b",
+      "sourceHash": "f807d563ccbc932d9ea220ff6fab355b1b0ca0bda52ded3f7697df151ad37b6d",
+      "sourceTitle": "Feuerpause ohne Bedeutung?",
+      "topic": "Guerre et pause des combats",
+      "translationHash": "a284b3aa0b576b608fd875319f205c7533a941205b9c1d70dc39aacc1321c319",
+      "url": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html"
+    },
+    {
+      "answerIds": [
+        "053350cde8ac760148e0770f22d4accf6bf843aa5ee9151fff0ed2896dd54bed",
+        "77d08aacd977199191d1e53efaf256af81a9dc26f552d5e6aa2afb76e8fa4386",
+        "47b70b557e278f1b518ce21db13550abbdc6efe0fb758504f3e5242a0a0b769d",
+        "b0559727e240e0ae34812b90169a1ae5a37003843b124923cd69d31ce224bbd3"
+      ],
+      "answers": [
+        "Il doit aider les personnes âgées, avec de la musique, un repas et des cadeaux, à lutter contre la solitude.",
+        "C'est une collecte de dons obligatoire pour tous les clients des hôtels de la ville.",
+        "Il s'adresse uniquement aux enfants des colonies de vacances et des classes vertes.",
+        "C'est une réception politique pour des représentants des administrations de district."
+      ],
+      "correctAnswerId": "053350cde8ac760148e0770f22d4accf6bf843aa5ee9151fff0ed2896dd54bed",
+      "correctIndex": 0,
+      "event": "Repas de Noël contre la solitude",
+      "eventDate": "",
+      "explanation": "Le repas festif est une offre facilement accessible pour les personnes âgées qui se sentent seules ou qui sont financièrement fragilisées. L'information montre comment la participation sociale peut être organisée de manière ciblée, surtout pendant les fêtes.",
+      "id": "news_08418997-8b6f-43d3-9656-0acdca6b626b",
+      "locale": "fr",
+      "published": "2026-12-24T10:24:41.811000+01:00",
+      "question": "À quoi sert le repas de Noël à Hambourg dont il a été question en décembre 2026 ?",
+      "reviewHash": "93c5beb7a29f3519b124e139231a1e74d7dc09ab107a52554f7af378c8b87116",
+      "sourceHash": "f8d327bf3815291d88754682257068d14b1076461738987f5644f60e871ea6b3",
+      "sourceTitle": "Gemeinsames Festmahl gegen die Einsamkeit",
+      "topic": "Engagement social",
+      "translationHash": "c99d17cacd115c1b9264d66c8f992fb276f72ba638cd0e114d5871cbc8f0236d",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html"
+    },
+    {
+      "answerIds": [
+        "2c78d347e2c0aa2f090675225109924218414ed8c8ab09849ffe5fb05b5d1ad2",
+        "bad92e7beacf850d4ab8276d9cf84575c4f6638469a2b64ecbecf16cb65f3883",
+        "62c57af0123c71f192a41e95e025af2931ff7ed94c8df05113f88af3ed8f36a1",
+        "97d0148a9100877885c451e55b64eaaad353bf7282931a521d567b3e29209c7a"
+      ],
+      "answers": [
+        "Sur de nouvelles sanctions immédiates contre tous les États de l'UE.",
+        "Sur une prolongation de la trêve au-delà des deux jours prévus.",
+        "Sur un désarmement complet de l'armée ukrainienne.",
+        "Sur l'arrêt de tous les échanges avec Kiev et Moscou."
+      ],
+      "correctAnswerId": "bad92e7beacf850d4ab8276d9cf84575c4f6638469a2b64ecbecf16cb65f3883",
+      "correctIndex": 1,
+      "event": "Demande de l'UE pour une trêve plus longue",
+      "eventDate": "",
+      "explanation": "Plusieurs chefs de gouvernement de l'UE, dont Friedrich Merz, voulaient prolonger la courte trêve d'au moins deux semaines. Cela montre comment les cessez-le-feu peuvent aussi être utilisés comme signal politique pour de nouvelles négociations.",
+      "id": "news_87cd463c-80b4-423f-8b23-13e94916cbdc",
+      "locale": "fr",
+      "published": "2026-12-24T14:02:08.635000+01:00",
+      "question": "Sur quoi insistent plusieurs chefs d'État et de gouvernement de l'UE pendant la période de Noël 2026 dans le contexte de l'Ukraine et de la Russie ?",
+      "reviewHash": "5c852a096b2b5d1eff29d78215cab0f5fb1ca72a32012aa803141d2f18381436",
+      "sourceHash": "eaa8e88b4a14caf71fd0b3c1bf901055dbb193dfd14287bb2efdb16586fa5905",
+      "sourceTitle": "EU-Staatschefs fordern Verlängerung der Waffenruhe",
+      "topic": "Guerre en Ukraine",
+      "translationHash": "ee80f6ef39e0685047da23360e11edadb75c4874e5224d93738535a401d1d0da",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"
+    },
+    {
+      "answerIds": [
+        "224c4deef1f5b25ba6c80d8f6480762d346bb8cdc5d267182d23a6b282ece80a",
+        "d6fba75b1694442672427b1f7378e97259e33b25659e73c80d0132f0feee4ff0",
+        "9dd958f6a5ec20b370f137dab14038d459fc73769ae675cbc213103dc15c2c4d",
+        "72412019433c9f92d94272c174f5eced28e5f66ce4c7674b275ac5302a9c836c"
+      ],
+      "answers": [
+        "Elle s'est immédiatement effondrée complètement et a été officiellement terminée.",
+        "Elle a été prolongée à durée indéterminée d'un commun accord par les deux camps.",
+        "Elle semble jusqu'à présent tenir dans une large mesure, même si les deux camps signalent des violations.",
+        "Elle ne s'appliquait qu'au front dans l'est de l'Ukraine, mais pas ailleurs."
+      ],
+      "correctAnswerId": "9dd958f6a5ec20b370f137dab14038d459fc73769ae675cbc213103dc15c2c4d",
+      "correctIndex": 2,
+      "event": "Trêve entre la Russie et l'Ukraine",
+      "eventDate": "",
+      "explanation": "Selon le reportage, les combats respectent dans l'ensemble la pause convenue, même s'il y a des violations isolées. Cela montre à quel point même des cessez-le-feu limités dans le temps restent fragiles pendant la guerre.",
+      "id": "news_75360d84-a7d1-4cf4-8502-4713549454f5",
+      "locale": "fr",
+      "published": "2026-12-24T17:31:03.210000+01:00",
+      "question": "Comment la trêve de deux jours entre la Russie et l'Ukraine est-elle décrite jusqu'à présent en décembre 2026 ?",
+      "reviewHash": "93b0c7ad607e9f97c22ecebd408aea17574089a4476572622a8d3e47cd887048",
+      "sourceHash": "a234e8b6ff6e4464a06b2450efa62ebe43667c9ed69f3f7543d27c9f0027f539",
+      "sourceTitle": "Waffenruhe scheint weitgehend zu halten",
+      "topic": "Guerre en Ukraine",
+      "translationHash": "1e66bdb5b3e841a34a669d1a56c7e3a5d0a8acd1c08307aeb8c1aa38c3efe65f",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
+    },
+    {
+      "answerIds": [
+        "5060edc1d526e599ffcb1efeae94eea86f004ca9c2dce7713c28c4401a1c86d9",
+        "7badcb455d856b35a1ec39fb92495291613c4f3204b6554b44f687e2023aa739",
+        "f48683bdbe0f88f57d51efdd6663cdf037ba48f760202b33508b0fb0e5393629",
+        "78dfd870d4d70ee9041c18efa58f938cb39b3291fd9f2923bd5a2005fdba7152"
+      ],
+      "answers": [
+        "Par un incendie dans la mine après une explosion.",
+        "Par une grève des mineurs.",
+        "Par une évacuation préventive en raison d'une alerte au gaz.",
+        "Par des crues soudaines après de fortes pluies."
+      ],
+      "correctAnswerId": "78dfd870d4d70ee9041c18efa58f938cb39b3291fd9f2923bd5a2005fdba7152",
+      "correctIndex": 3,
+      "event": "Secours de mineurs en Bolivie",
+      "eventDate": "",
+      "explanation": "La mine a été inondée par des rivières sorties de leur lit et des crues soudaines. Ce cas montre comment les événements météorologiques extrêmes influencent directement des infrastructures vitales et des opérations de secours.",
+      "id": "news_6c2ba4b2-cec6-4813-bac1-b12f6043d5fa",
+      "locale": "fr",
+      "published": "2026-12-24T09:03:46.295000+01:00",
+      "question": "Par quoi les mineurs ont-ils été coincés dans une mine d'or en Bolivie en décembre 2026 ?",
+      "reviewHash": "f25c6e0ed01a70c9d39485647565ed405d0caf048d737d129356fb7496179dd0",
+      "sourceHash": "6762d1015b96b1c8da8df49beebdf1c38d2ff96244e0dc4e28e411712eb49e88",
+      "sourceTitle": "Mindestens 25 Bergleute aus Goldmine gerettet",
+      "topic": "Météo extrême et opération de secours",
+      "translationHash": "73279afdb6b6666a75463f678f50ed34992638725b47728cf676c2b16ae6f460",
+      "url": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html"
+    },
+    {
+      "answerIds": [
+        "22213c79119ea8968895358059bffd9a5910585d7f33af0c0c12f8bd293d3661",
+        "362db93681d39992c0ef1458b143e81c5765fb7cc630d24ddde5916d48c4a84e",
+        "8c559ab76f4580926286e9c88920149aaf7558d0a90896f6a255f04760daea89",
+        "fb4f90ec178dc1fcadb754761a3739aaf867636c74b605e79a551d55a4ee3929"
+      ],
+      "answers": [
+        "Un risque croissant de choléra en raison de latrines endommagées et de puits contaminés.",
+        "Une sécheresse de plusieurs mois avec rationnement de l'eau dans toute la ville.",
+        "Une panne de courant à grande échelle due à une éruption volcanique.",
+        "Un glissement de terrain qui a complètement détruit le port de la ville."
+      ],
+      "correctAnswerId": "22213c79119ea8968895358059bffd9a5910585d7f33af0c0c12f8bd293d3661",
+      "correctIndex": 0,
+      "event": "Inondations à Kinshasa",
+      "eventDate": "",
+      "explanation": "Les autorités ont mis en garde contre le choléra, car les infrastructures d'égouts et d'eau potable avaient été endommagées. On comprend ainsi pourquoi les inondations ne détruisent pas seulement directement, mais entraînent aussi des risques sanitaires.",
+      "id": "news_af606eee-d3c9-4733-bbf0-fe81d3b6d3ed",
+      "locale": "fr",
+      "published": "2026-12-24T21:11:33.495000+01:00",
+      "question": "Quelle conséquence des intempéries à Kinshasa a été particulièrement mise en avant en décembre 2026 ?",
+      "reviewHash": "7c5dcea4ef5a233e7838acc2732f75abc7289cde8af893498243061d628c5fdd",
+      "sourceHash": "ed15975f9707d2da8c79cea17feb27a7e8996f0ff6a27a1b7b83a825a4eb03fa",
+      "sourceTitle": "Viele Tote nach schweren Regenfällen in Kinshasa",
+      "topic": "Conséquences des intempéries en Afrique",
+      "translationHash": "8d275136a5ebfd177346c6b0f863dfe6ed6c0a5c182f47fab4dc44ca2508158a",
+      "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html"
+    }
+  ],
+  "locale": "fr",
+  "sourceRelease": "b0fc51811989414a78e5844300af101bc8e79c8b5347ea619e873fdd99b3c89f",
+  "validFrom": "2026-12-25T00:00:00+01:00",
+  "validUntil": "2026-12-26T00:00:00+01:00"
+}
