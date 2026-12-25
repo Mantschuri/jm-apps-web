@@ -1,299 +1,299 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "items": [
     {
       "answerIds": [
-        "1941861e7cac6ba465ed576506d50e2b784121577fc098015adc1e02f1b2eed9",
-        "d5fc45122e4ef4abb30d43b2abcb449f1c336a1843b80f43d803760498437ca8",
-        "66d41f2db9c5d2352a941b9c81066d51e05e282c83d59770568a3ff69acfd46e",
-        "7ebfd0ccd4f4559ba29bdfb6f642d9494f1b7fb2c860c30ee35cc0b0da43d079"
+        "09a0b71af1927bc3cbf2d31b42a373a3946d2eb6ff833539f33d062fd9463735",
+        "f89f4c94d4c41046a63482b862fd0b51f25af2037fdca432031719f9cbbde3fb",
+        "bce5e055a21dbf4da281f5501ff2e0cf3d9f9336d353edb48eda1cf8dd67efd1",
+        "c5cfbcfdc4cb6e27f09d869eacb9b1b90247a161ff464db75d15c4fac6058853"
       ],
       "answers": [
-        "A new nuclear power plant to supply electricity to Hamburg harbour.",
-        "An observatory for observing distant galaxies in the infrared range.",
-        "A factory for the mass production of quantum computers.",
-        "The world’s most powerful X-ray facility for basic research and materials studies."
+        "He wants to sign a law that restricts the export of AI chips.",
+        "He wants to sign a law that bans the import of smartphones.",
+        "He wants to sign a law that opens up trade in rare earths.",
+        "He wants to sign a law that ends the use of AI in schools."
       ],
-      "correctAnswerId": "7ebfd0ccd4f4559ba29bdfb6f642d9494f1b7fb2c860c30ee35cc0b0da43d079",
-      "correctIndex": 3,
-      "event": "DESY plans PETRA 4",
-      "eventDate": "",
-      "explanation": "DESY wants to build a particularly powerful X-ray source with PETRA 4 in order to remain internationally competitive in materials research and other experiments. Such facilities deliver extremely precise measurement data and are therefore important for modern research.",
-      "id": "news_2116090a-ca6d-49ba-8923-877542206807",
-      "locale": "en",
-      "published": "2026-12-24T14:16:20.170000+01:00",
-      "question": "What is due to be created at the DESY research centre in Hamburg in December 2026 with the ‘PETRA 4’ project?",
-      "reviewHash": "3fc777eb59486e4ddd7a911d609e6bc3d94f83280828a4c934029419dcccdd3f",
-      "sourceHash": "62efeb87ca174f4227ec270d94849d57558c802ea20cf3f1dfc418a87725673f",
-      "sourceTitle": "Forschungszentrum DESY plant weltweit stärkste Röntgenlichtquelle ",
-      "topic": "Research facility",
-      "translationHash": "814265955f557c29eea63ff71da22c502a16cd86fe21cc0818686578d8e39e58",
-      "url": "https://www.ndr.de/nachrichten/hamburg/forschungszentrum-desy-plant-weltweit-staerkste-roentgenlichtquelle,desy-108.html"
-    },
-    {
-      "answerIds": [
-        "4f5de2c21bbbf5d64ba4c1f0c9e98b8be7420d9be1ee30e330c560b0f6833132",
-        "4b90fe52fd4413135673997bce6237eb0841d5130a97236dafc881a60d3ded90",
-        "70af08f5a2f78d5225d8d2d666c6a89b5771ddb4dfd09f149e34f2ea23bd3834",
-        "c7f2ebdceebed289fa1daa7aaac38576a9dc374b9cf17c1ea71fc20ede7166ff"
-      ],
-      "answers": [
-        "Because the glasses, due to their camera and microphone, can violate people’s privacy.",
-        "Because the glasses are technically incompatible with European mobile networks.",
-        "Because Meta is no longer allowed to offer music in the Netherlands.",
-        "Because the glasses were sold exclusively to minors."
-      ],
-      "correctAnswerId": "4f5de2c21bbbf5d64ba4c1f0c9e98b8be7420d9be1ee30e330c560b0f6833132",
+      "correctAnswerId": "09a0b71af1927bc3cbf2d31b42a373a3946d2eb6ff833539f33d062fd9463735",
       "correctIndex": 0,
-      "event": "Meta glasses banned in the Netherlands",
+      "event": "The US plans export controls for AI chips",
       "eventDate": "",
-      "explanation": "The court saw the camera glasses as a privacy risk because recordings can be made unnoticed and were also intended for use in AI training. The case shows how data protection law is responding to new wearables.",
-      "id": "news_503f8725-f267-4c59-961e-9b46f33f4762",
+      "explanation": "The report shows how strongly political decisions on AI chips can influence international supply chains and relations between the United States and China. Export controls on semiconductors are therefore also relevant in economic and security policy terms.",
+      "id": "news_1b7f45f2-2fd0-4376-96f5-d6bfecb44cc3",
       "locale": "en",
-      "published": "2026-12-24T15:16:26.264000+01:00",
-      "question": "Why did a court in Amsterdam ban the sale of Meta smart glasses in the Netherlands in December 2026?",
-      "reviewHash": "a4226f71be22d86086b95233cfcae818b99818c4af00e79ce520d37f3d0b968f",
-      "sourceHash": "35810c9cfc087141646693844d363ad875e0fb65f2a5d3bf91a867ce54b8d6b7",
-      "sourceTitle": "Gericht verbietet Meta-Brillen in den Niederlanden",
-      "topic": "Data protection and AI",
-      "translationHash": "207b71d0d00fbb34e352790156fa36a88e61ac439e49fec9d4a656d5614bce82",
-      "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html"
+      "published": "2026-12-25T08:40:55.747000+01:00",
+      "question": "What did US President Trump announce at the end of December 2026, even though he himself had warned of negative consequences?",
+      "reviewHash": "e20e508f627bf760ceeae4626b1d020be5751d0aed2fe813c044a844cf3eb6e2",
+      "sourceHash": "fc3ab43b06b00ff46c64d214e03ef2fc3b8d98fd58683da82ea3853697b02262",
+      "sourceTitle": "Trump will Exportkontrollen für KI-Chips zustimmen",
+      "topic": "Semiconductor policy and artificial intelligence",
+      "translationHash": "45921fa2b81be7125ab4eadcb73c8562baa007af47a8dfbf479f9522a13c0972",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html"
     },
     {
       "answerIds": [
-        "985a24e141d113328e8a220bc97343f51625144c25d121931c5fad44aab0f5ff",
-        "d3a13dd1c6fc8fe737e14ffd01a3d0367b4cc59be0f3c5a3bc51c79d02526419",
-        "0dcb3bc1d51d8583160d7fa296844d0d8afb1fed16eecbf932d62a2816753d48",
-        "a05b996ceafabc8b022e4276af68faf9abf075432d03a159de94847d68e796ff"
+        "13f7f68a2c954322af348766086520d39d0031a95788d4c25946da88544e2fc1",
+        "744e25ac62814d69a14255e22a873fa1ee4e01e906cb56899cfbdc0b5c750cb6",
+        "c431359167ac9276713b8765b924d960507e1b25c434909b97d4382825a78c21",
+        "6dc0c83159e9fce460b4c4842c8f54b9f6b864ecdd33bf0391e2ea341d747e5f"
       ],
       "answers": [
-        "A state ban on Christmas films replaced the television broadcast.",
-        "An elaborately produced new Christmas film is shown in the main programme and regularly reaches millions of viewers.",
-        "A competition for amateur films decides the holiday channel each year.",
-        "An international football tournament traditionally runs on Christmas Eve in the evening schedule."
+        "A new underground station and a bus station.",
+        "A new clubhouse and a learner swimming pool.",
+        "A football stadium and an ice sports hall.",
+        "A swimming hall and a tennis hall in the centre."
       ],
-      "correctAnswerId": "d3a13dd1c6fc8fe737e14ffd01a3d0367b4cc59be0f3c5a3bc51c79d02526419",
+      "correctAnswerId": "744e25ac62814d69a14255e22a873fa1ee4e01e906cb56899cfbdc0b5c750cb6",
       "correctIndex": 1,
-      "event": "The Czech Republic’s Christmas film tradition",
+      "event": "Federal government supports new sports facilities in Farmsen-Berne",
       "eventDate": "",
-      "explanation": "In the Czech Republic, the new Christmas film is a fixed media event with a large reach. The report shows how such productions shape cultural rituals and bind audiences over decades.",
-      "id": "news_6a924fdd-850b-4d6f-aa59-442bb1b5bad3",
+      "explanation": "The funding is intended both to strengthen clubs and to make it easier for children to learn to swim. Such projects are important for neighbourhoods because they combine sport, education and integration.",
+      "id": "news_412fd426-651d-432f-89ea-7adb3b5b8218",
       "locale": "en",
-      "published": "2026-12-24T08:31:18.461000+01:00",
-      "question": "What is especially typical in the Czech Republic on Christmas Eve, according to the report from December 2026?",
-      "reviewHash": "7cbfeec3b0478bff4dcde76c19be27aa4b6867ab3eda033f3942d3c95fc711fc",
-      "sourceHash": "07d02d955b819781091b21943bf8f5327f25b475bec7e4101476e670c5792edb",
-      "sourceTitle": "Mehr als \"Drei Haselnüsse für Aschenbrödel\"",
-      "topic": "Television and film culture",
-      "translationHash": "5c36ddca54938cc2a2e551d420000bf59a1b7ba42119d15acb41b3c1a9295926",
-      "url": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html"
+      "published": "2026-12-25T10:12:56.927000+01:00",
+      "question": "What is the federal government, according to the report from Hamburg-Farmsen-Berne, funding with grants for the coming year?",
+      "reviewHash": "40371278a073d06f290599e1fdfbefbae7b3937fa7444e23a0994f50e8eb7bf8",
+      "sourceHash": "bf25ca852690e6e7a9abce0574c4059f4c782565d1be08c06dd662976b840938",
+      "sourceTitle": "Farmsen-Berne: Bund fördert zwei neue Sportstätten",
+      "topic": "Local sports infrastructure",
+      "translationHash": "1c1c4905228c9530dd0d9200a723c991f94eb21886c78db2a55c7cf75989a859",
+      "url": "https://www.ndr.de/nachrichten/hamburg/farmsen-berne-bund-foerdert-zwei-neue-sportstaetten,sportplatz-124.html"
     },
     {
       "answerIds": [
-        "73c5684dc10743fc49fdc47458af4ccfd5e1a4b09faca88b494ad9009d5cdd6d",
-        "efae3f5f65a0b177892edee60e42a13fca7d23d150a96bffc7d095f31db9b417",
-        "7e860d7fb92794f500bc934a3570fa8a53b9aebb98787df6e2bb331f0b3a174d",
-        "5197b9bfc1cdb88426351fbd92c624707572c0eb8f5548ece2001d975f112e1c"
+        "e4f2ea02a1e4b63609bc812f429777e175590a10edef1f7f9b82b4adf215999f",
+        "7adc4f6cd1cb87453baa65d2b60d5b29ab4e24221f581e43477108c19e7c5796",
+        "b8574f6e7b1421e613577cf89ce2831e44ad5641cab496f2f19962e320c5e716",
+        "21c2d6b5bc9e1e4d08df6a5d7de36f459ee7934d2f98c42868aa198cc7a115a6"
       ],
       "answers": [
-        "Because hops may now only be grown in greenhouses under German law.",
-        "Because beer is in future to be brewed exclusively without hops.",
-        "Because climate change is putting pressure on hop cultivation and affecting harvests and production.",
-        "Because breweries must switch to imported citrus fruits as a substitute."
+        "On a faster expansion of AI without any regulation.",
+        "On new tax cuts for British companies.",
+        "On humanity and what connects people, despite technological changes.",
+        "On abolishing traditional Christmas addresses."
       ],
-      "correctAnswerId": "7e860d7fb92794f500bc934a3570fa8a53b9aebb98787df6e2bb331f0b3a174d",
+      "correctAnswerId": "b8574f6e7b1421e613577cf89ce2831e44ad5641cab496f2f19962e320c5e716",
       "correctIndex": 2,
-      "event": "Hops under climate pressure",
+      "event": "Charles speaks about AI in his Christmas address",
       "eventDate": "",
-      "explanation": "Hops are sensitive to rising temperatures, which is why breeders are looking for more robust varieties. This development matters because it directly affects how stable raw-material supplies and beer production remain.",
-      "id": "news_5d9b1bac-c325-4594-81bd-86c6bb1ad43b",
+      "explanation": "Charles linked the address to questions of alienation, nature and technological change. This is relevant because AI is not only seen as a technology issue, but also raises social and ethical questions.",
+      "id": "news_4385476e-6c6e-4804-a40a-4c1b21b2d444",
       "locale": "en",
-      "published": "2026-12-24T15:46:07.251000+01:00",
-      "question": "Why is the brewing industry, according to the report from December 2026, placing greater emphasis on heat-resistant hop varieties?",
-      "reviewHash": "0e71903142baf048d0e6260dfc8dd594ff4191b383730683fca0bfef55085c2d",
-      "sourceHash": "ca13e7d4493cd6521319d1b6095b6fa5ee8a5cd8e77d7a0b6ac567280aa70bf6",
-      "sourceTitle": "Schmeckt das Bier bald anders?",
-      "topic": "Agriculture and climate change",
-      "translationHash": "d2dc407c137112d86721878b1e03f51fa5ca9b8b3d7e0599907e5688a6c2a8c4",
-      "url": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html"
+      "published": "2026-12-25T19:41:30.327000+01:00",
+      "question": "What did King Charles III place particular emphasis on in his Christmas address in December 2026?",
+      "reviewHash": "f3107716a1c8aad1cc9f7d96a8de667172b44e0e0ce4cd949687b174cb0a2973",
+      "sourceHash": "8705cd3bcb814f73fddf45ef278873a4d58379e07f8cc11a1a10a6b47731d86b",
+      "sourceTitle": "Das Verbindende nicht aus den Augen verlieren",
+      "topic": "The British monarchy and the AI debate",
+      "translationHash": "7e8c5652508431a792f41213d8b6a7257b9f8af2cda114925bb2613a1d43ae83",
+      "url": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html"
     },
     {
       "answerIds": [
-        "df73c2a802884ab883f5c2028a28ee2e6b6d184eab8fca83d52b9bf76507cce3",
-        "1fff9db40f29c16ea4c31592a9092a6a451229a5782b94968399f2cb349fbb6e",
-        "3e7caa7e0212bbeaeb720646f1bccc8eda5223b188fc8b78835142a0b7390294",
-        "53d871f646e4b9fd99dfa483a7661039e228f7baf730c80081e2c94df1d797d2"
+        "3f75092f8fb6b03cd9afdf0e3da6ecc34289d15b043ae5e55696d571bec0a5ec",
+        "460224ca193b5f9f80075edc67de1ee39d26d26ecb85cdbcafda77c2bbac5b77",
+        "6a3d37cf9fcbd7a78205cafb9c192525a439e505b53cf2db0cce827dc89de132",
+        "c4216aed5c9b5d382f315abe72ebbb03cfe1149793a1ede0932d487fed0b713f"
       ],
       "answers": [
-        "Ukraine is celebrating a complete return to normal with no further consequences of the war.",
-        "Russia and Ukraine have immediately begun work on a lasting peace treaty.",
-        "All cities in the country were already fully supplied with electricity and heating before Christmas.",
-        "For many people the ceasefire seems hardly credible, because severe attacks had caused major damage beforehand."
+        "The Church should keep out of all technology issues.",
+        "Efficiency should be placed above every human need.",
+        "Wars are an inevitable part of progress.",
+        "The inviolable dignity of the human person should remain the measure."
       ],
-      "correctAnswerId": "53d871f646e4b9fd99dfa483a7661039e228f7baf730c80081e2c94df1d797d2",
+      "correctAnswerId": "c4216aed5c9b5d382f315abe72ebbb03cfe1149793a1ede0932d487fed0b713f",
       "correctIndex": 3,
+      "event": "Pope Leo XIV warns against dehumanisation through AI",
+      "eventDate": "",
+      "explanation": "The Pope linked war, poverty and the debate on artificial intelligence with the question of human dignity. The lesson is that technological progress is not automatically a good measure of human conduct.",
+      "id": "news_4728faee-b9e5-4cf6-aa98-7b8f014e5b1b",
+      "locale": "en",
+      "published": "2026-12-25T12:45:40.283000+01:00",
+      "question": "Which message did Pope Leo XIV place at the centre of his Christmas Mass in 2026?",
+      "reviewHash": "15ccf6c12f9755fade1ae9cec95947728798407c1b2b06480c1d1ab1b37ab42c",
+      "sourceHash": "4bd55535cc00eaa3d76a17d0709b90c7c6ac796376e568730df3751bb698f867",
+      "sourceTitle": "Ein eindringlicher Appell für Menschenwürde",
+      "topic": "Christmas Mass and human dignity",
+      "translationHash": "ef22baedf4695d6cd4f245c5616eed9a93ae3e7c9ab9107504f683527cf76a31",
+      "url": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html"
+    },
+    {
+      "answerIds": [
+        "6b62fecc882a80836bc6a698e799968b70b0df33156444fa8a6e7aaaf22d8c1b",
+        "4bb038efb2ef5d0874b9de11a8670a618e8cd77f60f26fed5f9f432719989d1d",
+        "44282671fc7e20874f4a9baa52ed6cdd225ba1c21bb92f699cc6d957ef48bd78",
+        "6356f55cee46507afa322d83eb9f791a925a78f22abfcd8f80f574e5fa631c77"
+      ],
+      "answers": [
+        "It was a Russian cruise missile.",
+        "It was a civilian research aircraft.",
+        "It was a lost weather balloon.",
+        "It was a Finnish drone."
+      ],
+      "correctAnswerId": "6b62fecc882a80836bc6a698e799968b70b0df33156444fa8a6e7aaaf22d8c1b",
+      "correctIndex": 0,
+      "event": "Finland shoots down Russian cruise missile",
+      "eventDate": "",
+      "explanation": "The report shows how quickly airspace incidents in northern Europe become sensitive from a security-policy perspective. Finland not initially classifying the incident as a targeted attack is crucial for the interpretation.",
+      "id": "news_65b6ab0a-cc57-4639-9057-2bc020f4b25e",
+      "locale": "en",
+      "published": "2026-12-25T19:09:04.745000+01:00",
+      "question": "What did the Finnish authorities say the shot-down flying object was after the incident in December 2026?",
+      "reviewHash": "c04afc582d7b5be8c059e20fe128a65630b07c7dc39a76dfa7ea9ed6a2e703e7",
+      "sourceHash": "23cb6fa456cdaea16de921f8965713a20946cfaf9ac3fc48a79a895633a285f4",
+      "sourceTitle": "\"Es handelt sich um einen russischen Marschflugkörper\"",
+      "topic": "Security in Northern Europe",
+      "translationHash": "fcf7a2a1368895408d9c436e8f680e3a15870dad616bbaf90e07195bd2a42e4e",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html"
+    },
+    {
+      "answerIds": [
+        "0ab4fee9ba30ffba4952f320c0f9c09102d85b94b161e5f2f13d94fb14aa1367",
+        "6edfc5ecd412eb22e1a583af0d698426c3a46b6f2cf03a6430c0cc1c0d0c46c4",
+        "23468ba7a62e6691c6a2581885a437dca7aa8f21e252dcac88aae7636f9f82f1",
+        "f4df40fcbd844badb351f066e8992f7977506f39e78d4f59452b4fe0dab37bb7"
+      ],
+      "answers": [
+        "A nationwide ban on all cultural institutions.",
+        "Open museums and exhibitions with special programmes.",
+        "Only sporting events with no museum openings.",
+        "Exclusively online guided tours without an audience on site."
+      ],
+      "correctAnswerId": "6edfc5ecd412eb22e1a583af0d698426c3a46b6f2cf03a6430c0cc1c0d0c46c4",
+      "correctIndex": 1,
+      "event": "Western Pomerania opens museums on the first day of Christmas",
+      "eventDate": "",
+      "explanation": "The report shows that museums and exhibitions can also offer cultural activities on public holidays. Such openings matter because they connect tourism, education and regional culture.",
+      "id": "news_1d7a50f6-699c-4bce-a1dd-868eab127e2a",
+      "locale": "en",
+      "published": "2026-12-25T06:00:01.573000+01:00",
+      "question": "What could visitors experience on the first day of Christmas 2026 in Western Pomerania, among other things?",
+      "reviewHash": "17a1be4cf57162d7df3a2061b8d9f9662f84f6a23a33ac19596498f4ab8b52ec",
+      "sourceHash": "281349cfd370eb63304d61673120300fd56abaf7629fc2dca29620f0dec2b19a",
+      "sourceTitle": "Vorpommern am ersten Weihnachtstag: Ausstellungen, Lesung und Tanz",
+      "topic": "Christmas openings of exhibitions",
+      "translationHash": "1499a73fc497d8a3e1073325e8e4a1f5818e02ac7547a8e556db5f49a922fd13",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/vorpommern-am-ersten-weihnachtstag-ausstellungen-lesung-und-tanz,mvregiogreifswald-6980.html"
+    },
+    {
+      "answerIds": [
+        "c68d1f76fa17abcc78127a70cabd803d2c5cf8b07e5c15758d2de1a19f100b26",
+        "58cd87b0b9d43ac24bb50f08e95826d1a1812891d7af27f886dd72ae6258f4c3",
+        "100ad5d87b869331c8d93eb34fb0f2f6da710fc8e45054e0ac9718e52c48e904",
+        "080e10d24fe3b3fe7c9312cd6cd082bd9956e92ef67bb6e8c0533004364c1efe"
+      ],
+      "answers": [
+        "Political diversity should largely be pushed back in Germany.",
+        "Democracy above all needs less debate and more silence.",
+        "Diversity is not a burden, but a strength of democracy.",
+        "Only economic growth can secure democracy in the long term."
+      ],
+      "correctAnswerId": "100ad5d87b869331c8d93eb34fb0f2f6da710fc8e45054e0ac9718e52c48e904",
+      "correctIndex": 2,
+      "event": "Christmas address by Federal President Steinmeier",
+      "eventDate": "",
+      "explanation": "In the address, Steinmeier explicitly highlighted diversity as a strength. He tied this to the message that democracy can withstand pressure and remains alive precisely through difference.",
+      "id": "news_6ec3151f-57d9-4170-a509-d73f15af3e8c",
+      "locale": "en",
+      "published": "2026-12-25T12:30:37.672000+01:00",
+      "question": "What did Federal President Frank-Walter Steinmeier emphasise in his Christmas address in December 2026 as a strength of democratic society?",
+      "reviewHash": "dcc42e5fcb869d67f8c8684a6a08f32af5ed7fe00c410962baa939afe72aa081",
+      "sourceHash": "296d81a4f449e66b9787a34a280bbc89cdebd4393d6ee0c253f7509abd85d0e7",
+      "sourceTitle": "\"Unsere Demokratie ist stärker, als manche glauben\"",
+      "topic": "Christmas address and democracy",
+      "translationHash": "5293107f370858e3817cc276f2ad8a96facc8ea884de13fd98fd8b8411e7dc30",
+      "url": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html"
+    },
+    {
+      "answerIds": [
+        "00c51be4148331464abac2ac4c71dae48c5f58c8ef49d5ca18b568b579d7eefb",
+        "3192b80d8c5de3048388afdb126defcc6726b43c667b80e5058fc24cb4011a5b",
+        "c369ca6594c4f966cffec8ca07d1ac186ae7ec813685fa499d95a8a0a39316c2",
+        "59955372f7f179e410c78a5b7fdad3637be7a9c17c1978a26074df73001c5379"
+      ],
+      "answers": [
+        "A stronger separation of religion and public life.",
+        "More competition between congregations and less solidarity.",
+        "A renunciation of any moral assessment of political questions.",
+        "More cohesion in society and less exclusion."
+      ],
+      "correctAnswerId": "59955372f7f179e410c78a5b7fdad3637be7a9c17c1978a26074df73001c5379",
+      "correctIndex": 3,
+      "event": "Christmas message from the churches",
+      "eventDate": "",
+      "explanation": "The churches linked their Christmas message with an appeal against exclusion and coarse language. The lesson is that Christmas was used here as an opportunity to stress social cohesion and human dignity.",
+      "id": "news_6938e66c-2f34-4ceb-9dbd-014b0dae8093",
+      "locale": "en",
+      "published": "2026-12-25T17:02:39+01:00",
+      "question": "What did the leaders of the Catholic and Protestant churches in Germany call for at Christmas 2026?",
+      "reviewHash": "3baaffca0a665b3184e74a67376b1203f32330e25ef4ee9ec9f9e596470e2f5b",
+      "sourceHash": "ee6cffe4ff479eaed4f537e15ae5f84e1a1ae35ad32f98d86d0d398c8a28cad5",
+      "sourceTitle": "Kirchen rufen zu mehr Mitgefühl auf",
+      "topic": "Church Christmas message and social cohesion",
+      "translationHash": "44a54d911097dd40f6969197c76b2c19e6524d88083253d2ecc44a661cbd53c1",
+      "url": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html"
+    },
+    {
+      "answerIds": [
+        "2e0e9c6f7373fa4544df6892ea5124b35425b9061e8e5cd400798cce098865e5",
+        "18cf2dc40d5f2686d140d38d341e67eee7f649f7602c4a3ad56af63baf2a5efe",
+        "46248c36852a797720b93f087382c2da63ccf500e75c56b8b087e3bb9e8278ca",
+        "63a00857abf3201e11fe562a812388657188b0e9a836a68880877916e0de8211"
+      ],
+      "answers": [
+        "Because there was a problem with the cooling system that protects equipment from overheating.",
+        "Because a solar panel had been completely lost.",
+        "Because a space meteorite had damaged the entire station.",
+        "Because new experiments were to be installed on the outer shell."
+      ],
+      "correctAnswerId": "2e0e9c6f7373fa4544df6892ea5124b35425b9061e8e5cd400798cce098865e5",
+      "correctIndex": 0,
+      "event": "Spacewalk at the ISS",
+      "eventDate": "",
+      "explanation": "The spacewalk was carried out to deal with a fault in the cooling system. Such systems are crucial because they protect the ISS’s sensitive electronics from overheating.",
+      "id": "news_9e822bb7-40ab-4085-ad9a-76efe06cb853",
+      "locale": "en",
+      "published": "2026-12-25T09:05:40.827000+01:00",
+      "question": "Why did astronauts have to leave the International Space Station for an unscheduled spacewalk on Christmas Eve 2026?",
+      "reviewHash": "46c79e7ec9d25cd95263eaf1fbbb52cbe9c6cab9995169128175552bac0334c6",
+      "sourceHash": "1daae4a8160062fa9e74b330be6964a8cd7960398b1b137b018c9dc554c018c4",
+      "sourceTitle": "Unerwarteter Außeneinsatz im Weltall",
+      "topic": "Repair on the International Space Station",
+      "translationHash": "05ca83ce959cd33d35131f46f926381ef32eb4699d6c1fca9968875b49be3cd3",
+      "url": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html"
+    },
+    {
+      "answerIds": [
+        "abcb2b779cf004c51f04de4a2933c6d1e8be8275bd788173d7bf6117f9471fab",
+        "b6c15f2609d4872702eb0ac65f2f5d01c936db4d7fdaa9b116245102d8248c6e",
+        "0c496208d68e185b843306ee030e1f4932731144fe5d0fd99afb9d8c6a8533bb",
+        "99b0eaa22f02271338d27c7afc385250ea7b4b020059adf2e29fd1598e6f7e94"
+      ],
+      "answers": [
+        "The ceasefire was fully binding and ruled out any alarm.",
+        "Despite a ceasefire, there were still air raid alerts and isolated attacks in several regions.",
+        "The fighting had spread across the entire front at the same time.",
+        "There were only diplomatic talks, but no security incidents at all."
+      ],
+      "correctAnswerId": "b6c15f2609d4872702eb0ac65f2f5d01c936db4d7fdaa9b116245102d8248c6e",
+      "correctIndex": 1,
       "event": "Christmas ceasefire in Ukraine",
       "eventDate": "",
-      "explanation": "The report shows that an announced ceasefire does not automatically create trust if there had been massive attacks shortly beforehand. Especially in a war, it is the actual implementation that determines whether a pause in fighting is felt as relief.",
-      "id": "news_4df70e67-9258-491f-a532-3fa8cc647707",
+      "explanation": "The news shows that even a limited ceasefire does not mean complete calm straight away. It makes clear why warning systems and international mediation remain important in such conflicts.",
+      "id": "news_ac7b1506-9c3f-4761-bcfc-5ccd5b06785f",
       "locale": "en",
-      "published": "2026-12-24T08:24:37.351000+01:00",
-      "question": "How is the situation in Ukraine described in the report of 24 December 2026 despite the agreed ceasefire?",
-      "reviewHash": "8b88c1fdd05305acf2f9de44ce61ee570ed1049f0b70849f40f122abdab178ba",
-      "sourceHash": "f807d563ccbc932d9ea220ff6fab355b1b0ca0bda52ded3f7697df151ad37b6d",
-      "sourceTitle": "Feuerpause ohne Bedeutung?",
-      "topic": "War and ceasefire",
-      "translationHash": "ed52b37c3ebeeef7b94344229b4b45ab6ebafe9a48988d62217018f1cad3d239",
-      "url": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html"
-    },
-    {
-      "answerIds": [
-        "053350cde8ac760148e0770f22d4accf6bf843aa5ee9151fff0ed2896dd54bed",
-        "77d08aacd977199191d1e53efaf256af81a9dc26f552d5e6aa2afb76e8fa4386",
-        "47b70b557e278f1b518ce21db13550abbdc6efe0fb758504f3e5242a0a0b769d",
-        "b0559727e240e0ae34812b90169a1ae5a37003843b124923cd69d31ce224bbd3"
-      ],
-      "answers": [
-        "It is meant to help older people combat loneliness with music, food and gifts.",
-        "It is a compulsory fundraising campaign for all hotel guests in the city.",
-        "It is aimed only at children from holiday camps and school residential centres.",
-        "It is a political reception for representatives of the district offices."
-      ],
-      "correctAnswerId": "053350cde8ac760148e0770f22d4accf6bf843aa5ee9151fff0ed2896dd54bed",
-      "correctIndex": 0,
-      "event": "Christmas meal against loneliness",
-      "eventDate": "",
-      "explanation": "The festive meal is a low-threshold offer for senior citizens who feel lonely or are under financial pressure. The report shows how social participation can be organised in a targeted way, especially on public holidays.",
-      "id": "news_08418997-8b6f-43d3-9656-0acdca6b626b",
-      "locale": "en",
-      "published": "2026-12-24T10:24:41.811000+01:00",
-      "question": "What is the purpose of the Christmas meal in Hamburg that was reported on in December 2026?",
-      "reviewHash": "e0f4c6e8866a0124624230f5160de89e2fe396b0dd843b0b133b84fd8246692c",
-      "sourceHash": "f8d327bf3815291d88754682257068d14b1076461738987f5644f60e871ea6b3",
-      "sourceTitle": "Gemeinsames Festmahl gegen die Einsamkeit",
-      "topic": "Social engagement",
-      "translationHash": "2fe8b881564682bdec53330ec2bbf8c678a423c9876a7aff3ee6c60511d7d5a7",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html"
-    },
-    {
-      "answerIds": [
-        "2c78d347e2c0aa2f090675225109924218414ed8c8ab09849ffe5fb05b5d1ad2",
-        "bad92e7beacf850d4ab8276d9cf84575c4f6638469a2b64ecbecf16cb65f3883",
-        "62c57af0123c71f192a41e95e025af2931ff7ed94c8df05113f88af3ed8f36a1",
-        "97d0148a9100877885c451e55b64eaaad353bf7282931a521d567b3e29209c7a"
-      ],
-      "answers": [
-        "Immediate new sanctions against all EU states.",
-        "An extension of the ceasefire beyond the planned two days.",
-        "The complete disarmament of the Ukrainian army.",
-        "The termination of all talks with Kyiv and Moscow."
-      ],
-      "correctAnswerId": "bad92e7beacf850d4ab8276d9cf84575c4f6638469a2b64ecbecf16cb65f3883",
-      "correctIndex": 1,
-      "event": "EU call for a longer ceasefire",
-      "eventDate": "",
-      "explanation": "Several EU heads of government, including Friedrich Merz, wanted to extend the short ceasefire to at least two weeks. This shows how ceasefires can also be used as a political signal for further negotiations.",
-      "id": "news_87cd463c-80b4-423f-8b23-13e94916cbdc",
-      "locale": "en",
-      "published": "2026-12-24T14:02:08.635000+01:00",
-      "question": "What are several EU heads of state and government pressing for during the Christmas period of 2026 in connection with Ukraine and Russia?",
-      "reviewHash": "3ee9761f9bae75571beee711d0fd6c5ae9f712b6dda31df20f4aa031f0313cf4",
-      "sourceHash": "eaa8e88b4a14caf71fd0b3c1bf901055dbb193dfd14287bb2efdb16586fa5905",
-      "sourceTitle": "EU-Staatschefs fordern Verlängerung der Waffenruhe",
-      "topic": "Ukraine war",
-      "translationHash": "1e55a2feb66062280523c5f4b89b19775c40455043442c633ecea44b0a27849c",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"
-    },
-    {
-      "answerIds": [
-        "224c4deef1f5b25ba6c80d8f6480762d346bb8cdc5d267182d23a6b282ece80a",
-        "d6fba75b1694442672427b1f7378e97259e33b25659e73c80d0132f0feee4ff0",
-        "9dd958f6a5ec20b370f137dab14038d459fc73769ae675cbc213103dc15c2c4d",
-        "72412019433c9f92d94272c174f5eced28e5f66ce4c7674b275ac5302a9c836c"
-      ],
-      "answers": [
-        "It collapsed completely immediately and was officially ended.",
-        "It was jointly extended by both sides for an indefinite period.",
-        "So far it appears to be holding largely, although both sides are reporting violations.",
-        "It applied only at the front in eastern Ukraine, but nowhere else."
-      ],
-      "correctAnswerId": "9dd958f6a5ec20b370f137dab14038d459fc73769ae675cbc213103dc15c2c4d",
-      "correctIndex": 2,
-      "event": "Ceasefire between Russia and Ukraine",
-      "eventDate": "",
-      "explanation": "According to the report, the fighting is largely sticking to the agreed pause, even though there are individual violations. This makes it clear how fragile even time-limited ceasefires remain in war.",
-      "id": "news_75360d84-a7d1-4cf4-8502-4713549454f5",
-      "locale": "en",
-      "published": "2026-12-24T17:31:03.210000+01:00",
-      "question": "How is the two-day ceasefire between Russia and Ukraine in December 2026 being described so far?",
-      "reviewHash": "9974fa1b35b891fd99d3dbae07c8574319ccf1442f9818a543f209fee344b6bb",
-      "sourceHash": "a234e8b6ff6e4464a06b2450efa62ebe43667c9ed69f3f7543d27c9f0027f539",
-      "sourceTitle": "Waffenruhe scheint weitgehend zu halten",
-      "topic": "Ukraine war",
-      "translationHash": "268804b47558e8b34afb1b4ad638a6f602db666527e73a679013206a9e584adb",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
-    },
-    {
-      "answerIds": [
-        "5060edc1d526e599ffcb1efeae94eea86f004ca9c2dce7713c28c4401a1c86d9",
-        "7badcb455d856b35a1ec39fb92495291613c4f3204b6554b44f687e2023aa739",
-        "f48683bdbe0f88f57d51efdd6663cdf037ba48f760202b33508b0fb0e5393629",
-        "78dfd870d4d70ee9041c18efa58f938cb39b3291fd9f2923bd5a2005fdba7152"
-      ],
-      "answers": [
-        "A pit fire after an explosion.",
-        "A strike by the mine workers.",
-        "A precautionary evacuation due to a gas alarm.",
-        "Flash floods after heavy rainfall."
-      ],
-      "correctAnswerId": "78dfd870d4d70ee9041c18efa58f938cb39b3291fd9f2923bd5a2005fdba7152",
-      "correctIndex": 3,
-      "event": "Rescue of miners in Bolivia",
-      "eventDate": "",
-      "explanation": "The mine was flooded by rivers bursting their banks and by flash floods. The case shows how extreme weather directly affects vital infrastructure and rescue operations.",
-      "id": "news_6c2ba4b2-cec6-4813-bac1-b12f6043d5fa",
-      "locale": "en",
-      "published": "2026-12-24T09:03:46.295000+01:00",
-      "question": "What trapped the miners in a gold mine in Bolivia in December 2026?",
-      "reviewHash": "77c84ea68d72eae0d9cfc9ed2e88e908fdf54b7c449a675b20d37c9ad32621d0",
-      "sourceHash": "6762d1015b96b1c8da8df49beebdf1c38d2ff96244e0dc4e28e411712eb49e88",
-      "sourceTitle": "Mindestens 25 Bergleute aus Goldmine gerettet",
-      "topic": "Extreme weather and rescue operation",
-      "translationHash": "8c6ed2a52706a32ce92e9cc999a233d32013c12c64a9ecf4affcd6e1dc534268",
-      "url": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html"
-    },
-    {
-      "answerIds": [
-        "22213c79119ea8968895358059bffd9a5910585d7f33af0c0c12f8bd293d3661",
-        "362db93681d39992c0ef1458b143e81c5765fb7cc630d24ddde5916d48c4a84e",
-        "8c559ab76f4580926286e9c88920149aaf7558d0a90896f6a255f04760daea89",
-        "fb4f90ec178dc1fcadb754761a3739aaf867636c74b605e79a551d55a4ee3929"
-      ],
-      "answers": [
-        "A growing risk of cholera because latrines were damaged and wells were contaminated.",
-        "A months-long drought with water rationing across the whole city.",
-        "A widespread power cut caused by a volcanic eruption.",
-        "A landslide that completely destroyed the city’s harbour."
-      ],
-      "correctAnswerId": "22213c79119ea8968895358059bffd9a5910585d7f33af0c0c12f8bd293d3661",
-      "correctIndex": 0,
-      "event": "Flooding in Kinshasa",
-      "eventDate": "",
-      "explanation": "The authorities warned of cholera because sewage and drinking-water infrastructure had been damaged. This makes it clear why flooding not only destroys directly, but also creates health risks.",
-      "id": "news_af606eee-d3c9-4733-bbf0-fe81d3b6d3ed",
-      "locale": "en",
-      "published": "2026-12-24T21:11:33.495000+01:00",
-      "question": "Which consequence of the severe weather in Kinshasa was highlighted particularly in December 2026?",
-      "reviewHash": "104882d3e2466ed02dff34422a3e98deae37bb82ecf7eaef61622088e0bc0df7",
-      "sourceHash": "ed15975f9707d2da8c79cea17feb27a7e8996f0ff6a27a1b7b83a825a4eb03fa",
-      "sourceTitle": "Viele Tote nach schweren Regenfällen in Kinshasa",
-      "topic": "Consequences of severe weather in Africa",
-      "translationHash": "111ddd9ec4e84d11b847b393e46dc667a6a20b886a1d019f592e90bade3c3361",
-      "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html"
+      "published": "2026-12-25T07:40:54.869000+01:00",
+      "question": "What does the report on Ukraine from 25 December 2026 most accurately describe?",
+      "reviewHash": "4dbcfd39dc792af25bea98f1da18ae504296b6eab07ff9b1ac8a201ab89efde2",
+      "sourceHash": "30ca0cf618913f3d9e5b6bf46d9662a063c693145ba7d67efdbe2875b37e6c78",
+      "sourceTitle": "Waffenruhe weiterhin größtenteils intakt",
+      "topic": "Limited ceasefire and air raid alert",
+      "translationHash": "04d508b7c46c0d14283ed19ed6b0af478cdd0efa9230aae50d74754b6a0e52de",
+      "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html"
     }
   ],
   "locale": "en",
-  "sourceRelease": "b0fc51811989414a78e5844300af101bc8e79c8b5347ea619e873fdd99b3c89f",
-  "validFrom": "2026-12-25T00:00:00+01:00",
-  "validUntil": "2026-12-26T00:00:00+01:00"
+  "sourceRelease": "7dd4bfea6ad9bbf9c5fdc7867c6bbab43781abb9a6d58212143b6cc8073c4992",
+  "validFrom": "2026-12-26T00:00:00+01:00",
+  "validUntil": "2026-12-27T00:00:00+01:00"
 }

@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "answerIds": [
+        "09a0b71af1927bc3cbf2d31b42a373a3946d2eb6ff833539f33d062fd9463735",
+        "f89f4c94d4c41046a63482b862fd0b51f25af2037fdca432031719f9cbbde3fb",
+        "bce5e055a21dbf4da281f5501ff2e0cf3d9f9336d353edb48eda1cf8dd67efd1",
+        "c5cfbcfdc4cb6e27f09d869eacb9b1b90247a161ff464db75d15c4fac6058853"
+      ],
+      "answers": [
+        "Il veut signer une loi qui restreint l’exportation des puces d’IA.",
+        "Il veut signer une loi qui interdit l’importation des smartphones.",
+        "Il veut signer une loi qui libéralise le commerce des terres rares.",
+        "Il veut signer une loi qui met fin à l’utilisation de l’IA dans les écoles."
+      ],
+      "correctAnswerId": "09a0b71af1927bc3cbf2d31b42a373a3946d2eb6ff833539f33d062fd9463735",
+      "correctIndex": 0,
+      "event": "Les États-Unis prévoient des contrôles à l’exportation pour les puces d’IA",
+      "eventDate": "",
+      "explanation": "La dépêche montre à quel point les décisions politiques sur les puces d’IA peuvent influencer les chaînes d’approvisionnement internationales et les relations entre les États-Unis et la Chine. Les contrôles à l’exportation sur les semi-conducteurs sont donc aussi pertinents sur le plan économique et sécuritaire.",
+      "id": "news_1b7f45f2-2fd0-4376-96f5-d6bfecb44cc3",
+      "locale": "fr",
+      "published": "2026-12-25T08:40:55.747000+01:00",
+      "question": "Qu’a annoncé le président américain Trump fin décembre 2026, bien qu’il ait lui-même mis en garde contre des conséquences négatives ?",
+      "reviewHash": "28ff5739090b117a468d18ac732d6598abea738bfbaa22b5df45207f417877e7",
+      "sourceHash": "fc3ab43b06b00ff46c64d214e03ef2fc3b8d98fd58683da82ea3853697b02262",
+      "sourceTitle": "Trump will Exportkontrollen für KI-Chips zustimmen",
+      "topic": "Politique des semi-conducteurs et intelligence artificielle",
+      "translationHash": "89c4306b39f931d6d7142bdca4fe9c9a89a0e9e5f1410d45cc1709c51a30ceae",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html"
+    },
+    {
+      "answerIds": [
+        "13f7f68a2c954322af348766086520d39d0031a95788d4c25946da88544e2fc1",
+        "744e25ac62814d69a14255e22a873fa1ee4e01e906cb56899cfbdc0b5c750cb6",
+        "c431359167ac9276713b8765b924d960507e1b25c434909b97d4382825a78c21",
+        "6dc0c83159e9fce460b4c4842c8f54b9f6b864ecdd33bf0391e2ea341d747e5f"
+      ],
+      "answers": [
+        "Une nouvelle station de métro et une gare routière.",
+        "Un nouveau local associatif et une pataugeoire d’apprentissage.",
+        "Un stade de football et une patinoire.",
+        "Une halle de natation et une halle de tennis au centre-ville."
+      ],
+      "correctAnswerId": "744e25ac62814d69a14255e22a873fa1ee4e01e906cb56899cfbdc0b5c750cb6",
+      "correctIndex": 1,
+      "event": "La Fédération soutient de nouveaux équipements sportifs à Farmsen-Berne",
+      "eventDate": "",
+      "explanation": "L’aide doit à la fois renforcer les associations et faciliter l’apprentissage de la natation pour les enfants. De tels projets sont importants pour les quartiers, parce qu’ils relient sport, éducation et intégration.",
+      "id": "news_412fd426-651d-432f-89ea-7adb3b5b8218",
+      "locale": "fr",
+      "published": "2026-12-25T10:12:56.927000+01:00",
+      "question": "Que finance la Fédération, selon la dépêche de Hambourg-Farmsen-Berne, par des subventions pour l’année à venir ?",
+      "reviewHash": "caa721253901e85d91cb1af2846fa7d8a0c1e9477f597d03a69b38330b46d12f",
+      "sourceHash": "bf25ca852690e6e7a9abce0574c4059f4c782565d1be08c06dd662976b840938",
+      "sourceTitle": "Farmsen-Berne: Bund fördert zwei neue Sportstätten",
+      "topic": "Infrastructure sportive communale",
+      "translationHash": "abbcc606575ebec5874a732f52d1649af2bda9c957dc42fa65a85e4199bc28ac",
+      "url": "https://www.ndr.de/nachrichten/hamburg/farmsen-berne-bund-foerdert-zwei-neue-sportstaetten,sportplatz-124.html"
+    },
+    {
+      "answerIds": [
+        "e4f2ea02a1e4b63609bc812f429777e175590a10edef1f7f9b82b4adf215999f",
+        "7adc4f6cd1cb87453baa65d2b60d5b29ab4e24221f581e43477108c19e7c5796",
+        "b8574f6e7b1421e613577cf89ce2831e44ad5641cab496f2f19962e320c5e716",
+        "21c2d6b5bc9e1e4d08df6a5d7de36f459ee7934d2f98c42868aa198cc7a115a6"
+      ],
+      "answers": [
+        "Sur une expansion plus rapide de l’IA sans aucune régulation.",
+        "Sur de nouvelles baisses d’impôts pour les entreprises britanniques.",
+        "Sur l’humanité et ce qui relie les gens malgré les changements technologiques.",
+        "Sur l’abolition des allocutions de Noël traditionnelles."
+      ],
+      "correctAnswerId": "b8574f6e7b1421e613577cf89ce2831e44ad5641cab496f2f19962e320c5e716",
+      "correctIndex": 2,
+      "event": "Charles parle d’IA dans son allocution de Noël",
+      "eventDate": "",
+      "explanation": "Charles a lié son allocution à des questions d’aliénation, de nature et de changement technologique. C’est pertinent, car l’IA n’est pas seulement un sujet technique, mais soulève aussi des questions sociales et éthiques.",
+      "id": "news_4385476e-6c6e-4804-a40a-4c1b21b2d444",
+      "locale": "fr",
+      "published": "2026-12-25T19:41:30.327000+01:00",
+      "question": "Sur quoi le roi Charles III a-t-il mis un accent particulier dans son allocution de Noël en décembre 2026 ?",
+      "reviewHash": "17e60794faf19cf9c57d880caac6740365b49ea11a8940c00622908df03d6570",
+      "sourceHash": "8705cd3bcb814f73fddf45ef278873a4d58379e07f8cc11a1a10a6b47731d86b",
+      "sourceTitle": "Das Verbindende nicht aus den Augen verlieren",
+      "topic": "Monarchie britannique et débat sur l’IA",
+      "translationHash": "4065d6ef41fd0b60d9368d3b8cb4498f64e6ac19d7d2c51e9c9ea8665621f342",
+      "url": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html"
+    },
+    {
+      "answerIds": [
+        "3f75092f8fb6b03cd9afdf0e3da6ecc34289d15b043ae5e55696d571bec0a5ec",
+        "460224ca193b5f9f80075edc67de1ee39d26d26ecb85cdbcafda77c2bbac5b77",
+        "6a3d37cf9fcbd7a78205cafb9c192525a439e505b53cf2db0cce827dc89de132",
+        "c4216aed5c9b5d382f315abe72ebbb03cfe1149793a1ede0932d487fed0b713f"
+      ],
+      "answers": [
+        "L’Église doit se tenir à l’écart de toutes les questions techniques.",
+        "L’efficacité doit passer avant tout besoin humain.",
+        "Les guerres feraient partie inévitable du progrès.",
+        "La dignité inviolable de l’être humain doit rester la référence."
+      ],
+      "correctAnswerId": "c4216aed5c9b5d382f315abe72ebbb03cfe1149793a1ede0932d487fed0b713f",
+      "correctIndex": 3,
+      "event": "Le pape Léon XIV met en garde contre la déshumanisation par l’IA",
+      "eventDate": "",
+      "explanation": "Le pape a lié la guerre, la pauvreté et le débat sur l’intelligence artificielle à la question de la dignité humaine. Ce qu’il faut retenir, c’est que le progrès technique n’est pas automatiquement une bonne mesure de l’action humaine.",
+      "id": "news_4728faee-b9e5-4cf6-aa98-7b8f014e5b1b",
+      "locale": "fr",
+      "published": "2026-12-25T12:45:40.283000+01:00",
+      "question": "Quel message le pape Léon XIV a-t-il placé au centre de sa messe de Noël 2026 ?",
+      "reviewHash": "5aa828ca9cdd496d58734bb38ff9e6646a1dd91ea6d4085ebb644a2a2aa79b89",
+      "sourceHash": "4bd55535cc00eaa3d76a17d0709b90c7c6ac796376e568730df3751bb698f867",
+      "sourceTitle": "Ein eindringlicher Appell für Menschenwürde",
+      "topic": "Messe de Noël et dignité humaine",
+      "translationHash": "8ea40ad23431a3c815640254d63538735d0854daef690b20fe714065f7dbaacb",
+      "url": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html"
+    },
+    {
+      "answerIds": [
+        "6b62fecc882a80836bc6a698e799968b70b0df33156444fa8a6e7aaaf22d8c1b",
+        "4bb038efb2ef5d0874b9de11a8670a618e8cd77f60f26fed5f9f432719989d1d",
+        "44282671fc7e20874f4a9baa52ed6cdd225ba1c21bb92f699cc6d957ef48bd78",
+        "6356f55cee46507afa322d83eb9f791a925a78f22abfcd8f80f574e5fa631c77"
+      ],
+      "answers": [
+        "Il s’agissait d’un missile de croisière russe.",
+        "Il s’agissait d’un avion de recherche civil.",
+        "Il s’agissait d’une sonde météorologique perdue.",
+        "Il s’agissait d’un drone finlandais."
+      ],
+      "correctAnswerId": "6b62fecc882a80836bc6a698e799968b70b0df33156444fa8a6e7aaaf22d8c1b",
+      "correctIndex": 0,
+      "event": "La Finlande abat un missile de croisière russe",
+      "eventDate": "",
+      "explanation": "La dépêche montre à quelle vitesse des incidents aériens deviennent sensibles sur le plan sécuritaire en Europe du Nord. Le fait que la Finlande n’ait pas d’abord considéré l’affaire comme une attaque ciblée est décisif pour l’interprétation.",
+      "id": "news_65b6ab0a-cc57-4639-9057-2bc020f4b25e",
+      "locale": "fr",
+      "published": "2026-12-25T19:09:04.745000+01:00",
+      "question": "Que les autorités finlandaises ont-elles indiqué à propos de l’objet volant abattu après l’incident de décembre 2026 ?",
+      "reviewHash": "f009f0ab48ddbc0b26c65cac4d6e58559a640aba60430f5d7a330d347b5cb16f",
+      "sourceHash": "23cb6fa456cdaea16de921f8965713a20946cfaf9ac3fc48a79a895633a285f4",
+      "sourceTitle": "\"Es handelt sich um einen russischen Marschflugkörper\"",
+      "topic": "Sécurité en Europe du Nord",
+      "translationHash": "799f3a97aa8845f4569d8b2bffa6ef787cc41cd6f2989d166b5377deb39c769e",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html"
+    },
+    {
+      "answerIds": [
+        "0ab4fee9ba30ffba4952f320c0f9c09102d85b94b161e5f2f13d94fb14aa1367",
+        "6edfc5ecd412eb22e1a583af0d698426c3a46b6f2cf03a6430c0cc1c0d0c46c4",
+        "23468ba7a62e6691c6a2581885a437dca7aa8f21e252dcac88aae7636f9f82f1",
+        "f4df40fcbd844badb351f066e8992f7977506f39e78d4f59452b4fe0dab37bb7"
+      ],
+      "answers": [
+        "Une interdiction à l’échelle du Land de toutes les institutions culturelles.",
+        "Des musées et des expositions ouverts avec des programmes spéciaux.",
+        "Uniquement des événements sportifs, sans ouverture de musées.",
+        "Exclusivement des visites en ligne, sans public sur place."
+      ],
+      "correctAnswerId": "6edfc5ecd412eb22e1a583af0d698426c3a46b6f2cf03a6430c0cc1c0d0c46c4",
+      "correctIndex": 1,
+      "event": "La Poméranie occidentale ouvre ses musées le premier jour de Noël",
+      "eventDate": "",
+      "explanation": "La dépêche montre que les musées et les expositions peuvent aussi proposer des offres culturelles pendant les jours fériés. De telles ouvertures sont importantes, car elles relient tourisme, éducation et culture régionale.",
+      "id": "news_1d7a50f6-699c-4bce-a1dd-868eab127e2a",
+      "locale": "fr",
+      "published": "2026-12-25T06:00:01.573000+01:00",
+      "question": "Que les visiteuses et visiteurs ont-ils pu notamment découvrir le premier jour de Noël 2026 en Poméranie occidentale ?",
+      "reviewHash": "779ba9a0cdf6c792672c1437b693335d8325dc5605357b9bf5e24d6d020096cd",
+      "sourceHash": "281349cfd370eb63304d61673120300fd56abaf7629fc2dca29620f0dec2b19a",
+      "sourceTitle": "Vorpommern am ersten Weihnachtstag: Ausstellungen, Lesung und Tanz",
+      "topic": "Ouvertures de Noël des expositions",
+      "translationHash": "b00ecb8f286869a89d42b24f277cc561599c667ec6d667d579eec06d1c69a115",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/vorpommern-am-ersten-weihnachtstag-ausstellungen-lesung-und-tanz,mvregiogreifswald-6980.html"
+    },
+    {
+      "answerIds": [
+        "c68d1f76fa17abcc78127a70cabd803d2c5cf8b07e5c15758d2de1a19f100b26",
+        "58cd87b0b9d43ac24bb50f08e95826d1a1812891d7af27f886dd72ae6258f4c3",
+        "100ad5d87b869331c8d93eb34fb0f2f6da710fc8e45054e0ac9718e52c48e904",
+        "080e10d24fe3b3fe7c9312cd6cd082bd9956e92ef67bb6e8c0533004364c1efe"
+      ],
+      "answers": [
+        "La diversité politique devrait être largement réduite en Allemagne.",
+        "La démocratie a surtout besoin de moins de débats et de plus de silence.",
+        "La diversité n’est pas un fardeau, mais une force de la démocratie.",
+        "Seule la croissance économique peut garantir durablement la démocratie."
+      ],
+      "correctAnswerId": "100ad5d87b869331c8d93eb34fb0f2f6da710fc8e45054e0ac9718e52c48e904",
+      "correctIndex": 2,
+      "event": "Allocution de Noël du président fédéral Steinmeier",
+      "eventDate": "",
+      "explanation": "Dans son allocution, Steinmeier a expressément présenté la diversité comme une force. Il a associé à cela le message que la démocratie peut supporter des tensions et qu’elle reste vivante précisément grâce à la diversité.",
+      "id": "news_6ec3151f-57d9-4170-a509-d73f15af3e8c",
+      "locale": "fr",
+      "published": "2026-12-25T12:30:37.672000+01:00",
+      "question": "Qu’est-ce que le président fédéral Frank-Walter Steinmeier a souligné dans son allocution de Noël de décembre 2026 comme force de la société démocratique ?",
+      "reviewHash": "54d55a65819f8d714bb0e914a88c60fa8518d4d0c2e89eeaf474aa313486bd81",
+      "sourceHash": "296d81a4f449e66b9787a34a280bbc89cdebd4393d6ee0c253f7509abd85d0e7",
+      "sourceTitle": "\"Unsere Demokratie ist stärker, als manche glauben\"",
+      "topic": "Allocution de Noël et démocratie",
+      "translationHash": "78a6cc4dc4e08ced6d0cad803f7f591bc35b6c01dd6d0a260b3414ec1a12ea8c",
+      "url": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html"
+    },
+    {
+      "answerIds": [
+        "00c51be4148331464abac2ac4c71dae48c5f58c8ef49d5ca18b568b579d7eefb",
+        "3192b80d8c5de3048388afdb126defcc6726b43c667b80e5058fc24cb4011a5b",
+        "c369ca6594c4f966cffec8ca07d1ac186ae7ec813685fa499d95a8a0a39316c2",
+        "59955372f7f179e410c78a5b7fdad3637be7a9c17c1978a26074df73001c5379"
+      ],
+      "answers": [
+        "À une séparation plus forte entre religion et vie publique.",
+        "À plus de concurrence entre les communautés et à moins de solidarité.",
+        "À renoncer à toute mise en contexte morale des questions politiques.",
+        "À plus de cohésion dans la société et moins d’exclusion."
+      ],
+      "correctAnswerId": "59955372f7f179e410c78a5b7fdad3637be7a9c17c1978a26074df73001c5379",
+      "correctIndex": 3,
+      "event": "Message de Noël des Églises",
+      "eventDate": "",
+      "explanation": "Les Églises ont lié leur message de Noël à un appel contre l’exclusion et la brutalité du langage. Ce qu’il faut retenir, c’est que Noël a ici servi d’occasion pour mettre en avant la cohésion sociale et la dignité humaine.",
+      "id": "news_6938e66c-2f34-4ceb-9dbd-014b0dae8093",
+      "locale": "fr",
+      "published": "2026-12-25T17:02:39+01:00",
+      "question": "À quoi les responsables des Églises catholique et évangélique en Allemagne ont-ils appelé à Noël 2026 ?",
+      "reviewHash": "992f124799993f4a62c9c4276fad7022f20aec53fbb43da2e53951ed1a6af39d",
+      "sourceHash": "ee6cffe4ff479eaed4f537e15ae5f84e1a1ae35ad32f98d86d0d398c8a28cad5",
+      "sourceTitle": "Kirchen rufen zu mehr Mitgefühl auf",
+      "topic": "Message de Noël des Églises et cohésion sociale",
+      "translationHash": "538cc491539b86c1ed4b3a222a82c1e8de63c2d7c9dacab713ea2fed9cecacc1",
+      "url": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html"
+    },
+    {
+      "answerIds": [
+        "2e0e9c6f7373fa4544df6892ea5124b35425b9061e8e5cd400798cce098865e5",
+        "18cf2dc40d5f2686d140d38d341e67eee7f649f7602c4a3ad56af63baf2a5efe",
+        "46248c36852a797720b93f087382c2da63ccf500e75c56b8b087e3bb9e8278ca",
+        "63a00857abf3201e11fe562a812388657188b0e9a836a68880877916e0de8211"
+      ],
+      "answers": [
+        "Parce qu’il y avait un problème avec le système de refroidissement qui protège les appareils contre la surchauffe.",
+        "Parce qu’un panneau solaire avait été entièrement perdu.",
+        "Parce qu’une météorite spatiale avait endommagé toute la station.",
+        "Parce que de nouvelles expériences devaient être installées sur la coque extérieure."
+      ],
+      "correctAnswerId": "2e0e9c6f7373fa4544df6892ea5124b35425b9061e8e5cd400798cce098865e5",
+      "correctIndex": 0,
+      "event": "Sortie extravéhiculaire à l’ISS",
+      "eventDate": "",
+      "explanation": "La sortie extravéhiculaire devait servir à traiter une panne du système de refroidissement. De tels systèmes sont essentiels, car ils protègent l’électronique sensible de l’ISS contre la surchauffe.",
+      "id": "news_9e822bb7-40ab-4085-ad9a-76efe06cb853",
+      "locale": "fr",
+      "published": "2026-12-25T09:05:40.827000+01:00",
+      "question": "Pourquoi des astronautes ont-ils dû partir pour une sortie extravéhiculaire non prévue à la Station spatiale internationale le soir de la veille de Noël 2026 ?",
+      "reviewHash": "587c34dc3d07252e49617dc7082adce72e56f054b237a9632895bdad28c7ec41",
+      "sourceHash": "1daae4a8160062fa9e74b330be6964a8cd7960398b1b137b018c9dc554c018c4",
+      "sourceTitle": "Unerwarteter Außeneinsatz im Weltall",
+      "topic": "Réparation à la Station spatiale internationale",
+      "translationHash": "c763735f74443f64f02efdbce8a0c179ced7c9b91afa91ed42c2df5d5cf8ffbc",
+      "url": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html"
+    },
+    {
+      "answerIds": [
+        "abcb2b779cf004c51f04de4a2933c6d1e8be8275bd788173d7bf6117f9471fab",
+        "b6c15f2609d4872702eb0ac65f2f5d01c936db4d7fdaa9b116245102d8248c6e",
+        "0c496208d68e185b843306ee030e1f4932731144fe5d0fd99afb9d8c6a8533bb",
+        "99b0eaa22f02271338d27c7afc385250ea7b4b020059adf2e29fd1598e6f7e94"
+      ],
+      "answers": [
+        "Le cessez-le-feu était pleinement contraignant et excluait toute alerte.",
+        "Malgré un cessez-le-feu, des alertes aériennes et des attaques isolées ont continué dans plusieurs régions.",
+        "Les combats s’étaient étendus simultanément à tout le front.",
+        "Il n’y avait que des discussions diplomatiques, mais aucun incident de sécurité."
+      ],
+      "correctAnswerId": "b6c15f2609d4872702eb0ac65f2f5d01c936db4d7fdaa9b116245102d8248c6e",
+      "correctIndex": 1,
+      "event": "Cessez-le-feu de Noël en Ukraine",
+      "eventDate": "",
+      "explanation": "La nouvelle montre qu’un cessez-le-feu limité ne signifie pas immédiatement un calme total. Elle permet de comprendre pourquoi les systèmes d’alerte et la médiation internationale restent importants dans de tels conflits.",
+      "id": "news_ac7b1506-9c3f-4761-bcfc-5ccd5b06785f",
+      "locale": "fr",
+      "published": "2026-12-25T07:40:54.869000+01:00",
+      "question": "Que décrit le plus justement la dépêche sur l’Ukraine du 25 décembre 2026 ?",
+      "reviewHash": "c5ae60495b073cbb532ec6431b1c30465ceba5fc971ba8951c408fdadee30547",
+      "sourceHash": "30ca0cf618913f3d9e5b6bf46d9662a063c693145ba7d67efdbe2875b37e6c78",
+      "sourceTitle": "Waffenruhe weiterhin größtenteils intakt",
+      "topic": "Cessez-le-feu limité et alerte aérienne",
+      "translationHash": "d2f3fdfc29ab29284c8ba5431310d4dc8ec183a6b2af6e5c3302d0e9e00732f9",
+      "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html"
+    }
+  ],
+  "locale": "fr",
+  "sourceRelease": "7dd4bfea6ad9bbf9c5fdc7867c6bbab43781abb9a6d58212143b6cc8073c4992",
+  "validFrom": "2026-12-26T00:00:00+01:00",
+  "validUntil": "2026-12-27T00:00:00+01:00"
+}
