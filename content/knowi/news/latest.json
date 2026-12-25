@@ -1,187 +1,187 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "items": [
     {
       "answers": [
-        "Ein neues Kernkraftwerk zur Stromversorgung des Hamburger Hafens.",
-        "Ein Observatorium für die Beobachtung ferner Galaxien im Infrarotbereich.",
-        "Eine Fabrik für die Serienproduktion von Quantencomputern.",
-        "Die weltweit stärkste Röntgenstrahlenanlage für Grundlagenforschung und Materialstudien."
-      ],
-      "correctIndex": 3,
-      "event": "DESY plant PETRA 4",
-      "eventDate": "",
-      "explanation": "DESY will mit PETRA 4 eine besonders leistungsfähige Röntgenquelle bauen, um in Materialforschung und anderen Experimenten international konkurrenzfähig zu bleiben. Solche Anlagen liefern extrem präzise Messdaten und sind deshalb für moderne Forschung wichtig.",
-      "id": "news_2116090a-ca6d-49ba-8923-877542206807",
-      "published": "2026-12-24T14:16:20.170000+01:00",
-      "question": "Was soll am Forschungszentrum DESY in Hamburg im Dezember 2026 mit dem Projekt „PETRA 4“ entstehen?",
-      "sourceTitle": "Forschungszentrum DESY plant weltweit stärkste Röntgenlichtquelle ",
-      "topic": "Forschungseinrichtung",
-      "url": "https://www.ndr.de/nachrichten/hamburg/forschungszentrum-desy-plant-weltweit-staerkste-roentgenlichtquelle,desy-108.html"
-    },
-    {
-      "answers": [
-        "Weil die Brillen wegen Kamera und Mikrofon die Privatsphäre von Menschen verletzen können.",
-        "Weil die Brillen technisch nicht mit europäischen Mobilfunknetzen kompatibel sind.",
-        "Weil Meta damit keine Musik mehr in den Niederlanden anbieten darf.",
-        "Weil die Brillen ausschließlich an Minderjährige verkauft wurden."
+        "Er will ein Gesetz unterzeichnen, das den Export von KI-Chips einschränkt.",
+        "Er will ein Gesetz unterzeichnen, das den Import von Smartphones verbietet.",
+        "Er will ein Gesetz unterzeichnen, das den Handel mit seltenen Erden freigibt.",
+        "Er will ein Gesetz unterzeichnen, das die Nutzung von KI in Schulen beendet."
       ],
       "correctIndex": 0,
-      "event": "Meta-Brillen in den Niederlanden verboten",
+      "event": "US plant Exportkontrollen für KI-Chips",
       "eventDate": "",
-      "explanation": "Das Gericht sah in den Kamerabrillen ein Risiko für die Privatsphäre, weil Aufnahmen unbemerkt entstehen können und auch für KI-Training genutzt werden sollten. Der Fall zeigt, wie Datenschutzrecht auf neue Wearables reagiert.",
-      "id": "news_503f8725-f267-4c59-961e-9b46f33f4762",
-      "published": "2026-12-24T15:16:26.264000+01:00",
-      "question": "Warum hat ein Gericht in Amsterdam im Dezember 2026 den Verkauf von Meta-Smart-Glasses in den Niederlanden verboten?",
-      "sourceTitle": "Gericht verbietet Meta-Brillen in den Niederlanden",
-      "topic": "Datenschutz und KI",
-      "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html"
+      "explanation": "Die Meldung zeigt, wie stark politische Entscheidungen über KI-Chips internationale Lieferketten und das Verhältnis zwischen den USA und China beeinflussen können. Exportkontrollen bei Halbleitern sind deshalb auch wirtschafts- und sicherheitspolitisch relevant.",
+      "id": "news_1b7f45f2-2fd0-4376-96f5-d6bfecb44cc3",
+      "published": "2026-12-25T08:40:55.747000+01:00",
+      "question": "Was kündigte US-Präsident Trump Ende Dezember 2026 an, obwohl er selbst vor negativen Folgen gewarnt hatte?",
+      "sourceTitle": "Trump will Exportkontrollen für KI-Chips zustimmen",
+      "topic": "Halbleiter-Politik und Künstliche Intelligenz",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html"
     },
     {
       "answers": [
-        "Ein staatliches Verbot von Weihnachtsfilmen ersetzte die Fernsehübertragung.",
-        "Ein aufwendig produzierter neuer Weihnachtsfilm läuft im Hauptprogramm und erreicht regelmäßig Millionenpublikum.",
-        "Ein Wettbewerb für Amateurfilme bestimmt jedes Jahr den Feiertags-Sender.",
-        "Ein internationales Fußballturnier läuft traditionell an Heiligabend im Abendprogramm."
+        "Eine neue U-Bahn-Station und einen Busbahnhof.",
+        "Ein neues Vereinsheim und ein Lehrschwimmbecken.",
+        "Ein Fußballstadion und eine Eissporthalle.",
+        "Eine Schwimm- und eine Tennishalle im Zentrum."
       ],
       "correctIndex": 1,
-      "event": "Tschechiens Weihnachtsfilm-Tradition",
+      "event": "Bund fördert neue Sportstätten in Farmsen-Berne",
       "eventDate": "",
-      "explanation": "In Tschechien ist der neue Weihnachtsfilm ein festes Medienereignis mit großer Reichweite. Die Meldung zeigt, wie solche Produktionen kulturelle Rituale prägen und über Jahrzehnte Publikum binden.",
-      "id": "news_6a924fdd-850b-4d6f-aa59-442bb1b5bad3",
-      "published": "2026-12-24T08:31:18.461000+01:00",
-      "question": "Was ist laut der Meldung im Dezember 2026 in Tschechien an Heiligabend besonders typisch?",
-      "sourceTitle": "Mehr als \"Drei Haselnüsse für Aschenbrödel\"",
-      "topic": "Fernseh- und Filmkultur",
-      "url": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html"
+      "explanation": "Die Förderung soll zugleich Vereine stärken und Kindern das Schwimmenlernen erleichtern. Solche Projekte sind für Stadtteile wichtig, weil sie Sport, Bildung und Integration verbinden.",
+      "id": "news_412fd426-651d-432f-89ea-7adb3b5b8218",
+      "published": "2026-12-25T10:12:56.927000+01:00",
+      "question": "Was finanziert der Bund nach der Meldung aus Hamburg-Farmsen-Berne für das kommende Jahr mit Zuschüssen mit?",
+      "sourceTitle": "Farmsen-Berne: Bund fördert zwei neue Sportstätten",
+      "topic": "Kommunale Sportinfrastruktur",
+      "url": "https://www.ndr.de/nachrichten/hamburg/farmsen-berne-bund-foerdert-zwei-neue-sportstaetten,sportplatz-124.html"
     },
     {
       "answers": [
-        "Weil Hopfen in Deutschland gesetzlich nur noch in Gewächshäusern angebaut werden darf.",
-        "Weil Bier künftig ausschließlich ohne Hopfen gebraut werden soll.",
-        "Weil der Klimawandel den Hopfenanbau belastet und sich das auf Ernten und Produktion auswirkt.",
-        "Weil die Brauereien auf importierte Zitrusfrüchte als Ersatz setzen müssen."
+        "Auf eine schnellere Ausweitung der KI ohne jede Regulierung.",
+        "Auf neue Steuersenkungen für britische Unternehmen.",
+        "Auf Menschlichkeit und das Verbindende trotz technischer Veränderungen.",
+        "Auf die Abschaffung traditioneller Weihnachtsansprachen."
       ],
       "correctIndex": 2,
-      "event": "Hopfen unter Klimadruck",
+      "event": "Charles spricht in Weihnachtsansprache über KI",
       "eventDate": "",
-      "explanation": "Hopfen reagiert empfindlich auf steigende Temperaturen, deshalb suchen Züchter nach robusteren Sorten. Die Entwicklung ist wichtig, weil sie direkt beeinflusst, wie stabil Rohstoffversorgung und Bierproduktion bleiben.",
-      "id": "news_5d9b1bac-c325-4594-81bd-86c6bb1ad43b",
-      "published": "2026-12-24T15:46:07.251000+01:00",
-      "question": "Warum setzt die Braubranche laut der Meldung von Dezember 2026 stärker auf hitzeresistente Hopfenzüchtungen?",
-      "sourceTitle": "Schmeckt das Bier bald anders?",
-      "topic": "Landwirtschaft und Klimawandel",
-      "url": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html"
+      "explanation": "Charles verknüpfte die Ansprache mit Fragen nach Entfremdung, Natur und technologischem Wandel. Das ist relevant, weil KI nicht nur als Technikthema gilt, sondern auch soziale und ethische Fragen aufwirft.",
+      "id": "news_4385476e-6c6e-4804-a40a-4c1b21b2d444",
+      "published": "2026-12-25T19:41:30.327000+01:00",
+      "question": "Worauf legte König Charles III. in seiner Weihnachtsansprache im Dezember 2026 besonderen Wert?",
+      "sourceTitle": "Das Verbindende nicht aus den Augen verlieren",
+      "topic": "Britische Monarchie und KI-Debatte",
+      "url": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html"
     },
     {
       "answers": [
-        "Die Ukraine feiert eine vollständige Normalisierung ohne weitere Folgen des Krieges.",
-        "Russland und die Ukraine haben sofort mit einem dauerhaften Friedensvertrag begonnen.",
-        "Alle Städte des Landes waren schon vor Weihnachten wieder komplett mit Strom und Heizung versorgt.",
-        "Die Feuerpause wirkt für viele Menschen kaum glaubwürdig, weil zuvor schwere Angriffe große Schäden angerichtet haben."
+        "Die Kirche soll sich aus allen Technikfragen heraushalten.",
+        "Effizienz soll über jedes menschliche Bedürfnis gestellt werden.",
+        "Kriege seien ein unvermeidlicher Teil des Fortschritts.",
+        "Die unantastbare Würde des Menschen soll Maßstab bleiben."
       ],
       "correctIndex": 3,
-      "event": "Weihnachts-Waffenruhe in der Ukraine",
+      "event": "Papst Leo XIV. warnt vor Entmenschlichung durch KI",
       "eventDate": "",
-      "explanation": "Die Meldung zeigt, dass eine angekündigte Waffenruhe nicht automatisch Vertrauen schafft, wenn vorher noch massive Angriffe stattfanden. Gerade in einem Krieg entscheidet die tatsächliche Umsetzung darüber, ob eine Feuerpause als Entlastung wahrgenommen wird.",
-      "id": "news_4df70e67-9258-491f-a532-3fa8cc647707",
-      "published": "2026-12-24T08:24:37.351000+01:00",
-      "question": "Wie wird in der Meldung vom 24. Dezember 2026 die Lage in der Ukraine trotz vereinbarter Waffenruhe beschrieben?",
-      "sourceTitle": "Feuerpause ohne Bedeutung?",
-      "topic": "Krieg und Feuerpause",
-      "url": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html"
+      "explanation": "Der Papst verband Krieg, Armut und die Debatte um Künstliche Intelligenz mit der Frage nach Menschenwürde. Der Lernmoment ist, dass technischer Fortschritt nicht automatisch ein guter Maßstab für menschliches Handeln ist.",
+      "id": "news_4728faee-b9e5-4cf6-aa98-7b8f014e5b1b",
+      "published": "2026-12-25T12:45:40.283000+01:00",
+      "question": "Welche Botschaft stellte Papst Leo XIV. in seiner Weihnachtsmesse 2026 in den Mittelpunkt?",
+      "sourceTitle": "Ein eindringlicher Appell für Menschenwürde",
+      "topic": "Weihnachtsmesse und Menschenwürde",
+      "url": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html"
     },
     {
       "answers": [
-        "Es soll älteren Menschen mit Musik, Essen und Geschenken gegen Einsamkeit helfen.",
-        "Es ist eine verpflichtende Spendenaktion für alle Hotelgäste der Stadt.",
-        "Es richtet sich nur an Kinder aus Ferienlagern und Schullandheimen.",
-        "Es ist ein politischer Empfang für Vertreterinnen und Vertreter der Bezirksämter."
+        "Es handelte sich um einen russischen Marschflugkörper.",
+        "Es handelte sich um ein ziviles Forschungsflugzeug.",
+        "Es handelte sich um eine verlorene Wettersonde.",
+        "Es handelte sich um eine finnische Drohne."
       ],
       "correctIndex": 0,
-      "event": "Weihnachtsessen gegen Einsamkeit",
+      "event": "Finnland schießt russischen Marschflugkörper ab",
       "eventDate": "",
-      "explanation": "Das Festmahl ist ein niedrigschwelliges Angebot für Seniorinnen und Senioren, die sich allein fühlen oder finanziell belastet sind. Die Meldung macht sichtbar, wie soziale Teilhabe gerade an Feiertagen gezielt organisiert werden kann.",
-      "id": "news_08418997-8b6f-43d3-9656-0acdca6b626b",
-      "published": "2026-12-24T10:24:41.811000+01:00",
-      "question": "Wozu dient das Weihnachtsessen in Hamburg, über das im Dezember 2026 berichtet wurde?",
-      "sourceTitle": "Gemeinsames Festmahl gegen die Einsamkeit",
-      "topic": "Soziales Engagement",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html"
+      "explanation": "Die Meldung zeigt, wie schnell Luftraumvorfälle in Nordeuropa sicherheitspolitisch heikel werden. Dass Finnland den Vorgang zunächst nicht als gezielten Angriff wertete, ist für die Einordnung entscheidend.",
+      "id": "news_65b6ab0a-cc57-4639-9057-2bc020f4b25e",
+      "published": "2026-12-25T19:09:04.745000+01:00",
+      "question": "Was teilten die finnischen Behörden nach dem Vorfall im Dezember 2026 als abgeschossenes Flugobjekt mit?",
+      "sourceTitle": "\"Es handelt sich um einen russischen Marschflugkörper\"",
+      "topic": "Sicherheit in Nordeuropa",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html"
     },
     {
       "answers": [
-        "Auf sofortige neue Sanktionen gegen alle EU-Staaten.",
-        "Auf eine Verlängerung der Waffenruhe über die geplanten zwei Tage hinaus.",
-        "Auf eine vollständige Entwaffnung der ukrainischen Armee.",
-        "Auf den Abbruch aller Gespräche mit Kiew und Moskau."
+        "Ein landesweites Verbot aller kulturellen Einrichtungen.",
+        "Geöffnete Museen und Ausstellungen mit speziellen Programmen.",
+        "Nur Sportveranstaltungen ohne Museumsöffnungen.",
+        "Ausschließlich Online-Führungen ohne Publikum vor Ort."
       ],
       "correctIndex": 1,
-      "event": "EU-Forderung nach längerer Waffenruhe",
+      "event": "Vorpommern öffnet Museen am ersten Weihnachtstag",
       "eventDate": "",
-      "explanation": "Mehrere EU-Regierungschefs, darunter Friedrich Merz, wollten die kurze Feuerpause auf mindestens zwei Wochen ausdehnen. Das zeigt, wie Waffenruhen auch als politisches Signal für weitere Verhandlungen genutzt werden können.",
-      "id": "news_87cd463c-80b4-423f-8b23-13e94916cbdc",
-      "published": "2026-12-24T14:02:08.635000+01:00",
-      "question": "Worauf drängen mehrere EU-Staats- und Regierungschefs in der Weihnachtszeit 2026 im Zusammenhang mit der Ukraine und Russland?",
-      "sourceTitle": "EU-Staatschefs fordern Verlängerung der Waffenruhe",
-      "topic": "Ukraine-Krieg",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"
+      "explanation": "Die Meldung zeigt, dass Museen und Ausstellungen auch an Feiertagen kulturelle Angebote machen können. Solche Öffnungen sind relevant, weil sie Tourismus, Bildung und regionale Kultur miteinander verbinden.",
+      "id": "news_1d7a50f6-699c-4bce-a1dd-868eab127e2a",
+      "published": "2026-12-25T06:00:01.573000+01:00",
+      "question": "Was konnten Besucherinnen und Besucher am ersten Weihnachtstag 2026 in Vorpommern unter anderem erleben?",
+      "sourceTitle": "Vorpommern am ersten Weihnachtstag: Ausstellungen, Lesung und Tanz",
+      "topic": "Weihnachtsöffnungen von Ausstellungen",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/vorpommern-am-ersten-weihnachtstag-ausstellungen-lesung-und-tanz,mvregiogreifswald-6980.html"
     },
     {
       "answers": [
-        "Sie ist sofort komplett zusammengebrochen und wurde offiziell beendet.",
-        "Sie wurde von beiden Seiten gemeinsam auf unbestimmte Zeit verlängert.",
-        "Sie scheint bislang weitgehend zu halten, obwohl beide Seiten Verstöße melden.",
-        "Sie galt nur an der Front in der Ostukraine, sonst aber nicht."
+        "Politische Vielfalt müsse in Deutschland weitgehend zurückgedrängt werden.",
+        "Die Demokratie brauche vor allem weniger Debatten und mehr Schweigen.",
+        "Vielfalt sei keine Last, sondern eine Stärke der Demokratie.",
+        "Nur wirtschaftliches Wachstum könne die Demokratie dauerhaft sichern."
       ],
       "correctIndex": 2,
-      "event": "Waffenruhe zwischen Russland und der Ukraine",
+      "event": "Weihnachtsansprache von Bundespräsident Steinmeier",
       "eventDate": "",
-      "explanation": "Laut Bericht halten sich die Kämpfe überwiegend an die vereinbarte Pause, auch wenn es einzelne Verstöße gibt. Das macht deutlich, wie fragil selbst zeitlich begrenzte Waffenruhen im Krieg bleiben.",
-      "id": "news_75360d84-a7d1-4cf4-8502-4713549454f5",
-      "published": "2026-12-24T17:31:03.210000+01:00",
-      "question": "Wie wird die zweitägige Waffenruhe zwischen Russland und der Ukraine im Dezember 2026 bislang beschrieben?",
-      "sourceTitle": "Waffenruhe scheint weitgehend zu halten",
-      "topic": "Ukraine-Krieg",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
+      "explanation": "Steinmeier stellte in der Ansprache Vielfalt ausdrücklich als Stärke heraus. Er knüpfte daran die Botschaft, dass Demokratie Belastungen aushalten kann und gerade durch Verschiedenheit lebendig bleibt.",
+      "id": "news_6ec3151f-57d9-4170-a509-d73f15af3e8c",
+      "published": "2026-12-25T12:30:37.672000+01:00",
+      "question": "Was betonte Bundespräsident Frank-Walter Steinmeier in seiner Weihnachtsansprache vom Dezember 2026 als Stärke der demokratischen Gesellschaft?",
+      "sourceTitle": "\"Unsere Demokratie ist stärker, als manche glauben\"",
+      "topic": "Weihnachtsansprache und Demokratie",
+      "url": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html"
     },
     {
       "answers": [
-        "Durch einen Grubenbrand nach einer Explosion.",
-        "Durch einen Streik der Minenarbeiter.",
-        "Durch eine vorsorgliche Evakuierung wegen Gasalarm.",
-        "Durch Sturzfluten nach heftigen Regenfällen."
+        "Zu einer stärkeren Trennung von Religion und öffentlichem Leben.",
+        "Zu mehr Wettbewerb zwischen den Gemeinden und weniger Solidarität.",
+        "Zu einem Verzicht auf jede moralische Einordnung politischer Fragen.",
+        "Zu mehr Zusammenhalt in der Gesellschaft und weniger Ausgrenzung."
       ],
       "correctIndex": 3,
-      "event": "Rettung von Bergleuten in Bolivien",
+      "event": "Weihnachtsbotschaft der Kirchen",
       "eventDate": "",
-      "explanation": "Die Mine wurde durch über die Ufer getretene Flüsse und Sturzfluten überflutet. Der Fall zeigt, wie Extremwetter direkt lebenswichtige Infrastruktur und Rettungseinsätze beeinflusst.",
-      "id": "news_6c2ba4b2-cec6-4813-bac1-b12f6043d5fa",
-      "published": "2026-12-24T09:03:46.295000+01:00",
-      "question": "Wodurch wurden die Bergleute in einer Goldmine in Bolivien im Dezember 2026 eingeschlossen?",
-      "sourceTitle": "Mindestens 25 Bergleute aus Goldmine gerettet",
-      "topic": "Extremwetter und Rettungseinsatz",
-      "url": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html"
+      "explanation": "Die Kirchen verbanden ihre Weihnachtsbotschaft mit einem Appell gegen Ausgrenzung und sprachliche Verrohung. Der Lernmoment ist: Weihnachten wurde hier als Anlass genutzt, um gesellschaftlichen Zusammenhalt und Menschenwürde zu betonen.",
+      "id": "news_6938e66c-2f34-4ceb-9dbd-014b0dae8093",
+      "published": "2026-12-25T17:02:39+01:00",
+      "question": "Wozu riefen die Spitzen der katholischen und evangelischen Kirche in Deutschland an Weihnachten 2026 auf?",
+      "sourceTitle": "Kirchen rufen zu mehr Mitgefühl auf",
+      "topic": "Kirchliche Weihnachtsbotschaft und gesellschaftlicher Zusammenhalt",
+      "url": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html"
     },
     {
       "answers": [
-        "Eine wachsende Cholera-Gefahr wegen beschädigter Latrinen und verunreinigter Brunnen.",
-        "Eine monatelange Dürre mit Wasserrationierung in der ganzen Stadt.",
-        "Ein großflächiger Stromausfall durch einen Vulkanausbruch.",
-        "Ein Erdrutsch, der den Hafen der Stadt vollständig zerstörte."
+        "Weil es ein Problem mit dem Kühlsystem gab, das Geräte vor Überhitzung schützt.",
+        "Weil ein Solarpanel vollständig verloren gegangen war.",
+        "Weil ein Weltraummeteorit die gesamte Station beschädigt hatte.",
+        "Weil neue Experimente auf der Außenhülle installiert werden sollten."
       ],
       "correctIndex": 0,
-      "event": "Überschwemmungen in Kinshasa",
+      "event": "Außeneinsatz an der ISS",
       "eventDate": "",
-      "explanation": "Die Behörden warnten vor Cholera, weil Abwasser- und Trinkwasserinfrastruktur beschädigt wurden. So wird verständlich, warum Überschwemmungen nicht nur direkt zerstören, sondern auch Gesundheitsrisiken nach sich ziehen.",
-      "id": "news_af606eee-d3c9-4733-bbf0-fe81d3b6d3ed",
-      "published": "2026-12-24T21:11:33.495000+01:00",
-      "question": "Welche Folge der Unwetter in Kinshasa wurde im Dezember 2026 besonders hervorgehoben?",
-      "sourceTitle": "Viele Tote nach schweren Regenfällen in Kinshasa",
-      "topic": "Unwetterfolgen in Afrika",
-      "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html"
+      "explanation": "Der Außeneinsatz diente dazu, eine Störung am Kühlsystem zu bearbeiten. Solche Systeme sind zentral, weil sie die empfindliche Elektronik der ISS vor Überhitzung schützen.",
+      "id": "news_9e822bb7-40ab-4085-ad9a-76efe06cb853",
+      "published": "2026-12-25T09:05:40.827000+01:00",
+      "question": "Warum mussten Astronauten an Heiligabend 2026 an der Internationalen Raumstation zu einem außerplanmäßigen Außeneinsatz aufbrechen?",
+      "sourceTitle": "Unerwarteter Außeneinsatz im Weltall",
+      "topic": "Reparatur an der Internationalen Raumstation",
+      "url": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html"
+    },
+    {
+      "answers": [
+        "Die Waffenruhe war vollständig bindend und schloss jeden Alarm aus.",
+        "Trotz einer Waffenruhe kam es in mehreren Regionen weiterhin zu Luftalarm und einzelnen Angriffen.",
+        "Die Kampfhandlungen hatten sich auf die gesamte Front gleichzeitig ausgeweitet.",
+        "Es gab ausschließlich diplomatische Gespräche, aber keinerlei Sicherheitsvorfälle."
+      ],
+      "correctIndex": 1,
+      "event": "Weihnachtswaffenruhe in der Ukraine",
+      "eventDate": "",
+      "explanation": "Die Nachricht zeigt, dass selbst eine begrenzte Waffenruhe nicht sofort vollständige Ruhe bedeutet. Sie macht verständlich, warum Warnsysteme und internationale Vermittlung in solchen Konflikten weiterhin wichtig bleiben.",
+      "id": "news_ac7b1506-9c3f-4761-bcfc-5ccd5b06785f",
+      "published": "2026-12-25T07:40:54.869000+01:00",
+      "question": "Was beschreibt die Meldung zur Ukraine vom 25. Dezember 2026 am treffendsten?",
+      "sourceTitle": "Waffenruhe weiterhin größtenteils intakt",
+      "topic": "Begrenzte Waffenruhe und Luftalarm",
+      "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html"
     }
   ],
-  "validFrom": "2026-12-25T00:00:00+01:00",
-  "validUntil": "2026-12-26T00:00:00+01:00"
+  "validFrom": "2026-12-26T00:00:00+01:00",
+  "validUntil": "2026-12-27T00:00:00+01:00"
 }

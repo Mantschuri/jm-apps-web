@@ -134,6 +134,33 @@
       "subtopic": "religion_mythology",
       "topic": "Religion und Krieg",
       "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html"
+    },
+    {
+      "answers": [
+        "Auf Menschlichkeit und das Verbindende",
+        "Auf schnellere KI ohne Regeln",
+        "Auf neue Steuersenkungen",
+        "Auf das Ende der Weihnachtsansprachen"
+      ],
+      "aspect": "main_message",
+      "canonicalId": "knowi_news_ed08b0f3_4e6a_51f5_ae02_56513f7ec15f",
+      "category": "culture",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-26",
+      "event": "Charles spricht in Weihnachtsansprache über KI",
+      "eventDate": "",
+      "explanation": "Im Text betont Charles, dass man 'das Verbindende' nicht aus den Augen verlieren solle und spricht über Menschlichkeit trotz technischer Veränderungen.",
+      "family": "cultural_customs",
+      "id": "news_ed08b0f3-4e6a-51f5-ae02-56513f7ec15f",
+      "newsOrigin": "news_4385476e-6c6e-4804-a40a-4c1b21b2d444",
+      "published": "2026-12-25T19:41:30.327000+01:00",
+      "question": "Worauf legte Charles III. in seiner Weihnachtsansprache besonderen Wert?",
+      "sourceTitle": "Das Verbindende nicht aus den Augen verlieren",
+      "subject": "christmas_speech",
+      "subtopic": "everyday_culture",
+      "topic": "Britische Monarchie und KI-Debatte",
+      "url": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html"
     }
   ]
 }

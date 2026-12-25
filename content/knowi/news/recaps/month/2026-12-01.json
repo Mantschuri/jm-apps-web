@@ -1,6 +1,6 @@
 {
-  "available": 240,
-  "editions": 24,
+  "available": 250,
+  "editions": 25,
   "items": [
     {
       "answers": [
@@ -80,6 +80,25 @@
     },
     {
       "answers": [
+        "Auf eine schnellere Ausweitung der KI ohne jede Regulierung.",
+        "Auf neue Steuersenkungen für britische Unternehmen.",
+        "Auf Menschlichkeit und das Verbindende trotz technischer Veränderungen.",
+        "Auf die Abschaffung traditioneller Weihnachtsansprachen."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-26",
+      "event": "Charles spricht in Weihnachtsansprache über KI",
+      "eventDate": "",
+      "explanation": "Charles verknüpfte die Ansprache mit Fragen nach Entfremdung, Natur und technologischem Wandel. Das ist relevant, weil KI nicht nur als Technikthema gilt, sondern auch soziale und ethische Fragen aufwirft.",
+      "id": "news_4385476e-6c6e-4804-a40a-4c1b21b2d444",
+      "published": "2026-12-25T19:41:30.327000+01:00",
+      "question": "Worauf legte König Charles III. in seiner Weihnachtsansprache im Dezember 2026 besonderen Wert?",
+      "sourceTitle": "Das Verbindende nicht aus den Augen verlieren",
+      "topic": "Britische Monarchie und KI-Debatte",
+      "url": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html"
+    },
+    {
+      "answers": [
         "Für die Entwicklung der deutschen Fernsehkrimis in den 1980er-Jahren.",
         "Für prägende Schlagerproduktionen und Kompositionen wie „Ein bisschen Frieden“.",
         "Für seine Arbeit als Bundestagsabgeordneter und Kulturminister.",
@@ -118,44 +137,6 @@
     },
     {
       "answers": [
-        "Es war das Kleid ihrer Krönung als Prinzessin von Wales.",
-        "Sie trug es bei ihrer Hochzeit mit Prinz Charles.",
-        "Es war ein Sportoutfit, das sie bei einem Wohltätigkeitslauf trug.",
-        "Diana trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand."
-      ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-10",
-      "event": "Diana-Kleid erzielt Rekordpreis",
-      "eventDate": "",
-      "explanation": "Das sogenannte „Rachekleid“ wurde berühmt, weil Diana es trug, nachdem Charles' Untreue öffentlich geworden war. Der Fall zeigt, wie Mode zu einem politischen und medialen Symbol werden kann.",
-      "id": "news_a6e436cb-c632-41ac-b7fa-e9efd24f246e",
-      "published": "2026-12-09T18:51:57.283000+01:00",
-      "question": "Im Dezember 2026 wurde ein berühmtes Kleid von Prinzessin Diana versteigert. Wodurch wurde dieses Kleid vor allem bekannt?",
-      "sourceTitle": "7,2 Millionen für Kleid von Prinzessin Diana",
-      "topic": "Prinzessin Diana",
-      "url": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html"
-    },
-    {
-      "answers": [
-        "Kakaobäume werden durch wärmere Temperaturen grundsätzlich ertragreicher und widerstandsfähiger.",
-        "Kakaobäume in Plantagen sind nur begrenzt an den Klimawandel anpassbar und werden dadurch anfälliger für Krankheiten.",
-        "Der Klimawandel verbessert vor allem in Plantagen die genetische Vielfalt der Kakaopflanzen.",
-        "Die Schokoladenproduktion ist unabhängig von Wetterveränderungen, weil Kakao überall gleich wächst."
-      ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-22",
-      "event": "Kakaostudie aus Göttingen",
-      "eventDate": "",
-      "explanation": "Die Studie ordnet ein, warum Kakaoanbau in Plantagen unter veränderten Wetterbedingungen besonders verwundbar ist. Relevant ist das, weil die Anpassungsfähigkeit von Nutzpflanzen über Ernten, Preise und die Versorgung mit Schokolade mitentscheidet.",
-      "id": "news_7b5ae63a-6a7f-4ca5-9292-a8922ed70693",
-      "published": "2026-12-21T14:40:25.669000+01:00",
-      "question": "Was zeigte die internationale Studie der Universität Göttingen vom Dezember 2026 zur Zukunft der Schokoladenproduktion?",
-      "sourceTitle": "Studie aus Göttingen: Klimawandel gefährdet Schokoladenproduktion",
-      "topic": "Klimawandel und Landwirtschaft",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/studie-aus-goettingen-klimawandel-gefaehrdet-schokoladenproduktion,aktuellbraunschweig-4610.html"
-    },
-    {
-      "answers": [
         "Zum ersten Mal übernimmt dort eine Minderheitsregierung ohne Parlament und ohne Wahlen die Amtsgeschäfte.",
         "Zum ersten Mal wird ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft ist.",
         "Zum ersten Mal wird ein Bundesland direkt vom Bundestag verwaltet, weil die Landesregierung aufgehoben wurde.",
@@ -175,25 +156,44 @@
     },
     {
       "answers": [
-        "Er wurde nach einem Notausstieg vor der Küste Omans geborgen.",
-        "Er landete sicher auf einer US-Basis in Katar.",
-        "Er wurde von iranischen Rettungskräften in eine Klinik gebracht.",
-        "Er sprang mit dem Fallschirm an Land und wurde dort festgenommen."
+        "Staatsausgaben automatisch zu verdoppeln.",
+        "Den Wechsel von Bargeld zu Kryptowährungen zu erzwingen.",
+        "Alle Sparguthaben unmittelbar zu entwerten.",
+        "Die Inflation zu bremsen und die Preisentwicklung zu stabilisieren."
       ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-06",
-      "event": "Absturz eines US-F-16 bei Hormus",
+      "correctIndex": 3,
+      "editionDate": "2026-12-17",
+      "event": "EZB vor weiterer Zinserhöhung",
       "eventDate": "",
-      "explanation": "Der Fall zeigt, wie schnell militärische Zwischenfälle in einer ohnehin angespannten Region internationale Aufmerksamkeit erzeugen. Zugleich macht er deutlich, dass die Ursache zunächst unklar blieb und deshalb eine Untersuchung eingeleitet wurde.",
-      "id": "news_8ce8ec7b-00cd-4725-b091-9a3f67219e6f",
-      "published": "2026-12-05T16:57:47.184000+01:00",
-      "question": "Anfang Dezember 2026 stürzte über der Straße von Hormus ein US-Kampfflugzeug ab. Wie wurde der Pilot nach Angaben des US-Zentralkommandos gerettet?",
-      "sourceTitle": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
-      "topic": "Militärischer Zwischenfall",
-      "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"
+      "explanation": "Höhere Zinsen machen Kredite teurer und dämpfen so oft Konsum und Investitionen. Das soll den Preisanstieg verlangsamen und die Inflation näher an das Ziel der Notenbank bringen.",
+      "id": "news_4f039c12-a0e1-45b7-9c4c-4e213e6c792f",
+      "published": "2026-12-16T14:04:58.131000+01:00",
+      "question": "Für den 17. Dezember 2026 erwarteten Marktteilnehmer eine weitere Zinserhöhung der EZB. Was ist das Hauptziel solcher Zinserhöhungen bei hoher Inflation?",
+      "sourceTitle": "EZB vor weiterer Zinserhöhung",
+      "topic": "Geldpolitik",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"
+    },
+    {
+      "answers": [
+        "Er reiste zunächst nach Madrid.",
+        "Er reiste zunächst nach Barcelona.",
+        "Er reiste zunächst nach Valencia.",
+        "Er reiste zunächst nach Sevilla."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-13",
+      "event": "Puigdemont-Rückkehr",
+      "eventDate": "",
+      "explanation": "Puigdemont war nach dem katalanischen Unabhängigkeitskonflikt lange im Exil in Belgien. Seine Rückkehr nach Barcelona war politisch relevant, weil sie die Frage nach seiner rechtlichen und symbolischen Rolle in Katalonien neu aufwarf.",
+      "id": "news_9829e752-b44c-422c-b439-6855a952dc2e",
+      "published": "2026-12-12T11:31:56.324000+01:00",
+      "question": "Im Dezember 2026 kehrte Carles Puigdemont nach Jahren im Exil nach Spanien zurück. In welche Stadt reiste er bei seiner Rückkehr zunächst?",
+      "sourceTitle": "Puigdemont zurück in Spanien",
+      "topic": "Spanien und Katalonien",
+      "url": "https://www.tagesschau.de/ausland/europa/puigdemont-rueckkehr-barcelona-100.html"
     }
   ],
   "period": "month",
   "start": "2026-12-01",
-  "through": "2026-12-25"
+  "through": "2026-12-26"
 }

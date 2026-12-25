@@ -1,6 +1,6 @@
 {
-  "available": 50,
-  "editions": 5,
+  "available": 60,
+  "editions": 6,
   "items": [
     {
       "answers": [
@@ -61,6 +61,25 @@
     },
     {
       "answers": [
+        "Auf eine schnellere Ausweitung der KI ohne jede Regulierung.",
+        "Auf neue Steuersenkungen für britische Unternehmen.",
+        "Auf Menschlichkeit und das Verbindende trotz technischer Veränderungen.",
+        "Auf die Abschaffung traditioneller Weihnachtsansprachen."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-26",
+      "event": "Charles spricht in Weihnachtsansprache über KI",
+      "eventDate": "",
+      "explanation": "Charles verknüpfte die Ansprache mit Fragen nach Entfremdung, Natur und technologischem Wandel. Das ist relevant, weil KI nicht nur als Technikthema gilt, sondern auch soziale und ethische Fragen aufwirft.",
+      "id": "news_4385476e-6c6e-4804-a40a-4c1b21b2d444",
+      "published": "2026-12-25T19:41:30.327000+01:00",
+      "question": "Worauf legte König Charles III. in seiner Weihnachtsansprache im Dezember 2026 besonderen Wert?",
+      "sourceTitle": "Das Verbindende nicht aus den Augen verlieren",
+      "topic": "Britische Monarchie und KI-Debatte",
+      "url": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html"
+    },
+    {
+      "answers": [
         "Er kündigte an, die Arbeitsgruppe noch vor Jahresende einzusetzen.",
         "Er forderte, das Thema allein den Landesparlamenten zu überlassen.",
         "Er verwies die Entscheidung an den Europäischen Gerichtshof.",
@@ -80,22 +99,41 @@
     },
     {
       "answers": [
-        "Die Kulturförderung wird vollständig gestrichen, um den Haushalt auszugleichen.",
-        "Das Geld fließt nur noch in die Landesmuseen, nicht mehr in die freie Szene.",
-        "Es gibt jährlich bis zu 20 Millionen Euro mehr für Kultur, unter anderem für freie Szene und Clubkultur.",
-        "Die Kulturmittel bleiben unverändert, obwohl vorher Kürzungen angekündigt waren."
+        "Ein Vulkanausbruch setzte eine ganze Küstenregion unter Asche und Lava.",
+        "Eine Lawine aus Schlamm und Geröll erfasste auf einer Straße in den Anden mehrere Fahrzeuge und riss sie in einen Fluss.",
+        "Ein Hurrikan zerstörte Hafenanlagen an der Pazifikküste.",
+        "Eine Dürre ließ Flüsse austrocknen und machte die Wasserversorgung unmöglich."
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "editionDate": "2026-12-24",
-      "event": "Sächsischer Doppelhaushalt 2027/28 für Kultur",
+      "event": "El-Niño-Folgen in Peru",
       "eventDate": "",
-      "explanation": "Nach den angekündigten Kürzungen bringt der Haushalt nun mehr Planungssicherheit für Kulturschaffende. Relevant ist das, weil Kulturförderung oft von mehrjährigen Budgets und verlässlichen Zusagen abhängt.",
-      "id": "news_8ead92ed-7bce-4dd7-802b-36baf36201ed",
-      "published": "2026-12-23T07:40:15.031000+01:00",
-      "question": "Was ändert sich mit dem sächsischen Doppelhaushalt 2027/28 für die Kulturförderung?",
-      "sourceTitle": "Erst Kürzungen, jetzt Millionenförderung: Sachsens Kulturakteure atmen auf",
-      "topic": "Kulturförderung",
-      "url": "https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/news-finanzen-kultur-foerderung-haushalt,haushalt-sachsen-kultur-kultur-news-100.html"
+      "explanation": "Die Meldung zeigt, wie El Niño über Starkregen und Erdrutsche unmittelbar Leben gefährden kann. In Peru war laut Bericht eine Schlammlawine die direkte Ursache, nicht ein anderer Extremwettereinfluss.",
+      "id": "news_1c70cd28-8722-47c4-bcd6-53f9bcde03ef",
+      "published": "2026-12-23T21:53:25.293000+01:00",
+      "question": "Im Dezember 2026 berichtete die Meldung über schwere El-Niño-Folgen in Peru. Was war dort nach Angaben der Behörden die unmittelbare Ursache der Katastrophe?",
+      "sourceTitle": "Südamerika kämpft mit Auswirkungen von El Niño",
+      "topic": "Klimaextreme",
+      "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html"
+    },
+    {
+      "answers": [
+        "Eine neue U-Bahn-Station und einen Busbahnhof.",
+        "Ein neues Vereinsheim und ein Lehrschwimmbecken.",
+        "Ein Fußballstadion und eine Eissporthalle.",
+        "Eine Schwimm- und eine Tennishalle im Zentrum."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-26",
+      "event": "Bund fördert neue Sportstätten in Farmsen-Berne",
+      "eventDate": "",
+      "explanation": "Die Förderung soll zugleich Vereine stärken und Kindern das Schwimmenlernen erleichtern. Solche Projekte sind für Stadtteile wichtig, weil sie Sport, Bildung und Integration verbinden.",
+      "id": "news_412fd426-651d-432f-89ea-7adb3b5b8218",
+      "published": "2026-12-25T10:12:56.927000+01:00",
+      "question": "Was finanziert der Bund nach der Meldung aus Hamburg-Farmsen-Berne für das kommende Jahr mit Zuschüssen mit?",
+      "sourceTitle": "Farmsen-Berne: Bund fördert zwei neue Sportstätten",
+      "topic": "Kommunale Sportinfrastruktur",
+      "url": "https://www.ndr.de/nachrichten/hamburg/farmsen-berne-bund-foerdert-zwei-neue-sportstaetten,sportplatz-124.html"
     },
     {
       "answers": [
@@ -137,25 +175,6 @@
     },
     {
       "answers": [
-        "Ein Vulkanausbruch setzte eine ganze Küstenregion unter Asche und Lava.",
-        "Eine Lawine aus Schlamm und Geröll erfasste auf einer Straße in den Anden mehrere Fahrzeuge und riss sie in einen Fluss.",
-        "Ein Hurrikan zerstörte Hafenanlagen an der Pazifikküste.",
-        "Eine Dürre ließ Flüsse austrocknen und machte die Wasserversorgung unmöglich."
-      ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-24",
-      "event": "El-Niño-Folgen in Peru",
-      "eventDate": "",
-      "explanation": "Die Meldung zeigt, wie El Niño über Starkregen und Erdrutsche unmittelbar Leben gefährden kann. In Peru war laut Bericht eine Schlammlawine die direkte Ursache, nicht ein anderer Extremwettereinfluss.",
-      "id": "news_1c70cd28-8722-47c4-bcd6-53f9bcde03ef",
-      "published": "2026-12-23T21:53:25.293000+01:00",
-      "question": "Im Dezember 2026 berichtete die Meldung über schwere El-Niño-Folgen in Peru. Was war dort nach Angaben der Behörden die unmittelbare Ursache der Katastrophe?",
-      "sourceTitle": "Südamerika kämpft mit Auswirkungen von El Niño",
-      "topic": "Klimaextreme",
-      "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html"
-    },
-    {
-      "answers": [
         "Eine gemeinsame Bund-Länder-Arbeitsgruppe soll die Erfolgschancen eines Verbotsverfahrens ausloten.",
         "Die AfD wurde sofort verboten und aus allen Parlamenten ausgeschlossen.",
         "Der Bundesrat erklärte das Thema für erledigt und lehnte jede Prüfung ab.",
@@ -172,28 +191,9 @@
       "sourceTitle": "Dobrindt bremst Länderinitiative aus - und jetzt?",
       "topic": "Parteien und Verfassungsrecht",
       "url": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html"
-    },
-    {
-      "answers": [
-        "Ein staatliches Verbot von Weihnachtsfilmen ersetzte die Fernsehübertragung.",
-        "Ein aufwendig produzierter neuer Weihnachtsfilm läuft im Hauptprogramm und erreicht regelmäßig Millionenpublikum.",
-        "Ein Wettbewerb für Amateurfilme bestimmt jedes Jahr den Feiertags-Sender.",
-        "Ein internationales Fußballturnier läuft traditionell an Heiligabend im Abendprogramm."
-      ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-25",
-      "event": "Tschechiens Weihnachtsfilm-Tradition",
-      "eventDate": "",
-      "explanation": "In Tschechien ist der neue Weihnachtsfilm ein festes Medienereignis mit großer Reichweite. Die Meldung zeigt, wie solche Produktionen kulturelle Rituale prägen und über Jahrzehnte Publikum binden.",
-      "id": "news_6a924fdd-850b-4d6f-aa59-442bb1b5bad3",
-      "published": "2026-12-24T08:31:18.461000+01:00",
-      "question": "Was ist laut der Meldung im Dezember 2026 in Tschechien an Heiligabend besonders typisch?",
-      "sourceTitle": "Mehr als \"Drei Haselnüsse für Aschenbrödel\"",
-      "topic": "Fernseh- und Filmkultur",
-      "url": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html"
     }
   ],
   "period": "week",
   "start": "2026-12-21",
-  "through": "2026-12-25"
+  "through": "2026-12-26"
 }
