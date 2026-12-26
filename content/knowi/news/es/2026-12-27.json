@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {
+      "answerIds": [
+        "eb1b4d34b79d9ad87b11bfb6a473e287d5b224de7aa2d5c70d4a40d4db487457",
+        "0e92e947b606bff69fdb3e61474094b86881fefeeb3fa132a4713d0ff799e006",
+        "967f0ae2a7c6c1011570347c3cb8cab8c7f9c3276b7adbfa0e7a59a01dbf701d",
+        "7dbc09f3f7ef3659a915011aa331de498fa680784572c60acd3d4e5fe5b98d42"
+      ],
+      "answers": [
+        "Porque allí se construyen nuevos aerogeneradores y las aves corren peligro.",
+        "Porque la extracción para el fracking amenaza zonas protegidas y pantanos.",
+        "Porque el río fue cerrado por completo para la navegación y la pesca.",
+        "Porque el Estado quiere abrir allí nuevas estaciones de esquí."
+      ],
+      "correctAnswerId": "0e92e947b606bff69fdb3e61474094b86881fefeeb3fa132a4713d0ff799e006",
+      "correctIndex": 1,
+      "event": "Conflicto por la extracción de arena en Argentina",
+      "eventDate": "",
+      "explanation": "La noticia muestra la relación entre la extracción de materias primas y la protección del medio ambiente: la arena fina se necesita para el fracking, pero su extracción afecta a ecosistemas sensibles. Eso convierte la cuestión energética también en una cuestión de conservación de la naturaleza.",
+      "id": "news_76e9cef4-e9f9-45db-81c4-19d9322cbcc1",
+      "locale": "es",
+      "published": "2026-12-26T08:49:44.077000+01:00",
+      "question": "¿Por qué protestan personas en el delta argentino del Paraná a finales de 2026 contra la extracción de arena?",
+      "reviewHash": "9cc83e44fd245ded162a5161bf11891a02bbdc7f64be8b9a6455fe4a0ec50dc5",
+      "sourceHash": "500d8b121c428cd3cba9375985f5caa22c5b93d60db763c2a81c65c7728ac834",
+      "sourceTitle": "\"Wir zahlen dafür den Preis und zerstören unser Land\"",
+      "topic": "Energía y medio ambiente",
+      "translationHash": "1c7a6045e70c9f38f3e27dfaa311066d253bf45eba090fa7236e3b6f42a1ebd6",
+      "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html"
+    },
+    {
+      "answerIds": [
+        "f9eeaff93ae32d4c24efcb9dd02934caf6e5bc2c429325509bfa4be00da21ca2",
+        "ac874897b1f68adddee43b4b75fea1fe6228d7b8715576412d865d663a62a601",
+        "7264dca8b5a49a8575a268e7f0e0b69d7bd53ac1892da551370fb7c867da5ecd",
+        "772d004e263f803d9c9fbb4dbc7f3b1c1bb90fe8564f6296eac94e9fc5884cc4"
+      ],
+      "answers": [
+        "Una distribución masiva exitosa sin incidentes.",
+        "Un apagón nacional en varios estados federados.",
+        "Dos avalanchas mortales con unas 40 personas muertas en total.",
+        "Una sentencia que prohibió permanentemente las campañas de donación."
+      ],
+      "correctAnswerId": "7264dca8b5a49a8575a268e7f0e0b69d7bd53ac1892da551370fb7c867da5ecd",
+      "correctIndex": 2,
+      "event": "Avalanchas mortales por donaciones de alimentos en Nigeria",
+      "eventDate": "",
+      "explanation": "La noticia describe lo grande que era la necesidad y el agobio en las entregas. Este tipo de sucesos deja ver con qué rapidez la ayuda humanitaria en una crisis puede volverse peligrosa si no hay procedimientos ordenados.",
+      "id": "news_28e71ce1-b674-4758-8dd4-5a631b4f85ae",
+      "locale": "es",
+      "published": "2026-12-26T20:45:20.979000+01:00",
+      "question": "¿Qué provocaron las distribuciones de donaciones de alimentos en Nigeria durante las fechas navideñas de 2026?",
+      "reviewHash": "cc9bf75d3e2f9cc25cc56fad7f5af5620e44ab7efa0fe00b135ab2c8c418d676",
+      "sourceHash": "2b01cd5bca1c8038c7c5a8b502b62d22cc1abe3be48e6c5bdd21a7dac29f9f9f",
+      "sourceTitle": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden",
+      "topic": "Situación humanitaria",
+      "translationHash": "db880bd806e299b90d8202a66a82df74ddffd0f7df889c1008795b4cebd8d45c",
+      "url": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html"
+    },
+    {
+      "answerIds": [
+        "776e5f120a5a0b6772185f483661fecb5f4f6a2345d3596f6f6a30a8d2ef71b6",
+        "8f75383c8e1f8cbff66c037bfbf7cc37297fd38cdf46f5612051c7ba1317d7cd",
+        "d887beb64472cb3bebd1627f3a66da3ae528f55f4d1316bf544a532c163934c2",
+        "0bd75b232dfe2109e3704ea5a38be45650fb256ada946960f22ee287589a79d0"
+      ],
+      "answers": [
+        "Solo se notificaron pocos casos sospechosos sin víctimas mortales.",
+        "La enfermedad se ha detenido por completo gracias a una nueva vacuna.",
+        "El brote se limita exclusivamente a la capital.",
+        "El número de muertes asciende ya a más de 7.000."
+      ],
+      "correctAnswerId": "0bd75b232dfe2109e3704ea5a38be45650fb256ada946960f22ee287589a79d0",
+      "correctIndex": 3,
+      "event": "Brote de ébola en la República Democrática del Congo",
+      "eventDate": "",
+      "explanation": "La noticia hace visible la dimensión del brote y, al mismo tiempo, muestra que contenerlo sigue siendo difícil pese a las medidas adoptadas. Estas cifras son importantes porque ayudan a situar la presión sobre los sistemas sanitarios y los equipos de intervención.",
+      "id": "news_5ecf45af-27df-4814-b2c4-61d99470abd4",
+      "locale": "es",
+      "published": "2026-12-26T13:10:16.580000+01:00",
+      "question": "¿Qué muestra de forma especialmente clara la situación del brote de ébola en la República Democrática del Congo a finales de diciembre de 2026?",
+      "reviewHash": "f6ef4cc774b46ca8b26ed7518c21b9da6ff5ebd5ff887ce6d3737e5dacc7e270",
+      "sourceHash": "e78259c0cb7e456a35b20c4c7730937c4be66dedc994f106f3abe04bddb98325",
+      "sourceTitle": "Zahl der Ebola-Toten steigt auf mehr als 7.000",
+      "topic": "Enfermedades infecciosas",
+      "translationHash": "b4d55f61ff009ed6acd32097ec73f21bb56eea57dd962496f5b052db55d90027",
+      "url": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html"
+    },
+    {
+      "answerIds": [
+        "1222af706085621df35f112c731782307286d4a77048271d629f0fca47830933",
+        "c3a36d6ce05d139c497d2424241cd45ead5f1ebf1e3e85f641d428e7d1944860",
+        "d49c444cef5d1010dbc377bfe087d16500fbe683ff90a94de17b5577b084d626",
+        "cdb4fceeb9fa33c55f708206b53807af573df355212bb4b03d245457465a71f6"
+      ],
+      "answers": [
+        "Pasará a estar cubierto por las cajas de seguro desde los 45 años.",
+        "Solo pasará a estar cubierto por las cajas de seguro desde los 55 años.",
+        "Dejará de ser en el futuro por completo una prestación cubierta por el seguro.",
+        "Solo seguirá siendo posible con una derivación de los médicos de familia."
+      ],
+      "correctAnswerId": "1222af706085621df35f112c731782307286d4a77048271d629f0fca47830933",
+      "correctIndex": 0,
+      "event": "Reforma sanitaria de 2027",
+      "eventDate": "",
+      "explanation": "La noticia reúne varios cambios para 2027, entre ellos el acceso más temprano a la mamografía. Esto es relevante porque la detección precoz puede descubrir enfermedades antes y, así, hacer que los tratamientos suelan ser más planificables.",
+      "id": "news_bcd72a58-94a5-4e2b-a962-722b8ba97b4f",
+      "locale": "es",
+      "published": "2026-12-26T17:33:47.810000+01:00",
+      "question": "¿Qué cambio entra en vigor según la reforma sanitaria para enero de 2027 en el cribado precoz por mamografía para las personas aseguradas en el sistema público?",
+      "reviewHash": "93e43e6c121c768091178d480d00bad36c5ce981bc496f42c823e62208dbce69",
+      "sourceHash": "b7cd23001cab2a9bdca08e9356f38ff024c002bd1eb82cc293da769799d51db2",
+      "sourceTitle": "Diese Änderungen kommen 2027 auf Versicherte zu",
+      "topic": "Seguro médico público",
+      "translationHash": "92df7b0655538ca2b6f8ce398642e57c091ec2e81ce6217316ea8657fda992f4",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html"
+    },
+    {
+      "answerIds": [
+        "62dee9432d20357dfe75d7bbb8bc003819eeee6c142a0c2ca49867193988c1a0",
+        "a2febb2fc4008fae85acb11c51450ec638106d2e335015d3417aae013856dda6",
+        "ed1ba189d2acd08367539780e2f8b36f683a19ecc03fb0fd7cc164f4c889908e",
+        "3fae295331b4e2ee1d0c371fd257914252fcde1ad90ed2fd9bf7e211ea99d9f8"
+      ],
+      "answers": [
+        "Contra una prohibición total de las aplicaciones de IA en la UE.",
+        "Contra una dependencia de Estados Unidos o China en el desarrollo de la IA.",
+        "Contra una desconexión demasiado rápida de los centros de datos en Alemania.",
+        "Contra el fin de la cooperación internacional en el desarrollo de software."
+      ],
+      "correctAnswerId": "a2febb2fc4008fae85acb11c51450ec638106d2e335015d3417aae013856dda6",
+      "correctIndex": 1,
+      "event": "Wildberger advierte sobre la dependencia de la IA",
+      "eventDate": "",
+      "explanation": "Wildberger ve en la IA no solo oportunidades, sino también el riesgo de que Europa dependa tecnológicamente de otras regiones. Por eso pide, además de menos obstáculos, normas internacionales vinculantes.",
+      "id": "news_96c406c5-3d3c-4fe5-a306-e5bb10073ca0",
+      "locale": "es",
+      "published": "2026-12-26T07:21:22.507000+01:00",
+      "question": "¿Contra qué advirtió el ministro federal de Digitalización Karsten Wildberger en diciembre de 2026 con respecto a la inteligencia artificial en Europa?",
+      "reviewHash": "13d1292537c202b4ecf32b146147176ba3c16fd2b49c2f870722f3e304074e37",
+      "sourceHash": "686fa4bb85aac4c6999f478098927a0ab6a75a54080e903370b27dada306ef31",
+      "sourceTitle": "Wildberger warnt vor Abhängigkeit bei KI von USA und China",
+      "topic": "Inteligencia artificial",
+      "translationHash": "ae5828ef61eb3b76da5713effcdbc40433bf64c913d9733d991392549ecb355a",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html"
+    },
+    {
+      "answerIds": [
+        "20966cf0f718ab5c047812173e8d60c3c6fa59abc95ba95b8d2c3b0e33b9e1f9",
+        "a58efb26804e6a53f21fd597f6012b03bc4d5a202bb2fa0f653e17aef30899fb",
+        "21ff242420432d1c0abb65ca684e875e641f76b5e6362a543b528349bf1b0109",
+        "f4f36f2f1b4ceb5e940535dbfd337764c663320d621d058d12faa1d60eb365db"
+      ],
+      "answers": [
+        "Porque allí se descubrió una veta de oro y la extracción se detuvo de inmediato.",
+        "Porque los trabajadores empezaron una huelga de varias semanas contra la empresa.",
+        "Porque de la mina habían llegado a un río líquidos tóxicos con metales pesados.",
+        "Porque la mina se derrumbó por completo a causa de un terremoto."
+      ],
+      "correctAnswerId": "21ff242420432d1c0abb65ca684e875e641f76b5e6362a543b528349bf1b0109",
+      "correctIndex": 2,
+      "event": "Cierre de la mina de cobre Los Bronces",
+      "eventDate": "",
+      "explanation": "La decisión llegó tras repetidas contaminaciones de las aguas provocadas por la mina. El caso muestra cómo pueden aplicarse con rigor las normas medioambientales en la minería cuando están en juego los recursos hídricos.",
+      "id": "news_97c2cac5-bd07-446a-b368-6386d117d7b6",
+      "locale": "es",
+      "published": "2026-12-26T03:51:34.353000+01:00",
+      "question": "¿Por qué ordenaron las autoridades chilenas en diciembre de 2026 el cierre provisional de la mina de cobre Los Bronces?",
+      "reviewHash": "378de34b055e266491faa48921fe7a06478a74ab7178850a32e1fe628dc94bd9",
+      "sourceHash": "0ba8885bf2e6e4b33b25a197a701d1b4e956c4ce8b69bb9f5748a13a8500e66f",
+      "sourceTitle": "Chile schließt Kupfermine wegen Umweltzerstörung",
+      "topic": "Medio ambiente y minería",
+      "translationHash": "fc836042b16daa17c498deb0529fcb83040df1589aec04515cc5e40ec3fe29d2",
+      "url": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html"
+    },
+    {
+      "answerIds": [
+        "1b53b402bf237f88f8d24a00cf008f7319d0e26d29f7b105a77e71e969e03eb0",
+        "0ef8b5656fac31464c3e34882160efd93765e4909c640acafdfa92de86876995",
+        "84a3bcac74af5b8b010e894c16655bf0a144a7a017c5728e8c5ec95377bcf1d5",
+        "a65302ae1016ed7d1e791378d6821c65f6f4fc908b671987197c6967902d5704"
+      ],
+      "answers": [
+        "Con bloquear el canal de Suez en Egipto.",
+        "Con disparar contra la representación de la UE en Bruselas.",
+        "Con retirarse de todas las ciudades iraquíes.",
+        "Con atacar la embajada de Estados Unidos en Bagdad."
+      ],
+      "correctAnswerId": "a65302ae1016ed7d1e791378d6821c65f6f4fc908b671987197c6967902d5704",
+      "correctIndex": 3,
+      "event": "Conflicto con Kataib Hezbolá",
+      "eventDate": "",
+      "explanation": "La noticia describe una escalada entre el gobierno iraquí y la milicia. Este tipo de amenazas es políticamente delicado, porque agrava la ya frágil situación de seguridad y la influencia de actores externos.",
+      "id": "news_b029226e-4c8f-4641-9d42-9760ca1cd02d",
+      "locale": "es",
+      "published": "2026-12-26T18:01:02.260000+01:00",
+      "question": "¿Con qué amenazó la milicia proiraní Kataib Hezbolá en Irak a finales de diciembre de 2026?",
+      "reviewHash": "8d92a60c535fc1e317153c59b3ed2a50bf5a7b6c859a8563b97613f4e4ef7644",
+      "sourceHash": "20bc55bef978f7f8b92a4d2b3f7f8581f3a142e220abeaf40703dd9a12f3fd5b",
+      "sourceTitle": "Machtprobe mit schwerbewaffneter Miliz im Irak",
+      "topic": "Irak",
+      "translationHash": "f565872f6cfdaf14e21754a67d6488e236a3369ee8ed8b0057df227f8fa5dcbc",
+      "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html"
+    },
+    {
+      "answerIds": [
+        "c331b7909ea5eed70f792b1c9edddf41c344a168e146782957c7ec91842cb771",
+        "78858bdd46d1207c1398049b67b7478e3d3145c0ebd5129cd97cc647d8987c7a",
+        "c539e1467f8b18df7657a8154d48f6fe51328ff5c91f0478a7998d7fb1d48709",
+        "b508474552b790d41aada39ec363baa90a5c1d29507151526e1833ececca2173"
+      ],
+      "answers": [
+        "Las devolvió a ambas a Siria tras una solicitud de asilo denegada.",
+        "Permitió que ambas entraran de forma permanente en Alemania y les concedió derecho de residencia.",
+        "Las trasladó a ambas a un centro federal de acogida en Berlín.",
+        "Las entregó a ambas a la policía fronteriza francesa."
+      ],
+      "correctAnswerId": "c331b7909ea5eed70f792b1c9edddf41c344a168e146782957c7ec91842cb771",
+      "correctIndex": 0,
+      "event": "Rechazo a Siria",
+      "eventDate": "",
+      "explanation": "La devolución muestra cómo pueden actuar las autoridades alemanas en la frontera tras una solicitud de asilo denegada. El caso también es relevante porque pone de manifiesto las tensiones entre la reagrupación familiar, el derecho de asilo y las normas de entrada.",
+      "id": "news_d0013a96-6845-469a-ada7-343d28fa0d08",
+      "locale": "es",
+      "published": "2026-12-26T16:45:43.626000+01:00",
+      "question": "¿Qué hizo la Policía Federal a finales de diciembre de 2026 con una madre y su hija de cuatro años en el aeropuerto de Múnich?",
+      "reviewHash": "d0be1609b81f2e55f7270753ad7e123fa9b140ade644f717552d227d09e15e8a",
+      "sourceHash": "2a37630853114d5d22d7122a9c5691a72f742e7ffa6566a7e7892dd6c846a97f",
+      "sourceTitle": "Bundespolizei schickt Frau mit Kind zurück nach Syrien",
+      "topic": "Asilo y procedimientos fronterizos",
+      "translationHash": "e63205c761d00d538d1614c46ab5df087e898f0ce183d9c0add63911518019b2",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html"
+    },
+    {
+      "answerIds": [
+        "6532b1326add4480790131f5525c84af786e94e97a051bc106c1fefdaf8e4641",
+        "facdad7ec8f6e628148870df91222bfd6cc25d4e92657dfba979b694a9e1a600",
+        "a1c8994d16ab1020be2e31d30fdc71f664a98b36645e0eda60ed0e384e93c821",
+        "b2ee51970ff87a0cad635f06d030d8af416a40812dea8b0f27de74c6c03327c6"
+      ],
+      "answers": [
+        "La retirada inmediata de todas las sanciones contra Rusia.",
+        "Otro ataque masivo ruso con misiles y drones.",
+        "La retirada completa de Ucrania de las conversaciones internacionales.",
+        "Una maniobra conjunta de tropas rusas y ucranianas."
+      ],
+      "correctAnswerId": "facdad7ec8f6e628148870df91222bfd6cc25d4e92657dfba979b694a9e1a600",
+      "correctIndex": 1,
+      "event": "Zelenski advierte de una nueva oleada de ataques rusos",
+      "eventDate": "",
+      "explanation": "Zelenski advirtió de una nueva oleada de ataques porque Rusia, al parecer, estaba acumulando misiles para nuevos golpes. La noticia sitúa la tregua de Navidad y muestra lo frágiles que siguen siendo esas pausas en la guerra.",
+      "id": "news_d5ea6782-98c3-4d0a-8e66-36b46253b244",
+      "locale": "es",
+      "published": "2026-12-26T20:15:12.605000+01:00",
+      "question": "¿Qué temía el presidente Volodímir Zelenski según la noticia del 26 de diciembre de 2026 para los últimos días del año?",
+      "reviewHash": "2ca326cfc17e2eadc8326b17c028665ee57b5d23d56f24b5d8b0e6a74f80dd89",
+      "sourceHash": "6b246691c3bdffb04ea0b84eb1269afbb3c1f83987daa9572f33a34ed5ffa446",
+      "sourceTitle": "Selenskyj warnt vor neuen russischen Angriffen",
+      "topic": "Guerra de Ucrania",
+      "translationHash": "b3e81f9b725999ca9cd2a57d3988bac418e48981ef7883e5848d27521b6238d5",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html"
+    },
+    {
+      "answerIds": [
+        "06654a148123bd8c912c4001b1cf86684201452e0c5baf3b65925c29ee79247d",
+        "334daa93046b8d13f16b5d4a63f0e18db38d4d8ee7ed27a271d14469c1815785",
+        "18baba60f4add85149b869da2337dd30da1472bbeef38d792fcb18a220189754",
+        "b310d733713c97531160175da6839ed7a6f8709678905456fa449a4920d1990c"
+      ],
+      "answers": [
+        "Para una área de servicio de autopista para autobuses de visitantes.",
+        "Para un nuevo recinto de animales con razas ganaderas históricas.",
+        "Para un depósito expositivo fijo que sustituya a la antigua nave hinchable.",
+        "Para una sala de conciertos para el personal del museo."
+      ],
+      "correctAnswerId": "18baba60f4add85149b869da2337dd30da1472bbeef38d792fcb18a220189754",
+      "correctIndex": 2,
+      "event": "El depósito expositivo en el Agroneum está casi terminado",
+      "eventDate": "",
+      "explanation": "Con el nuevo edificio, el Agroneum sustituye una construcción provisional y que consumía mucha energía. Así, las piezas expuestas quedan mejor protegidas y el museo puede almacenar su colección de forma permanente y más eficiente.",
+      "id": "news_cf03825c-71c7-4408-85d3-7bf211ab1acd",
+      "locale": "es",
+      "published": "2026-12-26T12:39:45.951000+01:00",
+      "question": "¿Para qué estaba casi terminado un nuevo edificio en el Agroneum de Alt Schwerin a finales de diciembre de 2026?",
+      "reviewHash": "528fd2aaf48b3a62cc2e0bbb9943fb7523e9a457ebf9b3e6620e05f479bb452c",
+      "sourceHash": "95d100a1e903fa05cbd32a9dff5658c39fdbc3bb1774ef7fa56cad6be2ff6d64",
+      "sourceTitle": "Neue Ausstellungshalle im Agroneum fast fertig",
+      "topic": "Museo e historia de la agricultura",
+      "translationHash": "0ec32af478bcddb6d22092a4247e246e67d1ed0ddfbd09192b8074ab424e8908",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/haff-mueritz/neue-ausstellungshalle-im-agroneum-fast-fertig,mvregioneubrandenburg-6268.html"
+    }
+  ],
+  "locale": "es",
+  "sourceRelease": "1a56744093df90c63fced95d952b03d9e110e75a20232c74124881548abfd9af",
+  "validFrom": "2026-12-27T00:00:00+01:00",
+  "validUntil": "2026-12-28T00:00:00+01:00"
+}
