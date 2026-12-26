@@ -269,6 +269,60 @@
       "subtopic": "physics",
       "topic": "Forschungseinrichtung",
       "url": "https://www.ndr.de/nachrichten/hamburg/forschungszentrum-desy-plant-weltweit-staerkste-roentgenlichtquelle,desy-108.html"
+    },
+    {
+      "answers": [
+        "Weil er Naturschutzgebiete und Sümpfe bedroht",
+        "Weil neue Skigebiete gebaut werden sollen",
+        "Weil der Fluss für Schifffahrt gesperrt wurde",
+        "Weil dort Windräder errichtet werden sollen"
+      ],
+      "aspect": "environmental_conflict",
+      "canonicalId": "knowi_news_0f34ecbb_e97d_58a7_b0e0_4d4cb58ca356",
+      "category": "science",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-27",
+      "event": "Konflikt um Sandabbau in Argentinien",
+      "eventDate": "",
+      "explanation": "Im Text heißt es, dass der feine Quarzsand für Fracking gebraucht wird, der Abbau aber Naturschutzgebiete, Vogelgebiete und Sümpfe gefährdet.",
+      "family": "earth_processes",
+      "id": "news_0f34ecbb-e97d-58a7-b0e0-4d4cb58ca356",
+      "newsOrigin": "news_76e9cef4-e9f9-45db-81c4-19d9322cbcc1",
+      "published": "2026-12-26T08:49:44.077000+01:00",
+      "question": "Warum protestieren Menschen im Paraná-Delta in Argentinien gegen den Sandabbau?",
+      "sourceTitle": "\"Wir zahlen dafür den Preis und zerstören unser Land\"",
+      "subject": "fracking_sand_extraction",
+      "subtopic": "earth_science",
+      "topic": "Energie und Umwelt",
+      "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html"
+    },
+    {
+      "answers": [
+        "Vor einer Abhängigkeit von den USA oder China",
+        "Vor einem vollständigen KI-Verbot in der EU",
+        "Vor einer Abschaltung aller Rechenzentren",
+        "Vor dem Ende internationaler Softwareprojekte"
+      ],
+      "aspect": "eu_dependency_risk",
+      "canonicalId": "knowi_news_e14134c6_86a2_5210_89e2_2d70687b1823",
+      "category": "science",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-27",
+      "event": "Wildberger warnt vor KI-Abhängigkeit",
+      "eventDate": "",
+      "explanation": "Wildberger sagte, Europa könne bei KI in Abhängigkeit von den USA oder China geraten.",
+      "family": "computing",
+      "id": "news_e14134c6-86a2-5210-89e2-2d70687b1823",
+      "newsOrigin": "news_96c406c5-3d3c-4fe5-a306-e5bb10073ca0",
+      "published": "2026-12-26T07:21:22.507000+01:00",
+      "question": "Wovor warnte Wildberger bei KI in Europa?",
+      "sourceTitle": "Wildberger warnt vor Abhängigkeit bei KI von USA und China",
+      "subject": "artificial_intelligence",
+      "subtopic": "technology",
+      "topic": "Künstliche Intelligenz",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html"
     }
   ]
 }

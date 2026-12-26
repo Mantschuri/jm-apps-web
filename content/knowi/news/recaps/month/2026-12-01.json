@@ -1,6 +1,6 @@
 {
-  "available": 250,
-  "editions": 25,
+  "available": 260,
+  "editions": 26,
   "items": [
     {
       "answers": [
@@ -156,22 +156,22 @@
     },
     {
       "answers": [
-        "Staatsausgaben automatisch zu verdoppeln.",
-        "Den Wechsel von Bargeld zu Kryptowährungen zu erzwingen.",
-        "Alle Sparguthaben unmittelbar zu entwerten.",
-        "Die Inflation zu bremsen und die Preisentwicklung zu stabilisieren."
+        "Es wurden nur wenige Verdachtsfälle ohne Todesopfer gemeldet.",
+        "Die Krankheit ist durch eine neue Impfung vollständig gestoppt worden.",
+        "Der Ausbruch beschränkt sich ausschließlich auf die Hauptstadt.",
+        "Die Zahl der Todesfälle liegt inzwischen bei mehr als 7.000."
       ],
       "correctIndex": 3,
-      "editionDate": "2026-12-17",
-      "event": "EZB vor weiterer Zinserhöhung",
+      "editionDate": "2026-12-27",
+      "event": "Ebola-Ausbruch in der Demokratischen Republik Kongo",
       "eventDate": "",
-      "explanation": "Höhere Zinsen machen Kredite teurer und dämpfen so oft Konsum und Investitionen. Das soll den Preisanstieg verlangsamen und die Inflation näher an das Ziel der Notenbank bringen.",
-      "id": "news_4f039c12-a0e1-45b7-9c4c-4e213e6c792f",
-      "published": "2026-12-16T14:04:58.131000+01:00",
-      "question": "Für den 17. Dezember 2026 erwarteten Marktteilnehmer eine weitere Zinserhöhung der EZB. Was ist das Hauptziel solcher Zinserhöhungen bei hoher Inflation?",
-      "sourceTitle": "EZB vor weiterer Zinserhöhung",
-      "topic": "Geldpolitik",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"
+      "explanation": "Die Nachricht macht die Dimension des Ausbruchs sichtbar und zeigt zugleich, dass die Eindämmung trotz Gegenmaßnahmen schwierig bleibt. Solche Zahlen sind wichtig, weil sie den Druck auf Gesundheitssysteme und Einsatzkräfte einordnen.",
+      "id": "news_5ecf45af-27df-4814-b2c4-61d99470abd4",
+      "published": "2026-12-26T13:10:16.580000+01:00",
+      "question": "Was zeigt der Stand des Ebola-Ausbruchs in der Demokratischen Republik Kongo Ende Dezember 2026 besonders deutlich?",
+      "sourceTitle": "Zahl der Ebola-Toten steigt auf mehr als 7.000",
+      "topic": "Infektionskrankheiten",
+      "url": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html"
     },
     {
       "answers": [
@@ -195,5 +195,5 @@
   ],
   "period": "month",
   "start": "2026-12-01",
-  "through": "2026-12-26"
+  "through": "2026-12-27"
 }

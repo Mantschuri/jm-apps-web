@@ -1,25 +1,25 @@
 {
-  "available": 60,
-  "editions": 6,
+  "available": 70,
+  "editions": 7,
   "items": [
     {
       "answers": [
-        "Kakaobäume werden durch wärmere Temperaturen grundsätzlich ertragreicher und widerstandsfähiger.",
-        "Kakaobäume in Plantagen sind nur begrenzt an den Klimawandel anpassbar und werden dadurch anfälliger für Krankheiten.",
-        "Der Klimawandel verbessert vor allem in Plantagen die genetische Vielfalt der Kakaopflanzen.",
-        "Die Schokoladenproduktion ist unabhängig von Wetterveränderungen, weil Kakao überall gleich wächst."
+        "Es wurden nur wenige Verdachtsfälle ohne Todesopfer gemeldet.",
+        "Die Krankheit ist durch eine neue Impfung vollständig gestoppt worden.",
+        "Der Ausbruch beschränkt sich ausschließlich auf die Hauptstadt.",
+        "Die Zahl der Todesfälle liegt inzwischen bei mehr als 7.000."
       ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-22",
-      "event": "Kakaostudie aus Göttingen",
+      "correctIndex": 3,
+      "editionDate": "2026-12-27",
+      "event": "Ebola-Ausbruch in der Demokratischen Republik Kongo",
       "eventDate": "",
-      "explanation": "Die Studie ordnet ein, warum Kakaoanbau in Plantagen unter veränderten Wetterbedingungen besonders verwundbar ist. Relevant ist das, weil die Anpassungsfähigkeit von Nutzpflanzen über Ernten, Preise und die Versorgung mit Schokolade mitentscheidet.",
-      "id": "news_7b5ae63a-6a7f-4ca5-9292-a8922ed70693",
-      "published": "2026-12-21T14:40:25.669000+01:00",
-      "question": "Was zeigte die internationale Studie der Universität Göttingen vom Dezember 2026 zur Zukunft der Schokoladenproduktion?",
-      "sourceTitle": "Studie aus Göttingen: Klimawandel gefährdet Schokoladenproduktion",
-      "topic": "Klimawandel und Landwirtschaft",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/studie-aus-goettingen-klimawandel-gefaehrdet-schokoladenproduktion,aktuellbraunschweig-4610.html"
+      "explanation": "Die Nachricht macht die Dimension des Ausbruchs sichtbar und zeigt zugleich, dass die Eindämmung trotz Gegenmaßnahmen schwierig bleibt. Solche Zahlen sind wichtig, weil sie den Druck auf Gesundheitssysteme und Einsatzkräfte einordnen.",
+      "id": "news_5ecf45af-27df-4814-b2c4-61d99470abd4",
+      "published": "2026-12-26T13:10:16.580000+01:00",
+      "question": "Was zeigt der Stand des Ebola-Ausbruchs in der Demokratischen Republik Kongo Ende Dezember 2026 besonders deutlich?",
+      "sourceTitle": "Zahl der Ebola-Toten steigt auf mehr als 7.000",
+      "topic": "Infektionskrankheiten",
+      "url": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html"
     },
     {
       "answers": [
@@ -99,6 +99,25 @@
     },
     {
       "answers": [
+        "Kakaobäume werden durch wärmere Temperaturen grundsätzlich ertragreicher und widerstandsfähiger.",
+        "Kakaobäume in Plantagen sind nur begrenzt an den Klimawandel anpassbar und werden dadurch anfälliger für Krankheiten.",
+        "Der Klimawandel verbessert vor allem in Plantagen die genetische Vielfalt der Kakaopflanzen.",
+        "Die Schokoladenproduktion ist unabhängig von Wetterveränderungen, weil Kakao überall gleich wächst."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-22",
+      "event": "Kakaostudie aus Göttingen",
+      "eventDate": "",
+      "explanation": "Die Studie ordnet ein, warum Kakaoanbau in Plantagen unter veränderten Wetterbedingungen besonders verwundbar ist. Relevant ist das, weil die Anpassungsfähigkeit von Nutzpflanzen über Ernten, Preise und die Versorgung mit Schokolade mitentscheidet.",
+      "id": "news_7b5ae63a-6a7f-4ca5-9292-a8922ed70693",
+      "published": "2026-12-21T14:40:25.669000+01:00",
+      "question": "Was zeigte die internationale Studie der Universität Göttingen vom Dezember 2026 zur Zukunft der Schokoladenproduktion?",
+      "sourceTitle": "Studie aus Göttingen: Klimawandel gefährdet Schokoladenproduktion",
+      "topic": "Klimawandel und Landwirtschaft",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/studie-aus-goettingen-klimawandel-gefaehrdet-schokoladenproduktion,aktuellbraunschweig-4610.html"
+    },
+    {
+      "answers": [
         "Ein Vulkanausbruch setzte eine ganze Küstenregion unter Asche und Lava.",
         "Eine Lawine aus Schlamm und Geröll erfasste auf einer Straße in den Anden mehrere Fahrzeuge und riss sie in einen Fluss.",
         "Ein Hurrikan zerstörte Hafenanlagen an der Pazifikküste.",
@@ -134,25 +153,6 @@
       "sourceTitle": "Farmsen-Berne: Bund fördert zwei neue Sportstätten",
       "topic": "Kommunale Sportinfrastruktur",
       "url": "https://www.ndr.de/nachrichten/hamburg/farmsen-berne-bund-foerdert-zwei-neue-sportstaetten,sportplatz-124.html"
-    },
-    {
-      "answers": [
-        "Die Rakete brachte erstmals Menschen zur Raumstation zurück.",
-        "Beide Raketenstufen konnten nach dem Flug wieder eingefangen werden.",
-        "Nur die obere Stufe landete sicher, während die untere verlorenging.",
-        "Der Start wurde abgesagt, weil das Wetter den Test unmöglich machte."
-      ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-23",
-      "event": "Zweite vollständige Bergung von Starship-Stufen",
-      "eventDate": "",
-      "explanation": "Erstmals wurden bei einem Starship-Testflug beide Stufen wieder eingefangen. Das ist wichtig, weil Wiederverwendbarkeit die Kosten von Raumfahrt senken und Starts künftig effizienter machen kann.",
-      "id": "news_d8546274-83d1-4edd-a176-016a8fbaba6b",
-      "published": "2026-12-22T21:55:45.244000+01:00",
-      "question": "Am 22. Dezember 2026 gelang SpaceX ein besonderer Test mit der Starship-Rakete. Was wurde dabei erstmals erreicht?",
-      "sourceTitle": "Wichtiger Schritt hin zu wiederverwendbaren Raketen",
-      "topic": "Raumfahrt und Wiederverwendbarkeit",
-      "url": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html"
     },
     {
       "answers": [
@@ -195,5 +195,5 @@
   ],
   "period": "week",
   "start": "2026-12-21",
-  "through": "2026-12-26"
+  "through": "2026-12-27"
 }

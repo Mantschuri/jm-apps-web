@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {
+      "answers": [
+        "Weil dort neue Windräder gebaut werden und Vögel gefährdet sind.",
+        "Weil der Abbau für Fracking Naturschutzgebiete und Sümpfe bedroht.",
+        "Weil der Fluss für Schifffahrt und Fischerei komplett gesperrt wurde.",
+        "Weil der Staat dort neue Skigebiete erschließen will."
+      ],
+      "correctIndex": 1,
+      "event": "Konflikt um Sandabbau in Argentinien",
+      "eventDate": "",
+      "explanation": "Der Beitrag zeigt den Zusammenhang zwischen Rohstoffförderung und Umweltschutz: Feiner Sand wird für Fracking gebraucht, aber der Abbau greift in empfindliche Ökosysteme ein. Das macht die Energiefrage zugleich zu einer Naturschutzfrage.",
+      "id": "news_76e9cef4-e9f9-45db-81c4-19d9322cbcc1",
+      "published": "2026-12-26T08:49:44.077000+01:00",
+      "question": "Warum protestieren Menschen im argentinischen Paraná-Delta Ende 2026 gegen den Sandabbau?",
+      "sourceTitle": "\"Wir zahlen dafür den Preis und zerstören unser Land\"",
+      "topic": "Energie und Umwelt",
+      "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html"
+    },
+    {
+      "answers": [
+        "Eine erfolgreiche Großverteilung ohne Zwischenfälle.",
+        "Einen landesweiten Stromausfall in mehreren Bundesstaaten.",
+        "Zwei tödliche Massenanstürme mit insgesamt etwa 40 Toten.",
+        "Ein Urteil, das die Spendenaktionen dauerhaft verbot."
+      ],
+      "correctIndex": 2,
+      "event": "Tödliche Anstürme auf Lebensmittelspenden in Nigeria",
+      "eventDate": "",
+      "explanation": "Die Meldung beschreibt, wie groß die Not und das Gedränge bei den Ausgaben waren. Solche Vorfälle machen sichtbar, wie schnell humanitäre Hilfe in einer Krise ohne geordnete Abläufe selbst gefährlich werden kann.",
+      "id": "news_28e71ce1-b674-4758-8dd4-5a631b4f85ae",
+      "published": "2026-12-26T20:45:20.979000+01:00",
+      "question": "Was lösten die Verteilungen von Lebensmittelspenden in Nigeria an den Weihnachtstagen 2026 aus?",
+      "sourceTitle": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden",
+      "topic": "Humanitäre Lage",
+      "url": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html"
+    },
+    {
+      "answers": [
+        "Es wurden nur wenige Verdachtsfälle ohne Todesopfer gemeldet.",
+        "Die Krankheit ist durch eine neue Impfung vollständig gestoppt worden.",
+        "Der Ausbruch beschränkt sich ausschließlich auf die Hauptstadt.",
+        "Die Zahl der Todesfälle liegt inzwischen bei mehr als 7.000."
+      ],
+      "correctIndex": 3,
+      "event": "Ebola-Ausbruch in der Demokratischen Republik Kongo",
+      "eventDate": "",
+      "explanation": "Die Nachricht macht die Dimension des Ausbruchs sichtbar und zeigt zugleich, dass die Eindämmung trotz Gegenmaßnahmen schwierig bleibt. Solche Zahlen sind wichtig, weil sie den Druck auf Gesundheitssysteme und Einsatzkräfte einordnen.",
+      "id": "news_5ecf45af-27df-4814-b2c4-61d99470abd4",
+      "published": "2026-12-26T13:10:16.580000+01:00",
+      "question": "Was zeigt der Stand des Ebola-Ausbruchs in der Demokratischen Republik Kongo Ende Dezember 2026 besonders deutlich?",
+      "sourceTitle": "Zahl der Ebola-Toten steigt auf mehr als 7.000",
+      "topic": "Infektionskrankheiten",
+      "url": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html"
+    },
+    {
+      "answers": [
+        "Sie wird bereits ab 45 Jahren von den Kassen übernommen.",
+        "Sie wird erst ab 55 Jahren von den Kassen übernommen.",
+        "Sie entfällt künftig vollständig als Kassenleistung.",
+        "Sie bleibt nur noch nach einer Überweisung durch Hausärzte möglich."
+      ],
+      "correctIndex": 0,
+      "event": "Gesundheitsreform 2027",
+      "eventDate": "",
+      "explanation": "Die Meldung bündelt mehrere Änderungen für 2027, darunter den früheren Zugang zur Mammografie. Das ist relevant, weil Früherkennung Krankheiten eher entdecken kann und damit Behandlungen oft besser planbar macht.",
+      "id": "news_bcd72a58-94a5-4e2b-a962-722b8ba97b4f",
+      "published": "2026-12-26T17:33:47.810000+01:00",
+      "question": "Welche Änderung tritt laut der Gesundheitsreform zum Januar 2027 bei der Mammografie-Früherkennung für gesetzlich Versicherte in Kraft?",
+      "sourceTitle": "Diese Änderungen kommen 2027 auf Versicherte zu",
+      "topic": "Gesetzliche Krankenversicherung",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html"
+    },
+    {
+      "answers": [
+        "Vor einem vollständigen Verbot von KI-Anwendungen in der EU.",
+        "Vor einer Abhängigkeit von den USA oder China bei der KI-Entwicklung.",
+        "Vor einer zu schnellen Abschaltung von Rechenzentren in Deutschland.",
+        "Vor einem Ende der internationalen Zusammenarbeit bei Softwareentwicklung."
+      ],
+      "correctIndex": 1,
+      "event": "Wildberger warnt vor KI-Abhängigkeit",
+      "eventDate": "",
+      "explanation": "Wildberger sieht bei KI nicht nur Chancen, sondern auch die Gefahr, dass Europa technologisch von anderen Regionen abhängig wird. Darum fordert er neben weniger Hemmnissen auch verbindliche internationale Regeln.",
+      "id": "news_96c406c5-3d3c-4fe5-a306-e5bb10073ca0",
+      "published": "2026-12-26T07:21:22.507000+01:00",
+      "question": "Wovor warnte Bundesdigitalminister Karsten Wildberger im Dezember 2026 mit Blick auf Künstliche Intelligenz in Europa?",
+      "sourceTitle": "Wildberger warnt vor Abhängigkeit bei KI von USA und China",
+      "topic": "Künstliche Intelligenz",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html"
+    },
+    {
+      "answers": [
+        "Weil dort eine Goldader entdeckt und der Abbau sofort gestoppt wurde.",
+        "Weil Arbeiter einen mehrwöchigen Streik gegen den Konzern begonnen hatten.",
+        "Weil aus der Mine giftige, schwermetallhaltige Flüssigkeiten in einen Fluss gelangt waren.",
+        "Weil die Mine wegen eines Erdbebens vollständig eingestürzt war."
+      ],
+      "correctIndex": 2,
+      "event": "Schließung der Kupfermine Los Bronces",
+      "eventDate": "",
+      "explanation": "Die Entscheidung folgte auf wiederholte Gewässerverschmutzungen durch die Mine. Der Fall zeigt, wie streng Umweltauflagen im Bergbau durchgesetzt werden können, wenn Wasserressourcen betroffen sind.",
+      "id": "news_97c2cac5-bd07-446a-b368-6386d117d7b6",
+      "published": "2026-12-26T03:51:34.353000+01:00",
+      "question": "Warum ordneten die chilenischen Behörden im Dezember 2026 die vorläufige Schließung der Kupfermine Los Bronces an?",
+      "sourceTitle": "Chile schließt Kupfermine wegen Umweltzerstörung",
+      "topic": "Umwelt und Bergbau",
+      "url": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html"
+    },
+    {
+      "answers": [
+        "Mit der Blockade des Suezkanals in Ägypten.",
+        "Mit einem Beschuss der EU-Vertretung in Brüssel.",
+        "Mit einem Rückzug aus allen irakischen Städten.",
+        "Mit einem Angriff auf die US-Botschaft in Bagdad."
+      ],
+      "correctIndex": 3,
+      "event": "Konflikt um Kataib Hisbollah",
+      "eventDate": "",
+      "explanation": "Die Meldung beschreibt eine Eskalation zwischen der irakischen Regierung und der Miliz. Solche Drohungen sind politisch heikel, weil sie die ohnehin fragile Sicherheitslage und den Einfluss externer Akteure verschärfen.",
+      "id": "news_b029226e-4c8f-4641-9d42-9760ca1cd02d",
+      "published": "2026-12-26T18:01:02.260000+01:00",
+      "question": "Womit drohte die pro-iranische Miliz Kataib Hisbollah im Irak Ende Dezember 2026?",
+      "sourceTitle": "Machtprobe mit schwerbewaffneter Miliz im Irak",
+      "topic": "Irak",
+      "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html"
+    },
+    {
+      "answers": [
+        "Sie schickte beide nach einem abgelehnten Asylantrag nach Syrien zurück.",
+        "Sie ließ beide dauerhaft in Deutschland einreisen und erteilte Aufenthaltsrecht.",
+        "Sie brachte beide in ein Bundesaufnahmezentrum in Berlin.",
+        "Sie überstellte beide an die französische Grenzpolizei."
+      ],
+      "correctIndex": 0,
+      "event": "Zurückweisung nach Syrien",
+      "eventDate": "",
+      "explanation": "Die Zurückweisung zeigt, wie deutsche Behörden nach einem abgelehnten Asylantrag an der Grenze handeln können. Der Fall ist auch deshalb relevant, weil er die Spannungen zwischen Familiennachzug, Asylrecht und Einreisebestimmungen verdeutlicht.",
+      "id": "news_d0013a96-6845-469a-ada7-343d28fa0d08",
+      "published": "2026-12-26T16:45:43.626000+01:00",
+      "question": "Was hat die Bundespolizei Ende Dezember 2026 mit einer Mutter und ihrer vierjährigen Tochter am Münchner Flughafen gemacht?",
+      "sourceTitle": "Bundespolizei schickt Frau mit Kind zurück nach Syrien",
+      "topic": "Asyl und Grenzverfahren",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html"
+    },
+    {
+      "answers": [
+        "Eine sofortige Aufhebung aller Sanktionen gegen Russland.",
+        "Einen weiteren massiven russischen Raketen- und Drohnenangriff.",
+        "Den vollständigen Rückzug der Ukraine aus internationalen Gesprächen.",
+        "Ein gemeinsames Manöver russischer und ukrainischer Truppen."
+      ],
+      "correctIndex": 1,
+      "event": "Selenskyj warnt vor neuer russischer Angriffswelle",
+      "eventDate": "",
+      "explanation": "Selenskyj warnte vor einer erneuten Angriffswelle, weil Russland offenbar Raketen für weitere Schläge sammle. Die Meldung ordnet die Waffenruhe an Weihnachten ein und zeigt, wie fragil solche Pausen im Krieg bleiben.",
+      "id": "news_d5ea6782-98c3-4d0a-8e66-36b46253b244",
+      "published": "2026-12-26T20:15:12.605000+01:00",
+      "question": "Was befürchtete Präsident Wolodymyr Selenskyj laut Meldung vom 26. Dezember 2026 für die letzten Tage des Jahres?",
+      "sourceTitle": "Selenskyj warnt vor neuen russischen Angriffen",
+      "topic": "Ukrainekrieg",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html"
+    },
+    {
+      "answers": [
+        "Für eine Autobahn-Raststätte für Besucherbusse.",
+        "Für ein neues Tiergehege mit historischen Nutztierrassen.",
+        "Für ein festes Schaudepot als Ersatz für die alte Traglufthalle.",
+        "Für einen Konzertsaal für das Museumspersonal."
+      ],
+      "correctIndex": 2,
+      "event": "Schaudepot im Agroneum fast fertig",
+      "eventDate": "",
+      "explanation": "Das Agroneum ersetzt mit dem Neubau eine provisorische und energieintensive Konstruktion. So werden Exponate besser geschützt und das Museum kann seine Sammlung dauerhaft und effizienter lagern.",
+      "id": "news_cf03825c-71c7-4408-85d3-7bf211ab1acd",
+      "published": "2026-12-26T12:39:45.951000+01:00",
+      "question": "Wofür wurde im Agroneum Alt Schwerin Ende Dezember 2026 fast ein neues Gebäude fertiggestellt?",
+      "sourceTitle": "Neue Ausstellungshalle im Agroneum fast fertig",
+      "topic": "Museum und Landwirtschaftsgeschichte",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/haff-mueritz/neue-ausstellungshalle-im-agroneum-fast-fertig,mvregioneubrandenburg-6268.html"
+    }
+  ],
+  "validFrom": "2026-12-27T00:00:00+01:00",
+  "validUntil": "2026-12-28T00:00:00+01:00"
+}
