@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "answerIds": [
+        "ac84ac938bdc457d62f3e1c440ffb6286df6d6a6dd0db63cc2b23aa693884434",
+        "26acb0048cc86395185ff3979f0c710f620034236e55f5b64b0f795a98b45d05",
+        "8ba6019e30fca7862df52dd01ab23b11912d3133778be5afa71efb1d55e83419",
+        "33376bc4547a66cac6ae7af773ab27d27c5b534b205be61f9a2e5d8871c4e1d4"
+      ],
+      "answers": [
+        "A nationwide test region for new cancer medicines in hospitals.",
+        "A pilot zone for fully digital emergency departments in all hospitals.",
+        "A model region for better care for endometriosis patients.",
+        "A special region for abolishing all waiting lists in surgery."
+      ],
+      "correctAnswerId": "8ba6019e30fca7862df52dd01ab23b11912d3133778be5afa71efb1d55e83419",
+      "correctIndex": 2,
+      "event": "Endometriosis pilot region Saarland",
+      "eventDate": "",
+      "explanation": "Saarland is meant to improve care for people affected by endometriosis and expand research. The report shows that further specialised structures have now been built for this purpose.",
+      "id": "news_46e13720-098b-4c9e-976c-726869c92402",
+      "locale": "en",
+      "published": "2026-12-27T08:45:16.428000+01:00",
+      "question": "What was the Saarland made into by the Saarland state parliament in September 2025, as described by the report from December 2026?",
+      "reviewHash": "2afc0b29ec8cdf2954a88a1e66b155091856c472be5cf5ad5c56a48a33d9738b",
+      "sourceHash": "7e4e17bb5a3032cef1812aede242a6eaa7e50293fa9f8c22c9c19cac73858430",
+      "sourceTitle": "Wie Endometriose-Patientinnen besser versorgt werden sollen",
+      "topic": "Medical care and research",
+      "translationHash": "4747ef5d192ca3a588f3c161d9c8e09b78edb4d21686cb69772b93079f1dc915",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/endometriose-pilotregion-saarland-100.html"
+    },
+    {
+      "answerIds": [
+        "4373a1dd5f417cf4a852ea8db4ef6c2efcdc6641686c68cca4459552083e5647",
+        "bd986635b9c1e0f7ec75891f17c7de0b72298f9be5677028e1cc6dafe0338db6",
+        "0038946565d212e8b2e7f64b34929b937ce21c29fc94e7baab1a211f125529c1",
+        "58d218e61b39040f6ab6689a546f445d4aadd5e1a1d77901aafa844fe94f81d5"
+      ],
+      "answers": [
+        "Because a new airport terminal with direct flights opened there.",
+        "Because the castle served as an alternative venue for a closed stadium.",
+        "Because for the first time no admission tickets were sold there for a whole year.",
+        "Mainly because the renovated west wing opened at the end of May."
+      ],
+      "correctAnswerId": "58d218e61b39040f6ab6689a546f445d4aadd5e1a1d77901aafa844fe94f81d5",
+      "correctIndex": 3,
+      "event": "Visitor figures for Schwerin Palace Museum",
+      "eventDate": "",
+      "explanation": "The report names the refurbishment as the main reason for the increase. It shows how structural improvements and new exhibition areas can make a museum more attractive to more visitors.",
+      "id": "news_5b586d99-314b-405e-a4eb-428e97a92924",
+      "locale": "en",
+      "published": "2026-12-27T10:23:16.399000+01:00",
+      "question": "Why did visitor numbers at Ludwigslust Palace rise significantly in 2026, even though other castles in West Mecklenburg had fewer guests?",
+      "reviewHash": "1102b3e5af3b0f5af3c6ed162c4bcdcc1be11fd6f9c6fe548b1e3bf48013f3ab",
+      "sourceHash": "89ce2ca6f34f831b5a7f541c3505665179b01a0932d27fe7effc8969879ef29d",
+      "sourceTitle": "Weniger Besucher im Schweriner Schlossmuseum und in Bothmer",
+      "topic": "Museums and tourism",
+      "translationHash": "76e93ca701c158ae59fdd90802aab2f0efa84dec53a17b3ab847fa9df7b5ba92",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/westmecklenburg/weniger-besucher-im-schweriner-schlossmuseum-und-in-bothmer,mvregioschwerin-7094.html"
+    },
+    {
+      "answerIds": [
+        "7d9fbda7e58b9530ca7e3d639aa1f33986b4282a54f70964566d5d37c29c62c2",
+        "c539af0d88a2f6c76d2dcf8bc0765e367aa89c52da892aac6266055c7e0f6494",
+        "12fc61e48af701054bb72d74fb3eaa785393fd7ab287a709f59625b0979b0599",
+        "9f0d33820fb7afe4c9885765552789a6cdc6ae5273c3fedfa780f7517f16a31b"
+      ],
+      "answers": [
+        "The candidate from the student list was seen as the clear favourite and was likely to decide the election already in the first round.",
+        "A run-off between four equally strong candidates was expected.",
+        "The election had been postponed indefinitely because of a constitutional crisis.",
+        "The incumbent president stood again for a third term."
+      ],
+      "correctAnswerId": "7d9fbda7e58b9530ca7e3d639aa1f33986b4282a54f70964566d5d37c29c62c2",
+      "correctIndex": 0,
+      "event": "Serbian presidential election",
+      "eventDate": "",
+      "explanation": "The coverage emphasises the clear lead of the candidate from the student list. This shows how strongly elections can be shaped by forecasts and political pre-decisions.",
+      "id": "news_45bbe4dd-4f9a-4c04-9d3a-472c06278294",
+      "locale": "en",
+      "published": "2026-12-27T05:03:54.010000+01:00",
+      "question": "What was special about the Serbian presidential election in December 2026, according to the report?",
+      "reviewHash": "0183979431e303a4f696fc5a68254f03d4d5a1b3b4c691b16a7b24ea549f62a5",
+      "sourceHash": "b4674c9e24c8dafcd2b037a6743cff36a6ba45a57b5437a8760c33a06149e3e8",
+      "sourceTitle": "Professor Saicic will kein \"selbstverliebter Alleswisser\" sein",
+      "topic": "Democracy and state office",
+      "translationHash": "934a88109707c970ac925e6b1bfb72f4209f71b2d26652cebd9e120b2731773d",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
+    },
+    {
+      "answerIds": [
+        "09646ba5bf462034404ccb009d0486503c780cf6312b120bdcb3b2277cabf54a",
+        "2bf82525b0f23465644d164f9949d5def0542db9436249caa5f99ae343484bb3",
+        "3c0c7669623f0d987d6c072554f003da4fc21cdb3dceaf7c7eb7778004983a20",
+        "3daada0c82fb196478d4f3265cb152f4e4aa280e6f68a31b0f5c67c5231728ad"
+      ],
+      "answers": [
+        "A complete state takeover of costs for all refuelling.",
+        "A fuel price cap with a binding maximum price, initially applying for four months.",
+        "A requirement to change fuel prices only once a week from now on.",
+        "A new special tax that additionally raises the price per litre."
+      ],
+      "correctAnswerId": "2bf82525b0f23465644d164f9949d5def0542db9436249caa5f99ae343484bb3",
+      "correctIndex": 1,
+      "event": "Fuel price regulation at the turn of the year",
+      "eventDate": "",
+      "explanation": "The fuel rebate is ending, and a price cap is to replace it. The report shows how the state wants to influence price developments at the pump in the short term through market rules.",
+      "id": "news_720ca3d7-4c0c-418b-b837-0cdffbaa7693",
+      "locale": "en",
+      "published": "2026-12-27T15:45:22.868000+01:00",
+      "question": "What will replace the expiring \"fuel rebate\" in Germany when filling up from 6 January, according to the turn-of-the-year report?",
+      "reviewHash": "6b25f3b7f46a162966c0ef1d73d60405d4cd65f0d49079fe56916453039572fd",
+      "sourceHash": "485cfe735282c582961893d1b8c28ab00e88661f7f204e28a02dbbec178e5b7e",
+      "sourceTitle": "Noch schnell tanken vor dem Jahreswechsel?",
+      "topic": "Consumer prices and the fuel market",
+      "translationHash": "2b631a0451bb1dcfb5572e44e3898fd453fcfd1588e4753076abb1ca93fe008b",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html"
+    },
+    {
+      "answerIds": [
+        "6fc83d5ee600ef3335a05c8ec86724c17a2dd54d77a71add53a54f6b25f37028",
+        "076e92225473f26ff54c48325613eff23334d6e7caa9909bf1aa750479f5bbd4",
+        "b61def474e87edab285d54b2d1b8a842eb03479ccacc4463ce5199fe68798f9a",
+        "1e2fabb3404a76a0d2eda486771701637d354ef6060456fd7c3666c079364419"
+      ],
+      "answers": [
+        "An immediate nationwide freeze on skilled labour in all sectors.",
+        "A doubling of exports through lower energy costs.",
+        "A further loss of industrial jobs.",
+        "A complete relocation of all jobs into the public sector."
+      ],
+      "correctAnswerId": "b61def474e87edab285d54b2d1b8a842eb03479ccacc4463ce5199fe68798f9a",
+      "correctIndex": 2,
+      "event": "DIHK warns of further job cuts",
+      "eventDate": "",
+      "explanation": "The DIHK expects further job losses because location problems and the relocation of investment are weighing on industry. This is relevant because it shows the link between economic conditions and employment.",
+      "id": "news_0806ffe0-7823-4316-a1a3-58bf7045d55c",
+      "locale": "en",
+      "published": "2026-12-27T14:59:27.640000+01:00",
+      "question": "What development did the DIHK expect for German industry in the coming year, according to the report?",
+      "reviewHash": "25991e57d40a02d3f37e4f13610611117cd88204752d6c8a1e7fcf55daa1eb91",
+      "sourceHash": "6e167073f59edc700702c9ead9808e9c9c1a4191df9a942eb58fe1a1c3e5f325",
+      "sourceTitle": "Jeder vierte Industriebetrieb kündigt Stellenstreichungen an",
+      "topic": "Industry and the labour market",
+      "translationHash": "6d9974c07b6ddda40dbfdb1bfc1cc592dabcdf3dd5f4d1c60b7448910ded440a",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
+    },
+    {
+      "answerIds": [
+        "79dd7accf4b62e04970307c486cca39428f438002286e58f5e3faae2665d6ea9",
+        "90db5b86652e5a8fa0a132e723b754324c46ea9c7e1dec378c05def89fa84d1d",
+        "d5183c20ffc680f84545a923a777fcdb00d76be9247075129e058d93552fc7f3",
+        "b339948f7e1b008c6547b2b23a27f2eb48cdf3249d5ff9ae473a2eed17ef2406"
+      ],
+      "answers": [
+        "They announced immediate amnesty for everyone arrested.",
+        "They declared the demonstrations to be unconstitutional across the board.",
+        "They ordered the dissolution of the National Security Council.",
+        "They condemned the violence and stressed zero tolerance for attacks."
+      ],
+      "correctAnswerId": "b339948f7e1b008c6547b2b23a27f2eb48cdf3249d5ff9ae473a2eed17ef2406",
+      "correctIndex": 3,
+      "event": "Violence during protests in Tel Aviv",
+      "eventDate": "",
+      "explanation": "Both politicians clearly distinguished peaceful protests from violence and incitement. The report shows that democracies have to balance protection of protest with security interests at the same time.",
+      "id": "news_32530979-6e2c-4a21-ba0a-c17f4b388e38",
+      "locale": "en",
+      "published": "2026-12-27T19:14:03.212000+01:00",
+      "question": "How did Israel's Prime Minister Gadi Eisenkot and President Isaac Herzog react at the end of December 2026 to the unrest in Tel Aviv?",
+      "reviewHash": "d571707dd34bece5f47155b730dcb8ece23160cec4c2958e92c770ae91c0d448",
+      "sourceHash": "ea5731e583be0728c89c903b6440943ca1d9f32bced291887fee46cfb58bac32",
+      "sourceTitle": "Eisenkot und Herzog verurteilen Gewalt",
+      "topic": "Internal security and protests",
+      "translationHash": "a29f07991f7b687e9508967faddf2dbd5cf55d411fc3c651f0926190fb0bd389",
+      "url": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html"
+    },
+    {
+      "answerIds": [
+        "7437188c526f755eda98e52ecdfca7dc95408de910f4eca63edbbeee7e709c7e",
+        "258635bcd874a992dedc53a9cd5605aa3ec9803a5ba1744b4d022c3cc7d77e17",
+        "4955290ad2f74a726f0e3a446d8daa5f143ad5420e05ac792ed1261541937a78",
+        "8c75b0fdabf6a5d52220432126fd60cf35ecd22225bce0d7766fa13b553809c7"
+      ],
+      "answers": [
+        "There is no automatic right to exchange or return it.",
+        "You always receive an immediate cash refund without proof.",
+        "The retailer must exchange the present for cash in any case.",
+        "Return is only possible with a medical certificate."
+      ],
+      "correctAnswerId": "7437188c526f755eda98e52ecdfca7dc95408de910f4eca63edbbeee7e709c7e",
+      "correctIndex": 0,
+      "event": "Exchanging Christmas presents",
+      "eventDate": "",
+      "explanation": "In a shop, the retailer generally decides whether to exchange an unsuitable present voluntarily. This is a learning point about consumer rights: a till receipt or goodwill may help, but it does not replace a general right of exchange.",
+      "id": "news_16d49625-13a0-4c25-8b40-30f63a01813e",
+      "locale": "en",
+      "published": "2026-12-27T17:28:14.566000+01:00",
+      "question": "According to the report from the end of December 2026, what generally applies in brick-and-mortar retail if a Christmas present is simply not liked?",
+      "reviewHash": "2ed195c6952309c38dbd636e49eef123d36c93c67ae5dd276df5dfb40ec1e15a",
+      "sourceHash": "63477bce90688efb269a3e8717d7b61692ec3d80fa7ba2ccdc47d94b6037a1c4",
+      "sourceTitle": "Geschenk passt nicht - was tun?",
+      "topic": "Consumer rights",
+      "translationHash": "ab74b5103bd99f8596a38cd3ccef771d451e576f5a6cedec958de27a17cf0ecc",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html"
+    },
+    {
+      "answerIds": [
+        "8594329c3da642b02edfa4cfeb66124d998d3aacbe57d4b4dc4043b139fc34b0",
+        "75f46bc2d2badd27c5e051cb9a18f1a1db61ebc1a08f1f5a067d416dde269796",
+        "c0b09565f8b8aafaca1ec5199f004168ff35dde1ffb80e425be5a9ad3eb7e6ff",
+        "0d12531d5d23d7d61ea85579e8ed222ad3575adf464e0fddfab5a5d651802470"
+      ],
+      "answers": [
+        "The demonstration remained completely peaceful and was accompanied by the police without any presence at all.",
+        "The protests once again led to unrest, roadblocks and arrests after government opponents reached the Ayalon expressway.",
+        "The protests were mainly about a tax rise and took place only in a small city park.",
+        "The government cancelled the demonstration at short notice, so nobody went out into the streets."
+      ],
+      "correctAnswerId": "75f46bc2d2badd27c5e051cb9a18f1a1db61ebc1a08f1f5a067d416dde269796",
+      "correctIndex": 1,
+      "event": "Protests against the Israeli government in Tel Aviv",
+      "eventDate": "",
+      "explanation": "The report makes clear that the political dispute in Israel is being sharpened not only in speeches but also on the streets. The repeated unrest shows how strained the relationship between the government, its opponents and the police remains.",
+      "id": "news_8d8edc15-22b6-4a8d-86ed-db1ae901e318",
+      "locale": "en",
+      "published": "2026-12-27T10:37:45.529000+01:00",
+      "question": "What does the report from 27 December 2026 show about the protests against the Israeli government in Tel Aviv?",
+      "reviewHash": "960b2c56c1efb24c21971ef3f584d50ed356dbf5b71ee6555a01029880fa2ad0",
+      "sourceHash": "bde700f4ed4c800a074317520cf94be4b4e6accaeb96215a180b5c73f56e66c3",
+      "sourceTitle": "Neue Proteste gegen Regierung in Israel",
+      "topic": "Political protests in Israel",
+      "translationHash": "876935ee5526892249bc4e67170370c621f615a025b371f2ab88049449f063c3",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
+    },
+    {
+      "answerIds": [
+        "f23f1220c14fe9f20fcfd0b3d9755377f9cbde1db82dc57775937b93cef1539b",
+        "a41756ba50d3e3892870e21910ee4c3ad4505bed7d04558612cd025234c548e2",
+        "f7c99b26f1acff0c3e9bb5585ccb6b8c18878afdf41abb7a6c19370f10d20b3f",
+        "9e1100dd2692f98aff427288395c3c243ec71b41da68e20924f2effd0e5cd3bf"
+      ],
+      "answers": [
+        "Because Dzerzhinsky is regarded as the founder of a humanitarian aid organisation and stands as a symbol of reconciliation.",
+        "Because he was known for building Soviet science and the statue is meant to honour a research centre.",
+        "Because Dzerzhinsky, as the head of the Soviet secret police, is associated with repression and the \"Red Terror\".",
+        "Because he is regarded as Moscow's first democratically elected mayor and is meant to remind people of the city administration."
+      ],
+      "correctAnswerId": "f7c99b26f1acff0c3e9bb5585ccb6b8c18878afdf41abb7a6c19370f10d20b3f",
+      "correctIndex": 2,
+      "event": "Debate over the Dzerzhinsky memorial in Moscow",
+      "eventDate": "",
+      "explanation": "The statue would honour a figure closely associated with state violence and political persecution. The debate shows how strongly politics of memory in Russia are still used today to set public interpretations of history.",
+      "id": "news_9c33372c-0e87-4731-9086-5fb6a8fae195",
+      "locale": "en",
+      "published": "2026-12-27T16:52:15.463000+01:00",
+      "question": "Why is the planned return of Felix Dzerzhinsky's statue to Lubyanka Square in 2027 so politically controversial?",
+      "reviewHash": "f9387650629f5c8bf473d6cdf7908032ec2014f959fdaecae6dccdf7ce029894",
+      "sourceHash": "b2376442471035deb01d7b96498813d50ca9340d1e752f0f8dd6d97fa0e56ee0",
+      "sourceTitle": "Die Rückkehr eines Symbols des \"Roten Terrors\"",
+      "topic": "Politics of memory in Russia",
+      "translationHash": "07058561b0a2f9f9152055b2ceb8ebb37fc3449e2fb88b3e05b4f0fea690ae63",
+      "url": "https://www.tagesschau.de/ausland/europa/verehrung-von-felix-dserschinski-in-russland-100.html"
+    },
+    {
+      "answerIds": [
+        "60a7daea9e5f2b89927b71402381a8e204926497d692045acb7a0400aa1f793b",
+        "81d6df0d55dc58c3faaf01f60ea8b9127536a8ed83584bcbdf2de62b7d1f7813",
+        "ac7dfeee7b7c506120875d618fa9bb604dede87916b99841e6a4c248d8f6d629",
+        "73588cfb7e25b98a9282bc3bc34b80466013803891f4c458b7499c93280c6e29"
+      ],
+      "answers": [
+        "Israel and Hezbollah signed a lasting peace agreement in Beirut.",
+        "Hezbollah announced the withdrawal of its leadership from Lebanon.",
+        "The strike hit only a civilian warehouse with no military connection.",
+        "According to the militia, Israel attacked and killed a senior Hezbollah commander."
+      ],
+      "correctAnswerId": "73588cfb7e25b98a9282bc3bc34b80466013803891f4c458b7499c93280c6e29",
+      "correctIndex": 3,
+      "event": "Killing of a Hezbollah commander",
+      "eventDate": "",
+      "explanation": "The news shows that the fragile situation on the Israeli-Lebanese front has escalated again. The targeted killing of a senior official can further worsen the already tense security situation.",
+      "id": "news_e38cfd9b-87f9-4989-b33b-1d669d2f435a",
+      "locale": "en",
+      "published": "2026-12-27T11:11:58.198000+01:00",
+      "question": "What did the report from 27 December 2026 say about Israel's attack in Lebanon?",
+      "reviewHash": "ce8cb942435fe639658add6baa5efaeef002caa07a1ea68ebf022f2bfaba2b2c",
+      "sourceHash": "0f8cdcbd3e2a1ad004ba843af4d46efb6b21a01b359c64b0998e2e74674a8bb0",
+      "sourceTitle": "Israels Militär tötet Hisbollah-Kommandeur",
+      "topic": "Middle East conflict",
+      "translationHash": "f5d142d84444237382b69669762344e21124fdc9c6ea2ff54e2c819da56f0a79",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
+    }
+  ],
+  "locale": "en",
+  "sourceRelease": "9bb29ca8258e60c6649628bebfdf3c91c749ae354486b76c13a972d14fd52c44",
+  "validFrom": "2026-12-28T00:00:00+01:00",
+  "validUntil": "2026-12-29T00:00:00+01:00"
+}

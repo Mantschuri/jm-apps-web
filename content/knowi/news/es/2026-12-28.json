@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "answerIds": [
+        "ac84ac938bdc457d62f3e1c440ffb6286df6d6a6dd0db63cc2b23aa693884434",
+        "26acb0048cc86395185ff3979f0c710f620034236e55f5b64b0f795a98b45d05",
+        "8ba6019e30fca7862df52dd01ab23b11912d3133778be5afa71efb1d55e83419",
+        "33376bc4547a66cac6ae7af773ab27d27c5b534b205be61f9a2e5d8871c4e1d4"
+      ],
+      "answers": [
+        "En la región piloto a nivel nacional para nuevos medicamentos contra el cáncer en los hospitales.",
+        "En la zona piloto para una urgencias totalmente digital en todos los hospitales.",
+        "En la región modelo para una mejor atención de las pacientes con endometriosis.",
+        "En la región especial para la supresión de todas las listas de espera en cirugía."
+      ],
+      "correctAnswerId": "8ba6019e30fca7862df52dd01ab23b11912d3133778be5afa71efb1d55e83419",
+      "correctIndex": 2,
+      "event": "Región piloto de endometriosis del Sarre",
+      "eventDate": "",
+      "explanation": "El Sarre debe mejorar la atención de las personas con endometriosis y ampliar la investigación. La noticia muestra que, para ello, entretanto se han creado otras estructuras especializadas.",
+      "id": "news_46e13720-098b-4c9e-976c-726869c92402",
+      "locale": "es",
+      "published": "2026-12-27T08:45:16.428000+01:00",
+      "question": "¿Para qué había convertido el Landtag del Sarre en septiembre de 2025 al Sarre, como describe la noticia de diciembre de 2026?",
+      "reviewHash": "c2b7bd10f105fdd2a4a8bc3d6c0c5ffddff167ac04f9fc9340f9e13c6377e355",
+      "sourceHash": "7e4e17bb5a3032cef1812aede242a6eaa7e50293fa9f8c22c9c19cac73858430",
+      "sourceTitle": "Wie Endometriose-Patientinnen besser versorgt werden sollen",
+      "topic": "Atención médica e investigación",
+      "translationHash": "2dbe75152c0ea67d887d2a0a737a3de585ddc59341ec70499d50c5e8a8812d3f",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/endometriose-pilotregion-saarland-100.html"
+    },
+    {
+      "answerIds": [
+        "4373a1dd5f417cf4a852ea8db4ef6c2efcdc6641686c68cca4459552083e5647",
+        "bd986635b9c1e0f7ec75891f17c7de0b72298f9be5677028e1cc6dafe0338db6",
+        "0038946565d212e8b2e7f64b34929b937ce21c29fc94e7baab1a211f125529c1",
+        "58d218e61b39040f6ab6689a546f445d4aadd5e1a1d77901aafa844fe94f81d5"
+      ],
+      "answers": [
+        "Porque allí se inauguró una nueva terminal de aeropuerto con vuelos directos.",
+        "Porque el castillo sirvió como sede alternativa para un estadio cerrado.",
+        "Porque allí, por primera vez, no se vendieron entradas durante un año.",
+        "Sobre todo por la inauguración del ala oeste rehabilitada a finales de mayo."
+      ],
+      "correctAnswerId": "58d218e61b39040f6ab6689a546f445d4aadd5e1a1d77901aafa844fe94f81d5",
+      "correctIndex": 3,
+      "event": "Balance de visitantes del museo del castillo de Schwerin",
+      "eventDate": "",
+      "explanation": "La noticia señala la rehabilitación como la principal razón del aumento. Muestra cómo las mejoras estructurales y las nuevas áreas expositivas pueden hacer más atractivo un museo para más visitantes.",
+      "id": "news_5b586d99-314b-405e-a4eb-428e97a92924",
+      "locale": "es",
+      "published": "2026-12-27T10:23:16.399000+01:00",
+      "question": "¿Por qué aumentó notablemente en 2026 el número de visitantes en el castillo de Ludwigslust, aunque otros castillos de Mecklemburgo Occidental recibieron menos público?",
+      "reviewHash": "f85518fea2f4f294800917cccc23573a02a4a32bcb30a66d414d6733821b210b",
+      "sourceHash": "89ce2ca6f34f831b5a7f541c3505665179b01a0932d27fe7effc8969879ef29d",
+      "sourceTitle": "Weniger Besucher im Schweriner Schlossmuseum und in Bothmer",
+      "topic": "Museos y turismo",
+      "translationHash": "2f253397151c3bbdc36fc91511c40a8817105829c3f92017739e515f8e9d7fde",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/westmecklenburg/weniger-besucher-im-schweriner-schlossmuseum-und-in-bothmer,mvregioschwerin-7094.html"
+    },
+    {
+      "answerIds": [
+        "7d9fbda7e58b9530ca7e3d639aa1f33986b4282a54f70964566d5d37c29c62c2",
+        "c539af0d88a2f6c76d2dcf8bc0765e367aa89c52da892aac6266055c7e0f6494",
+        "12fc61e48af701054bb72d74fb3eaa785393fd7ab287a709f59625b0979b0599",
+        "9f0d33820fb7afe4c9885765552789a6cdc6ae5273c3fedfa780f7517f16a31b"
+      ],
+      "answers": [
+        "El candidato de la lista de estudiantes era el claro favorito y probablemente iba a decidir la elección ya en la primera vuelta.",
+        "Se esperaba una segunda vuelta entre cuatro candidatos igualados.",
+        "La elección había sido aplazada por tiempo indefinido debido a una crisis constitucional.",
+        "El presidente en ejercicio se presentó de nuevo para un tercer mandato."
+      ],
+      "correctAnswerId": "7d9fbda7e58b9530ca7e3d639aa1f33986b4282a54f70964566d5d37c29c62c2",
+      "correctIndex": 0,
+      "event": "Elección presidencial serbia",
+      "eventDate": "",
+      "explanation": "La cobertura destaca la clara ventaja del candidato de la lista de estudiantes. Esto pone de relieve hasta qué punto las elecciones pueden estar marcadas por proyecciones y por decisiones políticas previas.",
+      "id": "news_45bbe4dd-4f9a-4c04-9d3a-472c06278294",
+      "locale": "es",
+      "published": "2026-12-27T05:03:54.010000+01:00",
+      "question": "¿Qué fue especialmente destacable en las elecciones presidenciales serbias de diciembre de 2026 según la noticia?",
+      "reviewHash": "3e1b9204d91745739e6900e07257c77beea2c3124690ae7d9bda976a3d3130d8",
+      "sourceHash": "b4674c9e24c8dafcd2b037a6743cff36a6ba45a57b5437a8760c33a06149e3e8",
+      "sourceTitle": "Professor Saicic will kein \"selbstverliebter Alleswisser\" sein",
+      "topic": "Democracia y cargo estatal",
+      "translationHash": "8290299f4fadb2a0e269d9b40d410ccf2c65c74abbf329703657c009d9cba688",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
+    },
+    {
+      "answerIds": [
+        "09646ba5bf462034404ccb009d0486503c780cf6312b120bdcb3b2277cabf54a",
+        "2bf82525b0f23465644d164f9949d5def0542db9436249caa5f99ae343484bb3",
+        "3c0c7669623f0d987d6c072554f003da4fc21cdb3dceaf7c7eb7778004983a20",
+        "3daada0c82fb196478d4f3265cb152f4e4aa280e6f68a31b0f5c67c5231728ad"
+      ],
+      "answers": [
+        "Una asunción estatal completa de los costes de todos los repostajes.",
+        "Un tope al precio del combustible, válido inicialmente durante cuatro meses, con un precio máximo obligatorio.",
+        "Una obligación de cambiar los precios del combustible solo una vez por semana.",
+        "Un nuevo impuesto especial que aumenta además el precio por litro."
+      ],
+      "correctAnswerId": "2bf82525b0f23465644d164f9949d5def0542db9436249caa5f99ae343484bb3",
+      "correctIndex": 1,
+      "event": "Regulación del precio del combustible en el cambio de año",
+      "eventDate": "",
+      "explanation": "El descuento en el combustible expira y, en su lugar, se debe aplicar un tope de precio. La noticia muestra cómo el Estado quiere influir a corto plazo en los precios en el surtidor mediante reglas de mercado.",
+      "id": "news_720ca3d7-4c0c-418b-b837-0cdffbaa7693",
+      "locale": "es",
+      "published": "2026-12-27T15:45:22.868000+01:00",
+      "question": "¿Qué sustituye en Alemania, según la noticia de fin de año, al \"descuento en el combustible\" que expira al repostar a partir del 6 de enero?",
+      "reviewHash": "9be7fe1e840a407c3eb1d9f72ec779290c4909f879a47a390e714b0c8a42012f",
+      "sourceHash": "485cfe735282c582961893d1b8c28ab00e88661f7f204e28a02dbbec178e5b7e",
+      "sourceTitle": "Noch schnell tanken vor dem Jahreswechsel?",
+      "topic": "Precios al consumo y mercado de carburantes",
+      "translationHash": "8f9a49e68f1205cfd94479ed749f32b51491704299940c7c121009fad51d4d87",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html"
+    },
+    {
+      "answerIds": [
+        "6fc83d5ee600ef3335a05c8ec86724c17a2dd54d77a71add53a54f6b25f37028",
+        "076e92225473f26ff54c48325613eff23334d6e7caa9909bf1aa750479f5bbd4",
+        "b61def474e87edab285d54b2d1b8a842eb03479ccacc4463ce5199fe68798f9a",
+        "1e2fabb3404a76a0d2eda486771701637d354ef6060456fd7c3666c079364419"
+      ],
+      "answers": [
+        "Una paralización inmediata y generalizada de la mano de obra cualificada en todos los sectores.",
+        "Una duplicación de las exportaciones gracias a la bajada de los costes energéticos.",
+        "Una nueva pérdida de puestos de trabajo industriales.",
+        "Un traslado completo de todos los empleos al sector público."
+      ],
+      "correctAnswerId": "b61def474e87edab285d54b2d1b8a842eb03479ccacc4463ce5199fe68798f9a",
+      "correctIndex": 2,
+      "event": "La DIHK advierte de más recortes de empleo",
+      "eventDate": "",
+      "explanation": "La DIHK prevé una nueva reducción de empleos porque los problemas de ubicación y la salida de inversiones perjudican a la industria. Es relevante porque muestra la relación entre las condiciones económicas y el empleo.",
+      "id": "news_0806ffe0-7823-4316-a1a3-58bf7045d55c",
+      "locale": "es",
+      "published": "2026-12-27T14:59:27.640000+01:00",
+      "question": "¿Qué evolución esperaba la DIHK, según la noticia, para la industria alemana el próximo año?",
+      "reviewHash": "2079a923e283c9628ac96dba34c5f07fef32de25df049325aa62651a9db17a75",
+      "sourceHash": "6e167073f59edc700702c9ead9808e9c9c1a4191df9a942eb58fe1a1c3e5f325",
+      "sourceTitle": "Jeder vierte Industriebetrieb kündigt Stellenstreichungen an",
+      "topic": "Industria y mercado laboral",
+      "translationHash": "5c4e38411de09c8db6dd0a737dac50d0290cf37c37dd8b8dfee5e99b80962f60",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
+    },
+    {
+      "answerIds": [
+        "79dd7accf4b62e04970307c486cca39428f438002286e58f5e3faae2665d6ea9",
+        "90db5b86652e5a8fa0a132e723b754324c46ea9c7e1dec378c05def89fa84d1d",
+        "d5183c20ffc680f84545a923a777fcdb00d76be9247075129e058d93552fc7f3",
+        "b339948f7e1b008c6547b2b23a27f2eb48cdf3249d5ff9ae473a2eed17ef2406"
+      ],
+      "answers": [
+        "Anunciaron una amnistía inmediata para todos los detenidos.",
+        "Declararon las manifestaciones, de forma general, inconstitucionales.",
+        "Ordenaron la disolución del Consejo Nacional de Seguridad.",
+        "Condenaron la violencia y subrayaron tolerancia cero frente a los ataques."
+      ],
+      "correctAnswerId": "b339948f7e1b008c6547b2b23a27f2eb48cdf3249d5ff9ae473a2eed17ef2406",
+      "correctIndex": 3,
+      "event": "Violencia en las protestas en Tel Aviv",
+      "eventDate": "",
+      "explanation": "Ambos políticos diferenciaron claramente las protestas pacíficas de la violencia y del incitamento al odio. La noticia deja claro que las democracias deben equilibrar al mismo tiempo la protección de la protesta y los intereses de seguridad.",
+      "id": "news_32530979-6e2c-4a21-ba0a-c17f4b388e38",
+      "locale": "es",
+      "published": "2026-12-27T19:14:03.212000+01:00",
+      "question": "¿Cómo reaccionaron a finales de diciembre de 2026 el primer ministro israelí Gadi Eisenkot y el presidente del Estado Isaac Herzog ante los disturbios en Tel Aviv?",
+      "reviewHash": "f7e6d1f64b6791e060996aa4965e1e5afceb8c8eee38e8e5f74bdcd05f0efa0a",
+      "sourceHash": "ea5731e583be0728c89c903b6440943ca1d9f32bced291887fee46cfb58bac32",
+      "sourceTitle": "Eisenkot und Herzog verurteilen Gewalt",
+      "topic": "Seguridad interior y protestas",
+      "translationHash": "18723afe749f69de562ef28343eb7c0f0748c85adb82fa110eccec9effc8dec7",
+      "url": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html"
+    },
+    {
+      "answerIds": [
+        "7437188c526f755eda98e52ecdfca7dc95408de910f4eca63edbbeee7e709c7e",
+        "258635bcd874a992dedc53a9cd5605aa3ec9803a5ba1744b4d022c3cc7d77e17",
+        "4955290ad2f74a726f0e3a446d8daa5f143ad5420e05ac792ed1261541937a78",
+        "8c75b0fdabf6a5d52220432126fd60cf35ecd22225bce0d7766fa13b553809c7"
+      ],
+      "answers": [
+        "No existe un derecho automático al cambio o a la devolución.",
+        "Siempre se recibe un pago en efectivo inmediato sin justificante.",
+        "El comerciante tiene que cambiar el regalo por dinero en efectivo sí o sí.",
+        "La devolución solo es posible con un certificado médico."
+      ],
+      "correctAnswerId": "7437188c526f755eda98e52ecdfca7dc95408de910f4eca63edbbeee7e709c7e",
+      "correctIndex": 0,
+      "event": "Cambio de regalos de Navidad",
+      "eventDate": "",
+      "explanation": "En la tienda, en principio decide el comerciante si cambia voluntariamente un regalo que no gusta. Es una lección sobre los derechos de los consumidores: un ticket de compra o la buena voluntad pueden ayudar, pero no sustituyen un derecho general de devolución.",
+      "id": "news_16d49625-13a0-4c25-8b40-30f63a01813e",
+      "locale": "es",
+      "published": "2026-12-27T17:28:14.566000+01:00",
+      "question": "¿Qué se aplica, según la noticia de finales de diciembre de 2026, en el comercio minorista cuando un regalo de Navidad simplemente no gusta?",
+      "reviewHash": "1551d69153d2a9fb22285dbb3e2b5c806437f1ccae5ac0239ad7d77be527eddd",
+      "sourceHash": "63477bce90688efb269a3e8717d7b61692ec3d80fa7ba2ccdc47d94b6037a1c4",
+      "sourceTitle": "Geschenk passt nicht - was tun?",
+      "topic": "Derechos del consumidor",
+      "translationHash": "e0e36889f2b705460a93d60dd19b8f3cdddbaa4e28c19816d078334aec207aab",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html"
+    },
+    {
+      "answerIds": [
+        "8594329c3da642b02edfa4cfeb66124d998d3aacbe57d4b4dc4043b139fc34b0",
+        "75f46bc2d2badd27c5e051cb9a18f1a1db61ebc1a08f1f5a067d416dde269796",
+        "c0b09565f8b8aafaca1ec5199f004168ff35dde1ffb80e425be5a9ad3eb7e6ff",
+        "0d12531d5d23d7d61ea85579e8ed222ad3575adf464e0fddfab5a5d651802470"
+      ],
+      "answers": [
+        "La manifestación transcurrió por completo de forma pacífica y fue acompañada por la policía sin ninguna presencia adicional.",
+        "En las protestas hubo de nuevo disturbios, cortes y detenciones, después de que los opositores al Gobierno alcanzaran la autopista Ayalon.",
+        "Las protestas iban dirigidas sobre todo contra una subida de impuestos y solo tuvieron lugar en un pequeño parque urbano.",
+        "El Gobierno canceló la manifestación a última hora, de modo que nadie salió a la calle."
+      ],
+      "correctAnswerId": "75f46bc2d2badd27c5e051cb9a18f1a1db61ebc1a08f1f5a067d416dde269796",
+      "correctIndex": 1,
+      "event": "Protestas contra el Gobierno israelí en Tel Aviv",
+      "eventDate": "",
+      "explanation": "El informe deja claro que la confrontación política en Israel no solo es muy tensa en los discursos, sino también en la calle. Los repetidos disturbios muestran lo cargada que sigue la relación entre el Gobierno, sus adversarios y la policía.",
+      "id": "news_8d8edc15-22b6-4a8d-86ed-db1ae901e318",
+      "locale": "es",
+      "published": "2026-12-27T10:37:45.529000+01:00",
+      "question": "¿Qué muestra el informe del 27 de diciembre de 2026 sobre las protestas contra el Gobierno israelí en Tel Aviv?",
+      "reviewHash": "3d5c07fd79f29ca545f75d97ebc18008f04f793d6db0588fafa4bf7a467331de",
+      "sourceHash": "bde700f4ed4c800a074317520cf94be4b4e6accaeb96215a180b5c73f56e66c3",
+      "sourceTitle": "Neue Proteste gegen Regierung in Israel",
+      "topic": "Protestas políticas en Israel",
+      "translationHash": "726364e2f00ee0360d2113b151a45a8d306491690a661ddaf33005a2adbd2131",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
+    },
+    {
+      "answerIds": [
+        "f23f1220c14fe9f20fcfd0b3d9755377f9cbde1db82dc57775937b93cef1539b",
+        "a41756ba50d3e3892870e21910ee4c3ad4505bed7d04558612cd025234c548e2",
+        "f7c99b26f1acff0c3e9bb5585ccb6b8c18878afdf41abb7a6c19370f10d20b3f",
+        "9e1100dd2692f98aff427288395c3c243ec71b41da68e20924f2effd0e5cd3bf"
+      ],
+      "answers": [
+        "Porque Dzerzhinski es considerado el fundador de una organización humanitaria de ayuda y simboliza la reconciliación.",
+        "Porque fue conocido por la construcción de la ciencia soviética y con su estatua se quiere homenajear un centro de investigación.",
+        "Porque Dzerzhinski, como jefe de la policía secreta soviética, está مرتبطado con la represión y el \"Terror Rojo\".",
+        "Porque se le considera el primer alcalde democráticamente elegido de Moscú y recuerda a la administración municipal."
+      ],
+      "correctAnswerId": "f7c99b26f1acff0c3e9bb5585ccb6b8c18878afdf41abb7a6c19370f10d20b3f",
+      "correctIndex": 2,
+      "event": "Debate sobre el monumento a Dzerzhinski en Moscú",
+      "eventDate": "",
+      "explanation": "La estatua homenajearía a una figura estrechamente vinculada con la violencia estatal y la persecución política. El debate muestra hasta qué punto la política de la memoria en Rusia sigue sirviendo hoy para fijar públicamente interpretaciones históricas.",
+      "id": "news_9c33372c-0e87-4731-9086-5fb6a8fae195",
+      "locale": "es",
+      "published": "2026-12-27T16:52:15.463000+01:00",
+      "question": "¿Por qué es tan polémico políticamente el regreso previsto de la estatua de Félix Dzerzhinski a la plaza Lubianka en 2027?",
+      "reviewHash": "ac6bfef468c713e06617b88c832a91a7986efb2da4597dbcc854239bf1509808",
+      "sourceHash": "b2376442471035deb01d7b96498813d50ca9340d1e752f0f8dd6d97fa0e56ee0",
+      "sourceTitle": "Die Rückkehr eines Symbols des \"Roten Terrors\"",
+      "topic": "Política de la memoria en Rusia",
+      "translationHash": "1f5a00b08a437e4b30e6e0fa9ed0520c0dd0e283126853c7c88a922839c0dd84",
+      "url": "https://www.tagesschau.de/ausland/europa/verehrung-von-felix-dserschinski-in-russland-100.html"
+    },
+    {
+      "answerIds": [
+        "60a7daea9e5f2b89927b71402381a8e204926497d692045acb7a0400aa1f793b",
+        "81d6df0d55dc58c3faaf01f60ea8b9127536a8ed83584bcbdf2de62b7d1f7813",
+        "ac7dfeee7b7c506120875d618fa9bb604dede87916b99841e6a4c248d8f6d629",
+        "73588cfb7e25b98a9282bc3bc34b80466013803891f4c458b7499c93280c6e29"
+      ],
+      "answers": [
+        "Israel y Hizbulá firmaron en Beirut un acuerdo de paz duradero.",
+        "Hizbulá anunció la retirada de su cúpula del Líbano.",
+        "El ataque alcanzó exclusivamente un almacén civil sin relación militar.",
+        "Según la milicia, Israel atacó y mató a un comandante de alto rango de Hizbulá."
+      ],
+      "correctAnswerId": "73588cfb7e25b98a9282bc3bc34b80466013803891f4c458b7499c93280c6e29",
+      "correctIndex": 3,
+      "event": "Muerte de un comandante de Hizbulá",
+      "eventDate": "",
+      "explanation": "La noticia muestra que la frágil situación en el frente israelí-libanés ha vuelto a escalar. La muerte selectiva de un funcionario de alto rango puede agravar aún más una situación de seguridad ya tensa.",
+      "id": "news_e38cfd9b-87f9-4989-b33b-1d669d2f435a",
+      "locale": "es",
+      "published": "2026-12-27T11:11:58.198000+01:00",
+      "question": "¿Qué informó la noticia del 27 de diciembre de 2026 sobre el ataque de Israel en el Líbano?",
+      "reviewHash": "4114983126c9180855a0e0813f751171911054d5d37051c908a5111ce050e9e3",
+      "sourceHash": "0f8cdcbd3e2a1ad004ba843af4d46efb6b21a01b359c64b0998e2e74674a8bb0",
+      "sourceTitle": "Israels Militär tötet Hisbollah-Kommandeur",
+      "topic": "Conflicto de Oriente Medio",
+      "translationHash": "4c30faa3f0ab7343511c7f4d41c579affb05214800fea846090f54842bb959f8",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
+    }
+  ],
+  "locale": "es",
+  "sourceRelease": "9bb29ca8258e60c6649628bebfdf3c91c749ae354486b76c13a972d14fd52c44",
+  "validFrom": "2026-12-28T00:00:00+01:00",
+  "validUntil": "2026-12-29T00:00:00+01:00"
+}
