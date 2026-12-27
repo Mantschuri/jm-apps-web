@@ -188,6 +188,33 @@
       "subtopic": "contemporary",
       "topic": "Parteien und Verfassungsrecht",
       "url": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html"
+    },
+    {
+      "answers": [
+        "Weil Dserschinski als Gründer einer humanitären Hilfsorganisation gilt und als Symbol für Versöhnung steht.",
+        "Weil er für den Aufbau der sowjetischen Wissenschaft bekannt war und mit seiner Statue ein Forschungszentrum geehrt werden soll.",
+        "Weil Dserschinski als Kopf der sowjetischen Geheimpolizei mit Repression und dem „Roten Terror“ verbunden ist.",
+        "Weil er als erster demokratisch gewählter Bürgermeister Moskaus gilt und an die Stadtverwaltung erinnert."
+      ],
+      "aspect": "controversial_legacy",
+      "canonicalId": "knowi_news_65f09669_7c09_535c_a6a0_100b1528c659",
+      "category": "history",
+      "correctIndex": 2,
+      "difficulty": "medium",
+      "editionDate": "2026-12-28",
+      "event": "Debatte um Dserschinski-Denkmal in Moskau",
+      "eventDate": "",
+      "explanation": "Der Text nennt Dserschinski als Chef der sowjetischen Geheimpolizei und Mitbegründer des „Roten Terrors“. Genau deshalb ist seine Rückkehr als Denkmal politisch umstritten.",
+      "family": "political_figures",
+      "id": "news_65f09669-7c09-535c-a6a0-100b1528c659",
+      "newsOrigin": "news_9c33372c-0e87-4731-9086-5fb6a8fae195",
+      "published": "2026-12-27T16:52:15.463000+01:00",
+      "question": "Warum ist die geplante Rückkehr von Felix Dserschinskis Statue auf den Lubjanka-Platz politisch umstritten?",
+      "sourceTitle": "Die Rückkehr eines Symbols des \"Roten Terrors\"",
+      "subject": "felix_dsershinsky",
+      "subtopic": "twentieth_century",
+      "topic": "Erinnerungspolitik in Russland",
+      "url": "https://www.tagesschau.de/ausland/europa/verehrung-von-felix-dserschinski-in-russland-100.html"
     }
   ]
 }

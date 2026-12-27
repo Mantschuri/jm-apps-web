@@ -1,0 +1,180 @@
+{
+  "available": 10,
+  "editions": 1,
+  "items": [
+    {
+      "answers": [
+        "Weil Dserschinski als Gründer einer humanitären Hilfsorganisation gilt und als Symbol für Versöhnung steht.",
+        "Weil er für den Aufbau der sowjetischen Wissenschaft bekannt war und mit seiner Statue ein Forschungszentrum geehrt werden soll.",
+        "Weil Dserschinski als Kopf der sowjetischen Geheimpolizei mit Repression und dem „Roten Terror“ verbunden ist.",
+        "Weil er als erster demokratisch gewählter Bürgermeister Moskaus gilt und an die Stadtverwaltung erinnert."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-28",
+      "event": "Debatte um Dserschinski-Denkmal in Moskau",
+      "eventDate": "",
+      "explanation": "Die Statue würde eine Figur ehren, die eng mit staatlicher Gewalt und politischer Verfolgung verbunden war. Die Debatte zeigt, wie stark Erinnerungspolitik in Russland auch heute noch dazu dient, historische Deutungen öffentlich zu setzen.",
+      "id": "news_9c33372c-0e87-4731-9086-5fb6a8fae195",
+      "published": "2026-12-27T16:52:15.463000+01:00",
+      "question": "Warum ist die geplante Rückkehr von Felix Dserschinskis Statue auf den Lubjanka-Platz im Jahr 2027 politisch so umstritten?",
+      "sourceTitle": "Die Rückkehr eines Symbols des \"Roten Terrors\"",
+      "topic": "Erinnerungspolitik in Russland",
+      "url": "https://www.tagesschau.de/ausland/europa/verehrung-von-felix-dserschinski-in-russland-100.html"
+    },
+    {
+      "answers": [
+        "Es gibt kein automatisches Recht auf Umtausch oder Rückgabe.",
+        "Man erhält immer eine sofortige Barauszahlung ohne Nachweis.",
+        "Der Händler muss das Geschenk auf jeden Fall gegen Bargeld tauschen.",
+        "Die Rückgabe ist nur mit ärztlichem Attest möglich."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-28",
+      "event": "Umtausch von Weihnachtsgeschenken",
+      "eventDate": "",
+      "explanation": "Im Laden entscheidet grundsätzlich der Händler, ob er ein unpassendes Geschenk freiwillig umtauscht. Das ist ein Lernmoment zu Verbraucherrechten: Ein Kassenbon oder Kulanz kann helfen, ersetzt aber kein allgemeines Umtauschrecht.",
+      "id": "news_16d49625-13a0-4c25-8b40-30f63a01813e",
+      "published": "2026-12-27T17:28:14.566000+01:00",
+      "question": "Was gilt laut der Meldung von Ende Dezember 2026 im stationären Handel grundsätzlich, wenn ein Weihnachtsgeschenk nur nicht gefällt?",
+      "sourceTitle": "Geschenk passt nicht - was tun?",
+      "topic": "Verbraucherrechte",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html"
+    },
+    {
+      "answers": [
+        "Eine vollständige staatliche Kostenübernahme für alle Tankfüllungen.",
+        "Ein zunächst vier Monate geltender Spritpreisdeckel mit verbindlichem Höchstpreis.",
+        "Eine Pflicht, Kraftstoffpreise nur noch einmal pro Woche zu ändern.",
+        "Eine neue Sondersteuer, die den Literpreis zusätzlich erhöht."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-28",
+      "event": "Spritpreisregelung zum Jahreswechsel",
+      "eventDate": "",
+      "explanation": "Der Tankrabatt läuft aus, dafür soll ein Preisdeckel gelten. Die Meldung zeigt, wie der Staat über Marktregeln kurzfristig Preisentwicklungen an der Zapfsäule beeinflussen will.",
+      "id": "news_720ca3d7-4c0c-418b-b837-0cdffbaa7693",
+      "published": "2026-12-27T15:45:22.868000+01:00",
+      "question": "Was tritt in Deutschland nach der Meldung zum Jahreswechsel beim Tanken ab dem 6. Januar an die Stelle des auslaufenden \"Tankrabatts\"?",
+      "sourceTitle": "Noch schnell tanken vor dem Jahreswechsel?",
+      "topic": "Verbraucherpreise und Kraftstoffmarkt",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html"
+    },
+    {
+      "answers": [
+        "Einen sofortigen flächendeckenden Fachkräftestopp in allen Branchen.",
+        "Eine Verdopplung der Exporte durch sinkende Energiekosten.",
+        "Einen weiteren Verlust von Industriearbeitsplätzen.",
+        "Eine vollständige Verlagerung aller Jobs in den öffentlichen Dienst."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-28",
+      "event": "DIHK warnt vor weiterem Stellenabbau",
+      "eventDate": "",
+      "explanation": "Die DIHK rechnet mit weiterem Stellenabbau, weil Standortprobleme und Investitionsabwanderung die Industrie belasten. Das ist relevant, weil es die Verbindung zwischen Wirtschaftsbedingungen und Beschäftigung zeigt.",
+      "id": "news_0806ffe0-7823-4316-a1a3-58bf7045d55c",
+      "published": "2026-12-27T14:59:27.640000+01:00",
+      "question": "Welche Entwicklung erwartete die DIHK laut Meldung für die deutsche Industrie im kommenden Jahr?",
+      "sourceTitle": "Jeder vierte Industriebetrieb kündigt Stellenstreichungen an",
+      "topic": "Industrie und Arbeitsmarkt",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
+    },
+    {
+      "answers": [
+        "Die Demonstration blieb vollständig friedlich und wurde von der Polizei ohne jede Präsenz begleitet.",
+        "Bei den Protesten kam es erneut zu Ausschreitungen, Sperrungen und Festnahmen, nachdem Regierungsgegner die Ayalon-Schnellstraße erreicht hatten.",
+        "Die Proteste richteten sich vor allem gegen eine Steuererhöhung und fanden nur in einem kleinen Stadtpark statt.",
+        "Die Regierung sagte die Demonstration kurzfristig ab, sodass niemand auf die Straße ging."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-28",
+      "event": "Proteste gegen die israelische Regierung in Tel Aviv",
+      "eventDate": "",
+      "explanation": "Der Bericht macht deutlich, dass die politische Auseinandersetzung in Israel nicht nur in Reden, sondern auch auf der Straße sehr zugespitzt ist. Die wiederholten Ausschreitungen zeigen, wie belastet das Verhältnis zwischen Regierung, Gegnern und Polizei bleibt.",
+      "id": "news_8d8edc15-22b6-4a8d-86ed-db1ae901e318",
+      "published": "2026-12-27T10:37:45.529000+01:00",
+      "question": "Was zeigt der Bericht vom 27. Dezember 2026 über die Proteste gegen die israelische Regierung in Tel Aviv?",
+      "sourceTitle": "Neue Proteste gegen Regierung in Israel",
+      "topic": "Politische Proteste in Israel",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
+    },
+    {
+      "answers": [
+        "Sie kündigten eine sofortige Amnestie für alle Festgenommenen an.",
+        "Sie erklärten die Demonstrationen pauschal für verfassungswidrig.",
+        "Sie ordneten die Auflösung des Nationalen Sicherheitsrats an.",
+        "Sie verurteilten die Gewalt und betonten Nulltoleranz gegen Angriffe."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-28",
+      "event": "Gewalt bei Protesten in Tel Aviv",
+      "eventDate": "",
+      "explanation": "Beide Politiker grenzten friedliche Proteste klar von Gewalt und Hetze ab. Die Meldung macht deutlich, dass Demokratien Protestschutz und Sicherheitsinteressen gleichzeitig austarieren müssen.",
+      "id": "news_32530979-6e2c-4a21-ba0a-c17f4b388e38",
+      "published": "2026-12-27T19:14:03.212000+01:00",
+      "question": "Wie reagierten Israels Premierminister Gadi Eisenkot und Staatspräsident Isaac Herzog Ende Dezember 2026 auf die Ausschreitungen in Tel Aviv?",
+      "sourceTitle": "Eisenkot und Herzog verurteilen Gewalt",
+      "topic": "Innere Sicherheit und Proteste",
+      "url": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html"
+    },
+    {
+      "answers": [
+        "Zur bundesweiten Testregion für neue Krebsmedikamente in Kliniken.",
+        "Zur Pilotzone für eine vollständig digitale Notaufnahme in allen Krankenhäusern.",
+        "Zur Modellregion für eine bessere Versorgung von Endometriose-Patientinnen.",
+        "Zur Sonderregion für die Abschaffung aller Wartelisten in der Chirurgie."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-28",
+      "event": "Endometriose-Pilotregion Saarland",
+      "eventDate": "",
+      "explanation": "Das Saarland soll die Versorgung von Endometriose-Betroffenen verbessern und die Forschung ausweiten. Die Nachricht zeigt, dass dafür inzwischen weitere spezialisierte Strukturen aufgebaut werden.",
+      "id": "news_46e13720-098b-4c9e-976c-726869c92402",
+      "published": "2026-12-27T08:45:16.428000+01:00",
+      "question": "Wozu hatte der saarländische Landtag im September 2025 das Saarland gemacht, wie es die Meldung vom Dezember 2026 beschreibt?",
+      "sourceTitle": "Wie Endometriose-Patientinnen besser versorgt werden sollen",
+      "topic": "Medizinische Versorgung und Forschung",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/endometriose-pilotregion-saarland-100.html"
+    },
+    {
+      "answers": [
+        "Der Kandidat der Studentenliste galt als klarer Favorit und sollte die Wahl vermutlich schon im ersten Durchgang entscheiden.",
+        "Es wurde eine Stichwahl zwischen vier gleich starken Kandidaten erwartet.",
+        "Die Wahl war wegen einer Verfassungskrise auf unbestimmte Zeit verschoben worden.",
+        "Der amtierende Präsident trat erneut für eine dritte Amtszeit an."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-28",
+      "event": "Serbische Präsidentschaftswahl",
+      "eventDate": "",
+      "explanation": "Die Berichterstattung betont die deutliche Führung des Kandidaten der Studentenliste. Das verdeutlicht, wie stark Wahlen durch Prognosen und politische Vorentscheide geprägt sein können.",
+      "id": "news_45bbe4dd-4f9a-4c04-9d3a-472c06278294",
+      "published": "2026-12-27T05:03:54.010000+01:00",
+      "question": "Was war an der serbischen Präsidentschaftswahl im Dezember 2026 laut der Meldung besonders?",
+      "sourceTitle": "Professor Saicic will kein \"selbstverliebter Alleswisser\" sein",
+      "topic": "Demokratie und Staatsamt",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
+    },
+    {
+      "answers": [
+        "Israel und die Hisbollah unterzeichneten in Beirut ein dauerhaftes Friedensabkommen.",
+        "Die Hisbollah gab den Rückzug ihrer Führung aus dem Libanon bekannt.",
+        "Der Angriff traf ausschließlich ein ziviles Lagerhaus ohne militärischen Bezug.",
+        "Israel griff nach Angaben der Miliz einen ranghohen Hisbollah-Kommandeur an und tötete ihn."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2026-12-28",
+      "event": "Tötung eines Hisbollah-Kommandeurs",
+      "eventDate": "",
+      "explanation": "Die Nachricht zeigt, dass die fragile Lage an der israelisch-libanesischen Front wieder eskaliert ist. Die gezielte Tötung eines hochrangigen Funktionärs kann die ohnehin angespannte Sicherheitslage weiter verschärfen.",
+      "id": "news_e38cfd9b-87f9-4989-b33b-1d669d2f435a",
+      "published": "2026-12-27T11:11:58.198000+01:00",
+      "question": "Was meldete der Bericht vom 27. Dezember 2026 über den Angriff Israels im Libanon?",
+      "sourceTitle": "Israels Militär tötet Hisbollah-Kommandeur",
+      "topic": "Nahostkonflikt",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
+    }
+  ],
+  "period": "week",
+  "start": "2026-12-28",
+  "through": "2026-12-28"
+}

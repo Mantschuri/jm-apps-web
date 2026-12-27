@@ -1,187 +1,187 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "items": [
     {
       "answers": [
-        "Weil dort neue Windräder gebaut werden und Vögel gefährdet sind.",
-        "Weil der Abbau für Fracking Naturschutzgebiete und Sümpfe bedroht.",
-        "Weil der Fluss für Schifffahrt und Fischerei komplett gesperrt wurde.",
-        "Weil der Staat dort neue Skigebiete erschließen will."
-      ],
-      "correctIndex": 1,
-      "event": "Konflikt um Sandabbau in Argentinien",
-      "eventDate": "",
-      "explanation": "Der Beitrag zeigt den Zusammenhang zwischen Rohstoffförderung und Umweltschutz: Feiner Sand wird für Fracking gebraucht, aber der Abbau greift in empfindliche Ökosysteme ein. Das macht die Energiefrage zugleich zu einer Naturschutzfrage.",
-      "id": "news_76e9cef4-e9f9-45db-81c4-19d9322cbcc1",
-      "published": "2026-12-26T08:49:44.077000+01:00",
-      "question": "Warum protestieren Menschen im argentinischen Paraná-Delta Ende 2026 gegen den Sandabbau?",
-      "sourceTitle": "\"Wir zahlen dafür den Preis und zerstören unser Land\"",
-      "topic": "Energie und Umwelt",
-      "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html"
-    },
-    {
-      "answers": [
-        "Eine erfolgreiche Großverteilung ohne Zwischenfälle.",
-        "Einen landesweiten Stromausfall in mehreren Bundesstaaten.",
-        "Zwei tödliche Massenanstürme mit insgesamt etwa 40 Toten.",
-        "Ein Urteil, das die Spendenaktionen dauerhaft verbot."
+        "Zur bundesweiten Testregion für neue Krebsmedikamente in Kliniken.",
+        "Zur Pilotzone für eine vollständig digitale Notaufnahme in allen Krankenhäusern.",
+        "Zur Modellregion für eine bessere Versorgung von Endometriose-Patientinnen.",
+        "Zur Sonderregion für die Abschaffung aller Wartelisten in der Chirurgie."
       ],
       "correctIndex": 2,
-      "event": "Tödliche Anstürme auf Lebensmittelspenden in Nigeria",
+      "event": "Endometriose-Pilotregion Saarland",
       "eventDate": "",
-      "explanation": "Die Meldung beschreibt, wie groß die Not und das Gedränge bei den Ausgaben waren. Solche Vorfälle machen sichtbar, wie schnell humanitäre Hilfe in einer Krise ohne geordnete Abläufe selbst gefährlich werden kann.",
-      "id": "news_28e71ce1-b674-4758-8dd4-5a631b4f85ae",
-      "published": "2026-12-26T20:45:20.979000+01:00",
-      "question": "Was lösten die Verteilungen von Lebensmittelspenden in Nigeria an den Weihnachtstagen 2026 aus?",
-      "sourceTitle": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden",
-      "topic": "Humanitäre Lage",
-      "url": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html"
+      "explanation": "Das Saarland soll die Versorgung von Endometriose-Betroffenen verbessern und die Forschung ausweiten. Die Nachricht zeigt, dass dafür inzwischen weitere spezialisierte Strukturen aufgebaut werden.",
+      "id": "news_46e13720-098b-4c9e-976c-726869c92402",
+      "published": "2026-12-27T08:45:16.428000+01:00",
+      "question": "Wozu hatte der saarländische Landtag im September 2025 das Saarland gemacht, wie es die Meldung vom Dezember 2026 beschreibt?",
+      "sourceTitle": "Wie Endometriose-Patientinnen besser versorgt werden sollen",
+      "topic": "Medizinische Versorgung und Forschung",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/endometriose-pilotregion-saarland-100.html"
     },
     {
       "answers": [
-        "Es wurden nur wenige Verdachtsfälle ohne Todesopfer gemeldet.",
-        "Die Krankheit ist durch eine neue Impfung vollständig gestoppt worden.",
-        "Der Ausbruch beschränkt sich ausschließlich auf die Hauptstadt.",
-        "Die Zahl der Todesfälle liegt inzwischen bei mehr als 7.000."
+        "Weil dort ein neuer Flughafen-Terminal mit Direktflügen eröffnet wurde.",
+        "Weil das Schloss als Ausweichstandort für ein gesperrtes Stadion diente.",
+        "Weil dort erstmals ein Jahr lang keine Eintrittskarten verkauft wurden.",
+        "Vor allem wegen der Eröffnung des sanierten Westflügels Ende Mai."
       ],
       "correctIndex": 3,
-      "event": "Ebola-Ausbruch in der Demokratischen Republik Kongo",
+      "event": "Besucherbilanz Schweriner Schlossmuseum",
       "eventDate": "",
-      "explanation": "Die Nachricht macht die Dimension des Ausbruchs sichtbar und zeigt zugleich, dass die Eindämmung trotz Gegenmaßnahmen schwierig bleibt. Solche Zahlen sind wichtig, weil sie den Druck auf Gesundheitssysteme und Einsatzkräfte einordnen.",
-      "id": "news_5ecf45af-27df-4814-b2c4-61d99470abd4",
-      "published": "2026-12-26T13:10:16.580000+01:00",
-      "question": "Was zeigt der Stand des Ebola-Ausbruchs in der Demokratischen Republik Kongo Ende Dezember 2026 besonders deutlich?",
-      "sourceTitle": "Zahl der Ebola-Toten steigt auf mehr als 7.000",
-      "topic": "Infektionskrankheiten",
-      "url": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html"
+      "explanation": "Die Meldung nennt die Sanierung als Hauptgrund für den Anstieg. Sie zeigt, wie bauliche Verbesserungen und neue Ausstellungsbereiche ein Museum für mehr Besucher attraktiver machen können.",
+      "id": "news_5b586d99-314b-405e-a4eb-428e97a92924",
+      "published": "2026-12-27T10:23:16.399000+01:00",
+      "question": "Warum stiegen die Besucherzahlen im Schloss Ludwigslust 2026 deutlich an, obwohl andere Schlösser in Westmecklenburg weniger Gäste hatten?",
+      "sourceTitle": "Weniger Besucher im Schweriner Schlossmuseum und in Bothmer",
+      "topic": "Museen und Tourismus",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/westmecklenburg/weniger-besucher-im-schweriner-schlossmuseum-und-in-bothmer,mvregioschwerin-7094.html"
     },
     {
       "answers": [
-        "Sie wird bereits ab 45 Jahren von den Kassen übernommen.",
-        "Sie wird erst ab 55 Jahren von den Kassen übernommen.",
-        "Sie entfällt künftig vollständig als Kassenleistung.",
-        "Sie bleibt nur noch nach einer Überweisung durch Hausärzte möglich."
+        "Der Kandidat der Studentenliste galt als klarer Favorit und sollte die Wahl vermutlich schon im ersten Durchgang entscheiden.",
+        "Es wurde eine Stichwahl zwischen vier gleich starken Kandidaten erwartet.",
+        "Die Wahl war wegen einer Verfassungskrise auf unbestimmte Zeit verschoben worden.",
+        "Der amtierende Präsident trat erneut für eine dritte Amtszeit an."
       ],
       "correctIndex": 0,
-      "event": "Gesundheitsreform 2027",
+      "event": "Serbische Präsidentschaftswahl",
       "eventDate": "",
-      "explanation": "Die Meldung bündelt mehrere Änderungen für 2027, darunter den früheren Zugang zur Mammografie. Das ist relevant, weil Früherkennung Krankheiten eher entdecken kann und damit Behandlungen oft besser planbar macht.",
-      "id": "news_bcd72a58-94a5-4e2b-a962-722b8ba97b4f",
-      "published": "2026-12-26T17:33:47.810000+01:00",
-      "question": "Welche Änderung tritt laut der Gesundheitsreform zum Januar 2027 bei der Mammografie-Früherkennung für gesetzlich Versicherte in Kraft?",
-      "sourceTitle": "Diese Änderungen kommen 2027 auf Versicherte zu",
-      "topic": "Gesetzliche Krankenversicherung",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html"
+      "explanation": "Die Berichterstattung betont die deutliche Führung des Kandidaten der Studentenliste. Das verdeutlicht, wie stark Wahlen durch Prognosen und politische Vorentscheide geprägt sein können.",
+      "id": "news_45bbe4dd-4f9a-4c04-9d3a-472c06278294",
+      "published": "2026-12-27T05:03:54.010000+01:00",
+      "question": "Was war an der serbischen Präsidentschaftswahl im Dezember 2026 laut der Meldung besonders?",
+      "sourceTitle": "Professor Saicic will kein \"selbstverliebter Alleswisser\" sein",
+      "topic": "Demokratie und Staatsamt",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
     },
     {
       "answers": [
-        "Vor einem vollständigen Verbot von KI-Anwendungen in der EU.",
-        "Vor einer Abhängigkeit von den USA oder China bei der KI-Entwicklung.",
-        "Vor einer zu schnellen Abschaltung von Rechenzentren in Deutschland.",
-        "Vor einem Ende der internationalen Zusammenarbeit bei Softwareentwicklung."
+        "Eine vollständige staatliche Kostenübernahme für alle Tankfüllungen.",
+        "Ein zunächst vier Monate geltender Spritpreisdeckel mit verbindlichem Höchstpreis.",
+        "Eine Pflicht, Kraftstoffpreise nur noch einmal pro Woche zu ändern.",
+        "Eine neue Sondersteuer, die den Literpreis zusätzlich erhöht."
       ],
       "correctIndex": 1,
-      "event": "Wildberger warnt vor KI-Abhängigkeit",
+      "event": "Spritpreisregelung zum Jahreswechsel",
       "eventDate": "",
-      "explanation": "Wildberger sieht bei KI nicht nur Chancen, sondern auch die Gefahr, dass Europa technologisch von anderen Regionen abhängig wird. Darum fordert er neben weniger Hemmnissen auch verbindliche internationale Regeln.",
-      "id": "news_96c406c5-3d3c-4fe5-a306-e5bb10073ca0",
-      "published": "2026-12-26T07:21:22.507000+01:00",
-      "question": "Wovor warnte Bundesdigitalminister Karsten Wildberger im Dezember 2026 mit Blick auf Künstliche Intelligenz in Europa?",
-      "sourceTitle": "Wildberger warnt vor Abhängigkeit bei KI von USA und China",
-      "topic": "Künstliche Intelligenz",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html"
+      "explanation": "Der Tankrabatt läuft aus, dafür soll ein Preisdeckel gelten. Die Meldung zeigt, wie der Staat über Marktregeln kurzfristig Preisentwicklungen an der Zapfsäule beeinflussen will.",
+      "id": "news_720ca3d7-4c0c-418b-b837-0cdffbaa7693",
+      "published": "2026-12-27T15:45:22.868000+01:00",
+      "question": "Was tritt in Deutschland nach der Meldung zum Jahreswechsel beim Tanken ab dem 6. Januar an die Stelle des auslaufenden \"Tankrabatts\"?",
+      "sourceTitle": "Noch schnell tanken vor dem Jahreswechsel?",
+      "topic": "Verbraucherpreise und Kraftstoffmarkt",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html"
     },
     {
       "answers": [
-        "Weil dort eine Goldader entdeckt und der Abbau sofort gestoppt wurde.",
-        "Weil Arbeiter einen mehrwöchigen Streik gegen den Konzern begonnen hatten.",
-        "Weil aus der Mine giftige, schwermetallhaltige Flüssigkeiten in einen Fluss gelangt waren.",
-        "Weil die Mine wegen eines Erdbebens vollständig eingestürzt war."
+        "Einen sofortigen flächendeckenden Fachkräftestopp in allen Branchen.",
+        "Eine Verdopplung der Exporte durch sinkende Energiekosten.",
+        "Einen weiteren Verlust von Industriearbeitsplätzen.",
+        "Eine vollständige Verlagerung aller Jobs in den öffentlichen Dienst."
       ],
       "correctIndex": 2,
-      "event": "Schließung der Kupfermine Los Bronces",
+      "event": "DIHK warnt vor weiterem Stellenabbau",
       "eventDate": "",
-      "explanation": "Die Entscheidung folgte auf wiederholte Gewässerverschmutzungen durch die Mine. Der Fall zeigt, wie streng Umweltauflagen im Bergbau durchgesetzt werden können, wenn Wasserressourcen betroffen sind.",
-      "id": "news_97c2cac5-bd07-446a-b368-6386d117d7b6",
-      "published": "2026-12-26T03:51:34.353000+01:00",
-      "question": "Warum ordneten die chilenischen Behörden im Dezember 2026 die vorläufige Schließung der Kupfermine Los Bronces an?",
-      "sourceTitle": "Chile schließt Kupfermine wegen Umweltzerstörung",
-      "topic": "Umwelt und Bergbau",
-      "url": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html"
+      "explanation": "Die DIHK rechnet mit weiterem Stellenabbau, weil Standortprobleme und Investitionsabwanderung die Industrie belasten. Das ist relevant, weil es die Verbindung zwischen Wirtschaftsbedingungen und Beschäftigung zeigt.",
+      "id": "news_0806ffe0-7823-4316-a1a3-58bf7045d55c",
+      "published": "2026-12-27T14:59:27.640000+01:00",
+      "question": "Welche Entwicklung erwartete die DIHK laut Meldung für die deutsche Industrie im kommenden Jahr?",
+      "sourceTitle": "Jeder vierte Industriebetrieb kündigt Stellenstreichungen an",
+      "topic": "Industrie und Arbeitsmarkt",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
     },
     {
       "answers": [
-        "Mit der Blockade des Suezkanals in Ägypten.",
-        "Mit einem Beschuss der EU-Vertretung in Brüssel.",
-        "Mit einem Rückzug aus allen irakischen Städten.",
-        "Mit einem Angriff auf die US-Botschaft in Bagdad."
+        "Sie kündigten eine sofortige Amnestie für alle Festgenommenen an.",
+        "Sie erklärten die Demonstrationen pauschal für verfassungswidrig.",
+        "Sie ordneten die Auflösung des Nationalen Sicherheitsrats an.",
+        "Sie verurteilten die Gewalt und betonten Nulltoleranz gegen Angriffe."
       ],
       "correctIndex": 3,
-      "event": "Konflikt um Kataib Hisbollah",
+      "event": "Gewalt bei Protesten in Tel Aviv",
       "eventDate": "",
-      "explanation": "Die Meldung beschreibt eine Eskalation zwischen der irakischen Regierung und der Miliz. Solche Drohungen sind politisch heikel, weil sie die ohnehin fragile Sicherheitslage und den Einfluss externer Akteure verschärfen.",
-      "id": "news_b029226e-4c8f-4641-9d42-9760ca1cd02d",
-      "published": "2026-12-26T18:01:02.260000+01:00",
-      "question": "Womit drohte die pro-iranische Miliz Kataib Hisbollah im Irak Ende Dezember 2026?",
-      "sourceTitle": "Machtprobe mit schwerbewaffneter Miliz im Irak",
-      "topic": "Irak",
-      "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html"
+      "explanation": "Beide Politiker grenzten friedliche Proteste klar von Gewalt und Hetze ab. Die Meldung macht deutlich, dass Demokratien Protestschutz und Sicherheitsinteressen gleichzeitig austarieren müssen.",
+      "id": "news_32530979-6e2c-4a21-ba0a-c17f4b388e38",
+      "published": "2026-12-27T19:14:03.212000+01:00",
+      "question": "Wie reagierten Israels Premierminister Gadi Eisenkot und Staatspräsident Isaac Herzog Ende Dezember 2026 auf die Ausschreitungen in Tel Aviv?",
+      "sourceTitle": "Eisenkot und Herzog verurteilen Gewalt",
+      "topic": "Innere Sicherheit und Proteste",
+      "url": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html"
     },
     {
       "answers": [
-        "Sie schickte beide nach einem abgelehnten Asylantrag nach Syrien zurück.",
-        "Sie ließ beide dauerhaft in Deutschland einreisen und erteilte Aufenthaltsrecht.",
-        "Sie brachte beide in ein Bundesaufnahmezentrum in Berlin.",
-        "Sie überstellte beide an die französische Grenzpolizei."
+        "Es gibt kein automatisches Recht auf Umtausch oder Rückgabe.",
+        "Man erhält immer eine sofortige Barauszahlung ohne Nachweis.",
+        "Der Händler muss das Geschenk auf jeden Fall gegen Bargeld tauschen.",
+        "Die Rückgabe ist nur mit ärztlichem Attest möglich."
       ],
       "correctIndex": 0,
-      "event": "Zurückweisung nach Syrien",
+      "event": "Umtausch von Weihnachtsgeschenken",
       "eventDate": "",
-      "explanation": "Die Zurückweisung zeigt, wie deutsche Behörden nach einem abgelehnten Asylantrag an der Grenze handeln können. Der Fall ist auch deshalb relevant, weil er die Spannungen zwischen Familiennachzug, Asylrecht und Einreisebestimmungen verdeutlicht.",
-      "id": "news_d0013a96-6845-469a-ada7-343d28fa0d08",
-      "published": "2026-12-26T16:45:43.626000+01:00",
-      "question": "Was hat die Bundespolizei Ende Dezember 2026 mit einer Mutter und ihrer vierjährigen Tochter am Münchner Flughafen gemacht?",
-      "sourceTitle": "Bundespolizei schickt Frau mit Kind zurück nach Syrien",
-      "topic": "Asyl und Grenzverfahren",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html"
+      "explanation": "Im Laden entscheidet grundsätzlich der Händler, ob er ein unpassendes Geschenk freiwillig umtauscht. Das ist ein Lernmoment zu Verbraucherrechten: Ein Kassenbon oder Kulanz kann helfen, ersetzt aber kein allgemeines Umtauschrecht.",
+      "id": "news_16d49625-13a0-4c25-8b40-30f63a01813e",
+      "published": "2026-12-27T17:28:14.566000+01:00",
+      "question": "Was gilt laut der Meldung von Ende Dezember 2026 im stationären Handel grundsätzlich, wenn ein Weihnachtsgeschenk nur nicht gefällt?",
+      "sourceTitle": "Geschenk passt nicht - was tun?",
+      "topic": "Verbraucherrechte",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html"
     },
     {
       "answers": [
-        "Eine sofortige Aufhebung aller Sanktionen gegen Russland.",
-        "Einen weiteren massiven russischen Raketen- und Drohnenangriff.",
-        "Den vollständigen Rückzug der Ukraine aus internationalen Gesprächen.",
-        "Ein gemeinsames Manöver russischer und ukrainischer Truppen."
+        "Die Demonstration blieb vollständig friedlich und wurde von der Polizei ohne jede Präsenz begleitet.",
+        "Bei den Protesten kam es erneut zu Ausschreitungen, Sperrungen und Festnahmen, nachdem Regierungsgegner die Ayalon-Schnellstraße erreicht hatten.",
+        "Die Proteste richteten sich vor allem gegen eine Steuererhöhung und fanden nur in einem kleinen Stadtpark statt.",
+        "Die Regierung sagte die Demonstration kurzfristig ab, sodass niemand auf die Straße ging."
       ],
       "correctIndex": 1,
-      "event": "Selenskyj warnt vor neuer russischer Angriffswelle",
+      "event": "Proteste gegen die israelische Regierung in Tel Aviv",
       "eventDate": "",
-      "explanation": "Selenskyj warnte vor einer erneuten Angriffswelle, weil Russland offenbar Raketen für weitere Schläge sammle. Die Meldung ordnet die Waffenruhe an Weihnachten ein und zeigt, wie fragil solche Pausen im Krieg bleiben.",
-      "id": "news_d5ea6782-98c3-4d0a-8e66-36b46253b244",
-      "published": "2026-12-26T20:15:12.605000+01:00",
-      "question": "Was befürchtete Präsident Wolodymyr Selenskyj laut Meldung vom 26. Dezember 2026 für die letzten Tage des Jahres?",
-      "sourceTitle": "Selenskyj warnt vor neuen russischen Angriffen",
-      "topic": "Ukrainekrieg",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html"
+      "explanation": "Der Bericht macht deutlich, dass die politische Auseinandersetzung in Israel nicht nur in Reden, sondern auch auf der Straße sehr zugespitzt ist. Die wiederholten Ausschreitungen zeigen, wie belastet das Verhältnis zwischen Regierung, Gegnern und Polizei bleibt.",
+      "id": "news_8d8edc15-22b6-4a8d-86ed-db1ae901e318",
+      "published": "2026-12-27T10:37:45.529000+01:00",
+      "question": "Was zeigt der Bericht vom 27. Dezember 2026 über die Proteste gegen die israelische Regierung in Tel Aviv?",
+      "sourceTitle": "Neue Proteste gegen Regierung in Israel",
+      "topic": "Politische Proteste in Israel",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
     },
     {
       "answers": [
-        "Für eine Autobahn-Raststätte für Besucherbusse.",
-        "Für ein neues Tiergehege mit historischen Nutztierrassen.",
-        "Für ein festes Schaudepot als Ersatz für die alte Traglufthalle.",
-        "Für einen Konzertsaal für das Museumspersonal."
+        "Weil Dserschinski als Gründer einer humanitären Hilfsorganisation gilt und als Symbol für Versöhnung steht.",
+        "Weil er für den Aufbau der sowjetischen Wissenschaft bekannt war und mit seiner Statue ein Forschungszentrum geehrt werden soll.",
+        "Weil Dserschinski als Kopf der sowjetischen Geheimpolizei mit Repression und dem „Roten Terror“ verbunden ist.",
+        "Weil er als erster demokratisch gewählter Bürgermeister Moskaus gilt und an die Stadtverwaltung erinnert."
       ],
       "correctIndex": 2,
-      "event": "Schaudepot im Agroneum fast fertig",
+      "event": "Debatte um Dserschinski-Denkmal in Moskau",
       "eventDate": "",
-      "explanation": "Das Agroneum ersetzt mit dem Neubau eine provisorische und energieintensive Konstruktion. So werden Exponate besser geschützt und das Museum kann seine Sammlung dauerhaft und effizienter lagern.",
-      "id": "news_cf03825c-71c7-4408-85d3-7bf211ab1acd",
-      "published": "2026-12-26T12:39:45.951000+01:00",
-      "question": "Wofür wurde im Agroneum Alt Schwerin Ende Dezember 2026 fast ein neues Gebäude fertiggestellt?",
-      "sourceTitle": "Neue Ausstellungshalle im Agroneum fast fertig",
-      "topic": "Museum und Landwirtschaftsgeschichte",
-      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/haff-mueritz/neue-ausstellungshalle-im-agroneum-fast-fertig,mvregioneubrandenburg-6268.html"
+      "explanation": "Die Statue würde eine Figur ehren, die eng mit staatlicher Gewalt und politischer Verfolgung verbunden war. Die Debatte zeigt, wie stark Erinnerungspolitik in Russland auch heute noch dazu dient, historische Deutungen öffentlich zu setzen.",
+      "id": "news_9c33372c-0e87-4731-9086-5fb6a8fae195",
+      "published": "2026-12-27T16:52:15.463000+01:00",
+      "question": "Warum ist die geplante Rückkehr von Felix Dserschinskis Statue auf den Lubjanka-Platz im Jahr 2027 politisch so umstritten?",
+      "sourceTitle": "Die Rückkehr eines Symbols des \"Roten Terrors\"",
+      "topic": "Erinnerungspolitik in Russland",
+      "url": "https://www.tagesschau.de/ausland/europa/verehrung-von-felix-dserschinski-in-russland-100.html"
+    },
+    {
+      "answers": [
+        "Israel und die Hisbollah unterzeichneten in Beirut ein dauerhaftes Friedensabkommen.",
+        "Die Hisbollah gab den Rückzug ihrer Führung aus dem Libanon bekannt.",
+        "Der Angriff traf ausschließlich ein ziviles Lagerhaus ohne militärischen Bezug.",
+        "Israel griff nach Angaben der Miliz einen ranghohen Hisbollah-Kommandeur an und tötete ihn."
+      ],
+      "correctIndex": 3,
+      "event": "Tötung eines Hisbollah-Kommandeurs",
+      "eventDate": "",
+      "explanation": "Die Nachricht zeigt, dass die fragile Lage an der israelisch-libanesischen Front wieder eskaliert ist. Die gezielte Tötung eines hochrangigen Funktionärs kann die ohnehin angespannte Sicherheitslage weiter verschärfen.",
+      "id": "news_e38cfd9b-87f9-4989-b33b-1d669d2f435a",
+      "published": "2026-12-27T11:11:58.198000+01:00",
+      "question": "Was meldete der Bericht vom 27. Dezember 2026 über den Angriff Israels im Libanon?",
+      "sourceTitle": "Israels Militär tötet Hisbollah-Kommandeur",
+      "topic": "Nahostkonflikt",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
     }
   ],
-  "validFrom": "2026-12-27T00:00:00+01:00",
-  "validUntil": "2026-12-28T00:00:00+01:00"
+  "validFrom": "2026-12-28T00:00:00+01:00",
+  "validUntil": "2026-12-29T00:00:00+01:00"
 }
