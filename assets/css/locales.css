@@ -1,9 +1,44 @@
-.jm-languages {display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.12rem .45rem;font:600 clamp(.78rem,2.4vw,.92rem)/1.25 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:100%;margin:0 auto 1rem;padding:.2rem .35rem;background:#fffdf8;border:1px solid #34252f26;border-radius:1.55rem;width:fit-content;color:#583b52}
-.jm-languages a {display:inline-flex;align-items:center;min-height:2.55rem;padding:.3rem .6rem;border-radius:1.4rem;color:inherit;text-decoration:none}
+.jm-topbar {display:flex;align-items:center;gap:clamp(.5rem,2.4vw,2rem)}
+.jm-topbar .nav {flex:1;gap:.5rem}
+.jm-invite-header {max-width:520px;margin:0 auto 1rem}
+.jm-languages {
+  position:relative;z-index:4;width:fit-content;margin-left:auto;
+  color:#432e41;font:600 .94rem/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+.jm-languages summary {
+  display:flex;align-items:center;gap:.4rem;list-style:none;cursor:pointer;
+  background:#fffdf8;border:1px solid #34252f38;border-radius:1.55rem;
+  padding:.45rem .8rem;min-height:44px;font-size:.86rem;
+}
+.jm-languages summary::-webkit-details-marker {display:none}
+.jm-languages summary::after {
+  content:"";width:.4rem;height:.4rem;border:solid currentColor;border-width:0 2px 2px 0;
+  transform:translateY(-.1rem) rotate(45deg);
+}
+.jm-languages[open] summary::after {transform:translateY(.1rem) rotate(225deg)}
+.jm-languages nav {
+  position:absolute;top:calc(100% + .4rem);right:0;width:min(12rem,90vw);padding:.4rem;
+  max-height:calc(100vh - 7rem);overflow:auto;background:#fffdf8;
+  border:1px solid #34252f26;border-radius:1.2rem;box-shadow:0 12px 32px #34252f22;
+}
+.jm-languages a {
+  display:flex;align-items:center;justify-content:space-between;min-height:44px;
+  padding:.35rem .8rem;border-radius:.9rem;color:inherit;text-decoration:none;
+}
 .jm-languages a[aria-current] {background:#432e41;color:white}
-.jm-languages a:not([aria-current]):hover {background:#ead9e1}
-.jm-languages span {opacity:.55}
-.jm-languages a:focus-visible {outline:3px solid #3c674c;outline-offset:1px}
+.jm-languages a[aria-current]::after {content:"✓"}
+.jm-languages summary:hover,.jm-languages a:not([aria-current]):hover {background:#ead9e1}
+.jm-languages :is(a,summary):focus-visible {outline:3px solid #3c674c;outline-offset:1px}
+.jm-vat strong {white-space:nowrap}
+@media (min-width:761px) and (max-width:960px) {
+  .jm-topbar .nav-links {gap:1rem}
+}
+@media (max-width:360px) {
+  .jm-topbar .brand {font-size:1rem;gap:.4rem}
+  .jm-topbar .menu-button {padding-inline:.25rem}
+  .jm-languages summary {padding-inline:.7rem}
+  .jm-languages summary svg {display:none}
+}
 .jm-compose {max-width:44rem;margin:2.5rem auto;padding:clamp(1.2rem,4vw,2rem);background:var(--paper);border:1px solid var(--line);border-radius:1.5rem}
 .jm-compose label,.jm-compose select,.jm-compose textarea {display:block;width:100%;margin:.65rem 0;font:inherit;color:inherit}
 .jm-compose select,.jm-compose textarea {background:white;border:1px solid #826979;border-radius:.65rem;padding:.8rem}
@@ -21,9 +56,6 @@
 .nav-links {z-index:3}
 :where(main,footer) :is(h1,h2,h3,p,a,summary,button){overflow-wrap:anywhere;hyphens:auto}
 @media(max-width:640px){
- .jm-languages{gap:0 .15rem;padding:.12rem .18rem}
- .jm-languages a{padding:.2rem .4rem}
- .jm-languages span{display:none}
  .jm-shots ul {display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:1rem}
  .jm-shots li {flex:none;width:min(75vw,275px);scroll-snap-align:start}
 }

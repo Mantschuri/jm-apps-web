@@ -26,6 +26,20 @@
     }
   }
   document.addEventListener('DOMContentLoaded', () => {
+    const chooser = document.querySelector('.jm-languages');
+    if (chooser) {
+      const dismiss = event => {
+        if (chooser.open && !chooser.contains(event.target)) chooser.open = false;
+      };
+      document.addEventListener('click', dismiss);
+      document.addEventListener('focusin', dismiss);
+      chooser.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && chooser.open) {
+          chooser.open = false;
+          chooser.querySelector('summary').focus();
+        }
+      });
+    }
     const links = document.querySelectorAll('[data-language]');
     const refresh = () => links.forEach(link => {
       const target = new URL(link.href);

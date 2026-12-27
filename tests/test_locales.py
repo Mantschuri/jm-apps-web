@@ -63,6 +63,24 @@ class Languages(unittest.TestCase):
                         if '/locales/' in img['src']:
                             self.assertIn('/'+lang+'/',img['src'])
 
+    def test_header_language_and_imprint(self):
+        for lang in LANGS:
+            imprint = route(lang, 'imprint/')
+            for r in PUBLIC + PRIVATE:
+                with self.subTest(lang=lang, path=r):
+                    page = Markup(route(lang, r))
+                    chooser = page.get('details', **{'class': 'jm-languages'})
+                    self.assertEqual(len(chooser), 1)
+                    current = [a.get('data-language') for a in page.get('a')
+                               if a.get('data-language') and a.get('aria-current') == 'page']
+                    self.assertEqual(current, [lang])
+                    if r in ('', 'knowi/', 'talumi/'):
+                        self.assertTrue(page.get('a', href=imprint))
+            text = (ROOT / imprint[1:] / 'index.html').read_text()
+            self.assertEqual(text.count('DE479446962'), 1)
+            self.assertIn('27a', text)
+            self.assertIn('UStG', text)
+
     def test_native_app_galleries(self):
         for app in ('knowi', 'talumi'):
             seen = set()
