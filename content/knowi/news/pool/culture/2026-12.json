@@ -161,6 +161,33 @@
       "subtopic": "everyday_culture",
       "topic": "Britische Monarchie und KI-Debatte",
       "url": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html"
+    },
+    {
+      "answers": [
+        "Am 31. Dezember und am 1. Januar",
+        "Am 24. und 25. Dezember",
+        "An den drei Tagen vor Weihnachten",
+        "Nur bei kommunalen Volksfesten"
+      ],
+      "aspect": "permission_days",
+      "canonicalId": "knowi_news_cb86e09d_81ba_5702_a5b5_1cc92aa41295",
+      "category": "culture",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-29",
+      "event": "Regeln für privates Silvesterfeuerwerk",
+      "eventDate": "",
+      "explanation": "Der Beitrag nennt als einzige Tage ohne behördliche Genehmigung den 31. Dezember und den 1. Januar.",
+      "family": "cultural_customs",
+      "id": "news_cb86e09d-81ba-5702-a5b5-1cc92aa41295",
+      "newsOrigin": "news_089be0c8-aec3-430a-bbc3-4fb9a6874044",
+      "published": "2026-12-28T12:46:10.901000+01:00",
+      "question": "An welchen zwei Tagen dürfen Privatpersonen in Deutschland ohne Genehmigung Feuerwerk zünden?",
+      "sourceTitle": "Was ist beim Böllern erlaubt - und was nicht?",
+      "subject": "fireworks",
+      "subtopic": "everyday_culture",
+      "topic": "Feuerwerk an Silvester",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html"
     }
   ]
 }

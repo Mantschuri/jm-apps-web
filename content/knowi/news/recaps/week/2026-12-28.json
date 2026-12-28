@@ -1,6 +1,6 @@
 {
-  "available": 10,
-  "editions": 1,
+  "available": 20,
+  "editions": 2,
   "items": [
     {
       "answers": [
@@ -23,6 +23,25 @@
     },
     {
       "answers": [
+        "Die Flugbegleiterinnen und Flugbegleiter akzeptierten das Paket einstimmig und beendeten den Streit.",
+        "Die Vereinbarung tritt vorerst nicht in Kraft, weil die nötige Mehrheit klar verfehlt wurde.",
+        "Die Lufthansa musste sofort alle Flüge weltweit streichen.",
+        "Der Bund übernahm die Tarifverhandlungen und setzte den Vertrag per Gesetz fest."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-29",
+      "event": "Lufthansa-Tarifeinigung scheitert",
+      "eventDate": "",
+      "explanation": "Nur etwa ein Drittel der Mitglieder stimmte zu, deshalb kann das Paket nicht wie geplant gelten. Solche Urabstimmungen entscheiden in Tarifkonflikten darüber, ob eine ausgehandelte Lösung tatsächlich bindend wird.",
+      "id": "news_9d027a7f-ce93-4e0a-8536-6c1ab0e6bf3c",
+      "published": "2026-12-28T15:28:32.766000+01:00",
+      "question": "Im Dezember 2026 scheiterte eine Tarifeinigung bei Lufthansa. Was war die Folge der Urabstimmung der Kabinengewerkschaft UFO?",
+      "sourceTitle": "Flugbegleitende lehnen Lufthansa-Tarifeinigung ab",
+      "topic": "Arbeitskampf",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html"
+    },
+    {
+      "answers": [
         "Es gibt kein automatisches Recht auf Umtausch oder Rückgabe.",
         "Man erhält immer eine sofortige Barauszahlung ohne Nachweis.",
         "Der Händler muss das Geschenk auf jeden Fall gegen Bargeld tauschen.",
@@ -39,6 +58,25 @@
       "sourceTitle": "Geschenk passt nicht - was tun?",
       "topic": "Verbraucherrechte",
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html"
+    },
+    {
+      "answers": [
+        "Knapp ein Kilogramm Cannabis, in Tüten verpackt und im Rucksack versteckt.",
+        "Mehrere Kilogramm Kokain in einem Koffer ohne Eigentümerangabe.",
+        "Eine größere Menge Ecstasy-Tabletten in einem Fahrradhelm.",
+        "Nur eine geringe Menge Haschisch in einer Jackentasche."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-29",
+      "event": "Cannabisfund im Regionalzug nach Elmshorn",
+      "eventDate": "",
+      "explanation": "Der Fund wurde in einem Rucksack unter Kleidung entdeckt und war in vakuumierten Tüten verpackt. Der Fall ist relevant, weil damit der Verdacht auf Handeltreiben mit Cannabis entstand.",
+      "id": "news_49ccab0d-2dd2-4b25-bc39-cd34f505b209",
+      "published": "2026-12-28T16:43:06.070000+01:00",
+      "question": "Was fand die Bundespolizei bei einer Kontrolle im Regionalexpress nach Elmshorn am zweiten Weihnachtstag 2026?",
+      "sourceTitle": "Ein Kilogramm Marihuana im Regionalzug entdeckt",
+      "topic": "Polizei und Drogenkontrolle",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/pinneberg_segeberg_stormarn/ein-kilogramm-marihuana-im-regionalzug-entdeckt,regionnorderstedtnews-4494.html"
     },
     {
       "answers": [
@@ -61,22 +99,22 @@
     },
     {
       "answers": [
-        "Einen sofortigen flächendeckenden Fachkräftestopp in allen Branchen.",
-        "Eine Verdopplung der Exporte durch sinkende Energiekosten.",
-        "Einen weiteren Verlust von Industriearbeitsplätzen.",
-        "Eine vollständige Verlagerung aller Jobs in den öffentlichen Dienst."
+        "Weil das Geschäft komplett in einen Neubau umziehen wollte.",
+        "Weil der Laden von der Stadt wegen Lärmschutz geschlossen wurde.",
+        "Weil Streaming und Online-Anbieter den klassischen Notenhandel stark unter Druck setzen.",
+        "Weil ein Exportverbot für Musikinstrumente den Verkauf unmöglich machte."
       ],
       "correctIndex": 2,
-      "editionDate": "2026-12-28",
-      "event": "DIHK warnt vor weiterem Stellenabbau",
+      "editionDate": "2026-12-29",
+      "event": "Insolvenz von M. Oelsner",
       "eventDate": "",
-      "explanation": "Die DIHK rechnet mit weiterem Stellenabbau, weil Standortprobleme und Investitionsabwanderung die Industrie belasten. Das ist relevant, weil es die Verbindung zwischen Wirtschaftsbedingungen und Beschäftigung zeigt.",
-      "id": "news_0806ffe0-7823-4316-a1a3-58bf7045d55c",
-      "published": "2026-12-27T14:59:27.640000+01:00",
-      "question": "Welche Entwicklung erwartete die DIHK laut Meldung für die deutsche Industrie im kommenden Jahr?",
-      "sourceTitle": "Jeder vierte Industriebetrieb kündigt Stellenstreichungen an",
-      "topic": "Industrie und Arbeitsmarkt",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
+      "explanation": "Der Fall zeigt, wie digitale Angebote traditionelle Fachgeschäfte wirtschaftlich verändern. Trotz der Insolvenz ging der Betrieb zunächst weiter, weil Unterstützung organisiert wurde.",
+      "id": "news_2146c7ef-d9f5-4d90-81f3-e6d7cfa27319",
+      "published": "2026-12-28T03:00:00.472000+01:00",
+      "question": "Warum musste die Leipziger Musikalienhandlung M. Oelsner im Dezember 2026 Insolvenz anmelden?",
+      "sourceTitle": "Nach 166 Jahren: Leipziger Traditions-Musikalienhandlung droht das Aus",
+      "topic": "Traditionsgeschäft und Wandel im Musikhandel",
+      "url": "https://www.mdr.de/nachrichten/sachsen/leipzig/leipzig-leipzig-land/oelsner-noten-laden-kaufen-insolvenz,musikalienhandlung-kultur-news-100.html"
     },
     {
       "answers": [
@@ -99,82 +137,63 @@
     },
     {
       "answers": [
-        "Sie kündigten eine sofortige Amnestie für alle Festgenommenen an.",
-        "Sie erklärten die Demonstrationen pauschal für verfassungswidrig.",
-        "Sie ordneten die Auflösung des Nationalen Sicherheitsrats an.",
-        "Sie verurteilten die Gewalt und betonten Nulltoleranz gegen Angriffe."
+        "Um die versehentliche Landung eines finnischen Forschungsschiffs in Sankt Petersburg.",
+        "Um einen Stromausfall an der finnisch-russischen Grenze nach einem Schneesturm.",
+        "Um einen russischen Marschflugkörper, der in den finnischen Luftraum eingedrungen war.",
+        "Um die Schließung eines gemeinsamen Grenzübergangs wegen Zollstreitigkeiten."
       ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-28",
-      "event": "Gewalt bei Protesten in Tel Aviv",
+      "correctIndex": 2,
+      "editionDate": "2026-12-29",
+      "event": "Putin bedauert Luftraumvorfall in Finnland",
       "eventDate": "",
-      "explanation": "Beide Politiker grenzten friedliche Proteste klar von Gewalt und Hetze ab. Die Meldung macht deutlich, dass Demokratien Protestschutz und Sicherheitsinteressen gleichzeitig austarieren müssen.",
-      "id": "news_32530979-6e2c-4a21-ba0a-c17f4b388e38",
-      "published": "2026-12-27T19:14:03.212000+01:00",
-      "question": "Wie reagierten Israels Premierminister Gadi Eisenkot und Staatspräsident Isaac Herzog Ende Dezember 2026 auf die Ausschreitungen in Tel Aviv?",
-      "sourceTitle": "Eisenkot und Herzog verurteilen Gewalt",
-      "topic": "Innere Sicherheit und Proteste",
-      "url": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html"
+      "explanation": "Die Meldung nennt ausdrücklich einen russischen Marschflugkörper, der in den finnischen Luftraum geraten war. Das zeigt, wie schnell technische Fehler an Grenzen zu diplomatischen Spannungen führen können.",
+      "id": "news_92a1cf70-6b7c-4d51-88f7-e8aac254a2d2",
+      "published": "2026-12-28T19:57:36.286000+01:00",
+      "question": "Ende Dezember 2026 entschuldigte sich Wladimir Putin bei Finnlands Präsident Stubb für einen Zwischenfall. Worum ging es dabei laut Meldung?",
+      "sourceTitle": "Putin spricht von \"technischer Störung\"",
+      "topic": "Internationale Beziehungen",
+      "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html"
     },
     {
       "answers": [
-        "Zur bundesweiten Testregion für neue Krebsmedikamente in Kliniken.",
-        "Zur Pilotzone für eine vollständig digitale Notaufnahme in allen Krankenhäusern.",
-        "Zur Modellregion für eine bessere Versorgung von Endometriose-Patientinnen.",
-        "Zur Sonderregion für die Abschaffung aller Wartelisten in der Chirurgie."
+        "Nur am 31. Dezember und am 1. Januar ist privates Feuerwerk ohne Genehmigung erlaubt.",
+        "Nur am 24. und 25. Dezember gilt diese Ausnahme bundesweit.",
+        "Nur an den drei Tagen vor Weihnachten ist privates Feuerwerk erlaubt.",
+        "Nur während kommunaler Volksfeste dürfen Privatpersonen Feuerwerk zünden."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2026-12-29",
+      "event": "Regeln für privates Silvesterfeuerwerk",
+      "eventDate": "",
+      "explanation": "Der Beitrag erklärt die bundesweite Grundregel für Feuerwerk an Silvester. Er zeigt auch, dass Kommunen zusätzlich Verbotszonen und Zeitlimits festlegen können.",
+      "id": "news_089be0c8-aec3-430a-bbc3-4fb9a6874044",
+      "published": "2026-12-28T12:46:10.901000+01:00",
+      "question": "Wann dürfen Privatpersonen in Deutschland laut dem Silvester-Beitrag Ende Dezember 2026 Feuerwerk ohne behördliche Genehmigung zünden?",
+      "sourceTitle": "Was ist beim Böllern erlaubt - und was nicht?",
+      "topic": "Feuerwerk an Silvester",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html"
+    },
+    {
+      "answers": [
+        "Einen sofortigen flächendeckenden Fachkräftestopp in allen Branchen.",
+        "Eine Verdopplung der Exporte durch sinkende Energiekosten.",
+        "Einen weiteren Verlust von Industriearbeitsplätzen.",
+        "Eine vollständige Verlagerung aller Jobs in den öffentlichen Dienst."
       ],
       "correctIndex": 2,
       "editionDate": "2026-12-28",
-      "event": "Endometriose-Pilotregion Saarland",
+      "event": "DIHK warnt vor weiterem Stellenabbau",
       "eventDate": "",
-      "explanation": "Das Saarland soll die Versorgung von Endometriose-Betroffenen verbessern und die Forschung ausweiten. Die Nachricht zeigt, dass dafür inzwischen weitere spezialisierte Strukturen aufgebaut werden.",
-      "id": "news_46e13720-098b-4c9e-976c-726869c92402",
-      "published": "2026-12-27T08:45:16.428000+01:00",
-      "question": "Wozu hatte der saarländische Landtag im September 2025 das Saarland gemacht, wie es die Meldung vom Dezember 2026 beschreibt?",
-      "sourceTitle": "Wie Endometriose-Patientinnen besser versorgt werden sollen",
-      "topic": "Medizinische Versorgung und Forschung",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/endometriose-pilotregion-saarland-100.html"
-    },
-    {
-      "answers": [
-        "Der Kandidat der Studentenliste galt als klarer Favorit und sollte die Wahl vermutlich schon im ersten Durchgang entscheiden.",
-        "Es wurde eine Stichwahl zwischen vier gleich starken Kandidaten erwartet.",
-        "Die Wahl war wegen einer Verfassungskrise auf unbestimmte Zeit verschoben worden.",
-        "Der amtierende Präsident trat erneut für eine dritte Amtszeit an."
-      ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-28",
-      "event": "Serbische Präsidentschaftswahl",
-      "eventDate": "",
-      "explanation": "Die Berichterstattung betont die deutliche Führung des Kandidaten der Studentenliste. Das verdeutlicht, wie stark Wahlen durch Prognosen und politische Vorentscheide geprägt sein können.",
-      "id": "news_45bbe4dd-4f9a-4c04-9d3a-472c06278294",
-      "published": "2026-12-27T05:03:54.010000+01:00",
-      "question": "Was war an der serbischen Präsidentschaftswahl im Dezember 2026 laut der Meldung besonders?",
-      "sourceTitle": "Professor Saicic will kein \"selbstverliebter Alleswisser\" sein",
-      "topic": "Demokratie und Staatsamt",
-      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
-    },
-    {
-      "answers": [
-        "Israel und die Hisbollah unterzeichneten in Beirut ein dauerhaftes Friedensabkommen.",
-        "Die Hisbollah gab den Rückzug ihrer Führung aus dem Libanon bekannt.",
-        "Der Angriff traf ausschließlich ein ziviles Lagerhaus ohne militärischen Bezug.",
-        "Israel griff nach Angaben der Miliz einen ranghohen Hisbollah-Kommandeur an und tötete ihn."
-      ],
-      "correctIndex": 3,
-      "editionDate": "2026-12-28",
-      "event": "Tötung eines Hisbollah-Kommandeurs",
-      "eventDate": "",
-      "explanation": "Die Nachricht zeigt, dass die fragile Lage an der israelisch-libanesischen Front wieder eskaliert ist. Die gezielte Tötung eines hochrangigen Funktionärs kann die ohnehin angespannte Sicherheitslage weiter verschärfen.",
-      "id": "news_e38cfd9b-87f9-4989-b33b-1d669d2f435a",
-      "published": "2026-12-27T11:11:58.198000+01:00",
-      "question": "Was meldete der Bericht vom 27. Dezember 2026 über den Angriff Israels im Libanon?",
-      "sourceTitle": "Israels Militär tötet Hisbollah-Kommandeur",
-      "topic": "Nahostkonflikt",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
+      "explanation": "Die DIHK rechnet mit weiterem Stellenabbau, weil Standortprobleme und Investitionsabwanderung die Industrie belasten. Das ist relevant, weil es die Verbindung zwischen Wirtschaftsbedingungen und Beschäftigung zeigt.",
+      "id": "news_0806ffe0-7823-4316-a1a3-58bf7045d55c",
+      "published": "2026-12-27T14:59:27.640000+01:00",
+      "question": "Welche Entwicklung erwartete die DIHK laut Meldung für die deutsche Industrie im kommenden Jahr?",
+      "sourceTitle": "Jeder vierte Industriebetrieb kündigt Stellenstreichungen an",
+      "topic": "Industrie und Arbeitsmarkt",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
     }
   ],
   "period": "week",
   "start": "2026-12-28",
-  "through": "2026-12-28"
+  "through": "2026-12-29"
 }

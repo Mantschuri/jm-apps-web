@@ -1,6 +1,6 @@
 {
-  "available": 270,
-  "editions": 27,
+  "available": 280,
+  "editions": 28,
   "items": [
     {
       "answers": [
@@ -175,25 +175,25 @@
     },
     {
       "answers": [
-        "Es gibt kein automatisches Recht auf Umtausch oder Rückgabe.",
-        "Man erhält immer eine sofortige Barauszahlung ohne Nachweis.",
-        "Der Händler muss das Geschenk auf jeden Fall gegen Bargeld tauschen.",
-        "Die Rückgabe ist nur mit ärztlichem Attest möglich."
+        "Die Flugbegleiterinnen und Flugbegleiter akzeptierten das Paket einstimmig und beendeten den Streit.",
+        "Die Vereinbarung tritt vorerst nicht in Kraft, weil die nötige Mehrheit klar verfehlt wurde.",
+        "Die Lufthansa musste sofort alle Flüge weltweit streichen.",
+        "Der Bund übernahm die Tarifverhandlungen und setzte den Vertrag per Gesetz fest."
       ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-28",
-      "event": "Umtausch von Weihnachtsgeschenken",
+      "correctIndex": 1,
+      "editionDate": "2026-12-29",
+      "event": "Lufthansa-Tarifeinigung scheitert",
       "eventDate": "",
-      "explanation": "Im Laden entscheidet grundsätzlich der Händler, ob er ein unpassendes Geschenk freiwillig umtauscht. Das ist ein Lernmoment zu Verbraucherrechten: Ein Kassenbon oder Kulanz kann helfen, ersetzt aber kein allgemeines Umtauschrecht.",
-      "id": "news_16d49625-13a0-4c25-8b40-30f63a01813e",
-      "published": "2026-12-27T17:28:14.566000+01:00",
-      "question": "Was gilt laut der Meldung von Ende Dezember 2026 im stationären Handel grundsätzlich, wenn ein Weihnachtsgeschenk nur nicht gefällt?",
-      "sourceTitle": "Geschenk passt nicht - was tun?",
-      "topic": "Verbraucherrechte",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html"
+      "explanation": "Nur etwa ein Drittel der Mitglieder stimmte zu, deshalb kann das Paket nicht wie geplant gelten. Solche Urabstimmungen entscheiden in Tarifkonflikten darüber, ob eine ausgehandelte Lösung tatsächlich bindend wird.",
+      "id": "news_9d027a7f-ce93-4e0a-8536-6c1ab0e6bf3c",
+      "published": "2026-12-28T15:28:32.766000+01:00",
+      "question": "Im Dezember 2026 scheiterte eine Tarifeinigung bei Lufthansa. Was war die Folge der Urabstimmung der Kabinengewerkschaft UFO?",
+      "sourceTitle": "Flugbegleitende lehnen Lufthansa-Tarifeinigung ab",
+      "topic": "Arbeitskampf",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html"
     }
   ],
   "period": "month",
   "start": "2026-12-01",
-  "through": "2026-12-28"
+  "through": "2026-12-29"
 }

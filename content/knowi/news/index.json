@@ -2,6 +2,16 @@
   "editions": [
     {
       "approvedPool": {
+        "news_075d34f9-1a33-4939-ae50-2bfceb32b60a": "knowi_news_24308c34_26d3_5f07_9a14_f56ecad87c81",
+        "news_089be0c8-aec3-430a-bbc3-4fb9a6874044": "knowi_news_cb86e09d_81ba_5702_a5b5_1cc92aa41295"
+      },
+      "count": 10,
+      "date": "2026-12-29",
+      "validFrom": "2026-12-29T00:00:00+01:00",
+      "validUntil": "2026-12-30T00:00:00+01:00"
+    },
+    {
+      "approvedPool": {
         "news_9c33372c-0e87-4731-9086-5fb6a8fae195": "knowi_news_65f09669_7c09_535c_a6a0_100b1528c659"
       },
       "count": 10,
@@ -257,7 +267,7 @@
     },
     {
       "category": "culture",
-      "count": 6,
+      "count": 7,
       "month": "2026-12"
     },
     {
@@ -277,7 +287,7 @@
     },
     {
       "category": "science",
-      "count": 12,
+      "count": 13,
       "month": "2026-12"
     }
   ],
@@ -289,8 +299,8 @@
     },
     "recaps/month/2026-12-01": {
       "count": 10,
-      "editions": 27,
-      "through": "2026-12-28"
+      "editions": 28,
+      "through": "2026-12-29"
     },
     "recaps/week/2026-11-30": {
       "count": 10,
@@ -313,14 +323,14 @@
       "through": "2026-12-27"
     },
     "recaps/week/2026-12-28": {
-      "count": 9,
-      "editions": 1,
-      "through": "2026-12-28"
+      "count": 10,
+      "editions": 2,
+      "through": "2026-12-29"
     },
     "recaps/year/2026-01-01": {
       "count": 10,
-      "editions": 28,
-      "through": "2026-12-28"
+      "editions": 29,
+      "through": "2026-12-29"
     }
   },
   "schemaVersion": 1,

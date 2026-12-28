@@ -323,6 +323,33 @@
       "subtopic": "technology",
       "topic": "Künstliche Intelligenz",
       "url": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html"
+    },
+    {
+      "answers": [
+        "Um die Schweinswalpopulationen und ihren Schutz",
+        "Um neue Fischereiquoten für 2027",
+        "Um eine Tourismuskampagne für die Region",
+        "Um Zugvögel in Küstenparks"
+      ],
+      "aspect": "research_focus",
+      "canonicalId": "knowi_news_24308c34_26d3_5f07_9a14_f56ecad87c81",
+      "category": "science",
+      "correctIndex": 0,
+      "difficulty": "medium",
+      "editionDate": "2026-12-29",
+      "event": "Schweinswal-Forschungsprojekt CUMBIAH",
+      "eventDate": "",
+      "explanation": "Im Text heißt es, das Projekt solle den Zustand der Schweinswalpopulationen in der Ostsee besser verstehen und Maßnahmen zum Schutz der Wale entwickeln. Ab 2027 sollen dafür unter anderem Lärmkarten erstellt und Fischereidaten ausgewertet werden.",
+      "family": "animal_biology",
+      "id": "news_24308c34-26d3-5f07-9a14-f56ecad87c81",
+      "newsOrigin": "news_075d34f9-1a33-4939-ae50-2bfceb32b60a",
+      "published": "2026-12-28T16:53:03.959000+01:00",
+      "question": "Worum geht es beim Forschungsprojekt CUMBIAH in der Ostsee?",
+      "sourceTitle": "Forschung am Meeresmuseum: Der Schweinswal steht auch 2027 im Fokus",
+      "subject": "marine_mammals",
+      "subtopic": "biology",
+      "topic": "Ostsee-Forschung und Artenschutz",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/forschung-am-meeresmuseum-der-schweinswal-steht-auch-2027-im-fokus,mvregiogreifswald-7044.html"
     }
   ]
 }
