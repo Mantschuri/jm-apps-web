@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "answerIds": [
+        "7e693312aa3a2e384b83de50f2106467d1dc2344d69e9db48a89ad11fccfdaeb",
+        "97eea53d42016639cfc463397d66006fe2cb90fffcf5e4b2f7f07c04f4efbc86",
+        "345e4c4450036e26efc4e1b35f792ced94352b1850ed423563edcb53b657fe8d",
+        "561082857da4a2e333a575e908956679d15ff418366e263d3492eef105cc20d7"
+      ],
+      "answers": [
+        "Les chercheurs recense surtout les herbiers marins afin de fixer de nouveaux quotas de pêche pour 2027.",
+        "Les chercheurs analysent les oiseaux migrateurs afin d’établir un plan de zones protégées pour les parcs côtiers.",
+        "Les chercheurs comptent seulement des marsouins isolés afin de promouvoir une campagne touristique pour la région.",
+        "Les chercheurs étudient les marsouins dans la mer Baltique afin de développer des cartes de bruit et des mesures de protection."
+      ],
+      "correctAnswerId": "561082857da4a2e333a575e908956679d15ff418366e263d3492eef105cc20d7",
+      "correctIndex": 3,
+      "event": "Projet de recherche CUMBIAH sur le marsouin commun",
+      "eventDate": "",
+      "explanation": "Le projet veut mieux comprendre l’état des populations de marsouins dans la mer Baltique. À partir de 2027, des cartes de bruit doivent notamment être établies puis comparées à d’autres données afin d’en déduire des mesures de protection concrètes.",
+      "id": "news_075d34f9-1a33-4939-ae50-2bfceb32b60a",
+      "locale": "fr",
+      "published": "2026-12-28T16:53:03.959000+01:00",
+      "question": "De quoi s’agit-il dans le projet de recherche CUMBIAH, lancé début 2026 au musée maritime de Stralsund, et que doit-il préparer pour 2027 ?",
+      "reviewHash": "3cb4a68d4472acf1954f20fbf17eddec9416be6003e4fb1f57162dcb371a5979",
+      "sourceHash": "372f1a3c8085328087dd1870a053f9318e76f8f16845ee354c8bb5305dd173bc",
+      "sourceTitle": "Forschung am Meeresmuseum: Der Schweinswal steht auch 2027 im Fokus",
+      "topic": "Recherche en mer Baltique et protection des espèces",
+      "translationHash": "e171e44f4e4b21dc9078ba4fec99787a25c28c07833f0578548f7d45289e8d68",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/forschung-am-meeresmuseum-der-schweinswal-steht-auch-2027-im-fokus,mvregiogreifswald-7044.html"
+    },
+    {
+      "answerIds": [
+        "6d1ccaddb0247983e82d169e259304d4a97263cd4ff15d7b573db522590dd74e",
+        "90d14eba7300e02b2430eeb54f010583c4cdf9129d455cda55e376046c8694d6",
+        "01ed63a0ca8fa1a1f552dde174101d6ccd3b8f7ed2f35099230fc4daeb373818",
+        "b501fb794c97f60a241cefb62d5c2c38a1278e403f028ce243a6ceb7aeed73ed"
+      ],
+      "answers": [
+        "Ce n’est qu’aux 31 décembre et 1er janvier que les feux d’artifice privés sont autorisés sans autorisation.",
+        "Ce n’est qu’aux 24 et 25 décembre que cette exception s’applique dans tout le pays.",
+        "Ce n’est que pendant les trois jours avant Noël que les feux d’artifice privés sont autorisés.",
+        "Ce n’est que pendant les fêtes populaires organisées par les communes que les particuliers peuvent allumer des feux d’artifice."
+      ],
+      "correctAnswerId": "6d1ccaddb0247983e82d169e259304d4a97263cd4ff15d7b573db522590dd74e",
+      "correctIndex": 0,
+      "event": "Règles pour les feux d’artifice privés du Nouvel An",
+      "eventDate": "",
+      "explanation": "Le sujet explique la règle générale nationale pour les feux d’artifice du Nouvel An. Il montre aussi que les communes peuvent en plus fixer des zones d’interdiction et des limites horaires.",
+      "id": "news_089be0c8-aec3-430a-bbc3-4fb9a6874044",
+      "locale": "fr",
+      "published": "2026-12-28T12:46:10.901000+01:00",
+      "question": "Quand les particuliers en Allemagne ont-ils le droit, selon le sujet sur le Nouvel An de fin décembre 2026, d’allumer des feux d’artifice sans autorisation des autorités ?",
+      "reviewHash": "32bd6c75b90f8bce576e3e7dac8a51e5b61a11c3cf6ea7c8486d6bec2c5fa581",
+      "sourceHash": "36a96cf2d1c9cc6fa689f331538e99f90d126541c013b1b971866e859454ab31",
+      "sourceTitle": "Was ist beim Böllern erlaubt - und was nicht?",
+      "topic": "Feux d’artifice au Nouvel An",
+      "translationHash": "c10cc31666b008739a8b80f68f047fafdd8fe4edddff886ad8e2b273a9469b07",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html"
+    },
+    {
+      "answerIds": [
+        "df4a6bf4963fbe7a47dfc507d85cc54fc82ed07535436d6113d456a4537afe02",
+        "62cc71b24831475450b31ba24a4c50ac182c40fb7edaa81ecb19fdcddc8de220",
+        "5002198faf545e816f4f83dd54a81354e31d5becaea68dfb24c6bd186f2ee3b9",
+        "ba41ffb0a60f8d1c32587d8ff4d0adec736749c4e32c5a52d22e43f4316dbf8b"
+      ],
+      "answers": [
+        "Il considère l’attaque comme une mesure purement de politique intérieure de Cuba.",
+        "Il y voit une possible violation de l’interdiction du recours à la force inscrite dans la Charte des Nations unies.",
+        "Il soutient expressément l’attaque en réaction aux sanctions de l’UE.",
+        "Il renvoie surtout à des différends sur les droits de douane entre Cuba et la Floride."
+      ],
+      "correctAnswerId": "62cc71b24831475450b31ba24a4c50ac182c40fb7edaa81ecb19fdcddc8de220",
+      "correctIndex": 1,
+      "event": "Attaque américaine contre Cuba",
+      "eventDate": "",
+      "explanation": "Le gouvernement fédéral fonde son appréciation sur la Charte des Nations unies et met en garde contre une escalade. Cela montre pourquoi de telles interventions militaires peuvent être contestées en droit international.",
+      "id": "news_4c62d624-79b5-4899-bb49-28334fff317f",
+      "locale": "fr",
+      "published": "2026-12-28T17:06:19.244000+01:00",
+      "question": "Comment le gouvernement fédéral justifie-t-il sa critique de l’attaque américaine contre des cibles à Cuba fin décembre 2026 ?",
+      "reviewHash": "c45f1ec1205e7b7c8e0078ea209a314c3756a09faa4e510f45008396b7cea319",
+      "sourceHash": "a01774d7888c4bf946fb3dc615966681f7be06d4fd27bf3f1b53b73e6a67a299",
+      "sourceTitle": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
+      "topic": "Relations internationales et droit international",
+      "translationHash": "595c92eeb19dba714ef731210e63a37d2710dce4159a1206b0e4e7d9825f78c4",
+      "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html"
+    },
+    {
+      "answerIds": [
+        "06d105040a98fb225eed6495cdca1732004c95dbb9e00273605c92c9bca84b3e",
+        "f2d0aa0e390cca005748b155248deb48f82fca5f90b7da647b7aae83bd4d1061",
+        "58cebcb76460e22d7181821555e9ef8c385fcd3da3e583206f0ad4cfed28141c",
+        "3400023ecf227c6e92c6dc934a0357ce7a2c9b213f46d7c56e68e05a5b84948a"
+      ],
+      "answers": [
+        "Parce que le magasin voulait déménager complètement dans un nouveau bâtiment.",
+        "Parce que la boutique a été fermée par la ville à cause de la protection contre le bruit.",
+        "Parce que le streaming et les fournisseurs en ligne mettent fortement sous pression le commerce classique des partitions.",
+        "Parce qu’une interdiction d’exportation pour les instruments de musique a rendu la vente impossible."
+      ],
+      "correctAnswerId": "58cebcb76460e22d7181821555e9ef8c385fcd3da3e583206f0ad4cfed28141c",
+      "correctIndex": 2,
+      "event": "Insolvabilité de M. Oelsner",
+      "eventDate": "",
+      "explanation": "L’affaire montre comment les offres numériques transforment économiquement les commerces spécialisés traditionnels. Malgré l’insolvabilité, l’activité a d’abord continué parce qu’un soutien avait été organisé.",
+      "id": "news_2146c7ef-d9f5-4d90-81f3-e6d7cfa27319",
+      "locale": "fr",
+      "published": "2026-12-28T03:00:00.472000+01:00",
+      "question": "Pourquoi la librairie musicale M. Oelsner de Leipzig a-t-elle dû déposer le bilan en décembre 2026 ?",
+      "reviewHash": "7b0f69da7c0a7e7692c27783681d4a79de691d1e2642e90ea5224064816b7e7b",
+      "sourceHash": "8d622038b3611e34f00d3e302181cb3f625b853eb0d12da4b88a9c31e2d64854",
+      "sourceTitle": "Nach 166 Jahren: Leipziger Traditions-Musikalienhandlung droht das Aus",
+      "topic": "Commerce traditionnel et évolution du marché de la musique",
+      "translationHash": "6a7af70f42f23bd2ddd03785cc496cbbfd8fc191b55285329c1b808332bc515e",
+      "url": "https://www.mdr.de/nachrichten/sachsen/leipzig/leipzig-leipzig-land/oelsner-noten-laden-kaufen-insolvenz,musikalienhandlung-kultur-news-100.html"
+    },
+    {
+      "answerIds": [
+        "961e336330222751255a1dbfd152e257254a37de940b049252969bd59cb4b136",
+        "c6ae20b0dd70e713cde4ec04bc2b5b1eb2f9d1e50ac1b5a8c917967e58f74bed",
+        "2a388f40f1c36921c8049d4268cc672fa2c5b2bc21cb2fbc1665b5003780288e",
+        "2ee3378c999b6a22a2840f4a1a254aaa3bd4163959adfa61057cf4a66a96417b"
+      ],
+      "answers": [
+        "Contre le financement de travaux de restauration sur des orgues d’église.",
+        "Contre le développement de musées dans les villes du Land.",
+        "Contre toutes les archives qui numérisent de vieux dossiers.",
+        "Contre les subventions régionales pour le Centre allemand des biens culturels perdus."
+      ],
+      "correctAnswerId": "2ee3378c999b6a22a2840f4a1a254aaa3bd4163959adfa61057cf4a66a96417b",
+      "correctIndex": 3,
+      "event": "Pression sur la recherche de provenance en Saxe-Anhalt",
+      "eventDate": "",
+      "explanation": "La brève décrit que la recherche de provenance doit aider à élucider les biens culturels spoliés par les nazis dans les musées. Ce travail est politiquement sous pression parce que les subventions sont remises en question.",
+      "id": "news_4d07a4eb-5729-4b66-968b-e03df5339e06",
+      "locale": "fr",
+      "published": "2026-12-28T05:00:03.114000+01:00",
+      "question": "Contre quoi l’AfD en Saxe-Anhalt s’oppose-t-elle, selon l’article de décembre 2026, dans le domaine des aides à la culture ?",
+      "reviewHash": "6d564589bd43f39b6133cbf6cf1c877f009b32429b676cdebd333b0abeaf12e8",
+      "sourceHash": "737bfe4a083ba4e78ca9ad2aaf41f635039e5cc685bffb705bd89b831d02f523",
+      "sourceTitle": "NS-Raubgüter in deutschen Museen: Forschung unter Druck",
+      "topic": "Biens culturels spoliés par les nazis et recherche muséale",
+      "translationHash": "c635a321f27b60fa918cb655131c4db121effe801d4235f9ca635e33ae8f4ecf",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/nazis-ns-kunst-museum-forschung-druck,raubkunst-mifri-akt-100.html"
+    },
+    {
+      "answerIds": [
+        "bc28d1f3f9f801e812c857749c003ba9d7716ad0e2fa4922539eeac88666345b",
+        "f7b382234a04acab0511df91a3fdc2fd8fca22f16f6adeed449ef0d383a5cc91",
+        "dc4843a9414554759ffa500dc08e0574d6b261c4009f9ad83fa283634094f592",
+        "bb1f32ddf243d031458b78b52c34b69e73713dd34e94a1e70e7c4923b4160f84"
+      ],
+      "answers": [
+        "Près d’un kilogramme de cannabis, emballé dans des sachets et caché dans un sac à dos.",
+        "Plusieurs kilogrammes de cocaïne dans une valise sans indication de propriétaire.",
+        "Une grande quantité de comprimés d’ecstasy dans un casque de vélo.",
+        "Seulement une petite quantité de haschisch dans une poche de veste."
+      ],
+      "correctAnswerId": "bc28d1f3f9f801e812c857749c003ba9d7716ad0e2fa4922539eeac88666345b",
+      "correctIndex": 0,
+      "event": "Découverte de cannabis dans un train régional vers Elmshorn",
+      "eventDate": "",
+      "explanation": "La découverte a été faite dans un sac à dos sous des vêtements et était emballée dans des sachets sous vide. L’affaire est importante car elle a fait naître le soupçon de trafic de cannabis.",
+      "id": "news_49ccab0d-2dd2-4b25-bc39-cd34f505b209",
+      "locale": "fr",
+      "published": "2026-12-28T16:43:06.070000+01:00",
+      "question": "Qu’a trouvé la police fédérale lors d’un contrôle dans le Regional-Express en direction d’Elmshorn le deuxième jour de Noël 2026 ?",
+      "reviewHash": "4c065fb3cbbf56ab1572a2b3324a443af71683929011a51d57bc037e7f9a4261",
+      "sourceHash": "549d64bc9d595bc2ee2b4cba55d9751056694c96212be351246fe95faf2e37bb",
+      "sourceTitle": "Ein Kilogramm Marihuana im Regionalzug entdeckt",
+      "topic": "Police et contrôle des stupéfiants",
+      "translationHash": "6384562e391b67c386e4c42dc13342246778f753e1bb935d3fc1a8ec62038456",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/pinneberg_segeberg_stormarn/ein-kilogramm-marihuana-im-regionalzug-entdeckt,regionnorderstedtnews-4494.html"
+    },
+    {
+      "answerIds": [
+        "6df2e7640eaca1f1da2c4f7f0018b430acc61547ce885873ddd1881c66a78bcb",
+        "0b3bea2fa8716f86d3333ac2f2977a6eb446d767edee81aa1594d6e8e50b4211",
+        "95d86313e0b15d988b6e03946e96e10c0c9421e03a19975a789b8e34834992f1",
+        "419900ee627267c99956fabd43c6852af7919c7927055acc99d95ad0d7ae8eab"
+      ],
+      "answers": [
+        "Les hôtesses et stewards ont accepté le paquet à l’unanimité et ont mis fin au conflit.",
+        "L’accord n’entre pour l’instant pas en vigueur, car la majorité requise a clairement été manquée.",
+        "Lufthansa a dû immédiatement annuler tous ses vols dans le monde entier.",
+        "L’État fédéral a repris les négociations salariales et a imposé le contrat par la loi."
+      ],
+      "correctAnswerId": "0b3bea2fa8716f86d3333ac2f2977a6eb446d767edee81aa1594d6e8e50b4211",
+      "correctIndex": 1,
+      "event": "L’accord salarial chez Lufthansa échoue",
+      "eventDate": "",
+      "explanation": "Seul environ un tiers des membres a voté pour, c’est pourquoi le paquet ne peut pas entrer en vigueur comme prévu. Dans les conflits salariaux, de tels votes décident si une solution négociée devient réellement contraignante.",
+      "id": "news_9d027a7f-ce93-4e0a-8536-6c1ab0e6bf3c",
+      "locale": "fr",
+      "published": "2026-12-28T15:28:32.766000+01:00",
+      "question": "En décembre 2026, un accord salarial chez Lufthansa a échoué. Quelle a été la conséquence du vote des membres du syndicat des personnels de cabine UFO ?",
+      "reviewHash": "aad43cce8a5257a4122f57ee4dad9180a66ce2de7a36fcfef042d91e3412ab52",
+      "sourceHash": "f9b8cd13f99dd2a230e43801a15b3219ad557dbf80f734e711023bc51eaae833",
+      "sourceTitle": "Flugbegleitende lehnen Lufthansa-Tarifeinigung ab",
+      "topic": "Conflit du travail",
+      "translationHash": "eaab5463443fd9f04dd9b547843806f7441deca0b51bd8343709cf99c72e0db5",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html"
+    },
+    {
+      "answerIds": [
+        "c4ae2b00cd34d681f914f4dd1a711ad958a79eff05e4573552abe5caf6bf296d",
+        "3a35bb8754ce83f013b4a6ef15006e4a27182d2f37cd829895eb4003cda8d300",
+        "2f0b12add1a3f11d7d4f73e0d0ac8750905248162c154e5f05946e6cb214d5a3",
+        "ebb7a7af8cbfce9af3108f332758f4c678ab6f552122e12d58f1a6d4b6b808b3"
+      ],
+      "answers": [
+        "De l’atterrissage accidentel d’un navire de recherche finlandais à Saint-Pétersbourg.",
+        "D’une panne d’électricité à la frontière finno-russe après une tempête de neige.",
+        "D’un missile de croisière russe qui avait pénétré dans l’espace aérien finlandais.",
+        "De la fermeture d’un poste-frontière commun à cause de différends douaniers."
+      ],
+      "correctAnswerId": "2f0b12add1a3f11d7d4f73e0d0ac8750905248162c154e5f05946e6cb214d5a3",
+      "correctIndex": 2,
+      "event": "Poutine regrette un incident dans l’espace aérien en Finlande",
+      "eventDate": "",
+      "explanation": "Le communiqué mentionne explicitement un missile de croisière russe qui était entré dans l’espace aérien finlandais. Cela montre à quelle vitesse des erreurs techniques aux frontières peuvent entraîner des tensions diplomatiques.",
+      "id": "news_92a1cf70-6b7c-4d51-88f7-e8aac254a2d2",
+      "locale": "fr",
+      "published": "2026-12-28T19:57:36.286000+01:00",
+      "question": "Fin décembre 2026, Vladimir Poutine s’est excusé auprès du président finlandais Stubb pour un incident. De quoi s’agissait-il selon le communiqué ?",
+      "reviewHash": "c1433450c9cfa0623f41a8e4d78ce453625fac6c00e627f53f249b7b782f6b1e",
+      "sourceHash": "46ddc94ac827402a909290ef26399c04ebed7f72dc0992e3f59420848e774728",
+      "sourceTitle": "Putin spricht von \"technischer Störung\"",
+      "topic": "Relations internationales",
+      "translationHash": "83b106d83f20863e39995fea0fad56c0e484a1aec4f9e40a9b794a8ee909615f",
+      "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html"
+    },
+    {
+      "answerIds": [
+        "ffae23bc4e395115c978c099ecf04b2b69036a00f8d7fbba705272d87df73df6",
+        "4c79b13d6259a273f481f683d7c9c893467a3e94bc6714979a129ab0f96399fd",
+        "dcce43cb0e50d2f37ce8b1fc4bc7b025d54542afeb1f686378d4840977b7f92d",
+        "e77a7b39f294a4ee9f49cf233d2debf50e33b2f426739a77f44591c1b80dc93b"
+      ],
+      "answers": [
+        "Elle a été immédiatement nommée à nouveau cheffe du gouvernement et est entrée dans le pays.",
+        "Elle est entrée sans problème et a prononcé un discours le jour même.",
+        "Elle y a reçu un nouveau passeport puis est restée ensuite en Inde.",
+        "L’entrée lui a été refusée, même si elle compte réessayer en janvier."
+      ],
+      "correctAnswerId": "e77a7b39f294a4ee9f49cf233d2debf50e33b2f426739a77f44591c1b80dc93b",
+      "correctIndex": 3,
+      "event": "Hasina échoue à entrer au Bangladesh",
+      "eventDate": "",
+      "explanation": "Hasina a échoué à la frontière et a annoncé une nouvelle tentative. C’est important, car l’affaire montre à quel point son retour politique et son statut juridique sont disputés.",
+      "id": "news_766e57af-2077-4229-a276-48225e5d4e87",
+      "locale": "fr",
+      "published": "2026-12-28T10:24:21.538000+01:00",
+      "question": "En décembre 2026, Sheikh Hasina voulait retourner au Bangladesh. Que s’est-il passé selon le communiqué à la frontière ?",
+      "reviewHash": "736c5d06537cc88915126abf8f4f1f72df3c8bac31ee3bf094edab5b94ee523c",
+      "sourceHash": "e121f451de461b838a07f76571cdccf65a48c7fc510494082d333deb1f880e7a",
+      "sourceTitle": "Bangladesch verweigert Hasina die Einreise",
+      "topic": "Politique sud-asiatique",
+      "translationHash": "31309a5b8ee6405816d6b84f8354952d73a38236bdf2a1eccefface7a8eab6e1",
+      "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html"
+    },
+    {
+      "answerIds": [
+        "cafba8867bcc4b2e8e0db6d347da72cf2cdb2d2a9778d671db97d59ac08781bb",
+        "6ee34e8b0a02cb7cfc169f5d52e33468464b02620ae5ff9f0b5a7468e144dbdf",
+        "024d9ed8c4ebf1407d8fe62b5a62918afc323971145e298230856c74f4bb634b",
+        "08d52fd893b8f2eb49d0f053df111c457b378a47ae2035f7dac68d16033ddada"
+      ],
+      "answers": [
+        "Une opération pleinement réussie et impeccable.",
+        "Un échec diplomatique sans effet militaire.",
+        "Une mission de paix de l’ONU commune avec La Havane.",
+        "Un exercice purement symbolique sans véritables objectifs."
+      ],
+      "correctAnswerId": "cafba8867bcc4b2e8e0db6d347da72cf2cdb2d2a9778d671db97d59ac08781bb",
+      "correctIndex": 0,
+      "event": "Trump qualifie l’attaque contre Cuba de succès",
+      "eventDate": "",
+      "explanation": "Trump a qualifié l’attaque explicitement de « succès total » et a parlé d’une prestation « impeccable ». De telles formules sont politiquement importantes, car elles façonnent la justification publique de la violence militaire.",
+      "id": "news_9b4723f5-f1cb-4ce5-9fdc-252f726e0090",
+      "locale": "fr",
+      "published": "2026-12-28T17:41:17.612000+01:00",
+      "question": "Lors d’une conférence de presse fin décembre 2026, Donald Trump a évalué l’attaque contre Cuba. Comment a-t-il qualifié l’opération ?",
+      "reviewHash": "4a43c301d8e667cdfeecc8c52e8bb982f892750ac02a5e0d908141f8c39f20d1",
+      "sourceHash": "b82dc979edddd55d05a7808c9fb66aa4fcc42878845e46a133e72516abf2ff41",
+      "sourceTitle": "Für Trump war der Angriff ein \"voller Erfolg\"",
+      "topic": "Politique étrangère américaine",
+      "translationHash": "c73e1d70221ae56f9086ba5f4ca9801ff362d9e927a475e1479118a94c727337",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html"
+    }
+  ],
+  "locale": "fr",
+  "sourceRelease": "8202e6c65bdda27b4ed188cec995942d7d5b577519f8959c89fbd482c01de158",
+  "validFrom": "2026-12-29T00:00:00+01:00",
+  "validUntil": "2026-12-30T00:00:00+01:00"
+}
