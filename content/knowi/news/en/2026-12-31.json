@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "answerIds": [
+        "e060eca335c1f21166d05e46a62e13a5b2051a79da229c3765084d51e9877542",
+        "2deea69effc0fd01ce8e4469df45b313dce61514738f5a82a489d2a659cb2946",
+        "d891f9ab4aff102a1ebda2b40b251efd29ad5dfe52b78129684f6b99b6edf9c2",
+        "a09187425b379b66531683b75f8eb8e0410627dad4b0007a4968e20c89d07771"
+      ],
+      "answers": [
+        "Snap shuts down the app worldwide until new laws come into force.",
+        "The company pays up to 500 million dollars and must comprehensively overhaul the app for 13- to 17-year-olds.",
+        "The US states take over Snap completely and run Snapchat publicly from now on.",
+        "Snap may abolish all existing youth-protection rules if parents agree."
+      ],
+      "correctAnswerId": "2deea69effc0fd01ce8e4469df45b313dce61514738f5a82a489d2a659cb2946",
+      "correctIndex": 1,
+      "event": "Snap settlement in the youth-protection dispute",
+      "eventDate": "",
+      "explanation": "The settlement shows how authorities can require platforms to introduce more protective measures for minors. Time limits, night-time restrictions and greater parental control are particularly relevant here.",
+      "id": "news_2b9ccd1f-7b4f-4f69-94e8-604114897ba5",
+      "locale": "en",
+      "published": "2026-12-30T19:35:56.603000+01:00",
+      "question": "What did Snap agree to at the end of December 2026 in the dispute over teenagers using Snapchat?",
+      "reviewHash": "4211ff3ca01677476308f07670837805162f953ba6e029d11a73a591f9f3a359",
+      "sourceHash": "d6c07e4c10bc787f20a5701b14b53a13c28a86315e3fde8ccf49ff663ec51821",
+      "sourceTitle": "Snap schließt Vergleich im Jugendschutz-Streit",
+      "topic": "Digital platforms and youth protection",
+      "translationHash": "a9b3024f333cec3c3f2476bb1ec50b51cd2fb10d6fc936a9dde8f86f26535ef4",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html"
+    },
+    {
+      "answerIds": [
+        "7f1e965b27ca7cbff86a9df35fbe337a9aa6cd827fb561e6b44a23c7cfa8b3db",
+        "1c80eb869fadd15b5ad181602daf04aed9772efd4f01dfbb9904151f1d0db793",
+        "a20a50e410b39eaed34087d5c9ae4838e58073398a91d65af6c4079973d6e321",
+        "4d65c53dfa293f25b43977c9c18d1c87d88f48ac258daa9a1aecc145dd710946"
+      ],
+      "answers": [
+        "It explicitly supported the attacks as a joint NATO operation.",
+        "It declared that Cuba had requested the attack itself in order to force negotiations.",
+        "It made clear that, on the basis of the information available so far, it does not see it as compatible with international law.",
+        "It refused to comment at all and described the incident as purely an internal American matter."
+      ],
+      "correctAnswerId": "a20a50e410b39eaed34087d5c9ae4838e58073398a91d65af6c4079973d6e321",
+      "correctIndex": 2,
+      "event": "German distancing from US attacks on Cuba",
+      "eventDate": "",
+      "explanation": "After initial restraint, Berlin distanced itself from Washington and questioned the legal justification under international law. The case is an example of how important it remains to assess military operations under international law.",
+      "id": "news_4c21be38-a994-40c0-b7fc-dbd38227a873",
+      "locale": "en",
+      "published": "2026-12-30T16:38:25.401000+01:00",
+      "question": "How did the federal government react at the end of December 2026 to the US military strikes against Cuba?",
+      "reviewHash": "72f70b54ff8fd7931b18afbb2dac2a2b6a993ed3e873d0067d4ba43a25ad2e81",
+      "sourceHash": "e1765152e96903ed3383bf10de50f203b955e877c7e7f77e0f4b7828ca92af16",
+      "sourceTitle": "Bundesregierung sieht keine völkerrechtliche Grundlage",
+      "topic": "Foreign policy",
+      "translationHash": "00aa149a77f8609d8059a956575381789e343aeb73b1bb8e0d46527660b7304e",
+      "url": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html"
+    },
+    {
+      "answerIds": [
+        "1591d18548ef0e50558b69c5d7e7c13d8c06b2932b6f7042b06277a86ed6e4d8",
+        "3415d87686e115333bbbe62803276b1b861cb3818b5e2bb8dc0aaf3e19c79572",
+        "adae9a13aad5b7b93cf215aed68d459b7e10320bb80f721c317d5734ab4c9870",
+        "5ab992f27eef80efa7b1ed4a433046b701e35dc736ab790395bb84242d90df78"
+      ],
+      "answers": [
+        "It involved legal wholesale trade with approved fireworks for municipal celebrations.",
+        "The police were searching for missing tourists after a thunderstorm on the coast.",
+        "It was a customs check because of beverage tax on New Year punch.",
+        "Large quantities of illegal pyrotechnics were seized, including around 12 tonnes near Stuttgart."
+      ],
+      "correctAnswerId": "5ab992f27eef80efa7b1ed4a433046b701e35dc736ab790395bb84242d90df78",
+      "correctIndex": 3,
+      "event": "Seizure of illegal pyrotechnics before New Year",
+      "eventDate": "",
+      "explanation": "The finds show how large the illegal market for fireworks can be and why dangerous storage is a safety problem. The focus is on enforcing explosives law, not on a single accident.",
+      "id": "news_7bc86300-7d72-4c8b-8d3b-831edc11337e",
+      "locale": "en",
+      "published": "2026-12-30T22:38:30.991000+01:00",
+      "question": "What was the central subject of the police operations in several federal states shortly before New Year 2026?",
+      "reviewHash": "c6e8a3dbd9fe970dd4008aa0346459fef5f8d44399aa047ee40d15a393521014",
+      "sourceHash": "79a514fe6efa9aaf3e6ab7572a1bdba1e04cf733ce7f0c305ffb56ec4d5bb3c0",
+      "sourceTitle": "Mehrere Tonnen illegaler Pyrotechnik beschlagnahmt",
+      "topic": "Safety and explosives law",
+      "translationHash": "097fbf59171533b26d48c38152ad6347f61caee8f6da57b6992bcf1a62214b5d",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html"
+    },
+    {
+      "answerIds": [
+        "c28547544f7ced7bc8d6ec64afc4f560d0b94fe9bbd838f53d921467dabae7e0",
+        "b5235378f251128d6ee0e5543e04cc67464bbd389b9c6271f2748f384a9ad45d",
+        "7563d9edcffd31de0388d75a19da1c215f46d6b6cecb445789276ef3b882703b",
+        "17f952edac04ae038167dc5f1a9551a1acdf24186ec4af4583f8d4eb46881ea5"
+      ],
+      "answers": [
+        "A fire broke out in a sports club house, spread and caused heavy smoke.",
+        "The local football team won a championship match in its own stadium.",
+        "A new artificial turf pitch was officially opened and had to be abandoned because of rain.",
+        "The municipality decided to build a new indoor swimming pool next to the sports club house."
+      ],
+      "correctAnswerId": "c28547544f7ced7bc8d6ec64afc4f560d0b94fe9bbd838f53d921467dabae7e0",
+      "correctIndex": 0,
+      "event": "Fire at the sports club house in Neudietendorf",
+      "eventDate": "",
+      "explanation": "The report concerns a fire in a sports facility, not a sporting event. What matters here above all is the handling of smoke and the danger to local residents.",
+      "id": "news_851303d1-7685-46b9-ba13-e3b8cea769c1",
+      "locale": "en",
+      "published": "2026-12-30T19:43:19.330000+01:00",
+      "question": "What happened at the end of December 2026 in Neudietendorf in the district of Gotha?",
+      "reviewHash": "d3e69a3519b281ab3e38068cf2597cdcae19f69bad624421026d3553269426c8",
+      "sourceHash": "bc2cda3d8caf5f1ef2dbe6424e666d41610c275d95444ce993c6e1cb71633b29",
+      "sourceTitle": "Sportlerheim in Neudietendorf ausgebrannt",
+      "topic": "Fire in a sports facility",
+      "translationHash": "fbecc6d7b36596461fbbe61f68b40de807c38fbfc9f491fb0df02a41634b55e6",
+      "url": "https://www.mdr.de/nachrichten/thueringen/west-thueringen/gotha/feuer-brand-neudietendorf,sportlerheim-100.html"
+    },
+    {
+      "answerIds": [
+        "b9c2e32e339ca25fc966d7a10a8174023326df8fe0ce6eb84e102a6321230cab",
+        "20e0c3e71154cea31e682bfc15c6920cd687b5689f1d872742a6cd4a76d962d4",
+        "f89c2b47b687870783b31649d29b81d76af281392543dca25643bf5880a3a123",
+        "673b48546f19f4cac34ca2522b5d517584eef202d08cffc8b8a63884957aedaf"
+      ],
+      "answers": [
+        "The venue is to found a new opera ensemble for classical repertoires.",
+        "A separate master's degree in directing for puppet theatre is to be established.",
+        "It is to permanently take over a collection of ancient musical instruments.",
+        "The site is primarily to house an archive for local history."
+      ],
+      "correctAnswerId": "20e0c3e71154cea31e682bfc15c6920cd687b5689f1d872742a6cd4a76d962d4",
+      "correctIndex": 1,
+      "event": "Magdeburg puppet theatre builds a centre for the art of puppetry",
+      "eventDate": "",
+      "explanation": "The report describes how the puppet theatre wants not only to exhibit and perform, but also to link academic training with the centre. Projects like this show how cultural institutions expand their roles to include research and support for emerging talent.",
+      "id": "news_862e86dc-9fb5-4141-b0af-093e594949ed",
+      "locale": "en",
+      "published": "2026-12-30T03:00:00.718000+01:00",
+      "question": "In January 2027, Magdeburg begins the conversion for a new European Centre for the Art of Puppetry. What is expressly also part of the planned concept, in addition to a museum, stage and workshop?",
+      "reviewHash": "5bd6f4e7ab541df8afad992e6afa723f8c0ece3f0c8832825c8289d2a2d54e79",
+      "sourceHash": "375ec7725371af45d267bc7d34d9032f69ae62e12c7877a4c80d27de1e5c591c",
+      "sourceTitle": "Puppentheater baut einzigartiges Zentrum für Kunst und Forschung auf",
+      "topic": "Cultural policy and education",
+      "translationHash": "52230a22ccc4c16be3828574815ebebc1aac53ed763265ff708f79e5be98f3e1",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/magdeburg/puppentheater-puppenspiel-ausstellung-master-buehne,quartier-p-kultur-news-100.html"
+    },
+    {
+      "answerIds": [
+        "7721e44f3d68c67c924a82f68f9bb8b35494511dc91b55ce4a6fcabacd17a170",
+        "2f9d0297fcd5cd90ae8e7087390e1f6c02ff3642bc1f2884de407fdad97fc46c",
+        "b50f443f95ef77d778c8627c574a048c81f9bcc2617d978352c4832a377766e1",
+        "1aee54635cb27cd4f1dc3f8c98d22161010c5b80847e3a40d9445780c56e1c34"
+      ],
+      "answers": [
+        "The year was significantly colder and wetter than the long-term average.",
+        "The year brought only extreme frost with no notable rainfall.",
+        "The year was warm, dry and exceptionally sunny.",
+        "Meteorologically, the year was almost exactly average."
+      ],
+      "correctAnswerId": "b50f443f95ef77d778c8627c574a048c81f9bcc2617d978352c4832a377766e1",
+      "correctIndex": 2,
+      "event": "2026 weather summary by the DWD",
+      "eventDate": "",
+      "explanation": "The DWD sums up 2026 as a year with strikingly high temperatures and a lot of sunshine. Such annual reviews help place individual weather events in the long-term climate trend.",
+      "id": "news_a1dff5ea-eaa5-4c0c-95a7-315416550617",
+      "locale": "en",
+      "published": "2026-12-30T14:49:22.355000+01:00",
+      "question": "What overall description did the German Weather Service give for 2026 in its preliminary assessment from December 2026?",
+      "reviewHash": "f73b3d94c6edd9e3c76349e896089f4ced400f3f51b2b9b3f1c6eb164c611ef9",
+      "sourceHash": "c5caeaaf73e9a5b0cc9876f84f09262724c6ad7ac358ec0ed8d627a422b563f1",
+      "sourceTitle": "Hitzerekorde, Niedrigwasser und Schneechaos",
+      "topic": "Climate and weather",
+      "translationHash": "cec9c4341177671977a490a23932fd1b80b4c804d826580ea4d1dfe9758c8b1e",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/wetterbilanz-2026-100.html"
+    },
+    {
+      "answerIds": [
+        "3c29c513e361e76e4a45c07ed55538ca59a104e232251ccf470ab95a3f2c5c06",
+        "e2d08e8989f70bbabe28be76e737389545b06d0475395cfb248440c6044b1609",
+        "2e6a8f3b8e8c4412e279a5f80de012ce78ba20c086f48e397b72b0fd06adf39a",
+        "f384dc34cb782bd21a9a5eb88827b4a67ec7084da56eca7daad1df8d04d9d4c0"
+      ],
+      "answers": [
+        "With an immediate export ban on German pork.",
+        "With a requirement for all farms to enlarge their stables.",
+        "With a levy on every fattening pig sold.",
+        "With subsidised loans for pig-keeping farms."
+      ],
+      "correctAnswerId": "f384dc34cb782bd21a9a5eb88827b4a67ec7084da56eca7daad1df8d04d9d4c0",
+      "correctIndex": 3,
+      "event": "Agricultural policy facing challenges in 2027",
+      "eventDate": "",
+      "explanation": "The report shows that price pressure in pig farming is to be addressed politically. Low-interest loans are intended to give farms more liquidity when market prices and costs develop unfavourably relative to each other.",
+      "id": "news_a22bf652-5d7f-43f1-8cc8-e4d46c803268",
+      "locale": "en",
+      "published": "2026-12-30T17:24:47.580000+01:00",
+      "question": "According to the December report, what will agricultural policy use in 2027 to respond, among other things, so that pig farms are relieved?",
+      "reviewHash": "56f0bbcc42e3092565b337c3db2168eb4c6b78e5fc2bdbe8c92ef11a2e56b464",
+      "sourceHash": "949088f8ad75711c4a3aae01d5e695cf41e7da60d46337416d71d80ee8132ae3",
+      "sourceTitle": "Daran muss die Agrarpolitik 2027 arbeiten",
+      "topic": "Agriculture and structural change",
+      "translationHash": "6da3a25b23f80e9a8549a561a145c4e40b6e8e9f08398c55c790b8ab41cc5b52",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/agrarpolitik-herausforderungen-2027-100.html"
+    },
+    {
+      "answerIds": [
+        "72e86a2bae8e2e1322b2a723bfdedb2e3e999b7542e96c5ee88ab44d8345b9b3",
+        "f51c254c7c570c1a24634eccfec37019f8ab1f15edd2fc1f82e537f9f28881ab",
+        "ee5dc18f7ef3c121f25a8fe8a7df00a86c37806d9deef71dbbcd82900ab64ed2",
+        "58edf1281a1f52b56a767d16d648e6b2115b237ea438f1b9d008c82d62de01bd"
+      ],
+      "answers": [
+        "He also leads the Communist Party of Cuba.",
+        "He is president of a multi-party system without party affiliation.",
+        "He heads only the Cuban central bank.",
+        "He has since been governor of Havana without a national role."
+      ],
+      "correctAnswerId": "72e86a2bae8e2e1322b2a723bfdedb2e3e999b7542e96c5ee88ab44d8345b9b3",
+      "correctIndex": 0,
+      "event": "US attack on Cuba and the question of power in Havana",
+      "eventDate": "",
+      "explanation": "The classification makes it clear that in Cuba party and state are closely intertwined. Whoever holds the party leadership therefore also has a central lever over political power.",
+      "id": "news_b4f2369f-a53d-48f5-8772-d291c69dc8aa",
+      "locale": "en",
+      "published": "2026-12-30T16:58:29.156000+01:00",
+      "question": "After the US military strike against Cuba, an analysis in December 2026 assesses the political power on the island. What role, according to the report, has Miguel Díaz-Canel played since 2021?",
+      "reviewHash": "6fc4c35fc18e80643c1c4021e43f275a0a4fbb2eae32a3216e183a5eeaa44b2f",
+      "sourceHash": "fa02b05b0155bc2db0916d2c32c67509270da479402e01d4077ca719daf34407",
+      "sourceTitle": "Wer hat welche Macht in Kuba?",
+      "topic": "Latin America and state leadership",
+      "translationHash": "dd3fdf794f1c1b2c4751c2e4ffa1db5c6d2a7b9263c627356bf33142e79774ff",
+      "url": "https://www.tagesschau.de/ausland/kuba-fuehrung-uebersicht-100.html"
+    },
+    {
+      "answerIds": [
+        "3a38e8ca008689e964b32410e1ef9f9a22e8641ab1436e3830a8d33eb6c6bf4c",
+        "383ba9054ac9af140f04280631137aadcdbf09b1d4d39ad5186281e786a195d5",
+        "e48fc7f9867d3f56cfe8f18f11f190844b34f6893a9c12a4069fecc474f0730e",
+        "94f1657da6dbff35c2ecd826dfa48492ed434bfbc0c55c9b4f0d37b5d91f0dc1"
+      ],
+      "answers": [
+        "Tax evasion in international trade.",
+        "Espionage for sabotage purposes.",
+        "Forgery of election documents.",
+        "Copyright infringement."
+      ],
+      "correctAnswerId": "383ba9054ac9af140f04280631137aadcdbf09b1d4d39ad5186281e786a195d5",
+      "correctIndex": 1,
+      "event": "Investigations into a planned arson attack",
+      "eventDate": "",
+      "explanation": "The investigators are treating the case not only as ordinary sabotage, but also as a possible espionage case. This matters because it would imply suspicion of state-directed interference.",
+      "id": "news_be19f0ac-cb52-43d3-bb63-cd80075186cd",
+      "locale": "en",
+      "published": "2026-12-30T15:04:02.940000+01:00",
+      "question": "In December 2026, the Federal Prosecutor General took over investigations into an allegedly planned arson attack in Baden-Württemberg. What does it accuse the two suspects of, in addition to preparing a terrorist offence?",
+      "reviewHash": "19b6861933bc1e1186a9c1f2a819530043705f68556d3e4928e03712b14590fd",
+      "sourceHash": "c98ff0e0559bf2db409b3445c38c1f31888dd6af24895a4e4529c9396f5cc12a",
+      "sourceTitle": "Brandanschlag im Auftrag Russlands geplant? ",
+      "topic": "Internal security and suspicion of espionage",
+      "translationHash": "703e8fd0e6282ebbef636a27193d929a88978ddec1dee88f6650de008667982c",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html"
+    },
+    {
+      "answerIds": [
+        "dff7da96533eafe91a99f15f7bd20d1b742db7daec37e83299529e96d84a1fd3",
+        "4353f03eba968c8dda3698335e07470b3b570b9a95ef330331046c92a0aa3d15",
+        "107273a8ca1753e40899cba022b31fd3d2c936abf221fde9fc77396ebbd6fc90",
+        "10b55bda9e9322fcc68db1c8dd61e46b4e1d429b156ac7347cd17ca8668806be"
+      ],
+      "answers": [
+        "Ukraine unilaterally declared a permanent ceasefire with Russia.",
+        "An international peace treaty was signed in Kyiv.",
+        "Russia again launched massive missile and drone attacks on Ukraine.",
+        "Both sides withdrew their troops completely from the front line."
+      ],
+      "correctAnswerId": "107273a8ca1753e40899cba022b31fd3d2c936abf221fde9fc77396ebbd6fc90",
+      "correctIndex": 2,
+      "event": "Wave of attacks before planned ceasefire in Ukraine",
+      "eventDate": "",
+      "explanation": "The news shows that even announced pauses in fighting do not automatically stop the war. That is precisely why ceasefires are politically significant: they have to be secured and observed, otherwise it remains only a brief interruption.",
+      "id": "news_c848b67b-27f9-41d9-97c1-b8f6e750c9e0",
+      "locale": "en",
+      "published": "2026-12-30T16:37:06.527000+01:00",
+      "question": "According to the December report, what happened shortly before the planned New Year's ceasefire in Ukraine?",
+      "reviewHash": "d819f343d80cb39a3a9d5458b22de7210cc809006e96285bf448d148031e7e35",
+      "sourceHash": "956706169074d05286422ff53d5e0b4810826076d20c5fdf4fda3af78acb177a",
+      "sourceTitle": "Russische Angriffswelle vor der Feuerpause",
+      "topic": "Russia-Ukraine war",
+      "translationHash": "f3f9595ca018347345340c4863ff6ba5a96ce42eb1a1dbc860cc1771b91eb682",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+    }
+  ],
+  "locale": "en",
+  "sourceRelease": "5f110a120c60ad1e8d7bf20e6395901b0d0ad8e1450f8c4df2b0d47b5c60de78",
+  "validFrom": "2026-12-31T00:00:00+01:00",
+  "validUntil": "2027-01-01T00:00:00+01:00"
+}
