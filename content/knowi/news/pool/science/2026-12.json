@@ -350,6 +350,33 @@
       "subtopic": "biology",
       "topic": "Ostsee-Forschung und Artenschutz",
       "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/forschung-am-meeresmuseum-der-schweinswal-steht-auch-2027-im-fokus,mvregiogreifswald-7044.html"
+    },
+    {
+      "answers": [
+        "Erste bemannte Mondmission der NASA seit 1972",
+        "Erste unbemannte Marsmission der NASA seit 1972",
+        "Erste europäische Mission zum Saturn seit 1972",
+        "Erste private Mondlandung mit deutscher Besatzung"
+      ],
+      "aspect": "historical_first",
+      "canonicalId": "knowi_news_6eca4c6f_fb18_5168_b138_fdd9de2a4086",
+      "category": "science",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-30",
+      "event": "Artemis-2-Mission um den Mond",
+      "eventDate": "",
+      "explanation": "Im Text steht, dass Artemis 2 erstmals seit 1972 wieder Menschen um den Mond brachte und damit die erste bemannte Mondmission der NASA seit 1972 war.",
+      "family": "space_missions",
+      "id": "news_6eca4c6f-fb18-5168-b138-fdd9de2a4086",
+      "newsOrigin": "news_a1aef344-14c2-4dd5-8ed3-cd09ecdcba90",
+      "published": "2026-12-29T11:21:51.908000+01:00",
+      "question": "Welche Bedeutung hatte die Artemis-2-Mission laut der Wissenschafts-Jahresbilanz 2026?",
+      "sourceTitle": "Erfolge im Weltraum und beim Kampf gegen Krebs",
+      "subject": "artemis_2_mission",
+      "subtopic": "astronomy",
+      "topic": "Raumfahrt",
+      "url": "https://www.tagesschau.de/wissen/jahresrueckblick-wissenschaft-2026-100.html"
     }
   ]
 }

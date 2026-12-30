@@ -188,6 +188,33 @@
       "subtopic": "everyday_culture",
       "topic": "Feuerwerk an Silvester",
       "url": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html"
+    },
+    {
+      "answers": [
+        "Noah und Sophia",
+        "Matteo und Emilia",
+        "Elias und Emma",
+        "Theo und Lina"
+      ],
+      "aspect": "ranking_top_names",
+      "canonicalId": "knowi_news_aa26ce94_49cc_58ba_9e3f_08b1fd0f216d",
+      "category": "culture",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2026-12-30",
+      "event": "Vornamenranking 2026",
+      "eventDate": "",
+      "explanation": "Die Meldung sagt ausdrücklich, dass Noah bei den Jungen und Sophia bei den Mädchen 2026 erneut ganz vorn lagen.",
+      "family": "cultural_customs",
+      "id": "news_aa26ce94-49cc-58ba-9e3f-08b1fd0f216d",
+      "newsOrigin": "news_ad649e47-ae54-4586-8164-30b63df22596",
+      "published": "2026-12-29T10:23:29.303000+01:00",
+      "question": "Welche beiden Vornamen lagen 2026 erneut an der Spitze in Deutschland?",
+      "sourceTitle": "Noah und Sophia bleiben an der Spitze",
+      "subject": "name_popularity",
+      "subtopic": "everyday_culture",
+      "topic": "Beliebte Vornamen",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/beliebte-vornamen-ranking-2026-100.html"
     }
   ]
 }

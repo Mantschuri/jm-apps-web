@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "answers": [
+        "Galeria zahlt die Löhne und Gehälter dann wieder selbst an die Beschäftigten.",
+        "Alle Filialen müssen zum Jahreswechsel sofort schließen.",
+        "Der Bund übernimmt dauerhaft die Warenhauskette als Staatsbetrieb.",
+        "Die Beschäftigten verlieren automatisch ihren Kündigungsschutz."
+      ],
+      "correctIndex": 0,
+      "event": "Galeria-Insolvenzverfahren",
+      "eventDate": "2027-01-01",
+      "explanation": "Mit der formellen Eröffnung endet die Vorfinanzierung über Insolvenzgeld, und das Unternehmen ist wieder selbst für die laufenden Löhne zuständig. Das ist ein wichtiger Schritt, weil damit die Sanierung geordnet weiterlaufen kann.",
+      "id": "news_79a74f11-7f5e-419f-ab30-af7197a12102",
+      "published": "2026-12-29T16:01:11.951000+01:00",
+      "question": "Welche Folge hat die geplante Eröffnung des Insolvenzverfahrens für Galeria zum 1. Januar 2027?",
+      "sourceTitle": "Insolvenzverfahren für Galeria beginnt am 1. Januar",
+      "topic": "Unternehmen und Insolvenz",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html"
+    },
+    {
+      "answers": [
+        "Für den Kauf von staatlichen Wohnungsanteilen als Rentenersatz.",
+        "Für Wertpapiersparpläne als neue Säule der Altersvorsorge.",
+        "Für eine Pflichtversicherung gegen Pflegekosten im Alter.",
+        "Für steuerfreie Kurzzeitsparbücher ohne Kapitalmarktrisiko."
+      ],
+      "correctIndex": 1,
+      "event": "Start des Altersvorsorgedepots",
+      "eventDate": "2027-01-01",
+      "explanation": "Das neue Altersvorsorgedepot soll privates Sparen am Kapitalmarkt attraktiver machen und die Riester-Rente ergänzen oder ersetzen. Es zeigt, dass Altersvorsorge künftig stärker mit Fonds und Wertpapieren verknüpft werden soll.",
+      "id": "news_860fa691-0543-4b6d-8546-66b53a14f3ec",
+      "published": "2026-12-29T12:47:28.041000+01:00",
+      "question": "Wofür soll ab Januar 2027 in Deutschland erstmals staatlich gefördert werden?",
+      "sourceTitle": "So soll das Aktiensparen für die Rente funktionieren",
+      "topic": "Altersvorsorge",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html"
+    },
+    {
+      "answers": [
+        "Für den sofortigen Atomausstieg ohne Übergangsfrist.",
+        "Für das Verbot von Windenergie an Land.",
+        "Für den geplanten Ausbau von Gaskraftwerken.",
+        "Für die Abschaffung aller Klimaschutzgesetze."
+      ],
+      "correctIndex": 2,
+      "event": "NABU-Negativpreis 2026",
+      "eventDate": "",
+      "explanation": "Der NABU sieht in der Energiepolitik einen Rückschritt, vor allem wegen der geplanten neuen Gaskraftwerke. Der Preis soll Aufmerksamkeit auf politische Entscheidungen lenken, die aus Sicht des Umweltverbands den Klimaschutz schwächen.",
+      "id": "news_8760832d-cae6-4fae-8424-c8c283cf55bd",
+      "published": "2026-12-30T00:05:20.763000+01:00",
+      "question": "Wofür kritisiert der NABU Ende 2026 die Bundesregierung mit seinem Negativpreis?",
+      "sourceTitle": "NABU verleiht Negativpreis an Bundesregierung",
+      "topic": "Energie- und Klimapolitik",
+      "url": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html"
+    },
+    {
+      "answers": [
+        "Pedro Sánchez von der sozialistischen PSOE.",
+        "Santiago Abascal von der rechten Partei Vox.",
+        "Yolanda Díaz von der linken Plattform Sumar.",
+        "Alberto Núñez Feijóo von der konservativen Volkspartei PP."
+      ],
+      "correctIndex": 3,
+      "event": "Regierungsbildung in Spanien",
+      "eventDate": "",
+      "explanation": "Feijóo wurde nach dem Wahlerfolg der PP mit der Regierungsbildung beauftragt, obwohl die Partei keine absolute Mehrheit hat. Der Vorgang ist wichtig, weil er zeigt, wie Koalitionen und Tolerierungen in parlamentarischen Systemen Mehrheiten schaffen.",
+      "id": "news_8d70ad84-4d5a-4a3c-811b-e6650ad1ef2f",
+      "published": "2026-12-29T16:38:52.858000+01:00",
+      "question": "Wen hat Spaniens König Felipe VI. Ende Dezember 2026 mit der Regierungsbildung beauftragt?",
+      "sourceTitle": "Feijóo mit Regierungsbildung in Spanien beauftragt",
+      "topic": "Europäische Politik",
+      "url": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html"
+    },
+    {
+      "answers": [
+        "Er übernimmt das Amt am 1. Januar 2027.",
+        "Er übernimmt das Amt bereits im Dezember 2026.",
+        "Er übernimmt das Amt erst im Sommer 2027.",
+        "Er übernimmt das Amt erst nach der nächsten Bürgerschaftswahl."
+      ],
+      "correctIndex": 0,
+      "event": "Wechsel an der Spitze des Kultur- und Bildungsressorts in Lübeck",
+      "eventDate": "2027-01-01",
+      "explanation": "Die Meldung ordnet den Wechsel klar zum Jahresbeginn 2027 ein. Solche Amtsübergaben sind wichtig, weil sie den Neustart in Kultur- und Bildungspolitik einer Stadt markieren.",
+      "id": "news_bc10c860-289c-4a2e-8e89-987cc4ab0042",
+      "published": "2026-12-29T09:37:41.030000+01:00",
+      "question": "Wann übernimmt David Neil Nethen laut der Meldung vom Dezember 2026 das Amt des Lübecker Kultur- und Bildungssenators?",
+      "sourceTitle": "Lübeck bekommt einen neuen Kultur- und Bildungssenator",
+      "topic": "Kommunale Kulturpolitik",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/luebeck_herzogtum-lauenburg_ostholstein/luebeck-hat-einen-neuen-kultur-und-bildungssenator,regionluebecknews-2912.html"
+    },
+    {
+      "answers": [
+        "Eine Erlaubnis für Feuerwerk nur in Großstädten.",
+        "Ein landesweites Verbot für privates Silvesterfeuerwerk.",
+        "Ein Verbot ausschließlich für Raketen, aber nicht für Böller.",
+        "Eine Pflicht, Feuerwerk vor dem Kauf bei der Polizei anzumelden."
+      ],
+      "correctIndex": 1,
+      "event": "Landesweites Verbot von privatem Silvesterfeuerwerk in den Niederlanden",
+      "eventDate": "",
+      "explanation": "Die Niederlande führen erstmals ein landesweites Verbot für privates Silvesterfeuerwerk ein. Das ist relevant, weil es zeigt, wie Staaten auf Sicherheitsrisiken und Belastungen für Rettungsdienste reagieren.",
+      "id": "news_c4792d14-ebfb-4012-9d69-0fcdba1fa863",
+      "published": "2026-12-29T16:58:36.164000+01:00",
+      "question": "Welches Regelwerk gilt laut der Dezember-2026-Meldung an diesem Jahreswechsel erstmals in den Niederlanden?",
+      "sourceTitle": "In welchen Ländern privates Böllern verboten ist",
+      "topic": "Feuerwerksrecht",
+      "url": "https://www.tagesschau.de/ausland/europa/silvester-boellerverbote-international-100.html"
+    },
+    {
+      "answers": [
+        "Matteo und Emilia.",
+        "Elias und Emma.",
+        "Noah und Sophia.",
+        "Theo und Lina."
+      ],
+      "correctIndex": 2,
+      "event": "Vornamenranking 2026",
+      "eventDate": "",
+      "explanation": "Die Meldung zeigt, dass sich bei Vornamen Trends nur langsam verschieben. Noah und Sophia blieben 2026 erneut auf Platz eins und sind damit ein gutes Beispiel für stabile Namensmoden.",
+      "id": "news_ad649e47-ae54-4586-8164-30b63df22596",
+      "published": "2026-12-29T10:23:29.303000+01:00",
+      "question": "Welche beiden Vornamen lagen laut dem Jahresranking 2026 erneut an der Spitze der beliebtesten Vornamen in Deutschland?",
+      "sourceTitle": "Noah und Sophia bleiben an der Spitze",
+      "topic": "Beliebte Vornamen",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/beliebte-vornamen-ranking-2026-100.html"
+    },
+    {
+      "answers": [
+        "Der Hafen wird verkauft und gehört dann einem privaten Investor.",
+        "Der Hafen wird geschlossen, weil die Gemeinde die Kosten nicht mehr tragen kann.",
+        "Der Hafen wird zu einem reinen Fährterminal umgebaut.",
+        "Der Hafen wird privatrechtlich betrieben, bleibt aber im Eigentum der Gemeinde."
+      ],
+      "correctIndex": 3,
+      "event": "Privater Betrieb des Sportboothafens Wewelsfleth",
+      "eventDate": "",
+      "explanation": "Die Gemeinde sucht mit der Umstellung nach einem Weg, Betriebskosten zu senken und den Hafen zu erhalten. Das zeigt, wie Kommunen Infrastruktur oft durch neue Betriebsmodelle sichern.",
+      "id": "news_911ceea9-088d-49d5-85d6-0160c36c4729",
+      "published": "2026-12-29T13:30:41.925000+01:00",
+      "question": "Was ändert sich ab Januar 2027 beim Sportboothafen in Wewelsfleth laut der Meldung?",
+      "sourceTitle": "Sportboothafen Wewelsfleth wird ab Januar privat betrieben",
+      "topic": "Kommunale Infrastruktur",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/dithmarschen_steinburg/sportboothafen-wewelsfleth-wird-ab-januar-privat-betrieben,regionheidenews-4468.html"
+    },
+    {
+      "answers": [
+        "Die Kanzlerwahl soll künftig nicht mehr geheim sein.",
+        "Der Kanzler soll direkt vom Bundesrat gewählt werden.",
+        "Die Kanzlerwahl soll nur noch per Los entschieden werden.",
+        "Die Kanzlerwahl soll ausschließlich online stattfinden."
+      ],
+      "correctIndex": 0,
+      "event": "Vorstoß für öffentliche Kanzlerwahl",
+      "eventDate": "",
+      "explanation": "Der Vorstoß zielt auf mehr Transparenz bei wichtigen Personalentscheidungen im Bundestag. Eine offene Abstimmung würde sichtbar machen, wie Abgeordnete bei der Kanzlerwahl stimmen.",
+      "id": "news_99a91398-fe19-426b-97d6-f82c06545f87",
+      "published": "2026-12-29T13:03:54.966000+01:00",
+      "question": "Was will die SPD laut der Meldung vom Dezember 2026 bei der Wahl des Bundeskanzlers ändern?",
+      "sourceTitle": "Wiese will geheime Kanzlerwahl abschaffen",
+      "topic": "Parlamentsregeln",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html"
+    },
+    {
+      "answers": [
+        "Es war die erste unbemannte Marsmission der NASA seit 1972.",
+        "Es war die erste bemannte Mondmission der NASA seit 1972.",
+        "Es war die erste europäische Mission zum Saturn seit 1972.",
+        "Es war die erste private Mondlandung mit deutscher Besatzung."
+      ],
+      "correctIndex": 1,
+      "event": "Artemis-2-Mission um den Mond",
+      "eventDate": "",
+      "explanation": "Artemis 2 brachte erstmals seit 1972 wieder Menschen in eine Mondumkreisung. Das ist ein wichtiger Schritt, weil bemannte Missionen technologische Erprobung für spätere Mondlandungen liefern.",
+      "id": "news_a1aef344-14c2-4dd5-8ed3-cd09ecdcba90",
+      "published": "2026-12-29T11:21:51.908000+01:00",
+      "question": "Welche Bedeutung hatte die Artemis-2-Mission laut der Wissenschafts-Jahresbilanz 2026?",
+      "sourceTitle": "Erfolge im Weltraum und beim Kampf gegen Krebs",
+      "topic": "Raumfahrt",
+      "url": "https://www.tagesschau.de/wissen/jahresrueckblick-wissenschaft-2026-100.html"
+    }
+  ],
+  "validFrom": "2026-12-30T00:00:00+01:00",
+  "validUntil": "2026-12-31T00:00:00+01:00"
+}

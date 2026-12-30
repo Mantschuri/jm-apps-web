@@ -1,6 +1,6 @@
 {
-  "available": 20,
-  "editions": 2,
+  "available": 30,
+  "editions": 3,
   "items": [
     {
       "answers": [
@@ -20,6 +20,25 @@
       "sourceTitle": "Die Rückkehr eines Symbols des \"Roten Terrors\"",
       "topic": "Erinnerungspolitik in Russland",
       "url": "https://www.tagesschau.de/ausland/europa/verehrung-von-felix-dserschinski-in-russland-100.html"
+    },
+    {
+      "answers": [
+        "Es war die erste unbemannte Marsmission der NASA seit 1972.",
+        "Es war die erste bemannte Mondmission der NASA seit 1972.",
+        "Es war die erste europäische Mission zum Saturn seit 1972.",
+        "Es war die erste private Mondlandung mit deutscher Besatzung."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-30",
+      "event": "Artemis-2-Mission um den Mond",
+      "eventDate": "",
+      "explanation": "Artemis 2 brachte erstmals seit 1972 wieder Menschen in eine Mondumkreisung. Das ist ein wichtiger Schritt, weil bemannte Missionen technologische Erprobung für spätere Mondlandungen liefern.",
+      "id": "news_a1aef344-14c2-4dd5-8ed3-cd09ecdcba90",
+      "published": "2026-12-29T11:21:51.908000+01:00",
+      "question": "Welche Bedeutung hatte die Artemis-2-Mission laut der Wissenschafts-Jahresbilanz 2026?",
+      "sourceTitle": "Erfolge im Weltraum und beim Kampf gegen Krebs",
+      "topic": "Raumfahrt",
+      "url": "https://www.tagesschau.de/wissen/jahresrueckblick-wissenschaft-2026-100.html"
     },
     {
       "answers": [
@@ -61,22 +80,41 @@
     },
     {
       "answers": [
-        "Knapp ein Kilogramm Cannabis, in Tüten verpackt und im Rucksack versteckt.",
-        "Mehrere Kilogramm Kokain in einem Koffer ohne Eigentümerangabe.",
-        "Eine größere Menge Ecstasy-Tabletten in einem Fahrradhelm.",
-        "Nur eine geringe Menge Haschisch in einer Jackentasche."
+        "Weil das Geschäft komplett in einen Neubau umziehen wollte.",
+        "Weil der Laden von der Stadt wegen Lärmschutz geschlossen wurde.",
+        "Weil Streaming und Online-Anbieter den klassischen Notenhandel stark unter Druck setzen.",
+        "Weil ein Exportverbot für Musikinstrumente den Verkauf unmöglich machte."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "editionDate": "2026-12-29",
-      "event": "Cannabisfund im Regionalzug nach Elmshorn",
+      "event": "Insolvenz von M. Oelsner",
       "eventDate": "",
-      "explanation": "Der Fund wurde in einem Rucksack unter Kleidung entdeckt und war in vakuumierten Tüten verpackt. Der Fall ist relevant, weil damit der Verdacht auf Handeltreiben mit Cannabis entstand.",
-      "id": "news_49ccab0d-2dd2-4b25-bc39-cd34f505b209",
-      "published": "2026-12-28T16:43:06.070000+01:00",
-      "question": "Was fand die Bundespolizei bei einer Kontrolle im Regionalexpress nach Elmshorn am zweiten Weihnachtstag 2026?",
-      "sourceTitle": "Ein Kilogramm Marihuana im Regionalzug entdeckt",
-      "topic": "Polizei und Drogenkontrolle",
-      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/pinneberg_segeberg_stormarn/ein-kilogramm-marihuana-im-regionalzug-entdeckt,regionnorderstedtnews-4494.html"
+      "explanation": "Der Fall zeigt, wie digitale Angebote traditionelle Fachgeschäfte wirtschaftlich verändern. Trotz der Insolvenz ging der Betrieb zunächst weiter, weil Unterstützung organisiert wurde.",
+      "id": "news_2146c7ef-d9f5-4d90-81f3-e6d7cfa27319",
+      "published": "2026-12-28T03:00:00.472000+01:00",
+      "question": "Warum musste die Leipziger Musikalienhandlung M. Oelsner im Dezember 2026 Insolvenz anmelden?",
+      "sourceTitle": "Nach 166 Jahren: Leipziger Traditions-Musikalienhandlung droht das Aus",
+      "topic": "Traditionsgeschäft und Wandel im Musikhandel",
+      "url": "https://www.mdr.de/nachrichten/sachsen/leipzig/leipzig-leipzig-land/oelsner-noten-laden-kaufen-insolvenz,musikalienhandlung-kultur-news-100.html"
+    },
+    {
+      "answers": [
+        "Für den Kauf von staatlichen Wohnungsanteilen als Rentenersatz.",
+        "Für Wertpapiersparpläne als neue Säule der Altersvorsorge.",
+        "Für eine Pflichtversicherung gegen Pflegekosten im Alter.",
+        "Für steuerfreie Kurzzeitsparbücher ohne Kapitalmarktrisiko."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-30",
+      "event": "Start des Altersvorsorgedepots",
+      "eventDate": "2027-01-01",
+      "explanation": "Das neue Altersvorsorgedepot soll privates Sparen am Kapitalmarkt attraktiver machen und die Riester-Rente ergänzen oder ersetzen. Es zeigt, dass Altersvorsorge künftig stärker mit Fonds und Wertpapieren verknüpft werden soll.",
+      "id": "news_860fa691-0543-4b6d-8546-66b53a14f3ec",
+      "published": "2026-12-29T12:47:28.041000+01:00",
+      "question": "Wofür soll ab Januar 2027 in Deutschland erstmals staatlich gefördert werden?",
+      "sourceTitle": "So soll das Aktiensparen für die Rente funktionieren",
+      "topic": "Altersvorsorge",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html"
     },
     {
       "answers": [
@@ -99,60 +137,41 @@
     },
     {
       "answers": [
-        "Weil das Geschäft komplett in einen Neubau umziehen wollte.",
-        "Weil der Laden von der Stadt wegen Lärmschutz geschlossen wurde.",
-        "Weil Streaming und Online-Anbieter den klassischen Notenhandel stark unter Druck setzen.",
-        "Weil ein Exportverbot für Musikinstrumente den Verkauf unmöglich machte."
-      ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-29",
-      "event": "Insolvenz von M. Oelsner",
-      "eventDate": "",
-      "explanation": "Der Fall zeigt, wie digitale Angebote traditionelle Fachgeschäfte wirtschaftlich verändern. Trotz der Insolvenz ging der Betrieb zunächst weiter, weil Unterstützung organisiert wurde.",
-      "id": "news_2146c7ef-d9f5-4d90-81f3-e6d7cfa27319",
-      "published": "2026-12-28T03:00:00.472000+01:00",
-      "question": "Warum musste die Leipziger Musikalienhandlung M. Oelsner im Dezember 2026 Insolvenz anmelden?",
-      "sourceTitle": "Nach 166 Jahren: Leipziger Traditions-Musikalienhandlung droht das Aus",
-      "topic": "Traditionsgeschäft und Wandel im Musikhandel",
-      "url": "https://www.mdr.de/nachrichten/sachsen/leipzig/leipzig-leipzig-land/oelsner-noten-laden-kaufen-insolvenz,musikalienhandlung-kultur-news-100.html"
-    },
-    {
-      "answers": [
-        "Die Demonstration blieb vollständig friedlich und wurde von der Polizei ohne jede Präsenz begleitet.",
-        "Bei den Protesten kam es erneut zu Ausschreitungen, Sperrungen und Festnahmen, nachdem Regierungsgegner die Ayalon-Schnellstraße erreicht hatten.",
-        "Die Proteste richteten sich vor allem gegen eine Steuererhöhung und fanden nur in einem kleinen Stadtpark statt.",
-        "Die Regierung sagte die Demonstration kurzfristig ab, sodass niemand auf die Straße ging."
+        "Sie hält den Angriff für eine reine innenpolitische Maßnahme Kubas.",
+        "Sie sieht darin einen möglichen Verstoß gegen das in der UN-Charta verankerte Gewaltverbot.",
+        "Sie unterstützt den Angriff ausdrücklich als Reaktion auf EU-Sanktionen.",
+        "Sie verweist vor allem auf Streitigkeiten über Handelszölle zwischen Kuba und Florida."
       ],
       "correctIndex": 1,
-      "editionDate": "2026-12-28",
-      "event": "Proteste gegen die israelische Regierung in Tel Aviv",
+      "editionDate": "2026-12-29",
+      "event": "US-Angriff auf Kuba",
       "eventDate": "",
-      "explanation": "Der Bericht macht deutlich, dass die politische Auseinandersetzung in Israel nicht nur in Reden, sondern auch auf der Straße sehr zugespitzt ist. Die wiederholten Ausschreitungen zeigen, wie belastet das Verhältnis zwischen Regierung, Gegnern und Polizei bleibt.",
-      "id": "news_8d8edc15-22b6-4a8d-86ed-db1ae901e318",
-      "published": "2026-12-27T10:37:45.529000+01:00",
-      "question": "Was zeigt der Bericht vom 27. Dezember 2026 über die Proteste gegen die israelische Regierung in Tel Aviv?",
-      "sourceTitle": "Neue Proteste gegen Regierung in Israel",
-      "topic": "Politische Proteste in Israel",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
+      "explanation": "Die Bundesregierung orientiert sich in ihrer Bewertung an der UN-Charta und warnt vor einer Eskalation. Damit wird deutlich, warum solche Militäreinsätze völkerrechtlich umstritten sein können.",
+      "id": "news_4c62d624-79b5-4899-bb49-28334fff317f",
+      "published": "2026-12-28T17:06:19.244000+01:00",
+      "question": "Wie begründet die Bundesregierung ihre Kritik an dem US-Angriff auf Ziele in Kuba Ende Dezember 2026?",
+      "sourceTitle": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
+      "topic": "Internationale Beziehungen und Völkerrecht",
+      "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html"
     },
     {
       "answers": [
-        "Um die versehentliche Landung eines finnischen Forschungsschiffs in Sankt Petersburg.",
-        "Um einen Stromausfall an der finnisch-russischen Grenze nach einem Schneesturm.",
-        "Um einen russischen Marschflugkörper, der in den finnischen Luftraum eingedrungen war.",
-        "Um die Schließung eines gemeinsamen Grenzübergangs wegen Zollstreitigkeiten."
+        "Galeria zahlt die Löhne und Gehälter dann wieder selbst an die Beschäftigten.",
+        "Alle Filialen müssen zum Jahreswechsel sofort schließen.",
+        "Der Bund übernimmt dauerhaft die Warenhauskette als Staatsbetrieb.",
+        "Die Beschäftigten verlieren automatisch ihren Kündigungsschutz."
       ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-29",
-      "event": "Putin bedauert Luftraumvorfall in Finnland",
-      "eventDate": "",
-      "explanation": "Die Meldung nennt ausdrücklich einen russischen Marschflugkörper, der in den finnischen Luftraum geraten war. Das zeigt, wie schnell technische Fehler an Grenzen zu diplomatischen Spannungen führen können.",
-      "id": "news_92a1cf70-6b7c-4d51-88f7-e8aac254a2d2",
-      "published": "2026-12-28T19:57:36.286000+01:00",
-      "question": "Ende Dezember 2026 entschuldigte sich Wladimir Putin bei Finnlands Präsident Stubb für einen Zwischenfall. Worum ging es dabei laut Meldung?",
-      "sourceTitle": "Putin spricht von \"technischer Störung\"",
-      "topic": "Internationale Beziehungen",
-      "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html"
+      "correctIndex": 0,
+      "editionDate": "2026-12-30",
+      "event": "Galeria-Insolvenzverfahren",
+      "eventDate": "2027-01-01",
+      "explanation": "Mit der formellen Eröffnung endet die Vorfinanzierung über Insolvenzgeld, und das Unternehmen ist wieder selbst für die laufenden Löhne zuständig. Das ist ein wichtiger Schritt, weil damit die Sanierung geordnet weiterlaufen kann.",
+      "id": "news_79a74f11-7f5e-419f-ab30-af7197a12102",
+      "published": "2026-12-29T16:01:11.951000+01:00",
+      "question": "Welche Folge hat die geplante Eröffnung des Insolvenzverfahrens für Galeria zum 1. Januar 2027?",
+      "sourceTitle": "Insolvenzverfahren für Galeria beginnt am 1. Januar",
+      "topic": "Unternehmen und Insolvenz",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html"
     },
     {
       "answers": [
@@ -172,28 +191,9 @@
       "sourceTitle": "Was ist beim Böllern erlaubt - und was nicht?",
       "topic": "Feuerwerk an Silvester",
       "url": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html"
-    },
-    {
-      "answers": [
-        "Einen sofortigen flächendeckenden Fachkräftestopp in allen Branchen.",
-        "Eine Verdopplung der Exporte durch sinkende Energiekosten.",
-        "Einen weiteren Verlust von Industriearbeitsplätzen.",
-        "Eine vollständige Verlagerung aller Jobs in den öffentlichen Dienst."
-      ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-28",
-      "event": "DIHK warnt vor weiterem Stellenabbau",
-      "eventDate": "",
-      "explanation": "Die DIHK rechnet mit weiterem Stellenabbau, weil Standortprobleme und Investitionsabwanderung die Industrie belasten. Das ist relevant, weil es die Verbindung zwischen Wirtschaftsbedingungen und Beschäftigung zeigt.",
-      "id": "news_0806ffe0-7823-4316-a1a3-58bf7045d55c",
-      "published": "2026-12-27T14:59:27.640000+01:00",
-      "question": "Welche Entwicklung erwartete die DIHK laut Meldung für die deutsche Industrie im kommenden Jahr?",
-      "sourceTitle": "Jeder vierte Industriebetrieb kündigt Stellenstreichungen an",
-      "topic": "Industrie und Arbeitsmarkt",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
     }
   ],
   "period": "week",
   "start": "2026-12-28",
-  "through": "2026-12-29"
+  "through": "2026-12-30"
 }
