@@ -1,7 +1,26 @@
 {
-  "available": 30,
-  "editions": 3,
+  "available": 40,
+  "editions": 4,
   "items": [
+    {
+      "answers": [
+        "Das Jahr war deutlich kälter und nasser als das langjährige Mittel.",
+        "Das Jahr brachte ausschließlich Extremfrost ohne nennenswerte Niederschläge.",
+        "Das Jahr war warm, trocken und außergewöhnlich sonnig.",
+        "Das Jahr verlief meteorologisch nahezu exakt im Durchschnitt."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-31",
+      "event": "Wetterbilanz 2026 des DWD",
+      "eventDate": "",
+      "explanation": "Der DWD fasst 2026 als ein Jahr mit auffällig hoher Wärme und viel Sonne zusammen. Solche Jahresbilanzen helfen, einzelne Wetterereignisse in den langfristigen Klimatrend einzuordnen.",
+      "id": "news_a1dff5ea-eaa5-4c0c-95a7-315416550617",
+      "published": "2026-12-30T14:49:22.355000+01:00",
+      "question": "Welche Gesamtbeschreibung gab der Deutsche Wetterdienst für das Jahr 2026 in seiner vorläufigen Bilanz aus dem Dezember 2026?",
+      "sourceTitle": "Hitzerekorde, Niedrigwasser und Schneechaos",
+      "topic": "Klima und Wetter",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/wetterbilanz-2026-100.html"
+    },
     {
       "answers": [
         "Weil Dserschinski als Gründer einer humanitären Hilfsorganisation gilt und als Symbol für Versöhnung steht.",
@@ -23,25 +42,6 @@
     },
     {
       "answers": [
-        "Es war die erste unbemannte Marsmission der NASA seit 1972.",
-        "Es war die erste bemannte Mondmission der NASA seit 1972.",
-        "Es war die erste europäische Mission zum Saturn seit 1972.",
-        "Es war die erste private Mondlandung mit deutscher Besatzung."
-      ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-30",
-      "event": "Artemis-2-Mission um den Mond",
-      "eventDate": "",
-      "explanation": "Artemis 2 brachte erstmals seit 1972 wieder Menschen in eine Mondumkreisung. Das ist ein wichtiger Schritt, weil bemannte Missionen technologische Erprobung für spätere Mondlandungen liefern.",
-      "id": "news_a1aef344-14c2-4dd5-8ed3-cd09ecdcba90",
-      "published": "2026-12-29T11:21:51.908000+01:00",
-      "question": "Welche Bedeutung hatte die Artemis-2-Mission laut der Wissenschafts-Jahresbilanz 2026?",
-      "sourceTitle": "Erfolge im Weltraum und beim Kampf gegen Krebs",
-      "topic": "Raumfahrt",
-      "url": "https://www.tagesschau.de/wissen/jahresrueckblick-wissenschaft-2026-100.html"
-    },
-    {
-      "answers": [
         "Die Flugbegleiterinnen und Flugbegleiter akzeptierten das Paket einstimmig und beendeten den Streit.",
         "Die Vereinbarung tritt vorerst nicht in Kraft, weil die nötige Mehrheit klar verfehlt wurde.",
         "Die Lufthansa musste sofort alle Flüge weltweit streichen.",
@@ -58,6 +58,25 @@
       "sourceTitle": "Flugbegleitende lehnen Lufthansa-Tarifeinigung ab",
       "topic": "Arbeitskampf",
       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html"
+    },
+    {
+      "answers": [
+        "Es war die erste unbemannte Marsmission der NASA seit 1972.",
+        "Es war die erste bemannte Mondmission der NASA seit 1972.",
+        "Es war die erste europäische Mission zum Saturn seit 1972.",
+        "Es war die erste private Mondlandung mit deutscher Besatzung."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2026-12-30",
+      "event": "Artemis-2-Mission um den Mond",
+      "eventDate": "",
+      "explanation": "Artemis 2 brachte erstmals seit 1972 wieder Menschen in eine Mondumkreisung. Das ist ein wichtiger Schritt, weil bemannte Missionen technologische Erprobung für spätere Mondlandungen liefern.",
+      "id": "news_a1aef344-14c2-4dd5-8ed3-cd09ecdcba90",
+      "published": "2026-12-29T11:21:51.908000+01:00",
+      "question": "Welche Bedeutung hatte die Artemis-2-Mission laut der Wissenschafts-Jahresbilanz 2026?",
+      "sourceTitle": "Erfolge im Weltraum und beim Kampf gegen Krebs",
+      "topic": "Raumfahrt",
+      "url": "https://www.tagesschau.de/wissen/jahresrueckblick-wissenschaft-2026-100.html"
     },
     {
       "answers": [
@@ -99,6 +118,25 @@
     },
     {
       "answers": [
+        "Die Ukraine erklärte einseitig eine dauerhafte Waffenruhe mit Russland.",
+        "In Kiew wurde ein internationaler Friedensvertrag unterzeichnet.",
+        "Russland griff die Ukraine erneut massiv mit Raketen und Drohnen an.",
+        "Beide Seiten zogen ihre Truppen vollständig von der Front ab."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2026-12-31",
+      "event": "Angriffswelle vor geplanter Feuerpause in der Ukraine",
+      "eventDate": "",
+      "explanation": "Die Nachricht zeigt, dass selbst angekündigte Feuerpausen den Krieg nicht automatisch stoppen. Gerade deshalb sind Waffenruhen politisch bedeutsam: Sie müssen abgesichert und eingehalten werden, sonst bleibt es bei einer kurzen Unterbrechung.",
+      "id": "news_c848b67b-27f9-41d9-97c1-b8f6e750c9e0",
+      "published": "2026-12-30T16:37:06.527000+01:00",
+      "question": "Was geschah laut der Dezember-Meldung kurz vor der geplanten Silvester-Waffenruhe in der Ukraine?",
+      "sourceTitle": "Russische Angriffswelle vor der Feuerpause",
+      "topic": "Russland-Ukraine-Krieg",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+    },
+    {
+      "answers": [
         "Für den Kauf von staatlichen Wohnungsanteilen als Rentenersatz.",
         "Für Wertpapiersparpläne als neue Säule der Altersvorsorge.",
         "Für eine Pflichtversicherung gegen Pflegekosten im Alter.",
@@ -137,44 +175,6 @@
     },
     {
       "answers": [
-        "Sie hält den Angriff für eine reine innenpolitische Maßnahme Kubas.",
-        "Sie sieht darin einen möglichen Verstoß gegen das in der UN-Charta verankerte Gewaltverbot.",
-        "Sie unterstützt den Angriff ausdrücklich als Reaktion auf EU-Sanktionen.",
-        "Sie verweist vor allem auf Streitigkeiten über Handelszölle zwischen Kuba und Florida."
-      ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-29",
-      "event": "US-Angriff auf Kuba",
-      "eventDate": "",
-      "explanation": "Die Bundesregierung orientiert sich in ihrer Bewertung an der UN-Charta und warnt vor einer Eskalation. Damit wird deutlich, warum solche Militäreinsätze völkerrechtlich umstritten sein können.",
-      "id": "news_4c62d624-79b5-4899-bb49-28334fff317f",
-      "published": "2026-12-28T17:06:19.244000+01:00",
-      "question": "Wie begründet die Bundesregierung ihre Kritik an dem US-Angriff auf Ziele in Kuba Ende Dezember 2026?",
-      "sourceTitle": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
-      "topic": "Internationale Beziehungen und Völkerrecht",
-      "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html"
-    },
-    {
-      "answers": [
-        "Galeria zahlt die Löhne und Gehälter dann wieder selbst an die Beschäftigten.",
-        "Alle Filialen müssen zum Jahreswechsel sofort schließen.",
-        "Der Bund übernimmt dauerhaft die Warenhauskette als Staatsbetrieb.",
-        "Die Beschäftigten verlieren automatisch ihren Kündigungsschutz."
-      ],
-      "correctIndex": 0,
-      "editionDate": "2026-12-30",
-      "event": "Galeria-Insolvenzverfahren",
-      "eventDate": "2027-01-01",
-      "explanation": "Mit der formellen Eröffnung endet die Vorfinanzierung über Insolvenzgeld, und das Unternehmen ist wieder selbst für die laufenden Löhne zuständig. Das ist ein wichtiger Schritt, weil damit die Sanierung geordnet weiterlaufen kann.",
-      "id": "news_79a74f11-7f5e-419f-ab30-af7197a12102",
-      "published": "2026-12-29T16:01:11.951000+01:00",
-      "question": "Welche Folge hat die geplante Eröffnung des Insolvenzverfahrens für Galeria zum 1. Januar 2027?",
-      "sourceTitle": "Insolvenzverfahren für Galeria beginnt am 1. Januar",
-      "topic": "Unternehmen und Insolvenz",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html"
-    },
-    {
-      "answers": [
         "Nur am 31. Dezember und am 1. Januar ist privates Feuerwerk ohne Genehmigung erlaubt.",
         "Nur am 24. und 25. Dezember gilt diese Ausnahme bundesweit.",
         "Nur an den drei Tagen vor Weihnachten ist privates Feuerwerk erlaubt.",
@@ -195,5 +195,5 @@
   ],
   "period": "week",
   "start": "2026-12-28",
-  "through": "2026-12-30"
+  "through": "2026-12-31"
 }

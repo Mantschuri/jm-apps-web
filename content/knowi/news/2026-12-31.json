@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "answers": [
+        "Snap stellt den Betrieb der App weltweit ein, bis neue Gesetze in Kraft treten.",
+        "Das Unternehmen zahlt bis zu 500 Millionen Dollar und muss die App für 13- bis 17-Jährige umfassend überarbeiten.",
+        "Die US-Bundesstaaten übernehmen Snap vollständig und betreiben Snapchat künftig öffentlich.",
+        "Snap darf alle bisherigen Jugendschutzregeln abschaffen, wenn Eltern zustimmen."
+      ],
+      "correctIndex": 1,
+      "event": "Snap-Vergleich im Jugendschutz-Streit",
+      "eventDate": "",
+      "explanation": "Der Vergleich zeigt, wie Behörden Plattformen zu mehr Schutzmechanismen für Minderjährige verpflichten können. Besonders relevant sind dabei Zeitlimits, Nachtbeschränkungen und mehr Kontrolle für Eltern.",
+      "id": "news_2b9ccd1f-7b4f-4f69-94e8-604114897ba5",
+      "published": "2026-12-30T19:35:56.603000+01:00",
+      "question": "Was vereinbarte Snap Ende Dezember 2026 im Streit um die Snapchat-Nutzung durch Jugendliche?",
+      "sourceTitle": "Snap schließt Vergleich im Jugendschutz-Streit",
+      "topic": "Digitale Plattformen und Jugendschutz",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html"
+    },
+    {
+      "answers": [
+        "Sie unterstützte die Angriffe ausdrücklich als gemeinsames NATO-Vorgehen.",
+        "Sie erklärte, Cuba habe den Angriff selbst angefordert, um Verhandlungen zu erzwingen.",
+        "Sie stellte klar, dass sie auf Grundlage der bisher vorliegenden Informationen keine Vereinbarkeit mit dem Völkerrecht sieht.",
+        "Sie verweigerte jede Stellungnahme und bezeichnete den Vorfall als rein inneramerikanische Angelegenheit."
+      ],
+      "correctIndex": 2,
+      "event": "Deutsche Distanzierung von US-Angriffen auf Kuba",
+      "eventDate": "",
+      "explanation": "Berlin rückte nach anfänglicher Zurückhaltung von Washington ab und stellte die völkerrechtliche Begründung in Frage. Der Fall ist ein Beispiel dafür, wie wichtig die Einordnung militärischer Einsätze nach internationalem Recht bleibt.",
+      "id": "news_4c21be38-a994-40c0-b7fc-dbd38227a873",
+      "published": "2026-12-30T16:38:25.401000+01:00",
+      "question": "Wie reagierte die Bundesregierung Ende Dezember 2026 auf die US-Militärschläge gegen Kuba?",
+      "sourceTitle": "Bundesregierung sieht keine völkerrechtliche Grundlage",
+      "topic": "Außenpolitik",
+      "url": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html"
+    },
+    {
+      "answers": [
+        "Es ging um einen legalen Großhandel mit genehmigtem Feuerwerk für kommunale Feiern.",
+        "Die Polizei suchte nach vermissten Touristen nach einem Gewitter an der Küste.",
+        "Es handelte sich um eine Zollkontrolle wegen Getränkesteuer auf Silvesterpunsch.",
+        "Es wurden große Mengen illegaler Pyrotechnik beschlagnahmt, darunter rund 12 Tonnen nahe Stuttgart."
+      ],
+      "correctIndex": 3,
+      "event": "Beschlagnahmung illegaler Pyrotechnik vor Silvester",
+      "eventDate": "",
+      "explanation": "Die Funde zeigen, wie groß der illegale Markt für Feuerwerkskörper sein kann und warum gefährliche Lagerung ein Sicherheitsproblem ist. Der Schwerpunkt liegt auf der Durchsetzung des Sprengstoffrechts, nicht auf einem einzelnen Unfall.",
+      "id": "news_7bc86300-7d72-4c8b-8d3b-831edc11337e",
+      "published": "2026-12-30T22:38:30.991000+01:00",
+      "question": "Was war der zentrale Gegenstand der Polizeieinsätze in mehreren Bundesländern kurz vor Silvester 2026?",
+      "sourceTitle": "Mehrere Tonnen illegaler Pyrotechnik beschlagnahmt",
+      "topic": "Sicherheit und Sprengstoffrecht",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html"
+    },
+    {
+      "answers": [
+        "In einem Sportlerheim war ein Feuer ausgebrochen, das sich ausbreitete und starken Rauch verursachte.",
+        "Das örtliche Fußballteam hatte ein Meisterschaftsspiel im eigenen Stadion gewonnen.",
+        "Ein neuer Kunstrasenplatz wurde feierlich eröffnet und musste wegen Regen abgebrochen werden.",
+        "Die Gemeinde beschloss den Neubau eines Hallenbads neben dem Sportlerheim."
+      ],
+      "correctIndex": 0,
+      "event": "Brand im Sportlerheim Neudietendorf",
+      "eventDate": "",
+      "explanation": "Die Meldung berichtet über einen Brand in einer Sportstätte, nicht über ein sportliches Ereignis. Wichtig ist hier vor allem der Umgang mit Rauch und Gefährdung der Anwohner.",
+      "id": "news_851303d1-7685-46b9-ba13-e3b8cea769c1",
+      "published": "2026-12-30T19:43:19.330000+01:00",
+      "question": "Was war Ende Dezember 2026 in Neudietendorf im Landkreis Gotha geschehen?",
+      "sourceTitle": "Sportlerheim in Neudietendorf ausgebrannt",
+      "topic": "Brand in einer Sportstätte",
+      "url": "https://www.mdr.de/nachrichten/thueringen/west-thueringen/gotha/feuer-brand-neudietendorf,sportlerheim-100.html"
+    },
+    {
+      "answers": [
+        "Das Haus soll ein neues Opernensemble für klassische Spielpläne gründen.",
+        "Ein eigener Masterstudiengang für Regie im Puppentheater soll eingerichtet werden.",
+        "Es soll eine Sammlung antiker Musikinstrumente dauerhaft übernehmen.",
+        "Der Standort soll vor allem ein Archiv für Stadtgeschichte beherbergen."
+      ],
+      "correctIndex": 1,
+      "event": "Puppentheater Magdeburg baut Zentrum für Puppenspielkunst",
+      "eventDate": "",
+      "explanation": "Die Meldung beschreibt, dass das Puppentheater nicht nur ausstellt und spielt, sondern auch akademische Ausbildung mit dem Zentrum verbinden will. Solche Projekte zeigen, wie Kulturbetriebe ihre Aufgaben um Forschung und Nachwuchsförderung erweitern.",
+      "id": "news_862e86dc-9fb5-4141-b0af-093e594949ed",
+      "published": "2026-12-30T03:00:00.718000+01:00",
+      "question": "Im Januar 2027 beginnt in Magdeburg der Umbau für ein neues Europäisches Zentrum für Puppenspielkunst. Was ist neben Museum, Bühne und Werkstatt ausdrücklich ebenfalls Teil des geplanten Konzepts?",
+      "sourceTitle": "Puppentheater baut einzigartiges Zentrum für Kunst und Forschung auf",
+      "topic": "Kulturpolitik und Ausbildung",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/magdeburg/puppentheater-puppenspiel-ausstellung-master-buehne,quartier-p-kultur-news-100.html"
+    },
+    {
+      "answers": [
+        "Das Jahr war deutlich kälter und nasser als das langjährige Mittel.",
+        "Das Jahr brachte ausschließlich Extremfrost ohne nennenswerte Niederschläge.",
+        "Das Jahr war warm, trocken und außergewöhnlich sonnig.",
+        "Das Jahr verlief meteorologisch nahezu exakt im Durchschnitt."
+      ],
+      "correctIndex": 2,
+      "event": "Wetterbilanz 2026 des DWD",
+      "eventDate": "",
+      "explanation": "Der DWD fasst 2026 als ein Jahr mit auffällig hoher Wärme und viel Sonne zusammen. Solche Jahresbilanzen helfen, einzelne Wetterereignisse in den langfristigen Klimatrend einzuordnen.",
+      "id": "news_a1dff5ea-eaa5-4c0c-95a7-315416550617",
+      "published": "2026-12-30T14:49:22.355000+01:00",
+      "question": "Welche Gesamtbeschreibung gab der Deutsche Wetterdienst für das Jahr 2026 in seiner vorläufigen Bilanz aus dem Dezember 2026?",
+      "sourceTitle": "Hitzerekorde, Niedrigwasser und Schneechaos",
+      "topic": "Klima und Wetter",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/wetterbilanz-2026-100.html"
+    },
+    {
+      "answers": [
+        "Mit einem sofortigen Exportstopp für deutsches Schweinefleisch.",
+        "Mit einer Pflicht zur Stallvergrößerung für alle Betriebe.",
+        "Mit einer Abgabe auf jedes verkaufte Mastschwein.",
+        "Mit verbilligten Darlehen für Schweine haltende Betriebe."
+      ],
+      "correctIndex": 3,
+      "event": "Agrarpolitik vor Herausforderungen 2027",
+      "eventDate": "",
+      "explanation": "Die Meldung zeigt, dass der Preisdruck in der Schweinehaltung politisch beantwortet werden soll. Kredithilfen sollen Betrieben mehr Liquidität geben, wenn Marktpreise und Kosten ungünstig auseinanderlaufen.",
+      "id": "news_a22bf652-5d7f-43f1-8cc8-e4d46c803268",
+      "published": "2026-12-30T17:24:47.580000+01:00",
+      "question": "Womit will die Agrarpolitik laut der Dezember-Meldung für 2027 unter anderem reagieren, damit Schweinehaltungsbetriebe entlastet werden?",
+      "sourceTitle": "Daran muss die Agrarpolitik 2027 arbeiten",
+      "topic": "Landwirtschaft und Strukturwandel",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/agrarpolitik-herausforderungen-2027-100.html"
+    },
+    {
+      "answers": [
+        "Er führt auch die Kommunistische Partei Kubas.",
+        "Er ist Präsident eines Mehrparteiensystems ohne Parteibindung.",
+        "Er leitet ausschließlich die kubanische Zentralbank.",
+        "Er ist seitdem Gouverneur von Havanna ohne nationale Funktion."
+      ],
+      "correctIndex": 0,
+      "event": "US-Angriff auf Kuba und Machtfrage in Havanna",
+      "eventDate": "",
+      "explanation": "Die Einordnung macht deutlich, dass in Kuba Partei und Staat eng verflochten sind. Wer die Parteiführung innehat, besitzt damit auch einen zentralen Hebel über die politische Macht.",
+      "id": "news_b4f2369f-a53d-48f5-8772-d291c69dc8aa",
+      "published": "2026-12-30T16:58:29.156000+01:00",
+      "question": "Nach dem US-Militärschlag gegen Kuba ordnet eine Analyse im Dezember 2026 die politische Macht auf der Insel ein. Welche Rolle spielt Miguel Díaz-Canel laut der Meldung seit 2021?",
+      "sourceTitle": "Wer hat welche Macht in Kuba?",
+      "topic": "Lateinamerika und Staatsführung",
+      "url": "https://www.tagesschau.de/ausland/kuba-fuehrung-uebersicht-100.html"
+    },
+    {
+      "answers": [
+        "Steuerhinterziehung im internationalen Handel.",
+        "Agententätigkeit zu Sabotagezwecken.",
+        "Fälschung von Wahlunterlagen.",
+        "Verstoß gegen das Urheberrecht."
+      ],
+      "correctIndex": 1,
+      "event": "Ermittlungen zu geplantem Brandanschlag",
+      "eventDate": "",
+      "explanation": "Die Ermittler behandeln den Fall nicht nur als gewöhnliche Sabotage, sondern auch als möglichen Spionagefall. Das ist relevant, weil damit der Verdacht auf staatlich gesteuerte Einflussnahme verbunden wäre.",
+      "id": "news_be19f0ac-cb52-43d3-bb63-cd80075186cd",
+      "published": "2026-12-30T15:04:02.940000+01:00",
+      "question": "Im Dezember 2026 übernahm die Bundesanwaltschaft Ermittlungen zu einem mutmaßlich geplanten Brandanschlag in Baden-Württemberg. Was wirft sie den beiden Verdächtigen neben der Vorbereitung einer terroristischen Straftat zusätzlich vor?",
+      "sourceTitle": "Brandanschlag im Auftrag Russlands geplant? ",
+      "topic": "Innere Sicherheit und Spionageverdacht",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html"
+    },
+    {
+      "answers": [
+        "Die Ukraine erklärte einseitig eine dauerhafte Waffenruhe mit Russland.",
+        "In Kiew wurde ein internationaler Friedensvertrag unterzeichnet.",
+        "Russland griff die Ukraine erneut massiv mit Raketen und Drohnen an.",
+        "Beide Seiten zogen ihre Truppen vollständig von der Front ab."
+      ],
+      "correctIndex": 2,
+      "event": "Angriffswelle vor geplanter Feuerpause in der Ukraine",
+      "eventDate": "",
+      "explanation": "Die Nachricht zeigt, dass selbst angekündigte Feuerpausen den Krieg nicht automatisch stoppen. Gerade deshalb sind Waffenruhen politisch bedeutsam: Sie müssen abgesichert und eingehalten werden, sonst bleibt es bei einer kurzen Unterbrechung.",
+      "id": "news_c848b67b-27f9-41d9-97c1-b8f6e750c9e0",
+      "published": "2026-12-30T16:37:06.527000+01:00",
+      "question": "Was geschah laut der Dezember-Meldung kurz vor der geplanten Silvester-Waffenruhe in der Ukraine?",
+      "sourceTitle": "Russische Angriffswelle vor der Feuerpause",
+      "topic": "Russland-Ukraine-Krieg",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+    }
+  ],
+  "validFrom": "2026-12-31T00:00:00+01:00",
+  "validUntil": "2027-01-01T00:00:00+01:00"
+}
