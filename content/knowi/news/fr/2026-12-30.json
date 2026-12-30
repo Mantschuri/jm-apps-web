@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "answerIds": [
+        "804fc6d8c41b2d98aea35be9bcad8c7c76e04ebd8530eb3f2fe01893308323bc",
+        "2a66e4d2cee103ffbe45e1e2f0daf42aeae3f3feef8dd898064688192307e8af",
+        "670203c0e1646c0ab27af8e60b71ff308deb82d9be62b5abd2a91d5dfdf9c30d",
+        "fa04b3366b767e15b025182f28bb9057e2dd1d507a0b5fdf1ad9656334f39750"
+      ],
+      "answers": [
+        "Galeria paiera alors de nouveau elle-même les salaires et traitements aux employés.",
+        "Toutes les succursales doivent fermer immédiatement au passage à la nouvelle année.",
+        "L’État fédéral reprend durablement la chaîne de grands magasins comme entreprise publique.",
+        "Les employés perdent automatiquement leur protection contre le licenciement."
+      ],
+      "correctAnswerId": "804fc6d8c41b2d98aea35be9bcad8c7c76e04ebd8530eb3f2fe01893308323bc",
+      "correctIndex": 0,
+      "event": "Procédure d’insolvabilité de Galeria",
+      "eventDate": "2027-01-01",
+      "explanation": "Avec l’ouverture formelle, le préfinancement via l’allocation d’insolvabilité prend fin, et l’entreprise est à nouveau elle-même responsable des salaires courants. C’est une étape importante, car cela permet à la restructuration de se poursuivre de manière ordonnée.",
+      "id": "news_79a74f11-7f5e-419f-ab30-af7197a12102",
+      "locale": "fr",
+      "published": "2026-12-29T16:01:11.951000+01:00",
+      "question": "Quelle conséquence aura l’ouverture prévue de la procédure d’insolvabilité pour Galeria au 1er janvier 2027 ?",
+      "reviewHash": "3021ff08338a20c6b3630658349524c200d1255f957d1e33cf7dcd449b239a53",
+      "sourceHash": "6452b3dd2020c143bfda0621076028d04385bf247175b64779cf198dad34b436",
+      "sourceTitle": "Insolvenzverfahren für Galeria beginnt am 1. Januar",
+      "topic": "Entreprises et insolvabilité",
+      "translationHash": "bd186bb7089e64e5a71c84bed4975749eaf1b90b914f1915c12f1b966015e2f2",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html"
+    },
+    {
+      "answerIds": [
+        "8bfc23a36ae2023bc942708358dd0b20be514956b813a73640f26b18da06176b",
+        "d5f09af4e776e6b612bb67d566a0d6e4853d257b8f08a73e7b39bea2daa4d776",
+        "a648520a220720537fcd5aa528d25f28fd5a143d9a1f21f6fdbb300fec630b35",
+        "f21227ff00e61585ba9e12d626b66dba212091bea5c7f5c409e39bff485bf533"
+      ],
+      "answers": [
+        "Pour l’achat de parts de logement détenues par l’État comme substitut à la retraite.",
+        "Pour des plans d’épargne en titres comme nouveau pilier de la prévoyance vieillesse.",
+        "Pour une assurance obligatoire contre les frais de soins à un âge avancé.",
+        "Pour des livrets d’épargne de courte durée exempts d’impôt sans risque de marché des capitaux."
+      ],
+      "correctAnswerId": "d5f09af4e776e6b612bb67d566a0d6e4853d257b8f08a73e7b39bea2daa4d776",
+      "correctIndex": 1,
+      "event": "Lancement du dépôt d’épargne-retraite",
+      "eventDate": "2027-01-01",
+      "explanation": "Le nouveau dépôt d’épargne-retraite doit rendre l’épargne privée sur les marchés financiers plus attractive et compléter ou remplacer la rente Riester. Cela montre que la prévoyance vieillesse devra à l’avenir être davantage liée aux fonds et aux titres.",
+      "id": "news_860fa691-0543-4b6d-8546-66b53a14f3ec",
+      "locale": "fr",
+      "published": "2026-12-29T12:47:28.041000+01:00",
+      "question": "Pour quoi doit-on, à partir de janvier 2027 en Allemagne, être soutenu pour la première fois par l’État ?",
+      "reviewHash": "457205a65ed03430a8165f52742c7107ed55877de1623bd81130dbb629240353",
+      "sourceHash": "3c0110e339cd9988f45212967b623521b844ca910b94af5aaa37c09a22b50930",
+      "sourceTitle": "So soll das Aktiensparen für die Rente funktionieren",
+      "topic": "Préparation de la retraite",
+      "translationHash": "fc2efe1cb14c8e9dbdae1590daef47912d00b89dcd9146e7edf06457042174dc",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html"
+    },
+    {
+      "answerIds": [
+        "710f5802fec862cf72d03b37126970af33dc64a30fa0c022d48569b429cd2af9",
+        "2338f730d95bab60377c46ea5b825b156b61a0f3b1be1fb6ba4ec99e665e104a",
+        "948c702756cfd7885bea637551fab33d6a529e525aa243102177aab3606af828",
+        "82a435f9627df534d272d2c05ad1109473f92ddfd1c55b264967e72ec08fb964"
+      ],
+      "answers": [
+        "Pour la sortie immédiate du nucléaire sans période de transition.",
+        "Pour l’interdiction de l’énergie éolienne sur terre.",
+        "Pour le développement prévu de centrales à gaz.",
+        "Pour l’abolition de toutes les lois sur la protection du climat."
+      ],
+      "correctAnswerId": "948c702756cfd7885bea637551fab33d6a529e525aa243102177aab3606af828",
+      "correctIndex": 2,
+      "event": "Prix négatif 2026 du NABU",
+      "eventDate": "",
+      "explanation": "Le NABU voit dans la politique énergétique un recul, surtout en raison de la construction prévue de nouvelles centrales à gaz. Le prix doit attirer l’attention sur des décisions politiques qui, du point de vue de l’association de défense de l’environnement, affaiblissent la protection du climat.",
+      "id": "news_8760832d-cae6-4fae-8424-c8c283cf55bd",
+      "locale": "fr",
+      "published": "2026-12-30T00:05:20.763000+01:00",
+      "question": "Pourquoi le NABU critique-t-il le gouvernement fédéral à la fin de 2026 avec son prix négatif ?",
+      "reviewHash": "fbf5e10733070cf6945d71315171194c49f365a24aed7965c227c7bac41d829c",
+      "sourceHash": "798bcbd42cbe46e31bbb042a7068c3c99d3543db4e8611c64d998bcbaf14d7ac",
+      "sourceTitle": "NABU verleiht Negativpreis an Bundesregierung",
+      "topic": "Politique énergétique et climatique",
+      "translationHash": "eb5ad5512bf79587cb81113ff3350942ca3c0f895dfc0ecef393feae2d575769",
+      "url": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html"
+    },
+    {
+      "answerIds": [
+        "12f5cc9d782c117cd41aae0d4b0e32450bf905194cae52d702fbb698d899334c",
+        "464b0723d9210c1a3aa4408d9cf1e4b95134a5c805dac838ad4081eabd1ddd9e",
+        "c0a63e7814098ced53aaa7d95be7ecc19b7bff936360cf8dea820978adc58533",
+        "6a5c457494901e75e2d2b265cc1e9f5c5eb6ef04b547d336c81c7d3f46f9de63"
+      ],
+      "answers": [
+        "À Pedro Sánchez, du PSOE socialiste.",
+        "À Santiago Abascal, du parti de droite Vox.",
+        "À Yolanda Díaz, de la plateforme de gauche Sumar.",
+        "À Alberto Núñez Feijóo, du Parti populaire PP conservateur."
+      ],
+      "correctAnswerId": "6a5c457494901e75e2d2b265cc1e9f5c5eb6ef04b547d336c81c7d3f46f9de63",
+      "correctIndex": 3,
+      "event": "Formation du gouvernement en Espagne",
+      "eventDate": "",
+      "explanation": "Feijóo a été chargé de former le gouvernement après le succès électoral du PP, bien que le parti n’ait pas la majorité absolue. L’événement est important parce qu’il montre comment, dans les systèmes parlementaires, des coalitions et des soutiens conditionnels peuvent créer des majorités.",
+      "id": "news_8d70ad84-4d5a-4a3c-811b-e6650ad1ef2f",
+      "locale": "fr",
+      "published": "2026-12-29T16:38:52.858000+01:00",
+      "question": "À qui le roi d’Espagne Felipe VI a-t-il confié à la fin décembre 2026 la formation du gouvernement ?",
+      "reviewHash": "1b0094bfa82cb8251c77abdfb123e5a23371fe52377a76e0204dafedc04b570f",
+      "sourceHash": "737747a6d6440699af4ce5a794ec47a8a4d79a649bfed8b2c23c4668470a5223",
+      "sourceTitle": "Feijóo mit Regierungsbildung in Spanien beauftragt",
+      "topic": "Politique européenne",
+      "translationHash": "f7e8e70179a3b14fe220f03fab834ebb004fe09308f5e76a7b5627a4633f3f1b",
+      "url": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html"
+    },
+    {
+      "answerIds": [
+        "a516d4a0f1fdcdde5722c4222117da96503ff0dd6cae3a0be773c8631791bb3b",
+        "90aa879a8bc0b1bc9c303c2d415dd455dacb59bbe1d078d2b6e117d27454f342",
+        "666b624e1a14e4714b0a3d247660aa10c9e66cc2f4cd9cb5b5916f0df820ab8c",
+        "766181754532e194cec0eb1c79ba436fc97bee39964f4a452c8b6974dc08161c"
+      ],
+      "answers": [
+        "Il prend ses fonctions le 1er janvier 2027.",
+        "Il prend ses fonctions dès décembre 2026.",
+        "Il prend ses fonctions seulement à l’été 2027.",
+        "Il prend ses fonctions seulement après la prochaine élection de la Bürgerschaft."
+      ],
+      "correctAnswerId": "a516d4a0f1fdcdde5722c4222117da96503ff0dd6cae3a0be773c8631791bb3b",
+      "correctIndex": 0,
+      "event": "Changement à la tête du ressort culture et éducation à Lübeck",
+      "eventDate": "2027-01-01",
+      "explanation": "L’article situe clairement la passation au début de l’année 2027. De telles transmissions de fonctions sont importantes, car elles marquent un nouveau départ dans la politique culturelle et éducative d’une ville.",
+      "id": "news_bc10c860-289c-4a2e-8e89-987cc4ab0042",
+      "locale": "fr",
+      "published": "2026-12-29T09:37:41.030000+01:00",
+      "question": "Quand David Neil Nethen prend-il, selon l’article de décembre 2026, ses fonctions de sénateur de Lübeck chargé de la culture et de l’éducation ?",
+      "reviewHash": "6dbb61d111ea25c2a3865d228594f2cfae25ad179b1fcd8d9697ea8f9898c1cb",
+      "sourceHash": "4c07f70975ea59150206752d16ac1e1f5e2a1e075c5f6e7266bcabb6ddbed602",
+      "sourceTitle": "Lübeck bekommt einen neuen Kultur- und Bildungssenator",
+      "topic": "Politique culturelle communale",
+      "translationHash": "1b866d28add39f5b428ba67ac963bc4f969e2ee0061642777a5905883796dc2b",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/luebeck_herzogtum-lauenburg_ostholstein/luebeck-hat-einen-neuen-kultur-und-bildungssenator,regionluebecknews-2912.html"
+    },
+    {
+      "answerIds": [
+        "3a03bbba9e4f1fba787d410e7ed72eda66c7390d0d0f559b99100f447830ab6d",
+        "c196afbd00b6ef369f391bfd72acc1156afc7c9a730683c7a7eb6d8c13aad76d",
+        "9d2eaadc01e6e26fc8dda7775a6f6689a50fe145d6d4c48573a3a42ae211784a",
+        "3300167eddc62d4a691296b5cf1ceb814cf3bf6b14a31e1cbfae16db170d6486"
+      ],
+      "answers": [
+        "Une autorisation de feux d’artifice uniquement dans les grandes villes.",
+        "Une interdiction nationale des feux d’artifice privés du Nouvel An.",
+        "Une interdiction uniquement pour les fusées, mais pas pour les pétards.",
+        "Une obligation de déclarer les feux d’artifice à la police avant l’achat."
+      ],
+      "correctAnswerId": "c196afbd00b6ef369f391bfd72acc1156afc7c9a730683c7a7eb6d8c13aad76d",
+      "correctIndex": 1,
+      "event": "Interdiction nationale des feux d’artifice privés du Nouvel An aux Pays-Bas",
+      "eventDate": "",
+      "explanation": "Les Pays-Bas instaurent pour la première fois une interdiction nationale des feux d’artifice privés du Nouvel An. C’est pertinent, car cela montre comment les États réagissent aux risques pour la sécurité et à la charge pesant sur les services de secours.",
+      "id": "news_c4792d14-ebfb-4012-9d69-0fcdba1fa863",
+      "locale": "fr",
+      "published": "2026-12-29T16:58:36.164000+01:00",
+      "question": "Quel dispositif s’applique, selon l’article de décembre 2026, pour la première fois à ce changement d’année aux Pays-Bas ?",
+      "reviewHash": "6bb4498176a33ebb65691bdd9dbea6111e9dd9bf5d1d60dca7f741b28b2a507e",
+      "sourceHash": "2fd6dba270985c922244815454c718c060882d6479f1a81208ab76d90b1913ab",
+      "sourceTitle": "In welchen Ländern privates Böllern verboten ist",
+      "topic": "Droit des feux d’artifice",
+      "translationHash": "f696c32ada2abb3f609891f54e9bbc73dabf40c49c07c9734c92ba3819c6f56c",
+      "url": "https://www.tagesschau.de/ausland/europa/silvester-boellerverbote-international-100.html"
+    },
+    {
+      "answerIds": [
+        "f98d0913e07a34b27b56fff5171c08cbf381495525e9abb632547027a9f62148",
+        "a468fdcdb049ee28397377712b5abd39135754457682a411db50580baf94cfbc",
+        "6434b14a94a7cbe7fce7e4658eee4309cf96206a6b2b41a12ca23c624363161d",
+        "7f5772c94149997140ecd294e240774657c1bb2191e3390506bd2ce7f8fb655d"
+      ],
+      "answers": [
+        "Matteo et Emilia.",
+        "Elias et Emma.",
+        "Noah et Sophia.",
+        "Theo et Lina."
+      ],
+      "correctAnswerId": "6434b14a94a7cbe7fce7e4658eee4309cf96206a6b2b41a12ca23c624363161d",
+      "correctIndex": 2,
+      "event": "Classement des prénoms 2026",
+      "eventDate": "",
+      "explanation": "L’article montre que, pour les prénoms, les tendances ne changent que lentement. Noah et Sophia sont restés en 2026 à la première place, ce qui en fait un bon exemple de modes de prénoms stables.",
+      "id": "news_ad649e47-ae54-4586-8164-30b63df22596",
+      "locale": "fr",
+      "published": "2026-12-29T10:23:29.303000+01:00",
+      "question": "Quels étaient, selon le classement annuel 2026, les deux prénoms à nouveau en tête des prénoms les plus populaires en Allemagne ?",
+      "reviewHash": "5b9a72f24e13c4ebaad70bebb989fd5e13013d790449feb75c665b286973ba90",
+      "sourceHash": "c49476782e8a31ef036f5a0f978b9a5f0df21b635fcaaf7fa058b244d89962b5",
+      "sourceTitle": "Noah und Sophia bleiben an der Spitze",
+      "topic": "Prénoms populaires",
+      "translationHash": "d09af0e2ccdd9b5f101c4bed90a01250793a2eab6013433e74fccae078356a42",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/beliebte-vornamen-ranking-2026-100.html"
+    },
+    {
+      "answerIds": [
+        "2119c3e3ab886484dabd79ad8eddacc8d4a9aecd0506bb4178095eb3ba5708fb",
+        "c998b539a963daee0d68e576d129b167939e44f8c9bd9b5728a85fcefe7c1e2f",
+        "c0f6d13c9a86167bca0e21b940c4d35391c7a843248ea492b30ed204137b43a4",
+        "ac0015966a98ed27bc069db8f1c81c38ba91f805b9f8676efadd2a1d4cdab4c6"
+      ],
+      "answers": [
+        "Le port est vendu et appartient alors à un investisseur privé.",
+        "Le port est fermé parce que la commune ne peut plus supporter les coûts.",
+        "Le port est transformé en simple terminal de ferry.",
+        "Le port est exploité selon le droit privé, mais reste la propriété de la commune."
+      ],
+      "correctAnswerId": "ac0015966a98ed27bc069db8f1c81c38ba91f805b9f8676efadd2a1d4cdab4c6",
+      "correctIndex": 3,
+      "event": "Exploitation privée du port de bateaux de sport de Wewelsfleth",
+      "eventDate": "",
+      "explanation": "La commune cherche, avec ce changement, à réduire les coûts d’exploitation et à préserver le port. Cela montre comment les communes assurent souvent la pérennité des infrastructures grâce à de nouveaux modèles d’exploitation.",
+      "id": "news_911ceea9-088d-49d5-85d6-0160c36c4729",
+      "locale": "fr",
+      "published": "2026-12-29T13:30:41.925000+01:00",
+      "question": "Qu’est-ce qui change à partir de janvier 2027 pour le port de bateaux de sport de Wewelsfleth, selon l’article ?",
+      "reviewHash": "486abca3e39dad94f673f433dc8da8d152885adee4c26dff39b4bd097fbb71c5",
+      "sourceHash": "a2a401560a68a459113f80192b8d4efa9a6881815c032ac29dbf7b5a070d37ec",
+      "sourceTitle": "Sportboothafen Wewelsfleth wird ab Januar privat betrieben",
+      "topic": "Infrastructures communales",
+      "translationHash": "cea057a73aee91ab683f465f21697236e466590d0e2f75f2a8841956f1d165a9",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/dithmarschen_steinburg/sportboothafen-wewelsfleth-wird-ab-januar-privat-betrieben,regionheidenews-4468.html"
+    },
+    {
+      "answerIds": [
+        "913b6df0e46d63182b8d84d8a7040c564f48694527706788bbb5bf7154553532",
+        "c8d571bde90187168471ef4c63ffc2b0fb93dc974c68195eef12bac1d0811fda",
+        "ed3810489687b6ff90ad660379b10437633f851db01a97e960621470972d24e4",
+        "401a72e9202c25c8e5d39b8d20a2e72041dbe5347f330e35c8b68dc52e071d3e"
+      ],
+      "answers": [
+        "L’élection du chancelier ne devrait plus être secrète à l’avenir.",
+        "Le chancelier devrait être élu directement par le Bundesrat.",
+        "L’élection du chancelier ne devrait plus être tranchée que par tirage au sort.",
+        "L’élection du chancelier devrait se dérouler exclusivement en ligne."
+      ],
+      "correctAnswerId": "913b6df0e46d63182b8d84d8a7040c564f48694527706788bbb5bf7154553532",
+      "correctIndex": 0,
+      "event": "Initiative pour une élection publique du chancelier",
+      "eventDate": "",
+      "explanation": "Cette initiative vise davantage de transparence dans les décisions importantes de personnel au Bundestag. Un vote ouvert rendrait visible la manière dont les députés votent lors de l’élection du chancelier.",
+      "id": "news_99a91398-fe19-426b-97d6-f82c06545f87",
+      "locale": "fr",
+      "published": "2026-12-29T13:03:54.966000+01:00",
+      "question": "Que veut modifier le SPD, selon l’article de décembre 2026, dans l’élection du chancelier fédéral ?",
+      "reviewHash": "5943edc3a406270dc0064abb5418b34fc4ceebb975107738c7e8dc7174634c31",
+      "sourceHash": "8b74a355ccb8e37544a63c1784074a038c91509ad62b1eb626d4604226538e8e",
+      "sourceTitle": "Wiese will geheime Kanzlerwahl abschaffen",
+      "topic": "Règles parlementaires",
+      "translationHash": "cc1f0b3d9c2cfeeec5d3b587b5236929412e46d881c6481122488811118f8038",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html"
+    },
+    {
+      "answerIds": [
+        "4255746d2cf9a61b14ee40a01a98c52da852829b43348e07e93cc72f30a868b7",
+        "a9886ad118b760f2f38f2df70ba67f3b8e82432070ad91441fd5ac21004a078d",
+        "30106ba02364a842e75eee8108dd9617c8608d499b0e81993a4764a7dfebefe4",
+        "5dd9c8858fe0f9c5faf2b0fd6a4efcea95bd358e6282136c288ddc5efe2158ff"
+      ],
+      "answers": [
+        "C’était la première mission martienne non habitée de la NASA depuis 1972.",
+        "C’était la première mission lunaire habitée de la NASA depuis 1972.",
+        "C’était la première mission européenne vers Saturne depuis 1972.",
+        "C’était le premier alunissage privé avec un équipage allemand."
+      ],
+      "correctAnswerId": "a9886ad118b760f2f38f2df70ba67f3b8e82432070ad91441fd5ac21004a078d",
+      "correctIndex": 1,
+      "event": "Mission Artemis 2 autour de la Lune",
+      "eventDate": "",
+      "explanation": "Artemis 2 a emmené pour la première fois depuis 1972 des êtres humains en orbite autour de la Lune. C’est une étape importante, car les missions habitées fournissent des essais technologiques pour de futurs alunissages.",
+      "id": "news_a1aef344-14c2-4dd5-8ed3-cd09ecdcba90",
+      "locale": "fr",
+      "published": "2026-12-29T11:21:51.908000+01:00",
+      "question": "Quelle importance la mission Artemis 2 a-t-elle eue, selon le bilan scientifique annuel 2026 ?",
+      "reviewHash": "f612540b8ef9f726e0d242b0bfe2654771e0c228ce936c3b33360024a1cf54f6",
+      "sourceHash": "ac0b6729e772d161e521d1dd53b31e1e19c10b63df9c6a55e70ad3a3df29b5da",
+      "sourceTitle": "Erfolge im Weltraum und beim Kampf gegen Krebs",
+      "topic": "Aéronautique et spatial",
+      "translationHash": "d40ae7ed39235151390c7079da784e2907255bb8fa090e44382d1fc5f02de27c",
+      "url": "https://www.tagesschau.de/wissen/jahresrueckblick-wissenschaft-2026-100.html"
+    }
+  ],
+  "locale": "fr",
+  "sourceRelease": "fbf12c6bb7c17c67bd493ce82fc2cd7ec21d19a74b980cc0f370eac7ec663367",
+  "validFrom": "2026-12-30T00:00:00+01:00",
+  "validUntil": "2026-12-31T00:00:00+01:00"
+}
