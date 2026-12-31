@@ -1,0 +1,299 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "answerIds": [
+        "7fac0e52137b4828432c5dd1f232c8447bde767bee3f05fb2d917dc04ab715aa",
+        "8a086fdcd59b3cf9648fe308f220c79b9588e8fe23ed10d749ae2ac4ee24b8f5",
+        "db2dcdd6bfc8605c318baaec6c301f4661bd1fce452d1f4767bdcb1c488f71e1",
+        "f5404c32432b02f8e73fcc01dd525a541e2341fd15c568d66521ecdc4d3946af"
+      ],
+      "answers": [
+        "La levée complète de toutes les sanctions contre les deux États.",
+        "Un traité de paix durable sous médiation de l’UE.",
+        "Un échange portant au total sur 3 404 prisonniers.",
+        "Le retour de tous les civils portés disparus depuis le début de la guerre."
+      ],
+      "correctAnswerId": "db2dcdd6bfc8605c318baaec6c301f4661bd1fce452d1f4767bdcb1c488f71e1",
+      "correctIndex": 2,
+      "event": "Échange de prisonniers Ukraine-Russie",
+      "eventDate": "",
+      "explanation": "Selon les informations rapportées, l’échange a porté au total sur 3 404 prisonniers et s’est déroulé en plusieurs phases. De tels échanges montrent que, même en temps de guerre, des négociations limitées restent possibles.",
+      "id": "news_2aa8cc85-c6a3-455f-8ff1-e67870d340fe",
+      "locale": "fr",
+      "published": "2026-12-31T12:11:31.253000+01:00",
+      "question": "Qu’a-t-on conclu fin décembre 2026 dans le plus grand échange de prisonniers à ce jour entre la Russie et l’Ukraine ?",
+      "reviewHash": "a27163c060eeded611f7aeadcf7eaa32a6e0b61eb20001f5070b250985f4d288",
+      "sourceHash": "7478dfa791a77f0fa974ea64fee7f7319db5355f46fd2dea0a2c98685b9607dc",
+      "sourceTitle": "Bislang größter Gefangenenaustausch abgeschlossen",
+      "topic": "Plus grand échange pendant la guerre",
+      "translationHash": "b3757a66063bdeb95dee21488472b4bb3177b33d446f5be23af3b7567729d7cc",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
+    },
+    {
+      "answerIds": [
+        "8f32e479f14b7168239668f6df8a862a22587dd411941d1a26afbeef7547bb41",
+        "fd6de70bf694ad48ca27b814d6fbaf1e5d39ef7373f10c7dfb2f04b013a6333e",
+        "c6284c50d8ff1dfcea512946f162dd3baa9eefcf2a11c43bf980684d9e82e2b3",
+        "6390a6b904b9ef2d0be481364698854fc901c8b2c846646958400d793dd39edd"
+      ],
+      "answers": [
+        "Un retrait complet de toutes les troupes des régions de front.",
+        "Un début immédiat de pourparlers de paix à Kiev.",
+        "Une interdiction totale de survol au-dessus de toute la zone de guerre.",
+        "Une autre trêve qui a duré jusqu’au Nouvel An."
+      ],
+      "correctAnswerId": "6390a6b904b9ef2d0be481364698854fc901c8b2c846646958400d793dd39edd",
+      "correctIndex": 3,
+      "event": "Trêve dans la guerre en Ukraine",
+      "eventDate": "",
+      "explanation": "Selon le reportage, une autre trêve, mais seulement provisoire, est entrée en vigueur en parallèle. Cela montre que ces pauses dans les combats sont souvent limitées dans le temps et ne mettent pas automatiquement fin à la guerre.",
+      "id": "news_3ef784d1-656e-46cf-b7c4-f520676261c4",
+      "locale": "fr",
+      "published": "2026-12-31T17:26:13.764000+01:00",
+      "question": "Qu’est-ce qui valait au tournant de 2026/27, en plus de l’échange de prisonniers dans la guerre en Ukraine ?",
+      "reviewHash": "eb81d9fbc0007d33815574bf0050728012345724a5d4a746e05ac02ad49828e3",
+      "sourceHash": "cf71d1d18e01c9f6713174d12088cb22799d9b13916b16dd96202d9678119bbe",
+      "sourceTitle": "Zwischen Freude und gebrochener Waffenruhe",
+      "topic": "Calme conditionnel au tournant de l’année",
+      "translationHash": "5e145548c6b8dfc73355777981dd208e2ed590498dc22586fcef2f25e67cb3c0",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html"
+    },
+    {
+      "answerIds": [
+        "075654ab9c095babf08355dfe3f943baab87ec27ee61a97aaaf028b3f6dc1a80",
+        "ee74fd2e36cf0cc0ea8efb577d9d4519dc89993891a0942181f8e3929b6e1bca",
+        "e4571b8911d1dd869603c79c163c528ef91497979c421d2175ae2a17673a4611",
+        "67624ed8d484b950f0c78b06e5c0cfd3fc077be483138321cce9ac2fc48edbb2"
+      ],
+      "answers": [
+        "Parce qu’elles l’ont boycotté par solidarité avec l’Ukraine à cause du chef d’orchestre russe.",
+        "Parce que le concert a été annulé à la dernière minute pour des problèmes techniques.",
+        "Parce que le Musikverein de Vienne n’a autorisé la diffusion qu’en échange de frais.",
+        "Parce que l’orchestre a joué exclusivement un autre programme avec de la musique ukrainienne."
+      ],
+      "correctAnswerId": "075654ab9c095babf08355dfe3f943baab87ec27ee61a97aaaf028b3f6dc1a80",
+      "correctIndex": 0,
+      "event": "Boycott du concert du Nouvel An",
+      "eventDate": "",
+      "explanation": "Le déclencheur a été la direction du concert par le chef d’orchestre russe Tugan Sokhiev. Cette décision montre comment des événements culturels peuvent devenir des symboles dans des conflits politiques.",
+      "id": "news_1dd69ed1-091c-4470-8e1c-3ee4c43b393d",
+      "locale": "fr",
+      "published": "2026-12-31T17:49:39.716000+01:00",
+      "question": "Pourquoi plusieurs chaînes publiques en Ukraine et dans les pays baltes ont-elles renoncé début janvier 2027 à diffuser le concert du Nouvel An de Vienne ?",
+      "reviewHash": "2fa3fde068e3c5cdd93e47ecda270f86cf1bf9bd035d32b9918760326ca548ce",
+      "sourceHash": "09b66c7b7f6f3faad7ea54b4f542ef41ddfbefa98f68db27b7096d26d939fd41",
+      "sourceTitle": "Boykott des Neujahrskonzerts aus Solidarität mit Ukraine",
+      "topic": "Culture et solidarité",
+      "translationHash": "ce591ca90eb225dfbf951f20b896357b86f59e4ce7339536095fb6374aafc958",
+      "url": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html"
+    },
+    {
+      "answerIds": [
+        "951e5ac66536711173f13583cae418c416c556e3ce4e2daa101b3ce956dcad7d",
+        "66a3c6a8d75f7b5bc431db5a23286891faca281d522309e04f0138d1affb47b0",
+        "dae3ddd5194ec16f06962194018a1bb8ed93450f79cb7c4037055b844568ef76",
+        "c8617f53ea9c24ef20a50f84130e62c1807993c0bd43253166ad2d85665779b0"
+      ],
+      "answers": [
+        "Interdire complètement la vente de bière et de vin en Allemagne.",
+        "Réduire la consommation d’alcool à risque grâce à l’information et à la prévention.",
+        "Abaisser à 18 ans l’âge minimum pour les boissons alcoolisées.",
+        "Classer l’alcool en pharmacie comme produit médical."
+      ],
+      "correctAnswerId": "66a3c6a8d75f7b5bc431db5a23286891faca281d522309e04f0138d1affb47b0",
+      "correctIndex": 1,
+      "event": "Prévention de l’alcool par le gouvernement fédéral",
+      "eventDate": "",
+      "explanation": "Selon le rapport, le gouvernement fédéral mise surtout sur des campagnes d’information pour réduire les comportements de consommation à risque. C’est important parce que les conséquences de l’alcool pèsent non seulement sur l’individu, mais aussi sur le système de santé.",
+      "id": "news_18842370-c700-4bcd-b553-8d67fee54154",
+      "locale": "fr",
+      "published": "2026-12-31T11:18:28.929000+01:00",
+      "question": "Quel objectif le ministère fédéral de la Santé poursuit-il, d’après la dépêche de fin décembre 2026, en matière d’alcool ?",
+      "reviewHash": "bab22b93de923c21c66422dca8b305492bd41aabd4ec6cfef229eb9cd3b1dc5e",
+      "sourceHash": "371a75094bba018e020ec4c4b74a0dc376398e468b90be1900eb08c8ba094252",
+      "sourceTitle": "Mehr Steuern, weniger Alkohol?",
+      "topic": "Objectif sanitaire pour la consommation d’alcool",
+      "translationHash": "c2316063c0c8361de7d0fce0978b2ae327c9017c35c44e357e6adb548384dde8",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html"
+    },
+    {
+      "answerIds": [
+        "d9bd375f04efc430895d04c346be3feaf507f371cebae965e33ba0ff9bae5b1a",
+        "3802fdaef05d47194be82a51af8a642280aa01d68d20e1fb3549963fa91f524d",
+        "acd1d2cfb94b446b0d5557656a88753a74ab1c8fa6e213d1aab1ec1adf85d689",
+        "ac32878f5113d1482e6fe251b3e7a52e322ef02486ecfbc8f24238edc0e511bd"
+      ],
+      "answers": [
+        "Une nouvelle pénurie de diesel a entraîné des rationnements imposés par l’État.",
+        "Les stations-service ont été fermées à cause d’une grève du personnel.",
+        "La fin du rabais sur le carburant a fait augmenter les prix à la pompe au tournant de l’année.",
+        "Les automobilistes ont voulu éviter une nouvelle taxe obligatoire à la pompe."
+      ],
+      "correctAnswerId": "acd1d2cfb94b446b0d5557656a88753a74ab1c8fa6e213d1aab1ec1adf85d689",
+      "correctIndex": 2,
+      "event": "Fin du rabais sur le carburant",
+      "eventDate": "",
+      "explanation": "Avec la fin du rabais sur le carburant, beaucoup s’attendaient à des prix plus élevés, c’est pourquoi on a fait le plein avant minuit. De telles règles de prix influencent immédiatement le comportement des consommateurs et consommatrices.",
+      "id": "news_4335a12f-2eba-47f3-bc3e-ad40fdddfe86",
+      "locale": "fr",
+      "published": "2026-12-31T15:25:33.908000+01:00",
+      "question": "Selon la dépêche du 31 décembre 2026, quelle était la raison de l’affluence dans de nombreuses stations-service ?",
+      "reviewHash": "2b59f43d3ca1474ab6bf09cf5e32a6dc4464c41270cc807472f44c35f30911f7",
+      "sourceHash": "d8ce7f9107d1cb45efb0e624d4594ae8004672be907cd63c83d44bc48eac1288",
+      "sourceTitle": "Jetzt noch schnell zur Tanke?",
+      "topic": "Prix du carburant au tournant de l’année",
+      "translationHash": "47fe6d96685ea6730320f94735ff0c5e17a20ac8e94c84e32401f25741f05c64",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html"
+    },
+    {
+      "answerIds": [
+        "4b945918d5033b18bdb037538a4586348ebd0894dc41477474b562ad8c029a69",
+        "a06a56a469cefaefeb753e8ab99978717c7a84c25bd971c768e611ddd7304d11",
+        "b69317c42838441d5ece6ccae0cf38991f184a5e280cad0fddc6701bc665ded5",
+        "3335d7cfb1e9f1262d242eb866b10f4ebb592b8edd2e3945f203664054dbd421"
+      ],
+      "answers": [
+        "Les îles Anglo-Normandes dans la Manche.",
+        "Les Açores dans l’Atlantique.",
+        "Les îles Canaries au large de la côte africaine.",
+        "L’atoll de Kiritimati à Kiribati."
+      ],
+      "correctAnswerId": "3335d7cfb1e9f1262d242eb866b10f4ebb592b8edd2e3945f203664054dbd421",
+      "correctIndex": 3,
+      "event": "Nouvel An dans le Pacifique Sud",
+      "eventDate": "",
+      "explanation": "Kiritimati se trouve dans l’un des premiers fuseaux horaires du monde et a été la première à accueillir 2027. C’est un bon exemple de la manière dont les fuseaux horaires décalent le passage à la nouvelle année à travers le monde.",
+      "id": "news_1ecb8875-f2d2-42bc-86db-078c1e7c7ee2",
+      "locale": "fr",
+      "published": "2026-12-31T18:03:11.371000+01:00",
+      "question": "Quelle île a marqué, le 1er janvier 2027, le premier passage au Nouvel An connu pour l’année 2027 ?",
+      "reviewHash": "6556f07a0f0e456716ce2fb8b4a61cd9f0cef55e2375d7795593af1bf237fb5e",
+      "sourceHash": "04418bac41761d8ceb10322ce6a29fd445685f78cf3510dcd041582ea7ae2a4d",
+      "sourceTitle": "Willkommen in 2027 - erste Länder feiern Neujahr",
+      "topic": "Premier nouvel an 2027",
+      "translationHash": "72307fdadc62e8eb1d5899766830949504148db9da3ca1ae6bc192b33bedb152",
+      "url": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html"
+    },
+    {
+      "answerIds": [
+        "eea1b2c9a6cb29205724c3255fc7b8d260b4c04a1b12f67d95a9df8c566ffbdc",
+        "1320674f58da80842900972e96f448e8fc8fe35bf500ed36e1c823c8e8b32abd",
+        "b194aae2734f799177ff5da3b7934edc50ee84eca49bc49d99370e217cfc5523",
+        "d2629e791fff443ceedc9aaf6784b8571a47793c963c087c472bd607034eb980"
+      ],
+      "answers": [
+        "Les constructeurs chinois ont gagné nettement des parts de marché en Europe et en Chine.",
+        "La demande de voitures électriques s’est totalement effondrée dans toute l’Europe.",
+        "Tous les constructeurs allemands avaient délocalisé leur production à l’étranger.",
+        "L’UE avait exempté l’industrie automobile de toutes les règles environnementales."
+      ],
+      "correctAnswerId": "eea1b2c9a6cb29205724c3255fc7b8d260b4c04a1b12f67d95a9df8c566ffbdc",
+      "correctIndex": 0,
+      "event": "Crise des constructeurs automobiles allemands",
+      "eventDate": "",
+      "explanation": "La dépêche décrit une combinaison de coûts élevés, de baisse des ventes et d’une concurrence accrue venue de Chine. C’est important pour l’industrie, car les parts de marché et la capacité d’innovation déterminent les emplois et les décisions d’implantation.",
+      "id": "news_0bc6a10d-4e92-4170-b78e-067b8b6ea67c",
+      "locale": "fr",
+      "published": "2026-12-31T16:47:30.686000+01:00",
+      "question": "Quelle évolution a, d’après la dépêche de fin 2026, particulièrement aggravé la situation des constructeurs automobiles allemands ?",
+      "reviewHash": "8bdf05fcfeed0fe55e4d9d610f86beae78dc9b33f0583927e6c0e1a42103ae22",
+      "sourceHash": "d35fa9fa8d5b5789ad8217421e3b1e518ed6bf84353db287d99a760ce61fce2d",
+      "sourceTitle": "Deutsche Autobauer verlieren 2026 weiter an Boden",
+      "topic": "Mutation industrielle et concurrence",
+      "translationHash": "c690b41ef3265eaf12c5dbbd1f530ed622bc63265c835e4e02092e209fed8e34",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html"
+    },
+    {
+      "answerIds": [
+        "58be07bc5f6c6c3444b06e111b9e7ad5a08179144732f24ccc0aaf09134edb54",
+        "09d517588d676f4e3c1811b4bb44825b608691f0573fc731651741b340871200",
+        "ffbc4abfeb8e355889a2964d50764fb5b3eeff98f3bec9aea3e486548c2e838b",
+        "2d12203d76e010e0bfcfcc6e239efad0fef410a5c35cd4391994b2a327fe1429"
+      ],
+      "answers": [
+        "Il demande immédiatement un traité de protection américain permanent.",
+        "Il refuse des discussions sous la pression, la coercition ou l’intimidation.",
+        "Il accepte toutes les conditions économiques américaines sans préalables.",
+        "Il met fin à tous les contacts avec ses partenaires latino-américains."
+      ],
+      "correctAnswerId": "09d517588d676f4e3c1811b4bb44825b608691f0573fc731651741b340871200",
+      "correctIndex": 1,
+      "event": "Conséquences de l’attaque américaine contre Cuba",
+      "eventDate": "",
+      "explanation": "La direction cubaine rejette, selon le communiqué, des discussions sous la contrainte. Cela montre que, même après une attaque, les négociations politiques restent liées à des conditions et à des rapports de force.",
+      "id": "news_253098ab-bf89-4938-8853-4fcd35a9390a",
+      "locale": "fr",
+      "published": "2026-12-31T05:10:29.997000+01:00",
+      "question": "Quelle ligne Kuba suit-il selon l’analyse après l’attaque américaine de fin 2026 envers Washington ?",
+      "reviewHash": "40ba2d79f85481e0efda6f25f9a744dd7f168c65cc11b169dade531057c7d66c",
+      "sourceHash": "b244f68147ecb1d93c8f05ed7145acc345d86f1dc8ec1bdd7bdcdade19af5bdb",
+      "sourceTitle": "Das Verhandlungskalkül mit dem Kapital",
+      "topic": "Diplomatie sous pression",
+      "translationHash": "e83e60c25da3822e7fc7b54c1d48a5b9e1cdcb2c42ef21642ad0d548787c56bd",
+      "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html"
+    },
+    {
+      "answerIds": [
+        "30e93202ecb37cf3f9a5a309f7cf7798dfae4bd57fa80dc5e29dffa42cd751ac",
+        "7601a074a5365a3c6af4d899dd859308a34ab13819aded7c50492c2c4834f842",
+        "f16d39647c202d993757b1e13e03b524c0365d249d6601cc4aeebf3abfd03394",
+        "467f06e905b6a1ff7c6c35de0990af6b0007a65c7a50c6497d8385c7c929c655"
+      ],
+      "answers": [
+        "À la fin immédiate de tous les débats de politique intérieure.",
+        "À un changement de cap vers une opposition pure, sans compromis.",
+        "À l’optimisme et à la cohésion malgré la pression des réformes.",
+        "À renoncer à toute politique sociale et économique supplémentaire."
+      ],
+      "correctAnswerId": "f16d39647c202d993757b1e13e03b524c0365d249d6601cc4aeebf3abfd03394",
+      "correctIndex": 2,
+      "event": "Allocution du Nouvel An de Friedrich Merz",
+      "eventDate": "",
+      "explanation": "Merz voulait utiliser le passage à la nouvelle année pour renforcer la confiance dans la capacité d’action du gouvernement. L’allocution s’inscrit dans une période où la coalition est sous pression en raison de faibles résultats dans les sondages et de projets de réforme.",
+      "id": "news_761836b1-abaf-40b3-9d8d-bdcab4751599",
+      "locale": "fr",
+      "published": "2026-12-31T18:07:55.796000+01:00",
+      "question": "À quoi le chancelier fédéral Friedrich Merz a-t-il appelé dans son allocution du Nouvel An fin décembre 2026, lorsqu’il a évoqué la situation au tournant de l’année ?",
+      "reviewHash": "389c6fb37e668ef569e5495cd1ba6039ce16bb1af96006bb3b620885418c0d0c",
+      "sourceHash": "036233944d9da217a018358a82a3446b7f2694ce7f16d8d0bcc82840869d27a8",
+      "sourceTitle": "\"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+      "topic": "Politique et style de gouvernement",
+      "translationHash": "fe53d711cf764ff09cd8e6ffa81c9dffa26a8c177cc8e39dc569729fa926f03c",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
+    },
+    {
+      "answerIds": [
+        "d0548771d272df38b98fadebcaeadee39870738c4bb8f89176c934bbc32ce10d",
+        "7c425c17e3b6b97f6fd99cbaed48814f040fe167e74c0de77589eef62a8a9338",
+        "43fe3c3431e3d9c611fcd5ec9f0f7d0e294dae52077db351832151aceeb13cca",
+        "b55736493283dc650cf99dd1d40c99ad85a2f0f8c0c305a38996203db582a0eb"
+      ],
+      "answers": [
+        "Que le charbon et le pétrole redeviennent la principale source d’électricité en Allemagne.",
+        "Que toutes les mégatendances se déroulent exclusivement dans le commerce en ligne.",
+        "Que la transition énergétique soit fondamentalement terminée en Europe.",
+        "Que le développement des énergies renouvelables façonne le mix électrique en Europe."
+      ],
+      "correctAnswerId": "b55736493283dc650cf99dd1d40c99ad85a2f0f8c0c305a38996203db582a0eb",
+      "correctIndex": 3,
+      "event": "Rapport de tendances sur les évolutions positives de 2026",
+      "eventDate": "",
+      "explanation": "L’article montre que certaines évolutions peuvent basculer et produire ensuite des effets durables. Ici, la transition énergétique est citée comme exemple, avec des énergies renouvelables qui ont gagné une nouvelle domination dans le mix électrique.",
+      "id": "news_8af70dc5-ff4c-4f2a-9ea3-281c6bdefd2b",
+      "locale": "fr",
+      "published": "2026-12-31T16:29:34.638000+01:00",
+      "question": "Quel tournant le prospectiviste Eike Wenzel voit-il pour l’année 2026 dans son récapitulatif de fin décembre 2026 comme déjà atteint ?",
+      "reviewHash": "d21addda8089ffe850abc3311ef63d75ef79a70412ba47dc0a511328198dd1ec",
+      "sourceHash": "3f18ca9ec7a6273e95a531e8ca306d8fd1114b9a59038cfca13d494912e1a0ab",
+      "sourceTitle": "Diese positiven Trends brachte 2026",
+      "topic": "Mégatendances et transition énergétique",
+      "translationHash": "cacd07eaa9e2be78bae0af391f64f6d5cb26e43e261278f2de503fe2952390fe",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html"
+    }
+  ],
+  "locale": "fr",
+  "sourceRelease": "45fa32115c42803aff9699d4eb15728a4f071acdba5ec32327762841fe16d45c",
+  "validFrom": "2027-01-01T00:00:00+01:00",
+  "validUntil": "2027-01-02T00:00:00+01:00"
+}
