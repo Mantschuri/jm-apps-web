@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "approvedPool": {
+        "news_1ecb8875-f2d2-42bc-86db-078c1e7c7ee2": "knowi_news_f9ecce97_f8c0_57b0_8a8d_1a42543afd56"
+      },
+      "count": 10,
+      "date": "2027-01-01",
+      "validFrom": "2027-01-01T00:00:00+01:00",
+      "validUntil": "2027-01-02T00:00:00+01:00"
+    },
+    {
       "approvedPool": {},
       "count": 10,
       "date": "2026-12-31",
@@ -293,6 +302,11 @@
       "month": "2026-12"
     },
     {
+      "category": "geography",
+      "count": 1,
+      "month": "2027-01"
+    },
+    {
       "category": "history",
       "count": 8,
       "month": "2026-12"
@@ -319,6 +333,11 @@
       "editions": 30,
       "through": "2026-12-31"
     },
+    "recaps/month/2027-01-01": {
+      "count": 9,
+      "editions": 1,
+      "through": "2027-01-01"
+    },
     "recaps/week/2026-11-30": {
       "count": 10,
       "editions": 7,
@@ -341,13 +360,18 @@
     },
     "recaps/week/2026-12-28": {
       "count": 10,
-      "editions": 4,
-      "through": "2026-12-31"
+      "editions": 5,
+      "through": "2027-01-01"
     },
     "recaps/year/2026-01-01": {
       "count": 10,
       "editions": 31,
       "through": "2026-12-31"
+    },
+    "recaps/year/2027-01-01": {
+      "count": 9,
+      "editions": 1,
+      "through": "2027-01-01"
     }
   },
   "schemaVersion": 1,

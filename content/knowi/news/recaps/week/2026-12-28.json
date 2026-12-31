@@ -1,6 +1,6 @@
 {
-  "available": 40,
-  "editions": 4,
+  "available": 50,
+  "editions": 5,
   "items": [
     {
       "answers": [
@@ -39,6 +39,25 @@
       "sourceTitle": "Die Rückkehr eines Symbols des \"Roten Terrors\"",
       "topic": "Erinnerungspolitik in Russland",
       "url": "https://www.tagesschau.de/ausland/europa/verehrung-von-felix-dserschinski-in-russland-100.html"
+    },
+    {
+      "answers": [
+        "Die britischen Kanalinseln im Ärmelkanal.",
+        "Die Azoren im Atlantik.",
+        "Die Kanarischen Inseln vor der afrikanischen Küste.",
+        "Das Atoll Kiritimati in Kiribati."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2027-01-01",
+      "event": "Neujahr in der Südsee",
+      "eventDate": "",
+      "explanation": "Kiritimati liegt in einer der frühesten Zeitzonen der Welt und begrüßte 2027 zuerst. Das ist ein gutes Beispiel dafür, wie Zeitzonen den Jahreswechsel weltweit versetzen.",
+      "id": "news_1ecb8875-f2d2-42bc-86db-078c1e7c7ee2",
+      "published": "2026-12-31T18:03:11.371000+01:00",
+      "question": "Welche Insel markierte am 1. Januar 2027 den ersten bekannten Neujahrsbeginn im Jahr 2027?",
+      "sourceTitle": "Willkommen in 2027 - erste Länder feiern Neujahr",
+      "topic": "Erstes neues Jahr 2027",
+      "url": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html"
     },
     {
       "answers": [
@@ -156,44 +175,25 @@
     },
     {
       "answers": [
-        "Eine vollständige staatliche Kostenübernahme für alle Tankfüllungen.",
-        "Ein zunächst vier Monate geltender Spritpreisdeckel mit verbindlichem Höchstpreis.",
-        "Eine Pflicht, Kraftstoffpreise nur noch einmal pro Woche zu ändern.",
-        "Eine neue Sondersteuer, die den Literpreis zusätzlich erhöht."
-      ],
-      "correctIndex": 1,
-      "editionDate": "2026-12-28",
-      "event": "Spritpreisregelung zum Jahreswechsel",
-      "eventDate": "",
-      "explanation": "Der Tankrabatt läuft aus, dafür soll ein Preisdeckel gelten. Die Meldung zeigt, wie der Staat über Marktregeln kurzfristig Preisentwicklungen an der Zapfsäule beeinflussen will.",
-      "id": "news_720ca3d7-4c0c-418b-b837-0cdffbaa7693",
-      "published": "2026-12-27T15:45:22.868000+01:00",
-      "question": "Was tritt in Deutschland nach der Meldung zum Jahreswechsel beim Tanken ab dem 6. Januar an die Stelle des auslaufenden \"Tankrabatts\"?",
-      "sourceTitle": "Noch schnell tanken vor dem Jahreswechsel?",
-      "topic": "Verbraucherpreise und Kraftstoffmarkt",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html"
-    },
-    {
-      "answers": [
-        "Nur am 31. Dezember und am 1. Januar ist privates Feuerwerk ohne Genehmigung erlaubt.",
-        "Nur am 24. und 25. Dezember gilt diese Ausnahme bundesweit.",
-        "Nur an den drei Tagen vor Weihnachten ist privates Feuerwerk erlaubt.",
-        "Nur während kommunaler Volksfeste dürfen Privatpersonen Feuerwerk zünden."
+        "Weil sie wegen des russischen Dirigenten aus Solidarität mit der Ukraine boykottierten.",
+        "Weil das Konzert wegen technischer Probleme kurzfristig abgesagt wurde.",
+        "Weil der Wiener Musikverein die Übertragung nur gegen Gebühren freigab.",
+        "Weil das Orchester ausschließlich ein anderes Programm mit ukrainischer Musik spielte."
       ],
       "correctIndex": 0,
-      "editionDate": "2026-12-29",
-      "event": "Regeln für privates Silvesterfeuerwerk",
+      "editionDate": "2027-01-01",
+      "event": "Boykott des Neujahrskonzerts",
       "eventDate": "",
-      "explanation": "Der Beitrag erklärt die bundesweite Grundregel für Feuerwerk an Silvester. Er zeigt auch, dass Kommunen zusätzlich Verbotszonen und Zeitlimits festlegen können.",
-      "id": "news_089be0c8-aec3-430a-bbc3-4fb9a6874044",
-      "published": "2026-12-28T12:46:10.901000+01:00",
-      "question": "Wann dürfen Privatpersonen in Deutschland laut dem Silvester-Beitrag Ende Dezember 2026 Feuerwerk ohne behördliche Genehmigung zünden?",
-      "sourceTitle": "Was ist beim Böllern erlaubt - und was nicht?",
-      "topic": "Feuerwerk an Silvester",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html"
+      "explanation": "Auslöser war die Leitung des Konzerts durch den russischen Dirigenten Tugan Sokhiev. Die Entscheidung zeigt, wie Kulturereignisse in politischen Konflikten zu Symbolen werden können.",
+      "id": "news_1dd69ed1-091c-4470-8e1c-3ee4c43b393d",
+      "published": "2026-12-31T17:49:39.716000+01:00",
+      "question": "Warum verzichteten Anfang Januar 2027 mehrere öffentlich-rechtliche Sender in der Ukraine und im Baltikum auf die Übertragung des Wiener Neujahrskonzerts?",
+      "sourceTitle": "Boykott des Neujahrskonzerts aus Solidarität mit Ukraine",
+      "topic": "Kultur und Solidarität",
+      "url": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html"
     }
   ],
   "period": "week",
   "start": "2026-12-28",
-  "through": "2026-12-31"
+  "through": "2027-01-01"
 }

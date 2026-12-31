@@ -1,187 +1,187 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "items": [
     {
       "answers": [
-        "Snap stellt den Betrieb der App weltweit ein, bis neue Gesetze in Kraft treten.",
-        "Das Unternehmen zahlt bis zu 500 Millionen Dollar und muss die App für 13- bis 17-Jährige umfassend überarbeiten.",
-        "Die US-Bundesstaaten übernehmen Snap vollständig und betreiben Snapchat künftig öffentlich.",
-        "Snap darf alle bisherigen Jugendschutzregeln abschaffen, wenn Eltern zustimmen."
-      ],
-      "correctIndex": 1,
-      "event": "Snap-Vergleich im Jugendschutz-Streit",
-      "eventDate": "",
-      "explanation": "Der Vergleich zeigt, wie Behörden Plattformen zu mehr Schutzmechanismen für Minderjährige verpflichten können. Besonders relevant sind dabei Zeitlimits, Nachtbeschränkungen und mehr Kontrolle für Eltern.",
-      "id": "news_2b9ccd1f-7b4f-4f69-94e8-604114897ba5",
-      "published": "2026-12-30T19:35:56.603000+01:00",
-      "question": "Was vereinbarte Snap Ende Dezember 2026 im Streit um die Snapchat-Nutzung durch Jugendliche?",
-      "sourceTitle": "Snap schließt Vergleich im Jugendschutz-Streit",
-      "topic": "Digitale Plattformen und Jugendschutz",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html"
-    },
-    {
-      "answers": [
-        "Sie unterstützte die Angriffe ausdrücklich als gemeinsames NATO-Vorgehen.",
-        "Sie erklärte, Cuba habe den Angriff selbst angefordert, um Verhandlungen zu erzwingen.",
-        "Sie stellte klar, dass sie auf Grundlage der bisher vorliegenden Informationen keine Vereinbarkeit mit dem Völkerrecht sieht.",
-        "Sie verweigerte jede Stellungnahme und bezeichnete den Vorfall als rein inneramerikanische Angelegenheit."
+        "Die vollständige Aufhebung aller Sanktionen gegen beide Staaten.",
+        "Ein dauerhafter Friedensvertrag unter Vermittlung der EU.",
+        "Ein Austausch von insgesamt 3.404 Gefangenen.",
+        "Die Rückgabe aller seit Kriegsbeginn vermissten Zivilpersonen."
       ],
       "correctIndex": 2,
-      "event": "Deutsche Distanzierung von US-Angriffen auf Kuba",
+      "event": "Gefangenenaustausch Ukraine-Russland",
       "eventDate": "",
-      "explanation": "Berlin rückte nach anfänglicher Zurückhaltung von Washington ab und stellte die völkerrechtliche Begründung in Frage. Der Fall ist ein Beispiel dafür, wie wichtig die Einordnung militärischer Einsätze nach internationalem Recht bleibt.",
-      "id": "news_4c21be38-a994-40c0-b7fc-dbd38227a873",
-      "published": "2026-12-30T16:38:25.401000+01:00",
-      "question": "Wie reagierte die Bundesregierung Ende Dezember 2026 auf die US-Militärschläge gegen Kuba?",
-      "sourceTitle": "Bundesregierung sieht keine völkerrechtliche Grundlage",
-      "topic": "Außenpolitik",
-      "url": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html"
+      "explanation": "Der Austausch umfasste nach Angaben der Meldung insgesamt 3.404 Gefangene und war in mehrere Phasen gegliedert. Solche Austausche zeigen, dass selbst im Krieg begrenzte Verhandlungen möglich bleiben.",
+      "id": "news_2aa8cc85-c6a3-455f-8ff1-e67870d340fe",
+      "published": "2026-12-31T12:11:31.253000+01:00",
+      "question": "Was wurde Ende Dezember 2026 beim bislang größten Gefangenenaustausch zwischen Russland und der Ukraine abgeschlossen?",
+      "sourceTitle": "Bislang größter Gefangenenaustausch abgeschlossen",
+      "topic": "Größter Austausch im Krieg",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
     },
     {
       "answers": [
-        "Es ging um einen legalen Großhandel mit genehmigtem Feuerwerk für kommunale Feiern.",
-        "Die Polizei suchte nach vermissten Touristen nach einem Gewitter an der Küste.",
-        "Es handelte sich um eine Zollkontrolle wegen Getränkesteuer auf Silvesterpunsch.",
-        "Es wurden große Mengen illegaler Pyrotechnik beschlagnahmt, darunter rund 12 Tonnen nahe Stuttgart."
+        "Ein vollständiger Rückzug aller Truppen aus den Frontregionen.",
+        "Ein sofortiger Beginn von Friedensgesprächen in Kiew.",
+        "Ein umfassendes Flugverbot über dem gesamten Kriegsgebiet.",
+        "Eine weitere Waffenruhe, die bis zum Neujahr andauerte."
       ],
       "correctIndex": 3,
-      "event": "Beschlagnahmung illegaler Pyrotechnik vor Silvester",
+      "event": "Waffenruhe im Ukraine-Krieg",
       "eventDate": "",
-      "explanation": "Die Funde zeigen, wie groß der illegale Markt für Feuerwerkskörper sein kann und warum gefährliche Lagerung ein Sicherheitsproblem ist. Der Schwerpunkt liegt auf der Durchsetzung des Sprengstoffrechts, nicht auf einem einzelnen Unfall.",
-      "id": "news_7bc86300-7d72-4c8b-8d3b-831edc11337e",
-      "published": "2026-12-30T22:38:30.991000+01:00",
-      "question": "Was war der zentrale Gegenstand der Polizeieinsätze in mehreren Bundesländern kurz vor Silvester 2026?",
-      "sourceTitle": "Mehrere Tonnen illegaler Pyrotechnik beschlagnahmt",
-      "topic": "Sicherheit und Sprengstoffrecht",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html"
+      "explanation": "Laut Meldung trat parallel eine weitere, aber nur vorläufige Waffenruhe in Kraft. Das zeigt, dass solche Feuerpausen oft eng befristet sind und den Krieg nicht automatisch beenden.",
+      "id": "news_3ef784d1-656e-46cf-b7c4-f520676261c4",
+      "published": "2026-12-31T17:26:13.764000+01:00",
+      "question": "Was galt zum Jahreswechsel 2026/27 zusätzlich zum Gefangenenaustausch im Ukraine-Krieg?",
+      "sourceTitle": "Zwischen Freude und gebrochener Waffenruhe",
+      "topic": "Bedingte Ruhe zum Jahreswechsel",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html"
     },
     {
       "answers": [
-        "In einem Sportlerheim war ein Feuer ausgebrochen, das sich ausbreitete und starken Rauch verursachte.",
-        "Das örtliche Fußballteam hatte ein Meisterschaftsspiel im eigenen Stadion gewonnen.",
-        "Ein neuer Kunstrasenplatz wurde feierlich eröffnet und musste wegen Regen abgebrochen werden.",
-        "Die Gemeinde beschloss den Neubau eines Hallenbads neben dem Sportlerheim."
+        "Weil sie wegen des russischen Dirigenten aus Solidarität mit der Ukraine boykottierten.",
+        "Weil das Konzert wegen technischer Probleme kurzfristig abgesagt wurde.",
+        "Weil der Wiener Musikverein die Übertragung nur gegen Gebühren freigab.",
+        "Weil das Orchester ausschließlich ein anderes Programm mit ukrainischer Musik spielte."
       ],
       "correctIndex": 0,
-      "event": "Brand im Sportlerheim Neudietendorf",
+      "event": "Boykott des Neujahrskonzerts",
       "eventDate": "",
-      "explanation": "Die Meldung berichtet über einen Brand in einer Sportstätte, nicht über ein sportliches Ereignis. Wichtig ist hier vor allem der Umgang mit Rauch und Gefährdung der Anwohner.",
-      "id": "news_851303d1-7685-46b9-ba13-e3b8cea769c1",
-      "published": "2026-12-30T19:43:19.330000+01:00",
-      "question": "Was war Ende Dezember 2026 in Neudietendorf im Landkreis Gotha geschehen?",
-      "sourceTitle": "Sportlerheim in Neudietendorf ausgebrannt",
-      "topic": "Brand in einer Sportstätte",
-      "url": "https://www.mdr.de/nachrichten/thueringen/west-thueringen/gotha/feuer-brand-neudietendorf,sportlerheim-100.html"
+      "explanation": "Auslöser war die Leitung des Konzerts durch den russischen Dirigenten Tugan Sokhiev. Die Entscheidung zeigt, wie Kulturereignisse in politischen Konflikten zu Symbolen werden können.",
+      "id": "news_1dd69ed1-091c-4470-8e1c-3ee4c43b393d",
+      "published": "2026-12-31T17:49:39.716000+01:00",
+      "question": "Warum verzichteten Anfang Januar 2027 mehrere öffentlich-rechtliche Sender in der Ukraine und im Baltikum auf die Übertragung des Wiener Neujahrskonzerts?",
+      "sourceTitle": "Boykott des Neujahrskonzerts aus Solidarität mit Ukraine",
+      "topic": "Kultur und Solidarität",
+      "url": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html"
     },
     {
       "answers": [
-        "Das Haus soll ein neues Opernensemble für klassische Spielpläne gründen.",
-        "Ein eigener Masterstudiengang für Regie im Puppentheater soll eingerichtet werden.",
-        "Es soll eine Sammlung antiker Musikinstrumente dauerhaft übernehmen.",
-        "Der Standort soll vor allem ein Archiv für Stadtgeschichte beherbergen."
+        "Den Verkauf von Bier und Wein in Deutschland komplett zu verbieten.",
+        "Riskanten Alkoholkonsum durch Aufklärung und Prävention zu verringern.",
+        "Die Altersgrenze für alkoholische Getränke auf 18 Jahre zu senken.",
+        "Alkohol in Apotheken als medizinisches Produkt einzustufen."
       ],
       "correctIndex": 1,
-      "event": "Puppentheater Magdeburg baut Zentrum für Puppenspielkunst",
+      "event": "Alkoholprävention der Bundesregierung",
       "eventDate": "",
-      "explanation": "Die Meldung beschreibt, dass das Puppentheater nicht nur ausstellt und spielt, sondern auch akademische Ausbildung mit dem Zentrum verbinden will. Solche Projekte zeigen, wie Kulturbetriebe ihre Aufgaben um Forschung und Nachwuchsförderung erweitern.",
-      "id": "news_862e86dc-9fb5-4141-b0af-093e594949ed",
-      "published": "2026-12-30T03:00:00.718000+01:00",
-      "question": "Im Januar 2027 beginnt in Magdeburg der Umbau für ein neues Europäisches Zentrum für Puppenspielkunst. Was ist neben Museum, Bühne und Werkstatt ausdrücklich ebenfalls Teil des geplanten Konzepts?",
-      "sourceTitle": "Puppentheater baut einzigartiges Zentrum für Kunst und Forschung auf",
-      "topic": "Kulturpolitik und Ausbildung",
-      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/magdeburg/puppentheater-puppenspiel-ausstellung-master-buehne,quartier-p-kultur-news-100.html"
+      "explanation": "Die Bundesregierung setzt laut Bericht vor allem auf Aufklärungskampagnen, um riskantes Trinkverhalten zu senken. Das ist relevant, weil Alkoholfolgen nicht nur das Individuum, sondern auch das Gesundheitssystem belasten.",
+      "id": "news_18842370-c700-4bcd-b553-8d67fee54154",
+      "published": "2026-12-31T11:18:28.929000+01:00",
+      "question": "Welches Ziel verfolgt das Bundesgesundheitsministerium nach der Meldung von Ende Dezember 2026 beim Umgang mit Alkohol?",
+      "sourceTitle": "Mehr Steuern, weniger Alkohol?",
+      "topic": "Gesundheitsziel beim Alkoholkonsum",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html"
     },
     {
       "answers": [
-        "Das Jahr war deutlich kälter und nasser als das langjährige Mittel.",
-        "Das Jahr brachte ausschließlich Extremfrost ohne nennenswerte Niederschläge.",
-        "Das Jahr war warm, trocken und außergewöhnlich sonnig.",
-        "Das Jahr verlief meteorologisch nahezu exakt im Durchschnitt."
+        "Ein neuer Dieselengpass führte zu staatlichen Rationierungen.",
+        "Die Tankstellen wurden wegen eines Streiks der Belegschaften geschlossen.",
+        "Das Ende des Tankrabatts ließ die Spritpreise zum Jahreswechsel steigen.",
+        "Autofahrer sollten eine neue Pflichtabgabe beim Tanken vermeiden."
       ],
       "correctIndex": 2,
-      "event": "Wetterbilanz 2026 des DWD",
+      "event": "Ende des Tankrabatts",
       "eventDate": "",
-      "explanation": "Der DWD fasst 2026 als ein Jahr mit auffällig hoher Wärme und viel Sonne zusammen. Solche Jahresbilanzen helfen, einzelne Wetterereignisse in den langfristigen Klimatrend einzuordnen.",
-      "id": "news_a1dff5ea-eaa5-4c0c-95a7-315416550617",
-      "published": "2026-12-30T14:49:22.355000+01:00",
-      "question": "Welche Gesamtbeschreibung gab der Deutsche Wetterdienst für das Jahr 2026 in seiner vorläufigen Bilanz aus dem Dezember 2026?",
-      "sourceTitle": "Hitzerekorde, Niedrigwasser und Schneechaos",
-      "topic": "Klima und Wetter",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/wetterbilanz-2026-100.html"
+      "explanation": "Mit Auslaufen des Tankrabatts erwarteten viele höhere Preise, deshalb wurde noch vor Mitternacht getankt. Solche Preisregeln beeinflussen das Verhalten von Verbraucherinnen und Verbrauchern unmittelbar.",
+      "id": "news_4335a12f-2eba-47f3-bc3e-ad40fdddfe86",
+      "published": "2026-12-31T15:25:33.908000+01:00",
+      "question": "Was war laut Meldung vom 31. Dezember 2026 der Grund für den Ansturm auf viele Tankstellen?",
+      "sourceTitle": "Jetzt noch schnell zur Tanke?",
+      "topic": "Spritpreise zum Jahreswechsel",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html"
     },
     {
       "answers": [
-        "Mit einem sofortigen Exportstopp für deutsches Schweinefleisch.",
-        "Mit einer Pflicht zur Stallvergrößerung für alle Betriebe.",
-        "Mit einer Abgabe auf jedes verkaufte Mastschwein.",
-        "Mit verbilligten Darlehen für Schweine haltende Betriebe."
+        "Die britischen Kanalinseln im Ärmelkanal.",
+        "Die Azoren im Atlantik.",
+        "Die Kanarischen Inseln vor der afrikanischen Küste.",
+        "Das Atoll Kiritimati in Kiribati."
       ],
       "correctIndex": 3,
-      "event": "Agrarpolitik vor Herausforderungen 2027",
+      "event": "Neujahr in der Südsee",
       "eventDate": "",
-      "explanation": "Die Meldung zeigt, dass der Preisdruck in der Schweinehaltung politisch beantwortet werden soll. Kredithilfen sollen Betrieben mehr Liquidität geben, wenn Marktpreise und Kosten ungünstig auseinanderlaufen.",
-      "id": "news_a22bf652-5d7f-43f1-8cc8-e4d46c803268",
-      "published": "2026-12-30T17:24:47.580000+01:00",
-      "question": "Womit will die Agrarpolitik laut der Dezember-Meldung für 2027 unter anderem reagieren, damit Schweinehaltungsbetriebe entlastet werden?",
-      "sourceTitle": "Daran muss die Agrarpolitik 2027 arbeiten",
-      "topic": "Landwirtschaft und Strukturwandel",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/agrarpolitik-herausforderungen-2027-100.html"
+      "explanation": "Kiritimati liegt in einer der frühesten Zeitzonen der Welt und begrüßte 2027 zuerst. Das ist ein gutes Beispiel dafür, wie Zeitzonen den Jahreswechsel weltweit versetzen.",
+      "id": "news_1ecb8875-f2d2-42bc-86db-078c1e7c7ee2",
+      "published": "2026-12-31T18:03:11.371000+01:00",
+      "question": "Welche Insel markierte am 1. Januar 2027 den ersten bekannten Neujahrsbeginn im Jahr 2027?",
+      "sourceTitle": "Willkommen in 2027 - erste Länder feiern Neujahr",
+      "topic": "Erstes neues Jahr 2027",
+      "url": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html"
     },
     {
       "answers": [
-        "Er führt auch die Kommunistische Partei Kubas.",
-        "Er ist Präsident eines Mehrparteiensystems ohne Parteibindung.",
-        "Er leitet ausschließlich die kubanische Zentralbank.",
-        "Er ist seitdem Gouverneur von Havanna ohne nationale Funktion."
+        "Chinesische Hersteller gewannen in Europa und China deutlich Marktanteile.",
+        "Die Nachfrage nach Elektroautos war in ganz Europa vollständig eingebrochen.",
+        "Alle deutschen Hersteller hatten ihre Produktion ins Ausland verlagert.",
+        "Die EU hatte die Autoindustrie von allen Umweltauflagen befreit."
       ],
       "correctIndex": 0,
-      "event": "US-Angriff auf Kuba und Machtfrage in Havanna",
+      "event": "Krise der deutschen Autobauer",
       "eventDate": "",
-      "explanation": "Die Einordnung macht deutlich, dass in Kuba Partei und Staat eng verflochten sind. Wer die Parteiführung innehat, besitzt damit auch einen zentralen Hebel über die politische Macht.",
-      "id": "news_b4f2369f-a53d-48f5-8772-d291c69dc8aa",
-      "published": "2026-12-30T16:58:29.156000+01:00",
-      "question": "Nach dem US-Militärschlag gegen Kuba ordnet eine Analyse im Dezember 2026 die politische Macht auf der Insel ein. Welche Rolle spielt Miguel Díaz-Canel laut der Meldung seit 2021?",
-      "sourceTitle": "Wer hat welche Macht in Kuba?",
-      "topic": "Lateinamerika und Staatsführung",
-      "url": "https://www.tagesschau.de/ausland/kuba-fuehrung-uebersicht-100.html"
+      "explanation": "Die Meldung beschreibt eine Kombination aus hohen Kosten, sinkenden Umsätzen und stärkerer Konkurrenz aus China. Für die Industrie ist das wichtig, weil Marktanteile und Innovationskraft über Arbeitsplätze und Standortentscheidungen entscheiden.",
+      "id": "news_0bc6a10d-4e92-4170-b78e-067b8b6ea67c",
+      "published": "2026-12-31T16:47:30.686000+01:00",
+      "question": "Welche Entwicklung verschärfte laut Meldung Ende 2026 die Lage der deutschen Autobauer besonders?",
+      "sourceTitle": "Deutsche Autobauer verlieren 2026 weiter an Boden",
+      "topic": "Industriewandel und Konkurrenz",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html"
     },
     {
       "answers": [
-        "Steuerhinterziehung im internationalen Handel.",
-        "Agententätigkeit zu Sabotagezwecken.",
-        "Fälschung von Wahlunterlagen.",
-        "Verstoß gegen das Urheberrecht."
+        "Es bittet sofort um einen dauerhaften US-Schutzvertrag.",
+        "Es lehnt Gespräche unter Druck, Nötigung oder Einschüchterung ab.",
+        "Es akzeptiert alle amerikanischen Wirtschaftsauflagen ohne Vorbedingungen.",
+        "Es beendet alle Kontakte zu seinen lateinamerikanischen Partnern."
       ],
       "correctIndex": 1,
-      "event": "Ermittlungen zu geplantem Brandanschlag",
+      "event": "Nachwirkungen des US-Angriffs auf Kuba",
       "eventDate": "",
-      "explanation": "Die Ermittler behandeln den Fall nicht nur als gewöhnliche Sabotage, sondern auch als möglichen Spionagefall. Das ist relevant, weil damit der Verdacht auf staatlich gesteuerte Einflussnahme verbunden wäre.",
-      "id": "news_be19f0ac-cb52-43d3-bb63-cd80075186cd",
-      "published": "2026-12-30T15:04:02.940000+01:00",
-      "question": "Im Dezember 2026 übernahm die Bundesanwaltschaft Ermittlungen zu einem mutmaßlich geplanten Brandanschlag in Baden-Württemberg. Was wirft sie den beiden Verdächtigen neben der Vorbereitung einer terroristischen Straftat zusätzlich vor?",
-      "sourceTitle": "Brandanschlag im Auftrag Russlands geplant? ",
-      "topic": "Innere Sicherheit und Spionageverdacht",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html"
+      "explanation": "Die kubanische Führung weist laut Meldung Gespräche unter Zwang zurück. Das zeigt, dass selbst nach einem Angriff politische Verhandlungen an Bedingungen und Machtfragen gebunden bleiben.",
+      "id": "news_253098ab-bf89-4938-8853-4fcd35a9390a",
+      "published": "2026-12-31T05:10:29.997000+01:00",
+      "question": "Welche Linie verfolgt Kuba laut Analyse nach dem US-Angriff Ende 2026 gegenüber Washington?",
+      "sourceTitle": "Das Verhandlungskalkül mit dem Kapital",
+      "topic": "Diplomatie unter Druck",
+      "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html"
     },
     {
       "answers": [
-        "Die Ukraine erklärte einseitig eine dauerhafte Waffenruhe mit Russland.",
-        "In Kiew wurde ein internationaler Friedensvertrag unterzeichnet.",
-        "Russland griff die Ukraine erneut massiv mit Raketen und Drohnen an.",
-        "Beide Seiten zogen ihre Truppen vollständig von der Front ab."
+        "Zu einem sofortigen Ende aller innenpolitischen Debatten.",
+        "Zu einem Kurswechsel hin zu reiner Opposition ohne Kompromisse.",
+        "Zu Zuversicht und Zusammenhalt trotz Reformdruck.",
+        "Zu einem Verzicht auf weitere Sozial- und Wirtschaftspolitik."
       ],
       "correctIndex": 2,
-      "event": "Angriffswelle vor geplanter Feuerpause in der Ukraine",
+      "event": "Neujahrsansprache von Friedrich Merz",
       "eventDate": "",
-      "explanation": "Die Nachricht zeigt, dass selbst angekündigte Feuerpausen den Krieg nicht automatisch stoppen. Gerade deshalb sind Waffenruhen politisch bedeutsam: Sie müssen abgesichert und eingehalten werden, sonst bleibt es bei einer kurzen Unterbrechung.",
-      "id": "news_c848b67b-27f9-41d9-97c1-b8f6e750c9e0",
-      "published": "2026-12-30T16:37:06.527000+01:00",
-      "question": "Was geschah laut der Dezember-Meldung kurz vor der geplanten Silvester-Waffenruhe in der Ukraine?",
-      "sourceTitle": "Russische Angriffswelle vor der Feuerpause",
-      "topic": "Russland-Ukraine-Krieg",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+      "explanation": "Merz wollte den Jahreswechsel nutzen, um Vertrauen in die Handlungsfähigkeit der Regierung zu stärken. Die Ansprache ordnet sich in eine Zeit ein, in der die Koalition wegen schwacher Umfragewerte und Reformvorhaben unter Druck steht.",
+      "id": "news_761836b1-abaf-40b3-9d8d-bdcab4751599",
+      "published": "2026-12-31T18:07:55.796000+01:00",
+      "question": "Wozu rief Bundeskanzler Friedrich Merz in seiner Neujahrsansprache Ende Dezember 2026 auf, als er über die Lage zum Jahreswechsel sprach?",
+      "sourceTitle": "\"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+      "topic": "Politik und Regierungsstil",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
+    },
+    {
+      "answers": [
+        "Dass Kohle und Öl in Deutschland wieder die wichtigste Stromquelle werden.",
+        "Dass alle Megatrends sich ausschließlich im Onlinehandel abspielen.",
+        "Dass die Energiewende in Europa grundsätzlich beendet ist.",
+        "Dass der Ausbau erneuerbarer Energien den Strommix in Europa prägt."
+      ],
+      "correctIndex": 3,
+      "event": "Trendbericht zu positiven Entwicklungen 2026",
+      "eventDate": "",
+      "explanation": "Der Beitrag macht deutlich, dass einzelne Entwicklungen kippen können und dann langfristig Wirkung entfalten. Hier wird die Energiewende als Beispiel genannt, bei der erneuerbare Energien eine neue Dominanz im Strommix gewonnen haben.",
+      "id": "news_8af70dc5-ff4c-4f2a-9ea3-281c6bdefd2b",
+      "published": "2026-12-31T16:29:34.638000+01:00",
+      "question": "Welchen Wendepunkt sieht Trendforscher Eike Wenzel für das Jahr 2026 in seinem Rückblick Ende Dezember 2026 als bereits erreicht an?",
+      "sourceTitle": "Diese positiven Trends brachte 2026",
+      "topic": "Megatrends und Energiewende",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html"
     }
   ],
-  "validFrom": "2026-12-31T00:00:00+01:00",
-  "validUntil": "2027-01-01T00:00:00+01:00"
+  "validFrom": "2027-01-01T00:00:00+01:00",
+  "validUntil": "2027-01-02T00:00:00+01:00"
 }

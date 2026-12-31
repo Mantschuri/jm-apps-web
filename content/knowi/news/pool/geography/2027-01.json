@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "answers": [
+        "Die Azoren",
+        "Kiritimati",
+        "Die Kanaren",
+        "Neuseeland"
+      ],
+      "aspect": "first_new_year",
+      "canonicalId": "knowi_news_f9ecce97_f8c0_57b0_8a8d_1a42543afd56",
+      "category": "geography",
+      "correctIndex": 1,
+      "difficulty": "easy",
+      "editionDate": "2027-01-01",
+      "event": "Neujahr in der Südsee",
+      "eventDate": "",
+      "explanation": "Im Bericht wird das Atoll Kiritimati als erster Ort genannt, an dem 2027 begann.",
+      "family": "oceans_and_seas",
+      "id": "news_f9ecce97-f8c0-57b0-8a8d-1a42543afd56",
+      "newsOrigin": "news_1ecb8875-f2d2-42bc-86db-078c1e7c7ee2",
+      "published": "2026-12-31T18:03:11.371000+01:00",
+      "question": "Welche Insel begrüßte 2027 als erste das neue Jahr?",
+      "sourceTitle": "Willkommen in 2027 - erste Länder feiern Neujahr",
+      "subject": "kiritimati",
+      "subtopic": "oceans_islands",
+      "topic": "Erstes neues Jahr 2027",
+      "url": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html"
+    }
+  ]
+}

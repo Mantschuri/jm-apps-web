@@ -1,0 +1,180 @@
+{
+  "available": 10,
+  "editions": 1,
+  "items": [
+    {
+      "answers": [
+        "Die vollständige Aufhebung aller Sanktionen gegen beide Staaten.",
+        "Ein dauerhafter Friedensvertrag unter Vermittlung der EU.",
+        "Ein Austausch von insgesamt 3.404 Gefangenen.",
+        "Die Rückgabe aller seit Kriegsbeginn vermissten Zivilpersonen."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2027-01-01",
+      "event": "Gefangenenaustausch Ukraine-Russland",
+      "eventDate": "",
+      "explanation": "Der Austausch umfasste nach Angaben der Meldung insgesamt 3.404 Gefangene und war in mehrere Phasen gegliedert. Solche Austausche zeigen, dass selbst im Krieg begrenzte Verhandlungen möglich bleiben.",
+      "id": "news_2aa8cc85-c6a3-455f-8ff1-e67870d340fe",
+      "published": "2026-12-31T12:11:31.253000+01:00",
+      "question": "Was wurde Ende Dezember 2026 beim bislang größten Gefangenenaustausch zwischen Russland und der Ukraine abgeschlossen?",
+      "sourceTitle": "Bislang größter Gefangenenaustausch abgeschlossen",
+      "topic": "Größter Austausch im Krieg",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
+    },
+    {
+      "answers": [
+        "Die britischen Kanalinseln im Ärmelkanal.",
+        "Die Azoren im Atlantik.",
+        "Die Kanarischen Inseln vor der afrikanischen Küste.",
+        "Das Atoll Kiritimati in Kiribati."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2027-01-01",
+      "event": "Neujahr in der Südsee",
+      "eventDate": "",
+      "explanation": "Kiritimati liegt in einer der frühesten Zeitzonen der Welt und begrüßte 2027 zuerst. Das ist ein gutes Beispiel dafür, wie Zeitzonen den Jahreswechsel weltweit versetzen.",
+      "id": "news_1ecb8875-f2d2-42bc-86db-078c1e7c7ee2",
+      "published": "2026-12-31T18:03:11.371000+01:00",
+      "question": "Welche Insel markierte am 1. Januar 2027 den ersten bekannten Neujahrsbeginn im Jahr 2027?",
+      "sourceTitle": "Willkommen in 2027 - erste Länder feiern Neujahr",
+      "topic": "Erstes neues Jahr 2027",
+      "url": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html"
+    },
+    {
+      "answers": [
+        "Zu einem sofortigen Ende aller innenpolitischen Debatten.",
+        "Zu einem Kurswechsel hin zu reiner Opposition ohne Kompromisse.",
+        "Zu Zuversicht und Zusammenhalt trotz Reformdruck.",
+        "Zu einem Verzicht auf weitere Sozial- und Wirtschaftspolitik."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2027-01-01",
+      "event": "Neujahrsansprache von Friedrich Merz",
+      "eventDate": "",
+      "explanation": "Merz wollte den Jahreswechsel nutzen, um Vertrauen in die Handlungsfähigkeit der Regierung zu stärken. Die Ansprache ordnet sich in eine Zeit ein, in der die Koalition wegen schwacher Umfragewerte und Reformvorhaben unter Druck steht.",
+      "id": "news_761836b1-abaf-40b3-9d8d-bdcab4751599",
+      "published": "2026-12-31T18:07:55.796000+01:00",
+      "question": "Wozu rief Bundeskanzler Friedrich Merz in seiner Neujahrsansprache Ende Dezember 2026 auf, als er über die Lage zum Jahreswechsel sprach?",
+      "sourceTitle": "\"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+      "topic": "Politik und Regierungsstil",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
+    },
+    {
+      "answers": [
+        "Dass Kohle und Öl in Deutschland wieder die wichtigste Stromquelle werden.",
+        "Dass alle Megatrends sich ausschließlich im Onlinehandel abspielen.",
+        "Dass die Energiewende in Europa grundsätzlich beendet ist.",
+        "Dass der Ausbau erneuerbarer Energien den Strommix in Europa prägt."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2027-01-01",
+      "event": "Trendbericht zu positiven Entwicklungen 2026",
+      "eventDate": "",
+      "explanation": "Der Beitrag macht deutlich, dass einzelne Entwicklungen kippen können und dann langfristig Wirkung entfalten. Hier wird die Energiewende als Beispiel genannt, bei der erneuerbare Energien eine neue Dominanz im Strommix gewonnen haben.",
+      "id": "news_8af70dc5-ff4c-4f2a-9ea3-281c6bdefd2b",
+      "published": "2026-12-31T16:29:34.638000+01:00",
+      "question": "Welchen Wendepunkt sieht Trendforscher Eike Wenzel für das Jahr 2026 in seinem Rückblick Ende Dezember 2026 als bereits erreicht an?",
+      "sourceTitle": "Diese positiven Trends brachte 2026",
+      "topic": "Megatrends und Energiewende",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html"
+    },
+    {
+      "answers": [
+        "Weil sie wegen des russischen Dirigenten aus Solidarität mit der Ukraine boykottierten.",
+        "Weil das Konzert wegen technischer Probleme kurzfristig abgesagt wurde.",
+        "Weil der Wiener Musikverein die Übertragung nur gegen Gebühren freigab.",
+        "Weil das Orchester ausschließlich ein anderes Programm mit ukrainischer Musik spielte."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2027-01-01",
+      "event": "Boykott des Neujahrskonzerts",
+      "eventDate": "",
+      "explanation": "Auslöser war die Leitung des Konzerts durch den russischen Dirigenten Tugan Sokhiev. Die Entscheidung zeigt, wie Kulturereignisse in politischen Konflikten zu Symbolen werden können.",
+      "id": "news_1dd69ed1-091c-4470-8e1c-3ee4c43b393d",
+      "published": "2026-12-31T17:49:39.716000+01:00",
+      "question": "Warum verzichteten Anfang Januar 2027 mehrere öffentlich-rechtliche Sender in der Ukraine und im Baltikum auf die Übertragung des Wiener Neujahrskonzerts?",
+      "sourceTitle": "Boykott des Neujahrskonzerts aus Solidarität mit Ukraine",
+      "topic": "Kultur und Solidarität",
+      "url": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html"
+    },
+    {
+      "answers": [
+        "Ein neuer Dieselengpass führte zu staatlichen Rationierungen.",
+        "Die Tankstellen wurden wegen eines Streiks der Belegschaften geschlossen.",
+        "Das Ende des Tankrabatts ließ die Spritpreise zum Jahreswechsel steigen.",
+        "Autofahrer sollten eine neue Pflichtabgabe beim Tanken vermeiden."
+      ],
+      "correctIndex": 2,
+      "editionDate": "2027-01-01",
+      "event": "Ende des Tankrabatts",
+      "eventDate": "",
+      "explanation": "Mit Auslaufen des Tankrabatts erwarteten viele höhere Preise, deshalb wurde noch vor Mitternacht getankt. Solche Preisregeln beeinflussen das Verhalten von Verbraucherinnen und Verbrauchern unmittelbar.",
+      "id": "news_4335a12f-2eba-47f3-bc3e-ad40fdddfe86",
+      "published": "2026-12-31T15:25:33.908000+01:00",
+      "question": "Was war laut Meldung vom 31. Dezember 2026 der Grund für den Ansturm auf viele Tankstellen?",
+      "sourceTitle": "Jetzt noch schnell zur Tanke?",
+      "topic": "Spritpreise zum Jahreswechsel",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html"
+    },
+    {
+      "answers": [
+        "Chinesische Hersteller gewannen in Europa und China deutlich Marktanteile.",
+        "Die Nachfrage nach Elektroautos war in ganz Europa vollständig eingebrochen.",
+        "Alle deutschen Hersteller hatten ihre Produktion ins Ausland verlagert.",
+        "Die EU hatte die Autoindustrie von allen Umweltauflagen befreit."
+      ],
+      "correctIndex": 0,
+      "editionDate": "2027-01-01",
+      "event": "Krise der deutschen Autobauer",
+      "eventDate": "",
+      "explanation": "Die Meldung beschreibt eine Kombination aus hohen Kosten, sinkenden Umsätzen und stärkerer Konkurrenz aus China. Für die Industrie ist das wichtig, weil Marktanteile und Innovationskraft über Arbeitsplätze und Standortentscheidungen entscheiden.",
+      "id": "news_0bc6a10d-4e92-4170-b78e-067b8b6ea67c",
+      "published": "2026-12-31T16:47:30.686000+01:00",
+      "question": "Welche Entwicklung verschärfte laut Meldung Ende 2026 die Lage der deutschen Autobauer besonders?",
+      "sourceTitle": "Deutsche Autobauer verlieren 2026 weiter an Boden",
+      "topic": "Industriewandel und Konkurrenz",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html"
+    },
+    {
+      "answers": [
+        "Den Verkauf von Bier und Wein in Deutschland komplett zu verbieten.",
+        "Riskanten Alkoholkonsum durch Aufklärung und Prävention zu verringern.",
+        "Die Altersgrenze für alkoholische Getränke auf 18 Jahre zu senken.",
+        "Alkohol in Apotheken als medizinisches Produkt einzustufen."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2027-01-01",
+      "event": "Alkoholprävention der Bundesregierung",
+      "eventDate": "",
+      "explanation": "Die Bundesregierung setzt laut Bericht vor allem auf Aufklärungskampagnen, um riskantes Trinkverhalten zu senken. Das ist relevant, weil Alkoholfolgen nicht nur das Individuum, sondern auch das Gesundheitssystem belasten.",
+      "id": "news_18842370-c700-4bcd-b553-8d67fee54154",
+      "published": "2026-12-31T11:18:28.929000+01:00",
+      "question": "Welches Ziel verfolgt das Bundesgesundheitsministerium nach der Meldung von Ende Dezember 2026 beim Umgang mit Alkohol?",
+      "sourceTitle": "Mehr Steuern, weniger Alkohol?",
+      "topic": "Gesundheitsziel beim Alkoholkonsum",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html"
+    },
+    {
+      "answers": [
+        "Ein vollständiger Rückzug aller Truppen aus den Frontregionen.",
+        "Ein sofortiger Beginn von Friedensgesprächen in Kiew.",
+        "Ein umfassendes Flugverbot über dem gesamten Kriegsgebiet.",
+        "Eine weitere Waffenruhe, die bis zum Neujahr andauerte."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2027-01-01",
+      "event": "Waffenruhe im Ukraine-Krieg",
+      "eventDate": "",
+      "explanation": "Laut Meldung trat parallel eine weitere, aber nur vorläufige Waffenruhe in Kraft. Das zeigt, dass solche Feuerpausen oft eng befristet sind und den Krieg nicht automatisch beenden.",
+      "id": "news_3ef784d1-656e-46cf-b7c4-f520676261c4",
+      "published": "2026-12-31T17:26:13.764000+01:00",
+      "question": "Was galt zum Jahreswechsel 2026/27 zusätzlich zum Gefangenenaustausch im Ukraine-Krieg?",
+      "sourceTitle": "Zwischen Freude und gebrochener Waffenruhe",
+      "topic": "Bedingte Ruhe zum Jahreswechsel",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html"
+    }
+  ],
+  "period": "year",
+  "start": "2027-01-01",
+  "through": "2027-01-01"
+}
