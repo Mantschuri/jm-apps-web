@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "answers": [
+        "Vor Machtkult und der Illusion, Technik könne Frieden ersetzen",
+        "Vor einem Verbot religiöser Feiertage",
+        "Vor der Abschaffung aller Messen",
+        "Vor der Rückkehr zum Latein in allen Gottesdiensten"
+      ],
+      "aspect": "peace_and_technology_warning",
+      "canonicalId": "knowi_news_130e0368_b3a8_57e5_8b66_e1bf7a038b3a",
+      "category": "culture",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2027-01-02",
+      "event": "Neujahrsansprache Papst Leo XIV.",
+      "eventDate": "",
+      "explanation": "Er sagte, weder Machtstreben noch technologische Beschleunigung könnten die Sehnsucht nach Frieden und Freiheit stillen. Damit kritisierte er den Kult der Macht und die Vorstellung, Technik könne das lösen.",
+      "family": "religious_traditions",
+      "id": "news_130e0368-b3a8-57e5-8b66-e1bf7a038b3a",
+      "newsOrigin": "news_5f265494-fbde-4278-ba95-5712a663d2df",
+      "published": "2027-01-01T13:14:58.992000+01:00",
+      "question": "Wovor warnte Papst Leo XIV. in seiner Neujahrsansprache 2027?",
+      "sourceTitle": "Papst ruft zu Frieden auf und warnt vor \"Kult der Macht\"",
+      "subject": "religion_pope",
+      "subtopic": "religion_mythology",
+      "topic": "Kirche und Frieden",
+      "url": "https://www.tagesschau.de/ausland/europa/katholische-kirche-papst-neujahr-100.html"
+    },
+    {
+      "answers": [
+        "Ein umfassendes Verbot privater Böllerei",
+        "Ein Verbot aller öffentlichen Neujahrsfeiern",
+        "Ein sofortiger Stopp nur in Bayern",
+        "Ein Ende aller Silvesterkonzerte im Fernsehen"
+      ],
+      "aspect": "boellerverbot_debate",
+      "canonicalId": "knowi_news_158ba42f_bd91_54fe_8c3b_b89bfc78c220",
+      "category": "culture",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "editionDate": "2027-01-02",
+      "event": "Debatte über Böllerverbot",
+      "eventDate": "",
+      "explanation": "Mehrere Akteure forderten nach der Bilanz der Silvesternacht erneut ein umfassendes Verbot privater Böllerei. Die Meldung nennt ausdrücklich die erneute Debatte darüber.",
+      "family": "cultural_customs",
+      "id": "news_158ba42f-bd91-54fe-8c3b-b89bfc78c220",
+      "newsOrigin": "news_29db61ed-64b0-42d5-b2a9-8abe47625976",
+      "published": "2027-01-01T18:38:20.640000+01:00",
+      "question": "Welche Forderung wurde nach der Silvesternacht 2026/27 in Deutschland erneut laut?",
+      "sourceTitle": "Debatte über Böllerverbot auch zu Neujahr",
+      "subject": "new_years_fireworks",
+      "subtopic": "everyday_culture",
+      "topic": "Silvester und öffentliche Sicherheit",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html"
+    }
+  ]
+}

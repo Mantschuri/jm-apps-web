@@ -2,6 +2,16 @@
   "editions": [
     {
       "approvedPool": {
+        "news_29db61ed-64b0-42d5-b2a9-8abe47625976": "knowi_news_158ba42f_bd91_54fe_8c3b_b89bfc78c220",
+        "news_5f265494-fbde-4278-ba95-5712a663d2df": "knowi_news_130e0368_b3a8_57e5_8b66_e1bf7a038b3a"
+      },
+      "count": 10,
+      "date": "2027-01-02",
+      "validFrom": "2027-01-02T00:00:00+01:00",
+      "validUntil": "2027-01-03T00:00:00+01:00"
+    },
+    {
+      "approvedPool": {
         "news_1ecb8875-f2d2-42bc-86db-078c1e7c7ee2": "knowi_news_f9ecce97_f8c0_57b0_8a8d_1a42543afd56"
       },
       "count": 10,
@@ -297,6 +307,11 @@
       "month": "2026-12"
     },
     {
+      "category": "culture",
+      "count": 2,
+      "month": "2027-01"
+    },
+    {
       "category": "geography",
       "count": 4,
       "month": "2026-12"
@@ -334,9 +349,9 @@
       "through": "2026-12-31"
     },
     "recaps/month/2027-01-01": {
-      "count": 9,
-      "editions": 1,
-      "through": "2027-01-01"
+      "count": 10,
+      "editions": 2,
+      "through": "2027-01-02"
     },
     "recaps/week/2026-11-30": {
       "count": 10,
@@ -360,8 +375,8 @@
     },
     "recaps/week/2026-12-28": {
       "count": 10,
-      "editions": 5,
-      "through": "2027-01-01"
+      "editions": 6,
+      "through": "2027-01-02"
     },
     "recaps/year/2026-01-01": {
       "count": 10,
@@ -369,9 +384,9 @@
       "through": "2026-12-31"
     },
     "recaps/year/2027-01-01": {
-      "count": 9,
-      "editions": 1,
-      "through": "2027-01-01"
+      "count": 10,
+      "editions": 2,
+      "through": "2027-01-02"
     }
   },
   "schemaVersion": 1,

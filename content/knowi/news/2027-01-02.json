@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-02",
+  "items": [
+    {
+      "answers": [
+        "13,90 Euro pro Stunde.",
+        "12,82 Euro pro Stunde.",
+        "15,20 Euro pro Stunde.",
+        "14,60 Euro pro Stunde."
+      ],
+      "correctIndex": 3,
+      "event": "Mindestlohn 2027",
+      "eventDate": "",
+      "explanation": "Zum Jahresbeginn wurde die Lohnuntergrenze in Deutschland angehoben. Das ist relevant, weil davon Millionen Beschäftigte in typischen Niedriglohnbranchen profitieren und sich zugleich Minijob-Grenzen anpassen müssen.",
+      "id": "news_0f2f055e-7fd3-4aa9-aa61-961bb9f07cb6",
+      "published": "2027-01-01T15:54:06.750000+01:00",
+      "question": "Welcher gesetzliche Mindestlohn gilt in Deutschland seit dem 1. Januar 2027 pro Stunde?",
+      "sourceTitle": "Mindestlohn auf 14,60 Euro gestiegen",
+      "topic": "Arbeitsmarkt und Lohnuntergrenze",
+      "url": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html"
+    },
+    {
+      "answers": [
+        "Tabakprodukte dürfen an bestimmte jüngere Jahrgänge nicht mehr legal verkauft werden.",
+        "Rauchen wird für alle Erwachsenen vollständig verboten.",
+        "Nur Zigaretten sind verboten, andere Tabakprodukte bleiben frei verkäuflich.",
+        "Der Tabakverkauf wird für alle Menschen unter 25 Jahren untersagt."
+      ],
+      "correctIndex": 0,
+      "event": "Tabakverkauf-Verbot Großbritannien",
+      "eventDate": "2027-01-01",
+      "explanation": "Das Gesetz soll schrittweise zu einer rauchfreien Gesellschaft beitragen, indem es den legalen Kauf für nach dem 1. Januar 2009 Geborene ausschließt. Entscheidend ist: Verboten ist nicht das Rauchen selbst, sondern der Verkauf an diese Generation.",
+      "id": "news_2a31fcd7-2f0a-4d9e-a9f7-8dce101d9e0f",
+      "published": "2027-01-01T17:09:13.402000+01:00",
+      "question": "Welche Regel ist in Großbritannien zum 1. Januar 2027 in Kraft getreten?",
+      "sourceTitle": "Tabak-Verkaufsverbot in Großbritannien für jüngere Jahrgänge",
+      "topic": "Gesundheitspolitik",
+      "url": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html"
+    },
+    {
+      "answers": [
+        "Russisches LNG wird nur noch über Seehäfen in Nordeuropa importiert.",
+        "Russisches LNG darf nicht mehr in die Europäische Union eingeführt werden.",
+        "Russisches LNG bleibt erlaubt, wird aber höher besteuert.",
+        "Russisches LNG ist nur für private Haushalte weiter zulässig."
+      ],
+      "correctIndex": 1,
+      "event": "EU-LNG-Importstopp",
+      "eventDate": "",
+      "explanation": "Mit dem Importverbot will die EU ihre Abhängigkeit von russischer Energie senken und Moskaus Einnahmen aus dem Krieg gegen die Ukraine verringern. LNG ist verflüssigtes Erdgas, das per Schiff transportiert wird.",
+      "id": "news_4a5cbbd9-14fb-4bc9-bbb9-7ba38915de79",
+      "published": "2027-01-01T09:26:28.415000+01:00",
+      "question": "Was gilt seit dem Jahreswechsel 2027 für russisches Flüssigerdgas in der EU?",
+      "sourceTitle": "Russisches Flüssigerdgas kommt nicht mehr in EU",
+      "topic": "Energiepolitik der EU",
+      "url": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html"
+    },
+    {
+      "answers": [
+        "Vor einem Verbot von religiösen Feiertagen in Europa.",
+        "Vor einer weltweiten Abschaffung kirchlicher Messen.",
+        "Vor dem Kult der Macht und vor technologischem Fortschritt als Ersatz für Frieden.",
+        "Vor einer schnellen Rückkehr zum Latein in allen Gottesdiensten."
+      ],
+      "correctIndex": 2,
+      "event": "Neujahrsansprache Papst Leo XIV.",
+      "eventDate": "",
+      "explanation": "Der Papst verband den Friedensappell mit einer Kritik an Machtstreben und daran, Technik als Lösung für alles zu sehen. Damit ordnet er den technologischen Wandel in eine ethische Perspektive ein, statt ihn nur als Fortschritt zu feiern.",
+      "id": "news_5f265494-fbde-4278-ba95-5712a663d2df",
+      "published": "2027-01-01T13:14:58.992000+01:00",
+      "question": "Wovor warnte Papst Leo XIV. in seiner Neujahrsansprache am 1. Januar 2027?",
+      "sourceTitle": "Papst ruft zu Frieden auf und warnt vor \"Kult der Macht\"",
+      "topic": "Kirche und Frieden",
+      "url": "https://www.tagesschau.de/ausland/europa/katholische-kirche-papst-neujahr-100.html"
+    },
+    {
+      "answers": [
+        "Ein Verbot aller öffentlichen Neujahrsfeiern.",
+        "Ein sofortiger Stopp des Feuerwerks nur in Bayern.",
+        "Ein Ende aller Silvesterkonzerte im Fernsehen.",
+        "Ein umfassendes Verbot privater Böllerei."
+      ],
+      "correctIndex": 3,
+      "event": "Debatte über Böllerverbot",
+      "eventDate": "",
+      "explanation": "Nach Verletzten, Angriffen auf Einsatzkräfte und Umweltbelastungen verstärkte sich die Debatte über private Pyrotechnik. Der Lernmoment ist, dass die Diskussion nicht nur Sicherheit, sondern auch Lärm-, Tier- und Luftbelastung betrifft.",
+      "id": "news_29db61ed-64b0-42d5-b2a9-8abe47625976",
+      "published": "2027-01-01T18:38:20.640000+01:00",
+      "question": "Welche politische Forderung wurde nach der Silvesternacht 2026/27 in Deutschland erneut laut?",
+      "sourceTitle": "Debatte über Böllerverbot auch zu Neujahr",
+      "topic": "Silvester und öffentliche Sicherheit",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html"
+    },
+    {
+      "answers": [
+        "Bei israelischen Luftangriffen kamen erneut Menschen ums Leben.",
+        "Die Waffenruhe wurde offiziell in eine Friedensmission umgewandelt.",
+        "Der Gazastreifen wurde vollständig evakuiert.",
+        "Israel und Hamas unterzeichneten an diesem Tag ein neues Abkommen."
+      ],
+      "correctIndex": 0,
+      "event": "Tote im Gazastreifen durch israelische Angriffe",
+      "eventDate": "",
+      "explanation": "Die Nachricht zeigt, dass eine Waffenruhe nicht automatisch alle Kampfhandlungen beendet. Solche Vorfälle verdeutlichen, wie fragil Vereinbarungen bleiben können, wenn die Konfliktparteien sich gegenseitig weiter bekämpfen.",
+      "id": "news_61fa3e05-3870-4b8f-b2f9-2f5bea272452",
+      "published": "2027-01-01T16:46:07.342000+01:00",
+      "question": "Was geschah laut Meldung am 1. Januar 2027 trotz bestehender Waffenruhe im Gazastreifen?",
+      "sourceTitle": "Tote im Gazastreifen durch israelische Angriffe",
+      "topic": "Nahostkonflikt",
+      "url": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html"
+    },
+    {
+      "answers": [
+        "An die Opfer eines Lawinenabgangs am Bergmassiv.",
+        "An die Opfer der Brandkatastrophe in der Bar „Le Constellation“.",
+        "An die Verstorbenen eines Zugunglücks im Wallis.",
+        "An die Opfer eines Hotelschadens durch ein Erdbeben."
+      ],
+      "correctIndex": 1,
+      "event": "Gedenken in Crans-Montana",
+      "eventDate": "",
+      "explanation": "Die Trauerfeier markierte den ersten Jahrestag der Brandkatastrophe, bei der viele junge Menschen ums Leben kamen. Solche Gedenkmomente halten die Erinnerung wach und geben Angehörigen einen gemeinsamen Ort des Erinnerns.",
+      "id": "news_185dd4d6-40b8-41d9-b772-3ee023a4de5f",
+      "published": "2027-01-01T09:01:21.294000+01:00",
+      "question": "Woran erinnerten Hinterbliebene und Überlebende in Crans-Montana in der Silvesternacht ein Jahr nach dem Unglück?",
+      "sourceTitle": "Angehörige und Überlebende gedenken der Opfer ",
+      "topic": "Erinnerungskultur nach einer Brandkatastrophe",
+      "url": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-102.html"
+    },
+    {
+      "answers": [
+        "Weil ein neues Feuer die Innenstadt erneut zerstörte.",
+        "Weil eine Ski-WM kurzfristig abgesagt werden musste.",
+        "Weil dort ein Jahr nach einer Brandkatastrophe erneut der Opfer gedacht wurde.",
+        "Weil der Ort wegen Lawinengefahr geräumt wurde."
+      ],
+      "correctIndex": 2,
+      "event": "Crans-Montana-Jahresgedenken",
+      "eventDate": "",
+      "explanation": "Die Meldung beschreibt das Gedenken am ersten Jahreswechsel nach dem Brand. Damit wird sichtbar, wie ein Ort und seine Gemeinschaft ein Trauma über ein Jahr hinweg öffentlich verarbeiten.",
+      "id": "news_07b429b3-1f56-4399-bbb2-8c3465bcd3db",
+      "published": "2027-01-01T18:45:53.306000+01:00",
+      "question": "Warum war die Nacht zum 1. Januar 2027 in Crans-Montana besonders von Trauer geprägt?",
+      "sourceTitle": "\"Warum habe ich dort unten überlebt und sie nicht?\"",
+      "topic": "Jahrestag einer Brandkatastrophe",
+      "url": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html"
+    },
+    {
+      "answers": [
+        "Vor allem darum, Kuba rasch in die EU aufzunehmen.",
+        "Vor allem darum, Rohstoffe wie Erdöl im großen Stil zu fördern.",
+        "Vor allem darum, den Tourismus auf der Insel zu verdoppeln.",
+        "Vor allem darum, ein Symbol auszulöschen und die lange Feindschaft zu beenden."
+      ],
+      "correctIndex": 3,
+      "event": "US-Politik gegenüber Kuba",
+      "eventDate": "",
+      "explanation": "Der Politologe beschreibt Kuba nicht primär als Rohstofffall, sondern als symbolisch aufgeladenen Konflikt. Die Aussage ordnet die US-Politik als Versuch ein, einen jahrzehntelangen Gegensatz in der Region zu beenden.",
+      "id": "news_23fa4a5a-e660-4bc1-8113-986d109303c8",
+      "published": "2027-01-01T14:35:37.016000+01:00",
+      "question": "Worum geht es der US-Regierung laut dem Interview bei Kuba vor allem?",
+      "sourceTitle": "\"Venezuela ist de facto heute ein US-Protektorat\"",
+      "topic": "Außenpolitik und Machtinteressen",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-venezuela-kuba-interview-100.html"
+    },
+    {
+      "answers": [
+        "Ein schweres Sturmtief mit heftigen Windböen legte viele Regionen lahm.",
+        "Eine Hitzewelle mit außergewöhnlich trockener Luft traf vor allem den Süden.",
+        "Ein Schneesturm blockierte ausschließlich die Hochlagen der Pyrenäen.",
+        "Ein Erdbeben beschädigte Stromleitungen in der Hauptstadtregion."
+      ],
+      "correctIndex": 0,
+      "event": "Sturm in Frankreich",
+      "eventDate": "",
+      "explanation": "Der Beitrag beschreibt, wie das Sturmtief „Eric“ große Teile der Stromversorgung unterbrach. Solche Unwetter sind relevant, weil sie Verkehr, Energieversorgung und öffentliche Sicherheit gleichzeitig treffen können.",
+      "id": "news_6c6b85c7-a85a-4741-a6e7-0ddb8c05d3e6",
+      "published": "2027-01-01T20:52:14.173000+01:00",
+      "question": "Welche Wetterlage traf Frankreich Anfang Januar 2027 und führte zu großflächigen Stromausfällen?",
+      "sourceTitle": "Stromausfälle in Frankreich - Orkanböen in den Alpen",
+      "topic": "Unwetter und Infrastruktur",
+      "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
+    }
+  ],
+  "validFrom": "2027-01-02T00:00:00+01:00",
+  "validUntil": "2027-01-03T00:00:00+01:00"
+}

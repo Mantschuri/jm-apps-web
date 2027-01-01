@@ -1,6 +1,6 @@
 {
-  "available": 50,
-  "editions": 5,
+  "available": 60,
+  "editions": 6,
   "items": [
     {
       "answers": [
@@ -42,6 +42,25 @@
     },
     {
       "answers": [
+        "Russisches LNG wird nur noch über Seehäfen in Nordeuropa importiert.",
+        "Russisches LNG darf nicht mehr in die Europäische Union eingeführt werden.",
+        "Russisches LNG bleibt erlaubt, wird aber höher besteuert.",
+        "Russisches LNG ist nur für private Haushalte weiter zulässig."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2027-01-02",
+      "event": "EU-LNG-Importstopp",
+      "eventDate": "",
+      "explanation": "Mit dem Importverbot will die EU ihre Abhängigkeit von russischer Energie senken und Moskaus Einnahmen aus dem Krieg gegen die Ukraine verringern. LNG ist verflüssigtes Erdgas, das per Schiff transportiert wird.",
+      "id": "news_4a5cbbd9-14fb-4bc9-bbb9-7ba38915de79",
+      "published": "2027-01-01T09:26:28.415000+01:00",
+      "question": "Was gilt seit dem Jahreswechsel 2027 für russisches Flüssigerdgas in der EU?",
+      "sourceTitle": "Russisches Flüssigerdgas kommt nicht mehr in EU",
+      "topic": "Energiepolitik der EU",
+      "url": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html"
+    },
+    {
+      "answers": [
         "Die britischen Kanalinseln im Ärmelkanal.",
         "Die Azoren im Atlantik.",
         "Die Kanarischen Inseln vor der afrikanischen Küste.",
@@ -61,22 +80,22 @@
     },
     {
       "answers": [
-        "Die Flugbegleiterinnen und Flugbegleiter akzeptierten das Paket einstimmig und beendeten den Streit.",
-        "Die Vereinbarung tritt vorerst nicht in Kraft, weil die nötige Mehrheit klar verfehlt wurde.",
-        "Die Lufthansa musste sofort alle Flüge weltweit streichen.",
-        "Der Bund übernahm die Tarifverhandlungen und setzte den Vertrag per Gesetz fest."
+        "Nur am 31. Dezember und am 1. Januar ist privates Feuerwerk ohne Genehmigung erlaubt.",
+        "Nur am 24. und 25. Dezember gilt diese Ausnahme bundesweit.",
+        "Nur an den drei Tagen vor Weihnachten ist privates Feuerwerk erlaubt.",
+        "Nur während kommunaler Volksfeste dürfen Privatpersonen Feuerwerk zünden."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "editionDate": "2026-12-29",
-      "event": "Lufthansa-Tarifeinigung scheitert",
+      "event": "Regeln für privates Silvesterfeuerwerk",
       "eventDate": "",
-      "explanation": "Nur etwa ein Drittel der Mitglieder stimmte zu, deshalb kann das Paket nicht wie geplant gelten. Solche Urabstimmungen entscheiden in Tarifkonflikten darüber, ob eine ausgehandelte Lösung tatsächlich bindend wird.",
-      "id": "news_9d027a7f-ce93-4e0a-8536-6c1ab0e6bf3c",
-      "published": "2026-12-28T15:28:32.766000+01:00",
-      "question": "Im Dezember 2026 scheiterte eine Tarifeinigung bei Lufthansa. Was war die Folge der Urabstimmung der Kabinengewerkschaft UFO?",
-      "sourceTitle": "Flugbegleitende lehnen Lufthansa-Tarifeinigung ab",
-      "topic": "Arbeitskampf",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html"
+      "explanation": "Der Beitrag erklärt die bundesweite Grundregel für Feuerwerk an Silvester. Er zeigt auch, dass Kommunen zusätzlich Verbotszonen und Zeitlimits festlegen können.",
+      "id": "news_089be0c8-aec3-430a-bbc3-4fb9a6874044",
+      "published": "2026-12-28T12:46:10.901000+01:00",
+      "question": "Wann dürfen Privatpersonen in Deutschland laut dem Silvester-Beitrag Ende Dezember 2026 Feuerwerk ohne behördliche Genehmigung zünden?",
+      "sourceTitle": "Was ist beim Böllern erlaubt - und was nicht?",
+      "topic": "Feuerwerk an Silvester",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html"
     },
     {
       "answers": [
@@ -99,22 +118,22 @@
     },
     {
       "answers": [
-        "Es gibt kein automatisches Recht auf Umtausch oder Rückgabe.",
-        "Man erhält immer eine sofortige Barauszahlung ohne Nachweis.",
-        "Der Händler muss das Geschenk auf jeden Fall gegen Bargeld tauschen.",
-        "Die Rückgabe ist nur mit ärztlichem Attest möglich."
+        "Bei israelischen Luftangriffen kamen erneut Menschen ums Leben.",
+        "Die Waffenruhe wurde offiziell in eine Friedensmission umgewandelt.",
+        "Der Gazastreifen wurde vollständig evakuiert.",
+        "Israel und Hamas unterzeichneten an diesem Tag ein neues Abkommen."
       ],
       "correctIndex": 0,
-      "editionDate": "2026-12-28",
-      "event": "Umtausch von Weihnachtsgeschenken",
+      "editionDate": "2027-01-02",
+      "event": "Tote im Gazastreifen durch israelische Angriffe",
       "eventDate": "",
-      "explanation": "Im Laden entscheidet grundsätzlich der Händler, ob er ein unpassendes Geschenk freiwillig umtauscht. Das ist ein Lernmoment zu Verbraucherrechten: Ein Kassenbon oder Kulanz kann helfen, ersetzt aber kein allgemeines Umtauschrecht.",
-      "id": "news_16d49625-13a0-4c25-8b40-30f63a01813e",
-      "published": "2026-12-27T17:28:14.566000+01:00",
-      "question": "Was gilt laut der Meldung von Ende Dezember 2026 im stationären Handel grundsätzlich, wenn ein Weihnachtsgeschenk nur nicht gefällt?",
-      "sourceTitle": "Geschenk passt nicht - was tun?",
-      "topic": "Verbraucherrechte",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html"
+      "explanation": "Die Nachricht zeigt, dass eine Waffenruhe nicht automatisch alle Kampfhandlungen beendet. Solche Vorfälle verdeutlichen, wie fragil Vereinbarungen bleiben können, wenn die Konfliktparteien sich gegenseitig weiter bekämpfen.",
+      "id": "news_61fa3e05-3870-4b8f-b2f9-2f5bea272452",
+      "published": "2027-01-01T16:46:07.342000+01:00",
+      "question": "Was geschah laut Meldung am 1. Januar 2027 trotz bestehender Waffenruhe im Gazastreifen?",
+      "sourceTitle": "Tote im Gazastreifen durch israelische Angriffe",
+      "topic": "Nahostkonflikt",
+      "url": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html"
     },
     {
       "answers": [
@@ -137,25 +156,6 @@
     },
     {
       "answers": [
-        "Die Ukraine erklärte einseitig eine dauerhafte Waffenruhe mit Russland.",
-        "In Kiew wurde ein internationaler Friedensvertrag unterzeichnet.",
-        "Russland griff die Ukraine erneut massiv mit Raketen und Drohnen an.",
-        "Beide Seiten zogen ihre Truppen vollständig von der Front ab."
-      ],
-      "correctIndex": 2,
-      "editionDate": "2026-12-31",
-      "event": "Angriffswelle vor geplanter Feuerpause in der Ukraine",
-      "eventDate": "",
-      "explanation": "Die Nachricht zeigt, dass selbst angekündigte Feuerpausen den Krieg nicht automatisch stoppen. Gerade deshalb sind Waffenruhen politisch bedeutsam: Sie müssen abgesichert und eingehalten werden, sonst bleibt es bei einer kurzen Unterbrechung.",
-      "id": "news_c848b67b-27f9-41d9-97c1-b8f6e750c9e0",
-      "published": "2026-12-30T16:37:06.527000+01:00",
-      "question": "Was geschah laut der Dezember-Meldung kurz vor der geplanten Silvester-Waffenruhe in der Ukraine?",
-      "sourceTitle": "Russische Angriffswelle vor der Feuerpause",
-      "topic": "Russland-Ukraine-Krieg",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
-    },
-    {
-      "answers": [
         "Für den Kauf von staatlichen Wohnungsanteilen als Rentenersatz.",
         "Für Wertpapiersparpläne als neue Säule der Altersvorsorge.",
         "Für eine Pflichtversicherung gegen Pflegekosten im Alter.",
@@ -175,25 +175,25 @@
     },
     {
       "answers": [
-        "Weil sie wegen des russischen Dirigenten aus Solidarität mit der Ukraine boykottierten.",
-        "Weil das Konzert wegen technischer Probleme kurzfristig abgesagt wurde.",
-        "Weil der Wiener Musikverein die Übertragung nur gegen Gebühren freigab.",
-        "Weil das Orchester ausschließlich ein anderes Programm mit ukrainischer Musik spielte."
+        "Es gibt kein automatisches Recht auf Umtausch oder Rückgabe.",
+        "Man erhält immer eine sofortige Barauszahlung ohne Nachweis.",
+        "Der Händler muss das Geschenk auf jeden Fall gegen Bargeld tauschen.",
+        "Die Rückgabe ist nur mit ärztlichem Attest möglich."
       ],
       "correctIndex": 0,
-      "editionDate": "2027-01-01",
-      "event": "Boykott des Neujahrskonzerts",
+      "editionDate": "2026-12-28",
+      "event": "Umtausch von Weihnachtsgeschenken",
       "eventDate": "",
-      "explanation": "Auslöser war die Leitung des Konzerts durch den russischen Dirigenten Tugan Sokhiev. Die Entscheidung zeigt, wie Kulturereignisse in politischen Konflikten zu Symbolen werden können.",
-      "id": "news_1dd69ed1-091c-4470-8e1c-3ee4c43b393d",
-      "published": "2026-12-31T17:49:39.716000+01:00",
-      "question": "Warum verzichteten Anfang Januar 2027 mehrere öffentlich-rechtliche Sender in der Ukraine und im Baltikum auf die Übertragung des Wiener Neujahrskonzerts?",
-      "sourceTitle": "Boykott des Neujahrskonzerts aus Solidarität mit Ukraine",
-      "topic": "Kultur und Solidarität",
-      "url": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html"
+      "explanation": "Im Laden entscheidet grundsätzlich der Händler, ob er ein unpassendes Geschenk freiwillig umtauscht. Das ist ein Lernmoment zu Verbraucherrechten: Ein Kassenbon oder Kulanz kann helfen, ersetzt aber kein allgemeines Umtauschrecht.",
+      "id": "news_16d49625-13a0-4c25-8b40-30f63a01813e",
+      "published": "2026-12-27T17:28:14.566000+01:00",
+      "question": "Was gilt laut der Meldung von Ende Dezember 2026 im stationären Handel grundsätzlich, wenn ein Weihnachtsgeschenk nur nicht gefällt?",
+      "sourceTitle": "Geschenk passt nicht - was tun?",
+      "topic": "Verbraucherrechte",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html"
     }
   ],
   "period": "week",
   "start": "2026-12-28",
-  "through": "2027-01-01"
+  "through": "2027-01-02"
 }

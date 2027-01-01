@@ -1,25 +1,44 @@
 {
-  "available": 10,
-  "editions": 1,
+  "available": 20,
+  "editions": 2,
   "items": [
     {
       "answers": [
-        "Die vollständige Aufhebung aller Sanktionen gegen beide Staaten.",
-        "Ein dauerhafter Friedensvertrag unter Vermittlung der EU.",
-        "Ein Austausch von insgesamt 3.404 Gefangenen.",
-        "Die Rückgabe aller seit Kriegsbeginn vermissten Zivilpersonen."
+        "Bei israelischen Luftangriffen kamen erneut Menschen ums Leben.",
+        "Die Waffenruhe wurde offiziell in eine Friedensmission umgewandelt.",
+        "Der Gazastreifen wurde vollständig evakuiert.",
+        "Israel und Hamas unterzeichneten an diesem Tag ein neues Abkommen."
       ],
-      "correctIndex": 2,
-      "editionDate": "2027-01-01",
-      "event": "Gefangenenaustausch Ukraine-Russland",
+      "correctIndex": 0,
+      "editionDate": "2027-01-02",
+      "event": "Tote im Gazastreifen durch israelische Angriffe",
       "eventDate": "",
-      "explanation": "Der Austausch umfasste nach Angaben der Meldung insgesamt 3.404 Gefangene und war in mehrere Phasen gegliedert. Solche Austausche zeigen, dass selbst im Krieg begrenzte Verhandlungen möglich bleiben.",
-      "id": "news_2aa8cc85-c6a3-455f-8ff1-e67870d340fe",
-      "published": "2026-12-31T12:11:31.253000+01:00",
-      "question": "Was wurde Ende Dezember 2026 beim bislang größten Gefangenenaustausch zwischen Russland und der Ukraine abgeschlossen?",
-      "sourceTitle": "Bislang größter Gefangenenaustausch abgeschlossen",
-      "topic": "Größter Austausch im Krieg",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
+      "explanation": "Die Nachricht zeigt, dass eine Waffenruhe nicht automatisch alle Kampfhandlungen beendet. Solche Vorfälle verdeutlichen, wie fragil Vereinbarungen bleiben können, wenn die Konfliktparteien sich gegenseitig weiter bekämpfen.",
+      "id": "news_61fa3e05-3870-4b8f-b2f9-2f5bea272452",
+      "published": "2027-01-01T16:46:07.342000+01:00",
+      "question": "Was geschah laut Meldung am 1. Januar 2027 trotz bestehender Waffenruhe im Gazastreifen?",
+      "sourceTitle": "Tote im Gazastreifen durch israelische Angriffe",
+      "topic": "Nahostkonflikt",
+      "url": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html"
+    },
+    {
+      "answers": [
+        "Russisches LNG wird nur noch über Seehäfen in Nordeuropa importiert.",
+        "Russisches LNG darf nicht mehr in die Europäische Union eingeführt werden.",
+        "Russisches LNG bleibt erlaubt, wird aber höher besteuert.",
+        "Russisches LNG ist nur für private Haushalte weiter zulässig."
+      ],
+      "correctIndex": 1,
+      "editionDate": "2027-01-02",
+      "event": "EU-LNG-Importstopp",
+      "eventDate": "",
+      "explanation": "Mit dem Importverbot will die EU ihre Abhängigkeit von russischer Energie senken und Moskaus Einnahmen aus dem Krieg gegen die Ukraine verringern. LNG ist verflüssigtes Erdgas, das per Schiff transportiert wird.",
+      "id": "news_4a5cbbd9-14fb-4bc9-bbb9-7ba38915de79",
+      "published": "2027-01-01T09:26:28.415000+01:00",
+      "question": "Was gilt seit dem Jahreswechsel 2027 für russisches Flüssigerdgas in der EU?",
+      "sourceTitle": "Russisches Flüssigerdgas kommt nicht mehr in EU",
+      "topic": "Energiepolitik der EU",
+      "url": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html"
     },
     {
       "answers": [
@@ -42,22 +61,22 @@
     },
     {
       "answers": [
-        "Zu einem sofortigen Ende aller innenpolitischen Debatten.",
-        "Zu einem Kurswechsel hin zu reiner Opposition ohne Kompromisse.",
-        "Zu Zuversicht und Zusammenhalt trotz Reformdruck.",
-        "Zu einem Verzicht auf weitere Sozial- und Wirtschaftspolitik."
+        "An die Opfer eines Lawinenabgangs am Bergmassiv.",
+        "An die Opfer der Brandkatastrophe in der Bar „Le Constellation“.",
+        "An die Verstorbenen eines Zugunglücks im Wallis.",
+        "An die Opfer eines Hotelschadens durch ein Erdbeben."
       ],
-      "correctIndex": 2,
-      "editionDate": "2027-01-01",
-      "event": "Neujahrsansprache von Friedrich Merz",
+      "correctIndex": 1,
+      "editionDate": "2027-01-02",
+      "event": "Gedenken in Crans-Montana",
       "eventDate": "",
-      "explanation": "Merz wollte den Jahreswechsel nutzen, um Vertrauen in die Handlungsfähigkeit der Regierung zu stärken. Die Ansprache ordnet sich in eine Zeit ein, in der die Koalition wegen schwacher Umfragewerte und Reformvorhaben unter Druck steht.",
-      "id": "news_761836b1-abaf-40b3-9d8d-bdcab4751599",
-      "published": "2026-12-31T18:07:55.796000+01:00",
-      "question": "Wozu rief Bundeskanzler Friedrich Merz in seiner Neujahrsansprache Ende Dezember 2026 auf, als er über die Lage zum Jahreswechsel sprach?",
-      "sourceTitle": "\"Mit Selbstbewusstsein auch die Erfolge sehen\"",
-      "topic": "Politik und Regierungsstil",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
+      "explanation": "Die Trauerfeier markierte den ersten Jahrestag der Brandkatastrophe, bei der viele junge Menschen ums Leben kamen. Solche Gedenkmomente halten die Erinnerung wach und geben Angehörigen einen gemeinsamen Ort des Erinnerns.",
+      "id": "news_185dd4d6-40b8-41d9-b772-3ee023a4de5f",
+      "published": "2027-01-01T09:01:21.294000+01:00",
+      "question": "Woran erinnerten Hinterbliebene und Überlebende in Crans-Montana in der Silvesternacht ein Jahr nach dem Unglück?",
+      "sourceTitle": "Angehörige und Überlebende gedenken der Opfer ",
+      "topic": "Erinnerungskultur nach einer Brandkatastrophe",
+      "url": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-102.html"
     },
     {
       "answers": [
@@ -80,60 +99,60 @@
     },
     {
       "answers": [
-        "Weil sie wegen des russischen Dirigenten aus Solidarität mit der Ukraine boykottierten.",
-        "Weil das Konzert wegen technischer Probleme kurzfristig abgesagt wurde.",
-        "Weil der Wiener Musikverein die Übertragung nur gegen Gebühren freigab.",
-        "Weil das Orchester ausschließlich ein anderes Programm mit ukrainischer Musik spielte."
-      ],
-      "correctIndex": 0,
-      "editionDate": "2027-01-01",
-      "event": "Boykott des Neujahrskonzerts",
-      "eventDate": "",
-      "explanation": "Auslöser war die Leitung des Konzerts durch den russischen Dirigenten Tugan Sokhiev. Die Entscheidung zeigt, wie Kulturereignisse in politischen Konflikten zu Symbolen werden können.",
-      "id": "news_1dd69ed1-091c-4470-8e1c-3ee4c43b393d",
-      "published": "2026-12-31T17:49:39.716000+01:00",
-      "question": "Warum verzichteten Anfang Januar 2027 mehrere öffentlich-rechtliche Sender in der Ukraine und im Baltikum auf die Übertragung des Wiener Neujahrskonzerts?",
-      "sourceTitle": "Boykott des Neujahrskonzerts aus Solidarität mit Ukraine",
-      "topic": "Kultur und Solidarität",
-      "url": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html"
-    },
-    {
-      "answers": [
-        "Ein neuer Dieselengpass führte zu staatlichen Rationierungen.",
-        "Die Tankstellen wurden wegen eines Streiks der Belegschaften geschlossen.",
-        "Das Ende des Tankrabatts ließ die Spritpreise zum Jahreswechsel steigen.",
-        "Autofahrer sollten eine neue Pflichtabgabe beim Tanken vermeiden."
+        "Die vollständige Aufhebung aller Sanktionen gegen beide Staaten.",
+        "Ein dauerhafter Friedensvertrag unter Vermittlung der EU.",
+        "Ein Austausch von insgesamt 3.404 Gefangenen.",
+        "Die Rückgabe aller seit Kriegsbeginn vermissten Zivilpersonen."
       ],
       "correctIndex": 2,
       "editionDate": "2027-01-01",
-      "event": "Ende des Tankrabatts",
+      "event": "Gefangenenaustausch Ukraine-Russland",
       "eventDate": "",
-      "explanation": "Mit Auslaufen des Tankrabatts erwarteten viele höhere Preise, deshalb wurde noch vor Mitternacht getankt. Solche Preisregeln beeinflussen das Verhalten von Verbraucherinnen und Verbrauchern unmittelbar.",
-      "id": "news_4335a12f-2eba-47f3-bc3e-ad40fdddfe86",
-      "published": "2026-12-31T15:25:33.908000+01:00",
-      "question": "Was war laut Meldung vom 31. Dezember 2026 der Grund für den Ansturm auf viele Tankstellen?",
-      "sourceTitle": "Jetzt noch schnell zur Tanke?",
-      "topic": "Spritpreise zum Jahreswechsel",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html"
+      "explanation": "Der Austausch umfasste nach Angaben der Meldung insgesamt 3.404 Gefangene und war in mehrere Phasen gegliedert. Solche Austausche zeigen, dass selbst im Krieg begrenzte Verhandlungen möglich bleiben.",
+      "id": "news_2aa8cc85-c6a3-455f-8ff1-e67870d340fe",
+      "published": "2026-12-31T12:11:31.253000+01:00",
+      "question": "Was wurde Ende Dezember 2026 beim bislang größten Gefangenenaustausch zwischen Russland und der Ukraine abgeschlossen?",
+      "sourceTitle": "Bislang größter Gefangenenaustausch abgeschlossen",
+      "topic": "Größter Austausch im Krieg",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
     },
     {
       "answers": [
-        "Chinesische Hersteller gewannen in Europa und China deutlich Marktanteile.",
-        "Die Nachfrage nach Elektroautos war in ganz Europa vollständig eingebrochen.",
-        "Alle deutschen Hersteller hatten ihre Produktion ins Ausland verlagert.",
-        "Die EU hatte die Autoindustrie von allen Umweltauflagen befreit."
+        "Tabakprodukte dürfen an bestimmte jüngere Jahrgänge nicht mehr legal verkauft werden.",
+        "Rauchen wird für alle Erwachsenen vollständig verboten.",
+        "Nur Zigaretten sind verboten, andere Tabakprodukte bleiben frei verkäuflich.",
+        "Der Tabakverkauf wird für alle Menschen unter 25 Jahren untersagt."
       ],
       "correctIndex": 0,
-      "editionDate": "2027-01-01",
-      "event": "Krise der deutschen Autobauer",
+      "editionDate": "2027-01-02",
+      "event": "Tabakverkauf-Verbot Großbritannien",
+      "eventDate": "2027-01-01",
+      "explanation": "Das Gesetz soll schrittweise zu einer rauchfreien Gesellschaft beitragen, indem es den legalen Kauf für nach dem 1. Januar 2009 Geborene ausschließt. Entscheidend ist: Verboten ist nicht das Rauchen selbst, sondern der Verkauf an diese Generation.",
+      "id": "news_2a31fcd7-2f0a-4d9e-a9f7-8dce101d9e0f",
+      "published": "2027-01-01T17:09:13.402000+01:00",
+      "question": "Welche Regel ist in Großbritannien zum 1. Januar 2027 in Kraft getreten?",
+      "sourceTitle": "Tabak-Verkaufsverbot in Großbritannien für jüngere Jahrgänge",
+      "topic": "Gesundheitspolitik",
+      "url": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html"
+    },
+    {
+      "answers": [
+        "Ein Verbot aller öffentlichen Neujahrsfeiern.",
+        "Ein sofortiger Stopp des Feuerwerks nur in Bayern.",
+        "Ein Ende aller Silvesterkonzerte im Fernsehen.",
+        "Ein umfassendes Verbot privater Böllerei."
+      ],
+      "correctIndex": 3,
+      "editionDate": "2027-01-02",
+      "event": "Debatte über Böllerverbot",
       "eventDate": "",
-      "explanation": "Die Meldung beschreibt eine Kombination aus hohen Kosten, sinkenden Umsätzen und stärkerer Konkurrenz aus China. Für die Industrie ist das wichtig, weil Marktanteile und Innovationskraft über Arbeitsplätze und Standortentscheidungen entscheiden.",
-      "id": "news_0bc6a10d-4e92-4170-b78e-067b8b6ea67c",
-      "published": "2026-12-31T16:47:30.686000+01:00",
-      "question": "Welche Entwicklung verschärfte laut Meldung Ende 2026 die Lage der deutschen Autobauer besonders?",
-      "sourceTitle": "Deutsche Autobauer verlieren 2026 weiter an Boden",
-      "topic": "Industriewandel und Konkurrenz",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html"
+      "explanation": "Nach Verletzten, Angriffen auf Einsatzkräfte und Umweltbelastungen verstärkte sich die Debatte über private Pyrotechnik. Der Lernmoment ist, dass die Diskussion nicht nur Sicherheit, sondern auch Lärm-, Tier- und Luftbelastung betrifft.",
+      "id": "news_29db61ed-64b0-42d5-b2a9-8abe47625976",
+      "published": "2027-01-01T18:38:20.640000+01:00",
+      "question": "Welche politische Forderung wurde nach der Silvesternacht 2026/27 in Deutschland erneut laut?",
+      "sourceTitle": "Debatte über Böllerverbot auch zu Neujahr",
+      "topic": "Silvester und öffentliche Sicherheit",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html"
     },
     {
       "answers": [
@@ -156,25 +175,25 @@
     },
     {
       "answers": [
-        "Ein vollständiger Rückzug aller Truppen aus den Frontregionen.",
-        "Ein sofortiger Beginn von Friedensgesprächen in Kiew.",
-        "Ein umfassendes Flugverbot über dem gesamten Kriegsgebiet.",
-        "Eine weitere Waffenruhe, die bis zum Neujahr andauerte."
+        "13,90 Euro pro Stunde.",
+        "12,82 Euro pro Stunde.",
+        "15,20 Euro pro Stunde.",
+        "14,60 Euro pro Stunde."
       ],
       "correctIndex": 3,
-      "editionDate": "2027-01-01",
-      "event": "Waffenruhe im Ukraine-Krieg",
+      "editionDate": "2027-01-02",
+      "event": "Mindestlohn 2027",
       "eventDate": "",
-      "explanation": "Laut Meldung trat parallel eine weitere, aber nur vorläufige Waffenruhe in Kraft. Das zeigt, dass solche Feuerpausen oft eng befristet sind und den Krieg nicht automatisch beenden.",
-      "id": "news_3ef784d1-656e-46cf-b7c4-f520676261c4",
-      "published": "2026-12-31T17:26:13.764000+01:00",
-      "question": "Was galt zum Jahreswechsel 2026/27 zusätzlich zum Gefangenenaustausch im Ukraine-Krieg?",
-      "sourceTitle": "Zwischen Freude und gebrochener Waffenruhe",
-      "topic": "Bedingte Ruhe zum Jahreswechsel",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html"
+      "explanation": "Zum Jahresbeginn wurde die Lohnuntergrenze in Deutschland angehoben. Das ist relevant, weil davon Millionen Beschäftigte in typischen Niedriglohnbranchen profitieren und sich zugleich Minijob-Grenzen anpassen müssen.",
+      "id": "news_0f2f055e-7fd3-4aa9-aa61-961bb9f07cb6",
+      "published": "2027-01-01T15:54:06.750000+01:00",
+      "question": "Welcher gesetzliche Mindestlohn gilt in Deutschland seit dem 1. Januar 2027 pro Stunde?",
+      "sourceTitle": "Mindestlohn auf 14,60 Euro gestiegen",
+      "topic": "Arbeitsmarkt und Lohnuntergrenze",
+      "url": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html"
     }
   ],
   "period": "month",
   "start": "2027-01-01",
-  "through": "2027-01-01"
+  "through": "2027-01-02"
 }
