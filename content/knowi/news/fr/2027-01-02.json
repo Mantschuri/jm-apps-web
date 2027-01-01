@@ -1,0 +1,299 @@
+{
+  "date": "2027-01-02",
+  "items": [
+    {
+      "answerIds": [
+        "2a1287b6e8a0e5bc4b14a0b4a1cec799d6362d87d8b6284f0e881283d54f5aab",
+        "521704ca9997865f61cf3585fb4f72facb9924805c13506ed6e1edb920bb7417",
+        "728dd589f66abedfc7dc27a7e9c223669a8a9631582ac0526ffa6c153f6ffabe",
+        "87cc7ee4bdfb130d42fc16c98568b1e10cfd00247119e2b109d231efa00f6489"
+      ],
+      "answers": [
+        "13,90 euros de l’heure.",
+        "12,82 euros de l’heure.",
+        "15,20 euros de l’heure.",
+        "14,60 euros de l’heure."
+      ],
+      "correctAnswerId": "87cc7ee4bdfb130d42fc16c98568b1e10cfd00247119e2b109d231efa00f6489",
+      "correctIndex": 3,
+      "event": "Salaire minimum 2027",
+      "eventDate": "",
+      "explanation": "Au début de l’année, le plancher salarial en Allemagne a été relevé. C’est pertinent, car des millions de salarié·es dans des branches typiques à bas salaires en profitent, et les seuils des mini-jobs doivent aussi être ajustés.",
+      "id": "news_0f2f055e-7fd3-4aa9-aa61-961bb9f07cb6",
+      "locale": "fr",
+      "published": "2027-01-01T15:54:06.750000+01:00",
+      "question": "Quel salaire minimum légal s’applique en Allemagne depuis le 1er janvier 2027 par heure ?",
+      "reviewHash": "4d360690da9f4acd6958e8a89cecc78f1fcff00af6c963d0db02063c8a3077c3",
+      "sourceHash": "404d48c40589404db6652de6d16959716c152922dd8b256ad2e93dbea8b8d47c",
+      "sourceTitle": "Mindestlohn auf 14,60 Euro gestiegen",
+      "topic": "Marché du travail et salaire plancher",
+      "translationHash": "939cc62573f082c71509ce7b0f8e22532fdb77c61638e6132f94176b0486fc13",
+      "url": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html"
+    },
+    {
+      "answerIds": [
+        "ced1c7ed6c7f03117f4c11985f8f1e0d3b346025db4e754726d57453118a906c",
+        "171ed1fe4dbeb4b557ebb410fcea6c679aeb9243b837e5a7b1e5e9affcf9b46a",
+        "b5c702e63521dd04abeff70556b22141cf3712fd8cec8fd8c8d588c230646369",
+        "2f99e12c4e4d622fc546f2edbaad5ed252e2e1c2893012ca2f8b290e59ce55e9"
+      ],
+      "answers": [
+        "Les produits du tabac ne peuvent plus être vendus légalement à certaines générations plus jeunes.",
+        "Fumer est totalement interdit à tous les adultes.",
+        "Seules les cigarettes sont interdites, les autres produits du tabac restent en vente libre.",
+        "La vente de tabac est interdite à toutes les personnes de moins de 25 ans."
+      ],
+      "correctAnswerId": "ced1c7ed6c7f03117f4c11985f8f1e0d3b346025db4e754726d57453118a906c",
+      "correctIndex": 0,
+      "event": "Interdiction de la vente de tabac au Royaume-Uni",
+      "eventDate": "2027-01-01",
+      "explanation": "La loi doit contribuer par étapes à une société sans tabac, en excluant l’achat légal pour les personnes nées après le 1er janvier 2009. Le point décisif est le suivant : ce n’est pas l’acte de fumer qui est interdit, mais la vente à cette génération.",
+      "id": "news_2a31fcd7-2f0a-4d9e-a9f7-8dce101d9e0f",
+      "locale": "fr",
+      "published": "2027-01-01T17:09:13.402000+01:00",
+      "question": "Quelle règle est entrée en vigueur au Royaume-Uni le 1er janvier 2027 ?",
+      "reviewHash": "dc7fd146a5791825e64d587572164bbc21bb2d353fa1f3c1c4468bdbbea42ee8",
+      "sourceHash": "064eda77c78faecba81bc1ce333d07909d68785a89123f6401636bcbabe7ca80",
+      "sourceTitle": "Tabak-Verkaufsverbot in Großbritannien für jüngere Jahrgänge",
+      "topic": "Politique de santé",
+      "translationHash": "628a85355c66a021329fc7d163daeefa6248ce551f8a8dfddca2822fe349ce34",
+      "url": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html"
+    },
+    {
+      "answerIds": [
+        "253da479892694315028d4c5d48f1892784eca9012b7375f79d48902e935cfd0",
+        "46d4aa3428649ff8602eac76fdf5d3907eb095ec0cf2f69c10f9b5051c16bfe8",
+        "c5283709f583eca6edbed435e6e48bfa2e612399746b828aec27c7d74b09dbcd",
+        "86d435773ccfeab57b70fe0d2148b89234a612111c0b939e58f53acb5908c971"
+      ],
+      "answers": [
+        "Le GNL russe n’est plus importé que via des ports maritimes en Europe du Nord.",
+        "Le GNL russe ne peut plus être introduit dans l’Union européenne.",
+        "Le GNL russe reste autorisé, mais est davantage taxé.",
+        "Le GNL russe est encore autorisé uniquement pour les ménages privés."
+      ],
+      "correctAnswerId": "46d4aa3428649ff8602eac76fdf5d3907eb095ec0cf2f69c10f9b5051c16bfe8",
+      "correctIndex": 1,
+      "event": "Arrêt des importations de GNL de l’UE",
+      "eventDate": "",
+      "explanation": "Avec l’interdiction d’importation, l’UE veut réduire sa dépendance à l’énergie russe et diminuer les recettes de Moscou tirées de la guerre contre l’Ukraine. Le GNL est du gaz naturel liquéfié transporté par bateau.",
+      "id": "news_4a5cbbd9-14fb-4bc9-bbb9-7ba38915de79",
+      "locale": "fr",
+      "published": "2027-01-01T09:26:28.415000+01:00",
+      "question": "Que s’applique-t-il depuis le changement d’année 2027 pour le gaz naturel liquéfié russe dans l’UE ?",
+      "reviewHash": "5d49180c3745dd57466bb4bf1261e4145ce318009adee47ed5354752e137006f",
+      "sourceHash": "6f460358007cbeb37931af3f1d7a99dd59a02b7989fec77d7d47e8de4f8ae900",
+      "sourceTitle": "Russisches Flüssigerdgas kommt nicht mehr in EU",
+      "topic": "Politique énergétique de l’UE",
+      "translationHash": "73bb5bd73995150ab5da09523b7f1e65213dcb696a5eec61093b58bf795d110b",
+      "url": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html"
+    },
+    {
+      "answerIds": [
+        "74ccfd243913c58a62f2d8063e2fef2589ecc55b003f9a731329facf2007ea47",
+        "6af8d990a7ca72c2c9cb9d84694b4be93d331517bcb5a43aeeb77042a8f1b2b8",
+        "b2a9d87d221636c1a016406e31b4e96b729e1321cb1efaa0d05152619d2f71ae",
+        "efe5bb1483143e5ea62f3c4ecbcb675d84a6707616d975c6c6c6b6cf982e94e5"
+      ],
+      "answers": [
+        "Contre une interdiction des fêtes religieuses en Europe.",
+        "Contre la suppression mondiale des messes à l’église.",
+        "Contre le culte de la puissance et contre le progrès technologique présenté comme un substitut à la paix.",
+        "Contre un retour rapide au latin dans tous les offices religieux."
+      ],
+      "correctAnswerId": "b2a9d87d221636c1a016406e31b4e96b729e1321cb1efaa0d05152619d2f71ae",
+      "correctIndex": 2,
+      "event": "Allocution du Nouvel An du pape Léon XIV",
+      "eventDate": "",
+      "explanation": "Le pape a lié son appel à la paix à une critique de la soif de pouvoir et de l’idée selon laquelle la technique serait la solution à tout. Il inscrit ainsi le changement technologique dans une perspective éthique, au lieu de le célébrer seulement comme un progrès.",
+      "id": "news_5f265494-fbde-4278-ba95-5712a663d2df",
+      "locale": "fr",
+      "published": "2027-01-01T13:14:58.992000+01:00",
+      "question": "Contre quoi le pape Léon XIV a-t-il mis en garde dans son allocution du Nouvel An du 1er janvier 2027 ?",
+      "reviewHash": "f96518d5d19bf002c531aa9a86e8e1b359fe7580189de94d90a5eeaa5e2eb67c",
+      "sourceHash": "a3eb412729aae9276b2ed2ef4825ab0b5c9e289404f514855423ff206e788f90",
+      "sourceTitle": "Papst ruft zu Frieden auf und warnt vor \"Kult der Macht\"",
+      "topic": "Église et paix",
+      "translationHash": "2f1248660c953796a5cb4469466803dec96b460854e7c1ab14df7afd03cba4ec",
+      "url": "https://www.tagesschau.de/ausland/europa/katholische-kirche-papst-neujahr-100.html"
+    },
+    {
+      "answerIds": [
+        "7b51ab96563fc334bc20b60ac79f84db8e712cfe7859c4a0b6b73825fdf2511d",
+        "c821afc27667a4b49a326162a42ba74f455d799522abf1fb172241345322a31e",
+        "c89823dc78d5d33819e22ae59c2cc16338d5ed2ae06b95b69db338d946ef0c07",
+        "73746c89192007898a8eca754fb68bc8e1f2d9c1bc7f07b320ea51d1df1e3e15"
+      ],
+      "answers": [
+        "Une interdiction de toutes les fêtes publiques du Nouvel An.",
+        "Un arrêt immédiat des feux d’artifice uniquement en Bavière.",
+        "Une fin de tous les concerts du Nouvel An à la télévision.",
+        "Une interdiction générale de faire exploser des pétards en privé."
+      ],
+      "correctAnswerId": "73746c89192007898a8eca754fb68bc8e1f2d9c1bc7f07b320ea51d1df1e3e15",
+      "correctIndex": 3,
+      "event": "Débat sur l’interdiction des pétards",
+      "eventDate": "",
+      "explanation": "Après des blessé·es, des attaques contre les forces d’intervention et une pollution environnementale, le débat sur la pyrotechnie privée s’est intensifié. Ce qu’il faut retenir, c’est que la discussion porte non seulement sur la sécurité, mais aussi sur le bruit, les animaux et la pollution de l’air.",
+      "id": "news_29db61ed-64b0-42d5-b2a9-8abe47625976",
+      "locale": "fr",
+      "published": "2027-01-01T18:38:20.640000+01:00",
+      "question": "Quelle revendication politique a de nouveau été exprimée en Allemagne après la nuit du Nouvel An 2026/27 ?",
+      "reviewHash": "6fb2ca67318a9f5432d1d23d614fe5e61a037e70d73bed6d011caa62d4fce83c",
+      "sourceHash": "0fabb86f3c0e8beef5c10fcf3ed8e8658b3085876d84d7cf8b925178d732c586",
+      "sourceTitle": "Debatte über Böllerverbot auch zu Neujahr",
+      "topic": "Nouvel An et sécurité publique",
+      "translationHash": "141eaa5ae0b7efcdda4d0408f0d3db895c58b0a60b497009ea486daebf06cb0d",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html"
+    },
+    {
+      "answerIds": [
+        "f1db5dec1b9ef89e19d7d912e3df819e6128ebd62dd9b9044341c960a5295f88",
+        "4f0cb2728803480c9b24a938a4a4be41f58f68c48a255dfcd75774d9b542ab0e",
+        "e4b0e913847e30fa42d49221f964b161c4600bedbdbf8f61473f29160de000ba",
+        "3556a6b09aca8aaea18ba90c9c5e6686b102bda1c4506951f15f905a6245bc74"
+      ],
+      "answers": [
+        "Des personnes ont de nouveau été tuées lors de frappes aériennes israéliennes.",
+        "Le cessez-le-feu a officiellement été transformé en mission de paix.",
+        "La bande de Gaza a été entièrement évacuée.",
+        "Israël et le Hamas ont signé ce jour-là un nouvel accord."
+      ],
+      "correctAnswerId": "f1db5dec1b9ef89e19d7d912e3df819e6128ebd62dd9b9044341c960a5295f88",
+      "correctIndex": 0,
+      "event": "Morts dans la bande de Gaza à la suite de frappes israéliennes",
+      "eventDate": "",
+      "explanation": "Cette information montre qu’un cessez-le-feu ne met pas automatiquement fin à toutes les hostilités. De tels incidents illustrent à quel point les accords restent fragiles lorsque les parties au conflit continuent de s’attaquer mutuellement.",
+      "id": "news_61fa3e05-3870-4b8f-b2f9-2f5bea272452",
+      "locale": "fr",
+      "published": "2027-01-01T16:46:07.342000+01:00",
+      "question": "Que s’est-il passé selon le message le 1er janvier 2027 malgré le cessez-le-feu en vigueur dans la bande de Gaza ?",
+      "reviewHash": "841468164ae90d96d5141bc5e0e0c87c877d742b14fef91a68fe5ce065f21f20",
+      "sourceHash": "9aa34735e1052bd61ed7a74f4b0225fec42e14ba72c3fab1f0efe56e9b962604",
+      "sourceTitle": "Tote im Gazastreifen durch israelische Angriffe",
+      "topic": "Conflit au Proche-Orient",
+      "translationHash": "fd4fb92008c2aebbeb936bee6750b2a133b9ba085b697f78a8dec4a4cbe23bd9",
+      "url": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html"
+    },
+    {
+      "answerIds": [
+        "c65087042589a01364bb663fc89a059205c5e046a8c9025382b7ddbca7975bf6",
+        "baf6cc476e5af51a027011994562b939c3aedf5192aae342bac965abe40573be",
+        "8862195df1983b917e5c687a5f1ac43f900f80ac90d4059d7a95862b256c0cf4",
+        "a3451861274c749dd0773da583a577697003940e78f9cb10c2ff74644cca135e"
+      ],
+      "answers": [
+        "Aux victimes d’une avalanche sur le massif montagneux.",
+        "Aux victimes de la catastrophe incendiaire dans le bar « Le Constellation ».",
+        "Aux personnes décédées dans un accident de train en Valais.",
+        "Aux victimes d’un sinistre d’hôtel causé par un tremblement de terre."
+      ],
+      "correctAnswerId": "baf6cc476e5af51a027011994562b939c3aedf5192aae342bac965abe40573be",
+      "correctIndex": 1,
+      "event": "Commémoration à Crans-Montana",
+      "eventDate": "",
+      "explanation": "La cérémonie de deuil marquait le premier anniversaire de la catastrophe incendiaire, dans laquelle de nombreux jeunes ont perdu la vie. De tels moments de mémoire entretiennent le souvenir et offrent aux proches un lieu commun pour se recueillir.",
+      "id": "news_185dd4d6-40b8-41d9-b772-3ee023a4de5f",
+      "locale": "fr",
+      "published": "2027-01-01T09:01:21.294000+01:00",
+      "question": "À quoi les proches et les survivant·es de Crans-Montana ont-ils rendu hommage dans la nuit du Nouvel An, un an après la catastrophe ?",
+      "reviewHash": "ade5562c73b280023d5f86c997046b5d9d0ca7a071d4ce01ec111b898ff30205",
+      "sourceHash": "eb51aafe882c112573a70822394bfaa481c5c91ee201955c648561ebf0f18fa6",
+      "sourceTitle": "Angehörige und Überlebende gedenken der Opfer ",
+      "topic": "Culture du souvenir après une catastrophe incendiaire",
+      "translationHash": "42505172961f4c3e10ab047ad2d20cb401de3ac666c1bdfbe6531cf3e29ceada",
+      "url": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-102.html"
+    },
+    {
+      "answerIds": [
+        "c6b71a5bc62cf1432df3f0b2fde224ac26da603bb0fdb3c00e87a688e5b593f4",
+        "8f0335289ac5e97693daf4c8863876feffc61daf50511e637e9a01b27d72042d",
+        "da9aa21c698651bec61bca9fbf8b07230c5b4946beef97fff3e99c36b6cc92e5",
+        "a95b46198613230b1cc705d5439d56c1a4c6474799f3849447b432e245e8e5b0"
+      ],
+      "answers": [
+        "Parce qu’un nouvel incendie a de nouveau détruit le centre-ville.",
+        "Parce qu’un championnat du monde de ski a dû être annulé à la dernière minute.",
+        "Parce qu’un an après une catastrophe incendiaire, les victimes ont de nouveau été commémorées sur place.",
+        "Parce que le lieu a été évacué en raison d’un danger d’avalanche."
+      ],
+      "correctAnswerId": "da9aa21c698651bec61bca9fbf8b07230c5b4946beef97fff3e99c36b6cc92e5",
+      "correctIndex": 2,
+      "event": "Commémoration annuelle à Crans-Montana",
+      "eventDate": "",
+      "explanation": "Le message décrit la commémoration lors du premier passage à la nouvelle année après l’incendie. On voit ainsi comment un lieu et sa communauté traitent publiquement un traumatisme sur une année entière.",
+      "id": "news_07b429b3-1f56-4399-bbb2-8c3465bcd3db",
+      "locale": "fr",
+      "published": "2027-01-01T18:45:53.306000+01:00",
+      "question": "Pourquoi la nuit du 1er janvier 2027 a-t-elle été particulièrement marquée par le deuil à Crans-Montana ?",
+      "reviewHash": "6d69c1d82d6b99ffb6852bdfb0143cdcda0ee0f9fca131fec272f152f0254775",
+      "sourceHash": "dabfd13aaebc2d54550034cadf1f8ee2c518436336236ca25277167fecf01b7e",
+      "sourceTitle": "\"Warum habe ich dort unten überlebt und sie nicht?\"",
+      "topic": "Anniversaire d’une catastrophe incendiaire",
+      "translationHash": "33f9b8ac92fa88d4233755190fc2c610e81007526f0742e18b6f946e15308f67",
+      "url": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html"
+    },
+    {
+      "answerIds": [
+        "42edb8c18c77c9591fda89eb0da20750304ebc7e5db42227954a2c87601b74b6",
+        "1a482f8f3d48b4b4eeb016bfeae4acb8bda40e41e2b3feedce77d4e0f2c78231",
+        "ea98478931f8dd4f0af3e8c791a55db943bef5640ac5f84fe81accf901afdcc9",
+        "4dd84a777964076db5b566c66702b784d4d77329a9305595724afc1032b93e9e"
+      ],
+      "answers": [
+        "Surtout faire entrer rapidement Cuba dans l’UE.",
+        "Surtout exploiter à grande échelle des ressources comme le pétrole.",
+        "Surtout doubler le tourisme sur l’île.",
+        "Surtout effacer un symbole et mettre fin à la longue hostilité."
+      ],
+      "correctAnswerId": "4dd84a777964076db5b566c66702b784d4d77329a9305595724afc1032b93e9e",
+      "correctIndex": 3,
+      "event": "Politique américaine à l’égard de Cuba",
+      "eventDate": "",
+      "explanation": "Le politologue ne décrit pas Cuba d’abord comme une question de ressources, mais comme un conflit chargé de symboles. Cette déclaration présente la politique américaine comme une tentative de mettre fin à une opposition vieille de plusieurs décennies dans la région.",
+      "id": "news_23fa4a5a-e660-4bc1-8113-986d109303c8",
+      "locale": "fr",
+      "published": "2027-01-01T14:35:37.016000+01:00",
+      "question": "D’après l’interview, quel est surtout l’enjeu pour le gouvernement américain à propos de Cuba ?",
+      "reviewHash": "3d654144f4ae66f3396b34cec3382fa058a5df54da751e617c348dd420513ad8",
+      "sourceHash": "18baaf4600f41ae751881ea9896e54d081df30e158a6735b5abc75d2c3ebc681",
+      "sourceTitle": "\"Venezuela ist de facto heute ein US-Protektorat\"",
+      "topic": "Politique étrangère et intérêts de puissance",
+      "translationHash": "b7fb4774707188511276217f31ecf5eed6aa4d1f9563d3068dbb5bf6e41ef921",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-venezuela-kuba-interview-100.html"
+    },
+    {
+      "answerIds": [
+        "9e536d95d8917a4d7213d37aa00d09e582d73adbeed46ebcf31ab42d69265f59",
+        "2878a90d309b551261267733aa2f01f69ae1e891e26b36af689be8ac53c75635",
+        "ecf05c1721f22c28b52d8e1219caa484aff41a2e978e83029c8972d1321c4667",
+        "e730779d765702045e13060517ae5d42108f5b95877835eb8e8ce3cf02b9a6d7"
+      ],
+      "answers": [
+        "Une forte dépression orageuse avec de violentes rafales de vent a paralysé de nombreuses régions.",
+        "Une vague de chaleur avec un air exceptionnellement sec a surtout touché le sud.",
+        "Une tempête de neige a bloqué uniquement les hauts reliefs des Pyrénées.",
+        "Un séisme a endommagé des lignes électriques dans la région de la capitale."
+      ],
+      "correctAnswerId": "9e536d95d8917a4d7213d37aa00d09e582d73adbeed46ebcf31ab42d69265f59",
+      "correctIndex": 0,
+      "event": "Tempête en France",
+      "eventDate": "",
+      "explanation": "L’article décrit comment la tempête Eric a interrompu une grande partie de l’alimentation électrique. De telles intempéries sont importantes, car elles peuvent toucher en même temps les transports, l’approvisionnement en énergie et la sécurité publique.",
+      "id": "news_6c6b85c7-a85a-4741-a6e7-0ddb8c05d3e6",
+      "locale": "fr",
+      "published": "2027-01-01T20:52:14.173000+01:00",
+      "question": "Quelle situation météorologique a touché la France au début de janvier 2027 et a provoqué des pannes d’électricité à grande échelle ?",
+      "reviewHash": "977cc8515859fe9587f10cb40003b9a3f60718c1a4e8bb99c23698fc851ab781",
+      "sourceHash": "fdfd411df146b59fb48b6b5c94f1d5fe4b461edce11d91f0cd90cd9b516e5cf0",
+      "sourceTitle": "Stromausfälle in Frankreich - Orkanböen in den Alpen",
+      "topic": "Intempéries et infrastructures",
+      "translationHash": "c380a2db18d5a1eaed6781a6fc9329bfd757804ae630e452b23694001d5764f6",
+      "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
+    }
+  ],
+  "locale": "fr",
+  "sourceRelease": "c64753bcdbccabbfaad411d89626fbc3b4b57086cc02e72a5d0ae6822e9f19ec",
+  "validFrom": "2027-01-02T00:00:00+01:00",
+  "validUntil": "2027-01-03T00:00:00+01:00"
+}
